@@ -1,0 +1,194 @@
+{
+  "realms": [
+    {
+      "countryId": "aragon",
+      "file": "heraldry/aragon.svg",
+      "field": null,
+      "title": "Royal arms of Aragon.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_arms_of_Aragon.svg",
+      "author": "Heralder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "countryId": "austria",
+      "file": "heraldry/austria.svg",
+      "field": null,
+      "title": "Austria coat of arms official.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Austria_coat_of_arms_official.svg",
+      "author": "Gryffindor och W!B: efter Österrikes försvarsministerium",
+      "license": "Public domain",
+      "licenseUrl": null
+    },
+    {
+      "countryId": "burgundy",
+      "file": "heraldry/burgundy.svg",
+      "field": null,
+      "title": "Philip the Good Arms.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Philip_the_Good_Arms.svg",
+      "author": "Ipankonin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "countryId": "byzantium",
+      "file": "heraldry/byzantium.svg",
+      "field": null,
+      "title": "Palaiologos-Dynasty-Eagle.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Palaiologos-Dynasty-Eagle.svg",
+      "author": "Graphic created by en:User:Dragases",
+      "license": "Public domain",
+      "licenseUrl": null
+    },
+    {
+      "countryId": "castile",
+      "file": "heraldry/castile.svg",
+      "field": null,
+      "title": "Royal Coat of Arms of the Crown of Castile (1284-1390).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Coat_of_Arms_of_the_Crown_of_Castile_(1284-1390).svg",
+      "author": "Heralder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "countryId": "denmark",
+      "file": "heraldry/denmark.svg",
+      "field": null,
+      "title": "National coat of arms of Denmark.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:National_coat_of_arms_of_Denmark.svg",
+      "author": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "countryId": "england",
+      "file": "heraldry/england.svg",
+      "field": null,
+      "title": "Royal Arms of England (1399-1603).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Arms_of_England_(1399-1603).svg",
+      "author": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "countryId": "france",
+      "file": "heraldry/france.svg",
+      "field": null,
+      "title": "Blason France moderne.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Blason_France_moderne.svg",
+      "author": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "countryId": "hungary",
+      "file": "heraldry/hungary.svg",
+      "field": null,
+      "title": "Coa Hungary Country History Vladislaus I (1440–1444).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_Country_History_Vladislaus_I_(1440%E2%80%931444).svg",
+      "author": "Madboy74",
+      "license": "Public domain",
+      "licenseUrl": null
+    },
+    {
+      "countryId": "lithuania",
+      "file": "heraldry/lithuania.svg",
+      "field": null,
+      "title": "Grunwald Pogoń czerwona.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grunwald_Pogo%C5%84_czerwona.svg",
+      "author": "originally Alex K",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "countryId": "mamluks",
+      "file": "heraldry/mamluks.svg",
+      "field": null,
+      "title": "Coat of arms of the Mamluk Sultan of Egypt.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Mamluk_Sultan_of_Egypt.svg",
+      "author": "Samhanin",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "countryId": "milan",
+      "file": "heraldry/milan.svg",
+      "field": null,
+      "title": "Coat of arms of the House of Visconti (1395).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_House_of_Visconti_(1395).svg",
+      "author": "F l a n k e r",
+      "license": "Public domain",
+      "licenseUrl": null
+    },
+    {
+      "countryId": "norway",
+      "file": "heraldry/norway.svg",
+      "field": null,
+      "title": "Coat of arms of Norway.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Norway.svg",
+      "author": "Emblazonment by Sverre Morken (1992), redrawn by Jonas Madsen Rogne (2023) on behalf of the Norwegian Government Design Programme.",
+      "license": "Public domain",
+      "licenseUrl": null
+    },
+    {
+      "countryId": "novgorod",
+      "file": "heraldry/novgorod.svg",
+      "field": null,
+      "title": "Coat of arms of the Novgorod Republic (c. 1385).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Novgorod_Republic_(c._1385).svg",
+      "author": "Samhanin",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "countryId": "poland",
+      "file": "heraldry/poland.svg",
+      "field": null,
+      "title": "Banner of the Kingdom of Poland (Przemysł II).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Banner_of_the_Kingdom_of_Poland_(Przemys%C5%82_II).svg",
+      "author": "TRAJAN 117",
+      "license": "Public domain",
+      "licenseUrl": null
+    },
+    {
+      "countryId": "portugal",
+      "file": "heraldry/portugal.svg",
+      "field": null,
+      "title": "CoA of Portugal (1385-1485) uncrowned shield.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:CoA_of_Portugal_(1385-1485)_uncrowned_shield.svg",
+      "author": "Katepanomegas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "countryId": "sweden",
+      "file": "heraldry/sweden.svg",
+      "field": "#2f5fa8",
+      "title": "Sweden greater arms three crowns.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sweden_greater_arms_three_crowns.svg",
+      "author": "user:arcjgh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "countryId": "teutonic-order",
+      "file": "heraldry/teutonic-order.svg",
+      "field": null,
+      "title": "Insignia Germany Order Teutonic.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Insignia_Germany_Order_Teutonic.svg",
+      "author": null,
+      "license": "Public domain",
+      "licenseUrl": null
+    },
+    {
+      "countryId": "venice",
+      "file": "heraldry/venice.svg",
+      "field": "#a3232b",
+      "title": "Lion of Saint Mark (Venice).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lion_of_Saint_Mark_(Venice).svg",
+      "author": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  ]
+}

@@ -1,0 +1,3831 @@
+{
+  "version": 1,
+  "balance": {
+    "monthlyChance": 0.22,
+    "countryCooldownDays": 180,
+    "historyLimit": 300
+  },
+  "flags": [
+    "printing",
+    "navigation",
+    "charting",
+    "reform-debate",
+    "reform-closed",
+    "vernacular",
+    "reform-resolved",
+    "reform-settlement"
+  ],
+  "sources": [
+    {
+      "id": "gutenberg",
+      "url": "https://guides.loc.gov/gutenberg/introduction",
+      "publisher": "Library of Congress",
+      "title": "Gutenberg Bible",
+      "notes": "Tryckning omkring 1454–1455; inga exakta uppfinningsdatum antas."
+    },
+    {
+      "id": "caxton",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/william-caxton",
+      "publisher": "Westminster Abbey",
+      "title": "William Caxton",
+      "notes": "Verkstad i Westminster från 1476."
+    },
+    {
+      "id": "dias",
+      "url": "https://www.robben-island.org.za/food-source-1488-1498/",
+      "publisher": "Robben Island Museum",
+      "title": "Food source: 1488–1498",
+      "notes": "Dias 1488; ett besök på själva ön är osäkert och används inte."
+    },
+    {
+      "id": "calicut",
+      "url": "https://www.marinha.pt/pt/a-marinha/simbolos-tradicoes/Paginas/dia-da-marinha.aspx",
+      "publisher": "Marinha Portuguesa",
+      "title": "Dia da Marinha",
+      "notes": "Calicut 20 maj 1498, utan anspråk på tomma eller okända lokala samhällen."
+    },
+    {
+      "id": "worldmap",
+      "url": "https://www.loc.gov/exhibits/exploring-the-early-americas/interactives/waldseemuller-maps/worldmap1507/index.html",
+      "publisher": "Library of Congress",
+      "title": "Waldseemüller world map, 1507",
+      "notes": "Historisk tryckt karta, ingen geometri importeras."
+    },
+    {
+      "id": "reformation",
+      "url": "https://www.unesco.org/en/memory-world/beginning-and-early-development-reformation-initiated-martin-luther",
+      "publisher": "UNESCO Memory of the World",
+      "title": "Early development of the Reformation",
+      "notes": "Dokumentankare 1517 och Septembertestamentet 1522. Kyrkdörrsscenen används inte som säkert faktum."
+    },
+    {
+      "id": "charter",
+      "url": "https://www.nationaalarchief.nl/beleven/onderwijs/bronnenbox/octrooi-voor-de-voc-1602",
+      "publisher": "Nationaal Archief",
+      "title": "Octrooi voor de VOC, 1602",
+      "notes": "Monopol och offentliga befogenheter är inte en kostnadsfri historisk handelsbonus."
+    },
+    {
+      "id": "longitude",
+      "url": "https://www.rmg.co.uk/sites/default/files/import/media/pdf/Longitude_Act_3.pdf",
+      "publisher": "Royal Museums Greenwich / Cambridge University Library",
+      "title": "Longitude Act, 1714",
+      "notes": "Utdrag ur originalakt RGO14/1:11r."
+    },
+    {
+      "id": "railway",
+      "url": "https://blog.railwaymuseum.org.uk/shildon-the-cradle-of-the-railways-and-locomotion-no-1/",
+      "publisher": "National Railway Museum",
+      "title": "Shildon and Locomotion No. 1",
+      "notes": "Öppningsdagen 1825 är inte uppfinningen av järnväg eller ångkraft."
+    }
+  ],
+  "events": [
+    {
+      "id": "grain-register",
+      "titleKey": "event_grain_register_title",
+      "bodyKey": "event_grain_register_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "grain"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_grain_register_a",
+          "cost": {
+            "coins": 1800,
+            "power": {
+              "administration": 20,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.08,
+              "days": 1825
+            },
+            {
+              "kind": "unrest",
+              "amount": -4
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_grain_register_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fishing-nets",
+      "titleKey": "event_fishing_nets_title",
+      "bodyKey": "event_fishing_nets_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "fish",
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_fishing_nets_a",
+          "cost": {
+            "coins": 1600,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.09,
+              "days": 1825
+            },
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_fishing_nets_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "timber-marks",
+      "titleKey": "event_timber_marks_title",
+      "bodyKey": "event_timber_marks_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "timber"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_timber_marks_a",
+          "cost": {
+            "coins": 1200,
+            "power": {
+              "administration": 25,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.07,
+              "days": 1825
+            },
+            {
+              "kind": "unrest",
+              "amount": -3
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_timber_marks_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "autonomy",
+              "amount": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iron-scales",
+      "titleKey": "event_iron_scales_title",
+      "bodyKey": "event_iron_scales_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "iron"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_iron_scales_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 15,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.1,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_iron_scales_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": -3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "copper-foundry",
+      "titleKey": "event_copper_foundry_title",
+      "bodyKey": "event_copper_foundry_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "copper"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_copper_foundry_a",
+          "cost": {
+            "coins": 2400,
+            "power": {
+              "administration": 20,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.12,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_copper_foundry_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "wool-measures",
+      "titleKey": "event_wool_measures_title",
+      "bodyKey": "event_wool_measures_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "wool"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_wool_measures_a",
+          "cost": {
+            "coins": 1400,
+            "power": {
+              "administration": 0,
+              "diplomacy": 15,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.1,
+              "days": 1825
+            },
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_wool_measures_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "cloth-dyers",
+      "titleKey": "event_cloth_dyers_title",
+      "bodyKey": "event_cloth_dyers_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "cloth"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_cloth_dyers_a",
+          "cost": {
+            "coins": 2200,
+            "power": {
+              "administration": 0,
+              "diplomacy": 20,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.11,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_cloth_dyers_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "wine-casks",
+      "titleKey": "event_wine_casks_title",
+      "bodyKey": "event_wine_casks_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "wine"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_wine_casks_a",
+          "cost": {
+            "coins": 1500,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.09,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_wine_casks_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salt-stores",
+      "titleKey": "event_salt_stores_title",
+      "bodyKey": "event_salt_stores_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "salt"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_salt_stores_a",
+          "cost": {
+            "coins": 1700,
+            "power": {
+              "administration": 15,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.08,
+              "days": 1825
+            },
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.05,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_salt_stores_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": -0.03,
+              "days": 365
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horse-fair",
+      "titleKey": "event_horse_fair_title",
+      "bodyKey": "event_horse_fair_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "horses"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_horse_fair_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 15
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.08,
+              "days": 1825
+            },
+            {
+              "kind": "modifier",
+              "modifier": "supply",
+              "amount": 0.05,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_horse_fair_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "ropewalk",
+      "titleKey": "event_ropewalk_title",
+      "bodyKey": "event_ropewalk_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "naval-supplies",
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_ropewalk_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 0,
+              "diplomacy": 15,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "naval",
+              "amount": 0.06,
+              "days": 1825
+            },
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.05,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_ropewalk_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "spice-seals",
+      "titleKey": "event_spice_seals_title",
+      "bodyKey": "event_spice_seals_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "spices"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_spice_seals_a",
+          "cost": {
+            "coins": 2500,
+            "power": {
+              "administration": 0,
+              "diplomacy": 25,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.14,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_spice_seals_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "metal-assay",
+      "titleKey": "event_metal_assay_title",
+      "bodyKey": "event_metal_assay_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "precious-metals"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_metal_assay_a",
+          "cost": {
+            "coins": 2500,
+            "power": {
+              "administration": 25,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.1,
+              "days": 1825
+            },
+            {
+              "kind": "legitimacy",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_metal_assay_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "prestige",
+              "amount": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boundary-register",
+      "titleKey": "event_boundary_register_title",
+      "bodyKey": "event_boundary_register_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_boundary_register_a",
+          "cost": {
+            "coins": 1800,
+            "power": {
+              "administration": 25,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "administration",
+              "amount": 0.07,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_boundary_register_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "autonomy",
+              "amount": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "village-petition",
+      "titleKey": "event_village_petition_title",
+      "bodyKey": "event_village_petition_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "minUnrest": 15
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_village_petition_a",
+          "cost": {
+            "coins": 1200,
+            "power": {
+              "administration": 0,
+              "diplomacy": 25,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": -12
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_village_petition_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inheritance-record",
+      "titleKey": "event_inheritance_record_title",
+      "bodyKey": "event_inheritance_record_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_inheritance_record_a",
+          "cost": {
+            "coins": 1000,
+            "power": {
+              "administration": 30,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "legitimacy",
+              "amount": 5
+            },
+            {
+              "kind": "unrest",
+              "amount": -3
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_inheritance_record_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "autonomy",
+              "amount": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noble-assembly",
+      "titleKey": "event_noble_assembly_title",
+      "bodyKey": "event_noble_assembly_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_noble_assembly_a",
+          "cost": {
+            "coins": 1800,
+            "power": {
+              "administration": 0,
+              "diplomacy": 20,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_noble_assembly_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": -3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clerical-school",
+      "titleKey": "event_clerical_school_title",
+      "bodyKey": "event_clerical_school_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_clerical_school_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 20,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": 7
+            },
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.04,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_clerical_school_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "burgher-hall",
+      "titleKey": "event_burgher_hall_title",
+      "bodyKey": "event_burgher_hall_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_burgher_hall_a",
+          "cost": {
+            "coins": 2200,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 9
+            },
+            {
+              "kind": "modifier",
+              "modifier": "acceptance",
+              "amount": 2,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_burgher_hall_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "bridge-repair",
+      "titleKey": "event_bridge_repair_title",
+      "bodyKey": "event_bridge_repair_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_bridge_repair_a",
+          "cost": {
+            "coins": 2400,
+            "power": {
+              "administration": 15,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.07,
+              "days": 1825
+            },
+            {
+              "kind": "modifier",
+              "modifier": "movement",
+              "amount": 0.05,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_bridge_repair_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "movement",
+              "amount": -0.03,
+              "days": 365
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "town-fire",
+      "titleKey": "event_town_fire_title",
+      "bodyKey": "event_town_fire_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_town_fire_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": -3
+            },
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_town_fire_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": 5
+            },
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": -0.04,
+              "days": 365
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sick-house",
+      "titleKey": "event_sick_house_title",
+      "bodyKey": "event_sick_house_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_sick_house_a",
+          "cost": {
+            "coins": 1600,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": -5
+            },
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_sick_house_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "autonomy",
+              "amount": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temporary-levy",
+      "titleKey": "event_temporary_levy_title",
+      "bodyKey": "event_temporary_levy_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_temporary_levy_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "money",
+              "amount": 1800
+            },
+            {
+              "kind": "autonomy",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_temporary_levy_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "supply-ledger",
+      "titleKey": "event_supply_ledger_title",
+      "bodyKey": "event_supply_ledger_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_supply_ledger_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 25
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "supply",
+              "amount": 0.1,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_supply_ledger_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "pay-arrears",
+      "titleKey": "event_pay_arrears_title",
+      "bodyKey": "event_pay_arrears_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "war",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_pay_arrears_a",
+          "cost": {
+            "coins": 2800,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "combat",
+              "amount": 0.05,
+              "days": 730
+            },
+            {
+              "kind": "legitimacy",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_pay_arrears_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "prestige",
+              "amount": -3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "powder-store",
+      "titleKey": "event_powder_store_title",
+      "bodyKey": "event_powder_store_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "minTechnology": 2
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_powder_store_a",
+          "cost": {
+            "coins": 2200,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 20
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "combat",
+              "amount": 0.05,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_powder_store_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "remount-pool",
+      "titleKey": "event_remount_pool_title",
+      "bodyKey": "event_remount_pool_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_remount_pool_a",
+          "cost": {
+            "coins": 2600,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 20
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "movement",
+              "amount": 0.07,
+              "days": 1825
+            },
+            {
+              "kind": "modifier",
+              "modifier": "supply",
+              "amount": 0.04,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_remount_pool_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "bridge-scouts",
+      "titleKey": "event_bridge_scouts_title",
+      "bodyKey": "event_bridge_scouts_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_bridge_scouts_a",
+          "cost": {
+            "coins": 1500,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 25
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "movement",
+              "amount": 0.09,
+              "days": 1095
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_bridge_scouts_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "officer-manual",
+      "titleKey": "event_officer_manual_title",
+      "bodyKey": "event_officer_manual_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_officer_manual_a",
+          "cost": {
+            "coins": 1800,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 35
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "combat",
+              "amount": 0.07,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_officer_manual_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "garrison-well",
+      "titleKey": "event_garrison_well_title",
+      "bodyKey": "event_garrison_well_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_garrison_well_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 15,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "supply",
+              "amount": 0.08,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_garrison_well_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "veteran-petition",
+      "titleKey": "event_veteran_petition_title",
+      "bodyKey": "event_veteran_petition_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_veteran_petition_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "legitimacy",
+              "amount": 4
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_veteran_petition_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "prestige",
+              "amount": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "envoy-gift",
+      "titleKey": "event_envoy_gift_title",
+      "bodyKey": "event_envoy_gift_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_envoy_gift_a",
+          "cost": {
+            "coins": 1800,
+            "power": {
+              "administration": 0,
+              "diplomacy": 20,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "acceptance",
+              "amount": 3,
+              "days": 1095
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_envoy_gift_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "translation-circle",
+      "titleKey": "event_translation_circle_title",
+      "bodyKey": "event_translation_circle_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_translation_circle_a",
+          "cost": {
+            "coins": 1800,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "power",
+              "track": "diplomacy",
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_translation_circle_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "border-crossroads",
+      "titleKey": "event_border_crossroads_title",
+      "bodyKey": "event_border_crossroads_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "peace",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_border_crossroads_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 0,
+              "diplomacy": 20,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.1,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_border_crossroads_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "court-chronicle",
+      "titleKey": "event_court_chronicle_title",
+      "bodyKey": "event_court_chronicle_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_court_chronicle_a",
+          "cost": {
+            "coins": 2200,
+            "power": {
+              "administration": 15,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "prestige",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_court_chronicle_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "public-festival",
+      "titleKey": "event_public_festival_title",
+      "bodyKey": "event_public_festival_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_public_festival_a",
+          "cost": {
+            "coins": 1600,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": -5
+            },
+            {
+              "kind": "prestige",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_public_festival_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "artisan-tools",
+      "titleKey": "event_artisan_tools_title",
+      "bodyKey": "event_artisan_tools_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_artisan_tools_a",
+          "cost": {
+            "coins": 2400,
+            "power": {
+              "administration": 0,
+              "diplomacy": 15,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.09,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_artisan_tools_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "judges-hearing",
+      "titleKey": "event_judges_hearing_title",
+      "bodyKey": "event_judges_hearing_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_judges_hearing_a",
+          "cost": {
+            "coins": 800,
+            "power": {
+              "administration": 20,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": -8
+            },
+            {
+              "kind": "autonomy",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_judges_hearing_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scholars-dispute",
+      "titleKey": "event_scholars_dispute_title",
+      "bodyKey": "event_scholars_dispute_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_scholars_dispute_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 20,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.06,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_scholars_dispute_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "manuscript-salvage",
+      "titleKey": "event_manuscript_salvage_title",
+      "bodyKey": "event_manuscript_salvage_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_manuscript_salvage_a",
+          "cost": {
+            "coins": 1600,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "power",
+              "track": "administration",
+              "amount": 25
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_manuscript_salvage_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "measuring-tools",
+      "titleKey": "event_measuring_tools_title",
+      "bodyKey": "event_measuring_tools_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_measuring_tools_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 0,
+              "diplomacy": 20,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "naval",
+              "amount": 0.04,
+              "days": 1825
+            },
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.03,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_measuring_tools_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "schoolroom",
+      "titleKey": "event_schoolroom_title",
+      "bodyKey": "event_schoolroom_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_schoolroom_a",
+          "cost": {
+            "coins": 2200,
+            "power": {
+              "administration": 20,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.07,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_schoolroom_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "alms-accounts",
+      "titleKey": "event_alms_accounts_title",
+      "bodyKey": "event_alms_accounts_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_alms_accounts_a",
+          "cost": {
+            "coins": 1400,
+            "power": {
+              "administration": 15,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": 8
+            },
+            {
+              "kind": "unrest",
+              "amount": -4
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_alms_accounts_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "pulpit-debate",
+      "titleKey": "event_pulpit_debate_title",
+      "bodyKey": "event_pulpit_debate_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "faith": "catholic"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_pulpit_debate_a",
+          "cost": {
+            "coins": 1200,
+            "power": {
+              "administration": 0,
+              "diplomacy": 20,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": 6
+            },
+            {
+              "kind": "unrest",
+              "amount": -3
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_pulpit_debate_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "autonomy",
+              "amount": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patient-hearing",
+      "titleKey": "event_patient_hearing_title",
+      "bodyKey": "event_patient_hearing_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_patient_hearing_a",
+          "cost": {
+            "coins": 1200,
+            "power": {
+              "administration": 0,
+              "diplomacy": 25,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": -6
+            },
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": -2
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_patient_hearing_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "harbour-dredging",
+      "titleKey": "event_harbour_dredging_title",
+      "bodyKey": "event_harbour_dredging_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_harbour_dredging_a",
+          "cost": {
+            "coins": 2800,
+            "power": {
+              "administration": 0,
+              "diplomacy": 15,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.12,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_harbour_dredging_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "shore-beacon",
+      "titleKey": "event_shore_beacon_title",
+      "bodyKey": "event_shore_beacon_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_shore_beacon_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 0,
+              "diplomacy": 20,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "movement",
+              "amount": 0.07,
+              "days": 1825
+            },
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.04,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_shore_beacon_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "shipyard-timber",
+      "titleKey": "event_shipyard_timber_title",
+      "bodyKey": "event_shipyard_timber_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_shipyard_timber_a",
+          "cost": {
+            "coins": 2600,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 20
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "naval",
+              "amount": 0.08,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_shipyard_timber_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "pilot-school",
+      "titleKey": "event_pilot_school_title",
+      "bodyKey": "event_pilot_school_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_pilot_school_a",
+          "cost": {
+            "coins": 2400,
+            "power": {
+              "administration": 0,
+              "diplomacy": 25,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "naval",
+              "amount": 0.06,
+              "days": 1825
+            },
+            {
+              "kind": "modifier",
+              "modifier": "movement",
+              "amount": 0.04,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_pilot_school_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "storm-warehouses",
+      "titleKey": "event_storm_warehouses_title",
+      "bodyKey": "event_storm_warehouses_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_storm_warehouses_a",
+          "cost": {
+            "coins": 2200,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_storm_warehouses_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": -0.08,
+              "days": 730
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "convoy-meeting",
+      "titleKey": "event_convoy_meeting_title",
+      "bodyKey": "event_convoy_meeting_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_convoy_meeting_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 0,
+              "diplomacy": 25,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.11,
+              "days": 1095
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_convoy_meeting_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "dock-wages",
+      "titleKey": "event_dock_wages_title",
+      "bodyKey": "event_dock_wages_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_dock_wages_a",
+          "cost": {
+            "coins": 1800,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 8
+            },
+            {
+              "kind": "unrest",
+              "amount": -3
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_dock_wages_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": -3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "printing-workshop",
+      "titleKey": "event_printing_workshop_title",
+      "bodyKey": "event_printing_workshop_body",
+      "kind": "historical",
+      "source": [
+        "gutenberg"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1454,
+        "yearMax": 1510,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [
+          "printing"
+        ]
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_printing_workshop_a",
+          "cost": {
+            "coins": 3500,
+            "power": {
+              "administration": 40,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "flag",
+              "flag": "printing"
+            },
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.09,
+              "days": 3650
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_printing_workshop_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "printer-patron",
+      "titleKey": "event_printer_patron_title",
+      "bodyKey": "event_printer_patron_body",
+      "kind": "historical",
+      "source": [
+        "caxton"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1476,
+        "yearMax": 1560,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [
+          "printing"
+        ]
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_printer_patron_a",
+          "cost": {
+            "coins": 2800,
+            "power": {
+              "administration": 25,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "flag",
+              "flag": "printing"
+            },
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.06,
+              "days": 2555
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_printer_patron_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "cape-reports",
+      "titleKey": "event_cape_reports_title",
+      "bodyKey": "event_cape_reports_body",
+      "kind": "historical",
+      "source": [
+        "dias"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1488,
+        "yearMax": 1600,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_cape_reports_a",
+          "cost": {
+            "coins": 2800,
+            "power": {
+              "administration": 0,
+              "diplomacy": 30,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "flag",
+              "flag": "navigation"
+            },
+            {
+              "kind": "modifier",
+              "modifier": "naval",
+              "amount": 0.06,
+              "days": 2555
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_cape_reports_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "older-markets",
+      "titleKey": "event_older_markets_title",
+      "bodyKey": "event_older_markets_body",
+      "kind": "historical",
+      "source": [
+        "calicut"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1498,
+        "yearMax": 1650,
+        "war": "any",
+        "flags": [
+          "navigation"
+        ],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_older_markets_a",
+          "cost": {
+            "coins": 3500,
+            "power": {
+              "administration": 0,
+              "diplomacy": 35,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.14,
+              "days": 2555
+            },
+            {
+              "kind": "power",
+              "track": "diplomacy",
+              "amount": 20
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_older_markets_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "printed-worldmap",
+      "titleKey": "event_printed_worldmap_title",
+      "bodyKey": "event_printed_worldmap_body",
+      "kind": "historical",
+      "source": [
+        "worldmap"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1507,
+        "yearMax": 1650,
+        "war": "any",
+        "flags": [
+          "printing"
+        ],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_printed_worldmap_a",
+          "cost": {
+            "coins": 2500,
+            "power": {
+              "administration": 30,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "flag",
+              "flag": "charting"
+            },
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.07,
+              "days": 2555
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_printed_worldmap_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "reform-disputation",
+      "titleKey": "event_reform_disputation_title",
+      "bodyKey": "event_reform_disputation_body",
+      "kind": "historical",
+      "source": [
+        "reformation"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1517,
+        "yearMax": 1600,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [
+          "reform-closed",
+          "reform-debate"
+        ],
+        "faith": "catholic"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_reform_disputation_a",
+          "cost": {
+            "coins": 2000,
+            "power": {
+              "administration": 25,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "flag",
+              "flag": "reform-debate"
+            },
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": -6
+            },
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.05,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_reform_disputation_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "flag",
+              "flag": "reform-closed"
+            },
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vernacular-pages",
+      "titleKey": "event_vernacular_pages_title",
+      "bodyKey": "event_vernacular_pages_body",
+      "kind": "historical",
+      "source": [
+        "reformation"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1522,
+        "yearMax": 1650,
+        "war": "any",
+        "flags": [
+          "reform-debate"
+        ],
+        "absentFlags": [
+          "reform-closed",
+          "vernacular"
+        ]
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_vernacular_pages_a",
+          "cost": {
+            "coins": 2400,
+            "power": {
+              "administration": 0,
+              "diplomacy": 35,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "flag",
+              "flag": "vernacular"
+            },
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": -5
+            },
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.06,
+              "days": 1825
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_vernacular_pages_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "flag",
+              "flag": "reform-closed"
+            },
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reformed-institution",
+      "titleKey": "event_reformed_institution_title",
+      "bodyKey": "event_reformed_institution_body",
+      "kind": "historical",
+      "source": [
+        "reformation"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1525,
+        "yearMax": 1700,
+        "war": "any",
+        "flags": [
+          "vernacular"
+        ],
+        "absentFlags": [
+          "reform-closed",
+          "reform-resolved"
+        ],
+        "faith": "catholic"
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_reformed_institution_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 100,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "faith",
+              "religion": "protestant"
+            },
+            {
+              "kind": "stability",
+              "amount": -1
+            },
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": -15
+            },
+            {
+              "kind": "flag",
+              "flag": "reform-resolved"
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_reformed_institution_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": 6
+            },
+            {
+              "kind": "flag",
+              "flag": "reform-resolved"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "confessional-council",
+      "titleKey": "event_confessional_council_title",
+      "bodyKey": "event_confessional_council_body",
+      "kind": "historical",
+      "source": [
+        "reformation"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1525,
+        "yearMax": 1750,
+        "war": "any",
+        "flags": [
+          "reform-resolved"
+        ],
+        "absentFlags": [
+          "reform-settlement"
+        ]
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_confessional_council_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 40,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "tolerance",
+              "amount": 1
+            },
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": -4
+            },
+            {
+              "kind": "flag",
+              "flag": "reform-settlement"
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_confessional_council_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": 5
+            },
+            {
+              "kind": "flag",
+              "flag": "reform-settlement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "merchant-charter",
+      "titleKey": "event_merchant_charter_title",
+      "bodyKey": "event_merchant_charter_body",
+      "kind": "historical",
+      "source": [
+        "charter"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1602,
+        "yearMax": 1750,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_merchant_charter_a",
+          "cost": {
+            "coins": 4000,
+            "power": {
+              "administration": 0,
+              "diplomacy": 40,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.18,
+              "days": 3650
+            },
+            {
+              "kind": "modifier",
+              "modifier": "tax",
+              "amount": -0.04,
+              "days": 3650
+            },
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 8
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_merchant_charter_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "longitude-prize",
+      "titleKey": "event_longitude_prize_title",
+      "bodyKey": "event_longitude_prize_body",
+      "kind": "historical",
+      "source": [
+        "longitude"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1714,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true,
+        "minTechnology": 12
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_longitude_prize_a",
+          "cost": {
+            "coins": 4500,
+            "power": {
+              "administration": 0,
+              "diplomacy": 45,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.09,
+              "days": 3650
+            },
+            {
+              "kind": "modifier",
+              "modifier": "naval",
+              "amount": 0.06,
+              "days": 3650
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_longitude_prize_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    },
+    {
+      "id": "workshop-rail",
+      "titleKey": "event_workshop_rail_title",
+      "bodyKey": "event_workshop_rail_body",
+      "kind": "historical",
+      "source": [
+        "railway"
+      ],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 36500,
+      "conditions": {
+        "yearMin": 1825,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "minTechnology": 20
+      },
+      "options": [
+        {
+          "id": "support",
+          "titleKey": "event_workshop_rail_a",
+          "cost": {
+            "coins": 5000,
+            "power": {
+              "administration": 50,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.12,
+              "days": 3650
+            },
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.06,
+              "days": 3650
+            }
+          ]
+        },
+        {
+          "id": "decline",
+          "titleKey": "event_workshop_rail_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": []
+        }
+      ]
+    }
+  ]
+}

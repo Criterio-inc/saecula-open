@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "approved-original-phase6-model",
+  "confidence": "låg",
+  "groups": [
+    "nobility",
+    "clergy",
+    "burghers"
+  ],
+  "initialInfluence": {
+    "nobility": 34,
+    "clergy": 33,
+    "burghers": 33
+  },
+  "initialLoyalty": 50,
+  "privilegeInfluence": 12,
+  "privilegeLoyalty": 15,
+  "centralizationMaximum": 5,
+  "centralizationPower": 120,
+  "centralizationCoins": 2500,
+  "reformCooldownDays": 1826,
+  "placatePower": 20,
+  "placateCoins": 1000,
+  "placatePerDevelopment": 30,
+  "tolerancePower": 50,
+  "faithPower": 100,
+  "faithStability": 1,
+  "acceptCulturePower": 100,
+  "maximumAcceptedCultures": 3,
+  "missionCoins": 2500,
+  "missionPower": 75,
+  "missionMonths": 24,
+  "autonomyPower": 30,
+  "unrestDecay": 0.01,
+  "unrestStability": 0.04,
+  "unrestExhaustion": 0.015,
+  "unrestReligion": 0.05,
+  "unrestCulture": 0.04,
+  "unrestCrisis": 0.12,
+  "unrestCentralization": 0.015,
+  "rebellionThreshold": 40,
+  "rebellionMonthlyChance": 0.08,
+  "rebellionPopulationShare": 0.01,
+  "rebellionMaximumStrength": 6000,
+  "rebellionMinimumStrength": 500,
+  "rebellionVictoryDays": 180,
+  "rebellionCooldownDays": 3650,
+  "rebellionMaximumActive": 12,
+  "loyaltyRecovery": 0.35,
+  "crisisInfluence": 43,
+  "crisisLoyalty": 25,
+  "techBasePower": 90,
+  "techPowerPerLevel": 4,
+  "techBaseCoins": 1000,
+  "techCoinsPerLevel": 250,
+  "techYearsPerLevel": 12,
+  "techAheadFactor": 0.025,
+  "techStabilityFactor": 0.03,
+  "techWealthDiscount": 0.12,
+  "techContactDiscount": 0.02,
+  "techContactMaximum": 5,
+  "traditionPower": 110,
+  "traditionPowerStep": 10,
+  "traditionCoins": 1800,
+  "maximumTraditionGroups": 3,
+  "nationalPower": 120,
+  "nationalCoins": 2000,
+  "privilegePower": 50,
+  "privilegeRevokeLoyalty": 25,
+  "placateLoyalty": 12,
+  "loyaltyEquilibrium": 50,
+  "privilegedEquilibriumBonus": 10,
+  "centralizationLoyaltyFactor": 3,
+  "autonomyStep": 10,
+  "autonomyCalm": 20,
+  "autonomyMaximum": 90,
+  "concessionAutonomy": 20,
+  "concessionCalm": 40,
+  "defeatCalm": 25,
+  "toleranceClergyLoyalty": 5,
+  "faithClergyLoyalty": 15,
+  "missionCalm": 5,
+  "centralizationEffects": {
+    "tax": 0.025,
+    "administration": 0.03
+  },
+  "reformLoyalty": {
+    "nobility": -15,
+    "clergy": -5,
+    "burghers": 5
+  },
+  "privilegeEffects": {
+    "nobility": {
+      "manpower": 0.1,
+      "tax": -0.04
+    },
+    "clergy": {
+      "conversion": 0.2,
+      "research": -0.05
+    },
+    "burghers": {
+      "production": 0.12,
+      "tax": -0.03
+    }
+  },
+  "governmentEffects": {
+    "feudal-monarchy": {
+      "manpower": 0.05,
+      "tax": -0.02
+    },
+    "merchant-republic": {
+      "production": 0.08,
+      "acceptance": 2
+    },
+    "noble-republic": {
+      "manpower": 0.04,
+      "administration": -0.03
+    },
+    "theocracy": {
+      "conversion": 0.12,
+      "tax": 0.02
+    },
+    "tribal": {
+      "supply": 0.1,
+      "administration": -0.08
+    }
+  }
+}

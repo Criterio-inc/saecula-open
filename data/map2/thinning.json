@@ -1,0 +1,1827 @@
+{
+ "note": "Orter som slagits ihop med en närliggande ort i samma rike för att nå cirka 760 provinser. Källfilerna är orörda; generatorn hoppar över dessa.",
+ "target": 760,
+ "kept": 760,
+ "merged": [
+  {
+   "id": "piacenza",
+   "into": "cremona",
+   "km": 27
+  },
+  {
+   "id": "terra-di-lavoro",
+   "into": "naples",
+   "km": 29
+  },
+  {
+   "id": "oland",
+   "into": "kalmar",
+   "km": 30
+  },
+  {
+   "id": "suzdal",
+   "into": "vladimir",
+   "km": 32
+  },
+  {
+   "id": "smyrna",
+   "into": "saruhan",
+   "km": 33
+  },
+  {
+   "id": "antivari",
+   "into": "scutari",
+   "km": 34
+  },
+  {
+   "id": "alessio",
+   "into": "scutari",
+   "km": 34
+  },
+  {
+   "id": "lanark",
+   "into": "stirling",
+   "km": 35
+  },
+  {
+   "id": "denbigh",
+   "into": "cheshire",
+   "km": 35
+  },
+  {
+   "id": "cherkasy",
+   "into": "pereyaslav",
+   "km": 36
+  },
+  {
+   "id": "padua",
+   "into": "venice",
+   "km": 36
+  },
+  {
+   "id": "lubovna",
+   "into": "nowy-sacz",
+   "km": 36
+  },
+  {
+   "id": "kubena",
+   "into": "beloozero",
+   "km": 36
+  },
+  {
+   "id": "mukachevo",
+   "into": "transcarpathia",
+   "km": 37
+  },
+  {
+   "id": "miskolc",
+   "into": "eger",
+   "km": 38
+  },
+  {
+   "id": "galloway",
+   "into": "dumfries",
+   "km": 38
+  },
+  {
+   "id": "thorn",
+   "into": "kulm",
+   "km": 38
+  },
+  {
+   "id": "treiden",
+   "into": "lemsal",
+   "km": 39
+  },
+  {
+   "id": "scania",
+   "into": "zealand",
+   "km": 39
+  },
+  {
+   "id": "ghent",
+   "into": "bruges",
+   "km": 39
+  },
+  {
+   "id": "como",
+   "into": "milan",
+   "km": 39
+  },
+  {
+   "id": "messenia",
+   "into": "mystras",
+   "km": 40
+  },
+  {
+   "id": "tunsberg",
+   "into": "borgarsyssel",
+   "km": 40
+  },
+  {
+   "id": "bydgoszcz",
+   "into": "kuyavia",
+   "km": 40
+  },
+  {
+   "id": "soldaia",
+   "into": "kaffa",
+   "km": 40
+  },
+  {
+   "id": "antwerp",
+   "into": "brabant",
+   "km": 41
+  },
+  {
+   "id": "buhayra",
+   "into": "rosetta",
+   "km": 41
+  },
+  {
+   "id": "avranchin",
+   "into": "cotentin",
+   "km": 42
+  },
+  {
+   "id": "landes",
+   "into": "labourd",
+   "km": 42
+  },
+  {
+   "id": "suffolk",
+   "into": "essex",
+   "km": 42
+  },
+  {
+   "id": "zeeland",
+   "into": "bruges",
+   "km": 42
+  },
+  {
+   "id": "meath",
+   "into": "dublin",
+   "km": 42
+  },
+  {
+   "id": "angermanland",
+   "into": "medelpad",
+   "km": 42
+  },
+  {
+   "id": "angus",
+   "into": "perth",
+   "km": 43
+  },
+  {
+   "id": "aval",
+   "into": "bourgogne",
+   "km": 43
+  },
+  {
+   "id": "artois",
+   "into": "walloon-flanders",
+   "km": 43
+  },
+  {
+   "id": "holstein",
+   "into": "schleswig",
+   "km": 43
+  },
+  {
+   "id": "leucas",
+   "into": "arta",
+   "km": 43
+  },
+  {
+   "id": "durham",
+   "into": "north-riding",
+   "km": 43
+  },
+  {
+   "id": "south-vastergotland",
+   "into": "jonkoping",
+   "km": 44
+  },
+  {
+   "id": "berwick",
+   "into": "northumberland",
+   "km": 44
+  },
+  {
+   "id": "parma",
+   "into": "cremona",
+   "km": 44
+  },
+  {
+   "id": "perth",
+   "into": "stirling",
+   "km": 44
+  },
+  {
+   "id": "novara",
+   "into": "milan",
+   "km": 44
+  },
+  {
+   "id": "julich",
+   "into": "berg",
+   "km": 45
+  },
+  {
+   "id": "homs",
+   "into": "hama",
+   "km": 45
+  },
+  {
+   "id": "devon",
+   "into": "somerset",
+   "km": 45
+  },
+  {
+   "id": "wexford",
+   "into": "waterford",
+   "km": 45
+  },
+  {
+   "id": "tipperary",
+   "into": "kilkenny",
+   "km": 45
+  },
+  {
+   "id": "ohrid",
+   "into": "pelagonia",
+   "km": 46
+  },
+  {
+   "id": "warwickshire",
+   "into": "northamptonshire",
+   "km": 46
+  },
+  {
+   "id": "bergamo",
+   "into": "brescia",
+   "km": 46
+  },
+  {
+   "id": "rioja",
+   "into": "alava",
+   "km": 46
+  },
+  {
+   "id": "beaucaire",
+   "into": "montpellier",
+   "km": 46
+  },
+  {
+   "id": "bacs",
+   "into": "osijek",
+   "km": 46
+  },
+  {
+   "id": "liegnitz",
+   "into": "schweidnitz",
+   "km": 46
+  },
+  {
+   "id": "berat",
+   "into": "valona",
+   "km": 47
+  },
+  {
+   "id": "minho",
+   "into": "porto",
+   "km": 47
+  },
+  {
+   "id": "schweidnitz",
+   "into": "glatz",
+   "km": 47
+  },
+  {
+   "id": "pembroke",
+   "into": "carmarthen",
+   "km": 47
+  },
+  {
+   "id": "navahrudak",
+   "into": "lida",
+   "km": 47
+  },
+  {
+   "id": "ajlun",
+   "into": "nablus",
+   "km": 48
+  },
+  {
+   "id": "salerno",
+   "into": "naples",
+   "km": 48
+  },
+  {
+   "id": "gorodets",
+   "into": "nizhny",
+   "km": 48
+  },
+  {
+   "id": "kalisz",
+   "into": "sieradz",
+   "km": 48
+  },
+  {
+   "id": "alencon",
+   "into": "maine",
+   "km": 49
+  },
+  {
+   "id": "jerusalem",
+   "into": "nablus",
+   "km": 49
+  },
+  {
+   "id": "zante",
+   "into": "cephalonia",
+   "km": 50
+  },
+  {
+   "id": "hradec",
+   "into": "kutna-hora",
+   "km": 50
+  },
+  {
+   "id": "semgallen",
+   "into": "tukums",
+   "km": 50
+  },
+  {
+   "id": "insterburg",
+   "into": "tilsit",
+   "km": 50
+  },
+  {
+   "id": "alava",
+   "into": "biscay",
+   "km": 50
+  },
+  {
+   "id": "stirling",
+   "into": "lothian",
+   "km": 50
+  },
+  {
+   "id": "syracuse",
+   "into": "catania",
+   "km": 51
+  },
+  {
+   "id": "budejovice",
+   "into": "tabor",
+   "km": 51
+  },
+  {
+   "id": "basse-navarre",
+   "into": "navarre",
+   "km": 51
+  },
+  {
+   "id": "spoleto",
+   "into": "perugia",
+   "km": 51
+  },
+  {
+   "id": "sharqiya",
+   "into": "cairo",
+   "km": 51
+  },
+  {
+   "id": "jersey",
+   "into": "cotentin",
+   "km": 51
+  },
+  {
+   "id": "lincolnshire",
+   "into": "nottinghamshire",
+   "km": 51
+  },
+  {
+   "id": "glamorgan",
+   "into": "somerset",
+   "km": 51
+  },
+  {
+   "id": "vaud",
+   "into": "geneva",
+   "km": 51
+  },
+  {
+   "id": "sahel",
+   "into": "kairouan",
+   "km": 52
+  },
+  {
+   "id": "phocaea",
+   "into": "lesbos",
+   "km": 52
+  },
+  {
+   "id": "leon-brittany",
+   "into": "cornouaille",
+   "km": 52
+  },
+  {
+   "id": "prignitz",
+   "into": "altmark",
+   "km": 52
+  },
+  {
+   "id": "oswiecim",
+   "into": "teschen",
+   "km": 52
+  },
+  {
+   "id": "troad",
+   "into": "gallipoli",
+   "km": 52
+  },
+  {
+   "id": "catanzaro",
+   "into": "cosenza",
+   "km": 52
+  },
+  {
+   "id": "wolgast",
+   "into": "stralsund",
+   "km": 52
+  },
+  {
+   "id": "rosetta",
+   "into": "alexandria",
+   "km": 52
+  },
+  {
+   "id": "hainaut",
+   "into": "brabant",
+   "km": 53
+  },
+  {
+   "id": "chalcidice",
+   "into": "thessalonica",
+   "km": 53
+  },
+  {
+   "id": "windau",
+   "into": "kurland",
+   "km": 53
+  },
+  {
+   "id": "thebes",
+   "into": "attica",
+   "km": 53
+  },
+  {
+   "id": "fermo",
+   "into": "ancona",
+   "km": 53
+  },
+  {
+   "id": "bira",
+   "into": "ayntab",
+   "km": 53
+  },
+  {
+   "id": "litomerice",
+   "into": "prague",
+   "km": 54
+  },
+  {
+   "id": "funen",
+   "into": "west-zealand",
+   "km": 54
+  },
+  {
+   "id": "hermannstadt",
+   "into": "alba",
+   "km": 54
+  },
+  {
+   "id": "cheshire",
+   "into": "shropshire",
+   "km": 54
+  },
+  {
+   "id": "nis",
+   "into": "krusevac",
+   "km": 54
+  },
+  {
+   "id": "natangen",
+   "into": "samland",
+   "km": 54
+  },
+  {
+   "id": "podlasie",
+   "into": "drohiczyn",
+   "km": 55
+  },
+  {
+   "id": "meknes",
+   "into": "fez",
+   "km": 55
+  },
+  {
+   "id": "minufiya",
+   "into": "cairo",
+   "km": 55
+  },
+  {
+   "id": "damascus",
+   "into": "baalbek",
+   "km": 55
+  },
+  {
+   "id": "north-varmland",
+   "into": "varmland",
+   "km": 55
+  },
+  {
+   "id": "magnesia-thessaly",
+   "into": "larissa",
+   "km": 55
+  },
+  {
+   "id": "north-bohuslan",
+   "into": "bohuslan",
+   "km": 55
+  },
+  {
+   "id": "st-polten",
+   "into": "vienna",
+   "km": 55
+  },
+  {
+   "id": "orleanais",
+   "into": "blesois",
+   "km": 55
+  },
+  {
+   "id": "namur",
+   "into": "brabant",
+   "km": 56
+  },
+  {
+   "id": "teschen",
+   "into": "troppau",
+   "km": 56
+  },
+  {
+   "id": "pec",
+   "into": "ras",
+   "km": 56
+  },
+  {
+   "id": "patras",
+   "into": "elis",
+   "km": 56
+  },
+  {
+   "id": "trikala",
+   "into": "larissa",
+   "km": 57
+  },
+  {
+   "id": "capitanata",
+   "into": "molise",
+   "km": 57
+  },
+  {
+   "id": "bihar",
+   "into": "debrecen",
+   "km": 57
+  },
+  {
+   "id": "inverness",
+   "into": "moray",
+   "km": 57
+  },
+  {
+   "id": "pelagonia",
+   "into": "kastoria",
+   "km": 57
+  },
+  {
+   "id": "vinnytsia",
+   "into": "bratslav",
+   "km": 57
+  },
+  {
+   "id": "pronsk",
+   "into": "ryazan",
+   "km": 57
+  },
+  {
+   "id": "south-ostrobothnia",
+   "into": "ostrobothnia",
+   "km": 57
+  },
+  {
+   "id": "finnveden",
+   "into": "varend",
+   "km": 57
+  },
+  {
+   "id": "iasi",
+   "into": "roman",
+   "km": 57
+  },
+  {
+   "id": "paphos",
+   "into": "limassol",
+   "km": 58
+  },
+  {
+   "id": "bizerte",
+   "into": "tunis",
+   "km": 58
+  },
+  {
+   "id": "somerset",
+   "into": "dorset",
+   "km": 58
+  },
+  {
+   "id": "campagna",
+   "into": "rome",
+   "km": 58
+  },
+  {
+   "id": "arsk",
+   "into": "kazan",
+   "km": 58
+  },
+  {
+   "id": "varmland",
+   "into": "dalsland",
+   "km": 58
+  },
+  {
+   "id": "szekesfehervar",
+   "into": "buda",
+   "km": 59
+  },
+  {
+   "id": "modena",
+   "into": "ferrara",
+   "km": 59
+  },
+  {
+   "id": "damietta",
+   "into": "daqahliya",
+   "km": 59
+  },
+  {
+   "id": "aarhus",
+   "into": "mid-jutland",
+   "km": 59
+  },
+  {
+   "id": "fellin",
+   "into": "jerwen",
+   "km": 59
+  },
+  {
+   "id": "russa",
+   "into": "novgorod",
+   "km": 59
+  },
+  {
+   "id": "maribor",
+   "into": "graz",
+   "km": 59
+  },
+  {
+   "id": "senonais",
+   "into": "champagne",
+   "km": 60
+  },
+  {
+   "id": "baalbek",
+   "into": "tripoli-syria",
+   "km": 60
+  },
+  {
+   "id": "levoca",
+   "into": "kosice",
+   "km": 60
+  },
+  {
+   "id": "roslagen",
+   "into": "uppland",
+   "km": 60
+  },
+  {
+   "id": "northamptonshire",
+   "into": "oxfordshire",
+   "km": 60
+  },
+  {
+   "id": "lorca",
+   "into": "murcia",
+   "km": 60
+  },
+  {
+   "id": "usora",
+   "into": "bobovac",
+   "km": 60
+  },
+  {
+   "id": "sopron",
+   "into": "vienna",
+   "km": 60
+  },
+  {
+   "id": "hradiste",
+   "into": "olomouc",
+   "km": 60
+  },
+  {
+   "id": "troppau",
+   "into": "olomouc",
+   "km": 61
+  },
+  {
+   "id": "arezzo",
+   "into": "florence",
+   "km": 61
+  },
+  {
+   "id": "uzice",
+   "into": "rudnik",
+   "km": 61
+  },
+  {
+   "id": "tortosa",
+   "into": "bajo-aragon",
+   "km": 61
+  },
+  {
+   "id": "aunis",
+   "into": "saintonge",
+   "km": 61
+  },
+  {
+   "id": "selymbria",
+   "into": "constantinople",
+   "km": 61
+  },
+  {
+   "id": "niebla",
+   "into": "sevilla",
+   "km": 61
+  },
+  {
+   "id": "sieradz",
+   "into": "leczyca",
+   "km": 61
+  },
+  {
+   "id": "north-halland",
+   "into": "halland",
+   "km": 61
+  },
+  {
+   "id": "wittenberg",
+   "into": "leipzig",
+   "km": 61
+  },
+  {
+   "id": "prizren",
+   "into": "skopje",
+   "km": 62
+  },
+  {
+   "id": "lauenburg-pomerania",
+   "into": "danzig",
+   "km": 62
+  },
+  {
+   "id": "ukmerge",
+   "into": "upyte",
+   "km": 62
+  },
+  {
+   "id": "banska-bystrica",
+   "into": "zilina",
+   "km": 62
+  },
+  {
+   "id": "chalonnais",
+   "into": "bourgogne",
+   "km": 62
+  },
+  {
+   "id": "nicosia",
+   "into": "limassol",
+   "km": 62
+  },
+  {
+   "id": "verona",
+   "into": "brescia",
+   "km": 62
+  },
+  {
+   "id": "sundgau",
+   "into": "breisgau",
+   "km": 62
+  },
+  {
+   "id": "kakheti",
+   "into": "tbilisi",
+   "km": 62
+  },
+  {
+   "id": "kutna-hora",
+   "into": "prague",
+   "km": 62
+  },
+  {
+   "id": "belgrade",
+   "into": "torontal",
+   "km": 63
+  },
+  {
+   "id": "trieste",
+   "into": "fiume",
+   "km": 63
+  },
+  {
+   "id": "carmarthen",
+   "into": "ceredigion",
+   "km": 63
+  },
+  {
+   "id": "taif",
+   "into": "mecca",
+   "km": 63
+  },
+  {
+   "id": "uppland",
+   "into": "stockholm",
+   "km": 64
+  },
+  {
+   "id": "veria",
+   "into": "thessalonica",
+   "km": 64
+  },
+  {
+   "id": "sari",
+   "into": "amol",
+   "km": 64
+  },
+  {
+   "id": "pressburg",
+   "into": "gyor",
+   "km": 64
+  },
+  {
+   "id": "siena",
+   "into": "maremma",
+   "km": 64
+  },
+  {
+   "id": "olomouc",
+   "into": "brno",
+   "km": 64
+  },
+  {
+   "id": "north-riding",
+   "into": "york",
+   "km": 65
+  },
+  {
+   "id": "bellinzona",
+   "into": "valtellina",
+   "km": 65
+  },
+  {
+   "id": "walloon-flanders",
+   "into": "bruges",
+   "km": 65
+  },
+  {
+   "id": "arges",
+   "into": "tirgoviste",
+   "km": 66
+  },
+  {
+   "id": "calais",
+   "into": "kent",
+   "km": 66
+  },
+  {
+   "id": "teviotdale",
+   "into": "lothian",
+   "km": 66
+  },
+  {
+   "id": "dmitrov",
+   "into": "moscow",
+   "km": 66
+  },
+  {
+   "id": "viterbo",
+   "into": "rome",
+   "km": 66
+  },
+  {
+   "id": "lagos",
+   "into": "algarve",
+   "km": 66
+  },
+  {
+   "id": "beauvaisis",
+   "into": "ile-de-france",
+   "km": 66
+  },
+  {
+   "id": "mingrelia",
+   "into": "guria",
+   "km": 66
+  },
+  {
+   "id": "beira-alta",
+   "into": "beira-litoral",
+   "km": 67
+  },
+  {
+   "id": "caceres",
+   "into": "plasencia",
+   "km": 67
+  },
+  {
+   "id": "malaga",
+   "into": "ronda",
+   "km": 67
+  },
+  {
+   "id": "bern",
+   "into": "aargau",
+   "km": 67
+  },
+  {
+   "id": "huesca",
+   "into": "zaragoza",
+   "km": 67
+  },
+  {
+   "id": "rudnik",
+   "into": "smederevo",
+   "km": 68
+  },
+  {
+   "id": "osijek",
+   "into": "pecs",
+   "km": 68
+  },
+  {
+   "id": "novo-brdo",
+   "into": "skopje",
+   "km": 68
+  },
+  {
+   "id": "toledo",
+   "into": "madrid",
+   "km": 68
+  },
+  {
+   "id": "evreux",
+   "into": "chartrain",
+   "km": 68
+  },
+  {
+   "id": "north-savolax",
+   "into": "savolax",
+   "km": 68
+  },
+  {
+   "id": "jerwen",
+   "into": "wierland",
+   "km": 68
+  },
+  {
+   "id": "grobin",
+   "into": "kurland",
+   "km": 68
+  },
+  {
+   "id": "oxfordshire",
+   "into": "gloucestershire",
+   "km": 68
+  },
+  {
+   "id": "gibraltar",
+   "into": "ronda",
+   "km": 69
+  },
+  {
+   "id": "beirut",
+   "into": "tripoli-syria",
+   "km": 69
+  },
+  {
+   "id": "setif",
+   "into": "bejaia",
+   "km": 69
+  },
+  {
+   "id": "essex",
+   "into": "kent",
+   "km": 69
+  },
+  {
+   "id": "stip",
+   "into": "skopje",
+   "km": 69
+  },
+  {
+   "id": "vera",
+   "into": "almeria",
+   "km": 69
+  },
+  {
+   "id": "brecknock",
+   "into": "ceredigion",
+   "km": 69
+  },
+  {
+   "id": "kyustendil",
+   "into": "sofia",
+   "km": 70
+  },
+  {
+   "id": "guria",
+   "into": "imereti",
+   "km": 70
+  },
+  {
+   "id": "pokuttya",
+   "into": "halych",
+   "km": 70
+  },
+  {
+   "id": "schwerin",
+   "into": "rostock",
+   "km": 70
+  },
+  {
+   "id": "makarska",
+   "into": "hum",
+   "km": 70
+  },
+  {
+   "id": "argyrokastron",
+   "into": "valona",
+   "km": 70
+  },
+  {
+   "id": "djerba",
+   "into": "gabes",
+   "km": 70
+  },
+  {
+   "id": "bresse",
+   "into": "geneva",
+   "km": 70
+  },
+  {
+   "id": "novgorod-seversky",
+   "into": "starodub",
+   "km": 70
+  },
+  {
+   "id": "mari",
+   "into": "chuvashia",
+   "km": 70
+  },
+  {
+   "id": "oreshek",
+   "into": "ladoga",
+   "km": 70
+  },
+  {
+   "id": "mostaganem",
+   "into": "oran",
+   "km": 71
+  },
+  {
+   "id": "vermandois",
+   "into": "amienois",
+   "km": 71
+  },
+  {
+   "id": "ribatejo",
+   "into": "estremadura-pt",
+   "km": 71
+  },
+  {
+   "id": "dauphine",
+   "into": "valentinois",
+   "km": 71
+  },
+  {
+   "id": "mid-jutland",
+   "into": "thy",
+   "km": 71
+  },
+  {
+   "id": "tukums",
+   "into": "kurland",
+   "km": 72
+  },
+  {
+   "id": "sussex",
+   "into": "middlesex",
+   "km": 72
+  },
+  {
+   "id": "serres",
+   "into": "thessalonica",
+   "km": 72
+  },
+  {
+   "id": "tokat",
+   "into": "amasya",
+   "km": 72
+  },
+  {
+   "id": "lemsal",
+   "into": "riga",
+   "km": 72
+  },
+  {
+   "id": "cattaro",
+   "into": "scutari",
+   "km": 72
+  },
+  {
+   "id": "volodymyr",
+   "into": "lutsk",
+   "km": 73
+  },
+  {
+   "id": "savoie",
+   "into": "geneva",
+   "km": 73
+  },
+  {
+   "id": "nowy-sacz",
+   "into": "krakow",
+   "km": 73
+  },
+  {
+   "id": "nijmegen",
+   "into": "upper-guelders",
+   "km": 73
+  },
+  {
+   "id": "blekinge",
+   "into": "north-scania",
+   "km": 73
+  },
+  {
+   "id": "louth",
+   "into": "dublin",
+   "km": 73
+  },
+  {
+   "id": "maras",
+   "into": "elbistan",
+   "km": 73
+  },
+  {
+   "id": "karabakh",
+   "into": "ganja",
+   "km": 73
+  },
+  {
+   "id": "arta",
+   "into": "acarnania",
+   "km": 73
+  },
+  {
+   "id": "borgarsyssel",
+   "into": "viken",
+   "km": 73
+  },
+  {
+   "id": "utrecht",
+   "into": "oversticht",
+   "km": 73
+  },
+  {
+   "id": "isna",
+   "into": "qus",
+   "km": 73
+  },
+  {
+   "id": "rasiainiai",
+   "into": "kaunas",
+   "km": 73
+  },
+  {
+   "id": "stade",
+   "into": "bremen",
+   "km": 73
+  },
+  {
+   "id": "tarnovo",
+   "into": "zagora",
+   "km": 73
+  },
+  {
+   "id": "aydin",
+   "into": "saruhan",
+   "km": 74
+  },
+  {
+   "id": "olonets",
+   "into": "salmi",
+   "km": 74
+  },
+  {
+   "id": "monemvasia",
+   "into": "mystras",
+   "km": 74
+  },
+  {
+   "id": "west-dalarna",
+   "into": "dalarna",
+   "km": 74
+  },
+  {
+   "id": "imereti",
+   "into": "samtskhe",
+   "km": 74
+  },
+  {
+   "id": "roslavl",
+   "into": "mstsislaw",
+   "km": 74
+  },
+  {
+   "id": "besancon",
+   "into": "bourgogne",
+   "km": 74
+  },
+  {
+   "id": "biscay",
+   "into": "cantabria",
+   "km": 75
+  },
+  {
+   "id": "tetina",
+   "into": "suceava",
+   "km": 75
+  },
+  {
+   "id": "cremona",
+   "into": "milan",
+   "km": 75
+  },
+  {
+   "id": "damghan",
+   "into": "astarabad",
+   "km": 75
+  },
+  {
+   "id": "arish",
+   "into": "gaza",
+   "km": 75
+  },
+  {
+   "id": "thy",
+   "into": "north-jutland",
+   "km": 75
+  },
+  {
+   "id": "lower-dnieper",
+   "into": "perekop",
+   "km": 76
+  },
+  {
+   "id": "medelpad",
+   "into": "halsingland",
+   "km": 76
+  },
+  {
+   "id": "sutherland",
+   "into": "moray",
+   "km": 76
+  },
+  {
+   "id": "alessandria",
+   "into": "milan",
+   "km": 76
+  },
+  {
+   "id": "torontal",
+   "into": "syrmia",
+   "km": 76
+  },
+  {
+   "id": "tarragona",
+   "into": "lleida",
+   "km": 77
+  },
+  {
+   "id": "asyut",
+   "into": "ashmunayn",
+   "km": 77
+  },
+  {
+   "id": "transcarpathia",
+   "into": "kosice",
+   "km": 77
+  },
+  {
+   "id": "nitra",
+   "into": "gyor",
+   "km": 77
+  },
+  {
+   "id": "tabor",
+   "into": "prague",
+   "km": 77
+  },
+  {
+   "id": "orsha",
+   "into": "vitebsk",
+   "km": 77
+  },
+  {
+   "id": "maramaros",
+   "into": "szatmar",
+   "km": 77
+  },
+  {
+   "id": "kremenets",
+   "into": "lutsk",
+   "km": 77
+  },
+  {
+   "id": "baza",
+   "into": "almeria",
+   "km": 77
+  },
+  {
+   "id": "brest",
+   "into": "drohiczyn",
+   "km": 77
+  },
+  {
+   "id": "desmond",
+   "into": "kerry",
+   "km": 77
+  },
+  {
+   "id": "rawa",
+   "into": "warsaw",
+   "km": 78
+  },
+  {
+   "id": "dumfries",
+   "into": "ayr",
+   "km": 78
+  },
+  {
+   "id": "alba",
+   "into": "kolozs",
+   "km": 78
+  },
+  {
+   "id": "hum",
+   "into": "upper-drina",
+   "km": 78
+  },
+  {
+   "id": "chartrain",
+   "into": "ile-de-france",
+   "km": 78
+  },
+  {
+   "id": "szeklerland",
+   "into": "kolozs",
+   "km": 78
+  },
+  {
+   "id": "zagora",
+   "into": "philippopolis",
+   "km": 78
+  },
+  {
+   "id": "forez",
+   "into": "auvergne",
+   "km": 78
+  },
+  {
+   "id": "ourense",
+   "into": "lugo",
+   "km": 78
+  },
+  {
+   "id": "pereyaslav",
+   "into": "kiev",
+   "km": 78
+  },
+  {
+   "id": "tighina",
+   "into": "orhei",
+   "km": 78
+  },
+  {
+   "id": "la-spezia",
+   "into": "genoa",
+   "km": 79
+  },
+  {
+   "id": "selburg",
+   "into": "dunaburg",
+   "km": 79
+  },
+  {
+   "id": "breslau",
+   "into": "oppeln",
+   "km": 79
+  },
+  {
+   "id": "taranto",
+   "into": "bari",
+   "km": 79
+  },
+  {
+   "id": "jerez",
+   "into": "sevilla",
+   "km": 79
+  },
+  {
+   "id": "cotentin",
+   "into": "basse-normandie",
+   "km": 79
+  },
+  {
+   "id": "nyland",
+   "into": "finland-proper",
+   "km": 79
+  },
+  {
+   "id": "piedmont",
+   "into": "aosta",
+   "km": 79
+  },
+  {
+   "id": "varna",
+   "into": "shumen",
+   "km": 80
+  },
+  {
+   "id": "vastergotland",
+   "into": "jonkoping",
+   "km": 80
+  },
+  {
+   "id": "livorno",
+   "into": "florence",
+   "km": 80
+  },
+  {
+   "id": "lebus",
+   "into": "mittelmark",
+   "km": 80
+  },
+  {
+   "id": "roussillon",
+   "into": "girona",
+   "km": 80
+  },
+  {
+   "id": "mardin",
+   "into": "amid",
+   "km": 80
+  },
+  {
+   "id": "south-holstein",
+   "into": "schleswig",
+   "km": 80
+  },
+  {
+   "id": "carniola",
+   "into": "carinthia",
+   "km": 81
+  },
+  {
+   "id": "north-bashkiria",
+   "into": "bashkiria",
+   "km": 81
+  },
+  {
+   "id": "arbil",
+   "into": "mosul",
+   "km": 81
+  },
+  {
+   "id": "nablus",
+   "into": "acre",
+   "km": 81
+  },
+  {
+   "id": "bobovac",
+   "into": "jajce",
+   "km": 81
+  },
+  {
+   "id": "cheb",
+   "into": "plzen",
+   "km": 81
+  },
+  {
+   "id": "lugo",
+   "into": "galicia",
+   "km": 81
+  },
+  {
+   "id": "north-schleswig",
+   "into": "schleswig",
+   "km": 81
+  },
+  {
+   "id": "jerid",
+   "into": "gafsa",
+   "km": 82
+  },
+  {
+   "id": "ceredigion",
+   "into": "gwynedd",
+   "km": 82
+  },
+  {
+   "id": "gallura",
+   "into": "sassari",
+   "km": 82
+  },
+  {
+   "id": "ras",
+   "into": "krusevac",
+   "km": 82
+  },
+  {
+   "id": "cephalonia",
+   "into": "acarnania",
+   "km": 82
+  },
+  {
+   "id": "amasya",
+   "into": "samsun",
+   "km": 83
+  },
+  {
+   "id": "mark",
+   "into": "cleves",
+   "km": 83
+  },
+  {
+   "id": "tikhvin",
+   "into": "ladoga",
+   "km": 83
+  },
+  {
+   "id": "latakia",
+   "into": "antioch",
+   "km": 83
+  },
+  {
+   "id": "varazdin",
+   "into": "celje",
+   "km": 83
+  },
+  {
+   "id": "gastrikland",
+   "into": "dalarna",
+   "km": 83
+  },
+  {
+   "id": "ribera",
+   "into": "navarre",
+   "km": 83
+  },
+  {
+   "id": "khoy",
+   "into": "nakhchivan",
+   "km": 83
+  },
+  {
+   "id": "limousin",
+   "into": "perigord",
+   "km": 84
+  },
+  {
+   "id": "plzen",
+   "into": "prague",
+   "km": 84
+  },
+  {
+   "id": "narke",
+   "into": "vastmanland",
+   "km": 84
+  },
+  {
+   "id": "memel",
+   "into": "tilsit",
+   "km": 85
+  },
+  {
+   "id": "durazzo",
+   "into": "scutari",
+   "km": 85
+  },
+  {
+   "id": "miliana",
+   "into": "tenes",
+   "km": 85
+  },
+  {
+   "id": "simbirsk",
+   "into": "bolghar",
+   "km": 85
+  },
+  {
+   "id": "kotelnich",
+   "into": "khlynov",
+   "km": 85
+  },
+  {
+   "id": "foix",
+   "into": "comminges",
+   "km": 85
+  },
+  {
+   "id": "girona",
+   "into": "barcelona",
+   "km": 85
+  },
+  {
+   "id": "lublin",
+   "into": "sandomierz",
+   "km": 85
+  },
+  {
+   "id": "kaluga",
+   "into": "serpukhov",
+   "km": 85
+  },
+  {
+   "id": "limerick",
+   "into": "cork",
+   "km": 85
+  },
+  {
+   "id": "toulousain",
+   "into": "carcassonne",
+   "km": 85
+  },
+  {
+   "id": "christoupolis",
+   "into": "komotini",
+   "km": 85
+  },
+  {
+   "id": "la-gomera",
+   "into": "el-hierro",
+   "km": 85
+  },
+  {
+   "id": "fuerteventura",
+   "into": "lanzarote",
+   "km": 86
+  },
+  {
+   "id": "pinega",
+   "into": "dvina",
+   "km": 86
+  },
+  {
+   "id": "kent",
+   "into": "middlesex",
+   "km": 86
+  },
+  {
+   "id": "south-tyrol",
+   "into": "tyrol",
+   "km": 86
+  },
+  {
+   "id": "kama",
+   "into": "great-perm",
+   "km": 86
+  },
+  {
+   "id": "molise",
+   "into": "naples",
+   "km": 86
+  },
+  {
+   "id": "lewis",
+   "into": "skye",
+   "km": 86
+  },
+  {
+   "id": "dunaburg",
+   "into": "rositten",
+   "km": 87
+  },
+  {
+   "id": "neuhausen",
+   "into": "dorpat",
+   "km": 87
+  },
+  {
+   "id": "smolensk",
+   "into": "mstsislaw",
+   "km": 87
+  },
+  {
+   "id": "catania",
+   "into": "messina",
+   "km": 87
+  },
+  {
+   "id": "kokenhusen",
+   "into": "riga",
+   "km": 87
+  },
+  {
+   "id": "leon",
+   "into": "asturias",
+   "km": 88
+  },
+  {
+   "id": "jaen",
+   "into": "cordoba",
+   "km": 88
+  },
+  {
+   "id": "tenerife",
+   "into": "gran-canaria",
+   "km": 88
+  },
+  {
+   "id": "karahisar",
+   "into": "germiyan",
+   "km": 88
+  },
+  {
+   "id": "dorset",
+   "into": "hampshire",
+   "km": 88
+  },
+  {
+   "id": "arborea",
+   "into": "cagliari",
+   "km": 88
+  },
+  {
+   "id": "ostergotland",
+   "into": "sodermanland",
+   "km": 88
+  },
+  {
+   "id": "bruges",
+   "into": "brabant",
+   "km": 89
+  },
+  {
+   "id": "carinthia",
+   "into": "graz",
+   "km": 89
+  },
+  {
+   "id": "moray",
+   "into": "caithness",
+   "km": 89
+  },
+  {
+   "id": "sodermanland",
+   "into": "stockholm",
+   "km": 89
+  },
+  {
+   "id": "lida",
+   "into": "vilnius",
+   "km": 89
+  },
+  {
+   "id": "north-brabant",
+   "into": "holland",
+   "km": 89
+  }
+ ]
+}

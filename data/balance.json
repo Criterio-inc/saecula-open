@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "source": "approved-original-phase8-version1-model",
+  "confidence": "låg",
+  "speedDaysPerSecond": [
+    1,
+    2,
+    4,
+    16,
+    64
+  ],
+  "initialSkills": {
+    "administration": 3,
+    "diplomacy": 3,
+    "military": 3
+  },
+  "powerBase": 2,
+  "powerCap": 500,
+  "initialPower": 100,
+  "advisorPower": 1,
+  "advisorSalary": 200,
+  "taxPerLevel": 20,
+  "productionPerLevel": 1,
+  "administrationBase": 100,
+  "administrationPerProvince": 30,
+  "initialTreasuryMonths": 12,
+  "developmentCoinFactor": 600,
+  "developmentPowerCost": 50,
+  "stabilityPowerCost": 100,
+  "stabilityTaxFactor": 0.1,
+  "initialAutonomy": 25,
+  "taxRates": {
+    "low": 0.8,
+    "normal": 1,
+    "high": 1.25
+  },
+  "taxUnrestPerMonth": {
+    "low": -0.05,
+    "normal": -0.02,
+    "high": 0.08
+  },
+  "loanPrincipal": 10000,
+  "loanMonthlyInterest": 0.0025,
+  "maximumLoans": 5,
+  "manpowerPerLevel": 1000,
+  "manpowerRecovery": 0.05,
+  "populationPerDevelopment": 10000,
+  "annualPopulationGrowth": 0.0025,
+  "monthlyMortality": {
+    "under40": 0.0002,
+    "under60": 0.001,
+    "under75": 0.006,
+    "older": 0.025,
+    "unknownAge": 0.002
+  },
+  "terrainDevelopment": {
+    "plains": [
+      4,
+      3,
+      3
+    ],
+    "forest": [
+      2,
+      4,
+      2
+    ],
+    "mountains": [
+      2,
+      3,
+      2
+    ],
+    "desert": [
+      1,
+      2,
+      1
+    ],
+    "unknown": [
+      2,
+      2,
+      2
+    ]
+  },
+  "goods": [
+    {
+      "id": "grain",
+      "name": {
+        "sv": "Spannmål",
+        "en": "Grain"
+      },
+      "price": 150
+    },
+    {
+      "id": "fish",
+      "name": {
+        "sv": "Fisk",
+        "en": "Fish"
+      },
+      "price": 180
+    },
+    {
+      "id": "timber",
+      "name": {
+        "sv": "Timmer",
+        "en": "Timber"
+      },
+      "price": 180
+    },
+    {
+      "id": "iron",
+      "name": {
+        "sv": "Järn",
+        "en": "Iron"
+      },
+      "price": 250
+    },
+    {
+      "id": "copper",
+      "name": {
+        "sv": "Koppar",
+        "en": "Copper"
+      },
+      "price": 280
+    },
+    {
+      "id": "wool",
+      "name": {
+        "sv": "Ull",
+        "en": "Wool"
+      },
+      "price": 170
+    },
+    {
+      "id": "cloth",
+      "name": {
+        "sv": "Kläde",
+        "en": "Cloth"
+      },
+      "price": 300
+    },
+    {
+      "id": "wine",
+      "name": {
+        "sv": "Vin",
+        "en": "Wine"
+      },
+      "price": 250
+    },
+    {
+      "id": "salt",
+      "name": {
+        "sv": "Salt",
+        "en": "Salt"
+      },
+      "price": 200
+    },
+    {
+      "id": "horses",
+      "name": {
+        "sv": "Hästar",
+        "en": "Horses"
+      },
+      "price": 250
+    },
+    {
+      "id": "naval-supplies",
+      "name": {
+        "sv": "Skeppsförnödenheter",
+        "en": "Naval supplies"
+      },
+      "price": 220
+    },
+    {
+      "id": "spices",
+      "name": {
+        "sv": "Kryddor",
+        "en": "Spices"
+      },
+      "price": 350
+    },
+    {
+      "id": "precious-metals",
+      "name": {
+        "sv": "Ädelmetaller",
+        "en": "Precious metals"
+      },
+      "price": 400
+    }
+  ],
+  "adultAge": 16,
+  "trade": {
+    "incomeShare": 0.18,
+    "merchantBonus": 0.35,
+    "warFactor": 0.8,
+    "minimumPriceFactor": 0.6,
+    "maximumPriceFactor": 1.8,
+    "adjustment": 0.12,
+    "elasticity": 0.65,
+    "historyMonths": 36
+  },
+  "civic": {
+    "rankThresholds": [
+      100,
+      300
+    ],
+    "initialRepublicanTradition": 50,
+    "traditionRecovery": 0.1,
+    "traditionExhaustion": 0.01,
+    "traditionReformCost": 3,
+    "traditionStabilityPenalty": 0.5,
+    "traditionUnrest": 0.5,
+    "buildings": [
+      {
+        "id": "counting-house",
+        "cost": 8000,
+        "days": 180,
+        "track": "administration",
+        "level": 2,
+        "effects": {
+          "tax": 0.15,
+          "production": 0,
+          "movement": 0,
+          "supply": 0
+        }
+      },
+      {
+        "id": "workshop",
+        "cost": 10000,
+        "days": 240,
+        "track": "diplomacy",
+        "level": 2,
+        "effects": {
+          "tax": 0,
+          "production": 0.15,
+          "movement": 0,
+          "supply": 0
+        }
+      },
+      {
+        "id": "roads",
+        "cost": 6000,
+        "days": 150,
+        "track": "military",
+        "level": 2,
+        "effects": {
+          "tax": 0,
+          "production": 0,
+          "movement": 0.15,
+          "supply": 0.2
+        }
+      }
+    ]
+  },
+  "population": {
+    "source": "approved-original-phase10b-household-model",
+    "confidence": "låg",
+    "maximumGroups": 4,
+    "shares": [
+      0.6,
+      0.2,
+      0.1,
+      0.1
+    ],
+    "productivity": [
+      0.9,
+      1.2,
+      1.1,
+      1.0
+    ],
+    "eligibleShare": 0.1,
+    "needBasket": [
+      {
+        "good": "grain",
+        "weight": 0.65
+      },
+      {
+        "good": "fish",
+        "weight": 0.2
+      },
+      {
+        "good": "cloth",
+        "weight": 0.1
+      },
+      {
+        "good": "salt",
+        "weight": 0.05
+      }
+    ],
+    "needPerTenThousand": 0.2,
+    "taxFactor": {
+      "low": 1.05,
+      "normal": 1,
+      "high": 0.9
+    },
+    "birthRate": 0.001,
+    "deathRate": 0.0007916666666666666,
+    "deprivationDeathRate": 0.0015,
+    "unrestMaximum": 0.2,
+    "aidCoins": 200,
+    "aidBoost": 20,
+    "aidMonths": 3,
+    "trainingCoins": 300,
+    "trainingPower": 25,
+    "trainingMonths": 6,
+    "trainingShare": 0.05,
+    "targetMaximum": 0.75
+  },
+  "market": {
+    "source": "approved-original-phase10c-market-model",
+    "confidence": "låg",
+    "unitScale": 1000,
+    "basicShare": 0.55,
+    "basicYield": 2,
+    "needPerTenThousand": 0.2,
+    "needs": {
+      "grain": 0.65,
+      "fish": 0.2,
+      "timber": 0.08,
+      "iron": 0.05,
+      "copper": 0.025,
+      "wool": 0.06,
+      "cloth": 0.1,
+      "wine": 0.06,
+      "salt": 0.05,
+      "horses": 0.03,
+      "naval-supplies": 0.025,
+      "spices": 0.015,
+      "precious-metals": 0.01
+    },
+    "initialMonths": 2,
+    "storageMonths": 12,
+    "spoilage": 0.005,
+    "householdBudget": 1.1,
+    "aidBudget": 0.2,
+    "landKmPerDay": 30,
+    "seaKmPerDay": 100,
+    "feePerUnit": 5,
+    "feePerUnitKm": 0.005,
+    "landLoss": 0.005,
+    "seaLoss": 0.02,
+    "maximumShipment": 2000,
+    "blockedDays": 30,
+    "offerDays": 30,
+    "maximumContracts": 6,
+    "maximumShipments": 192,
+    "historyLimit": 96
+  }
+}

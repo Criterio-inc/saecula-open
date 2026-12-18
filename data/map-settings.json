@@ -1,0 +1,7 @@
+{
+  "bounds": [-25, 15, 65, 72],
+  "projection": { "type": "lambert-azimuthal-equal-area", "center": [25, 45] },
+  "landProvinceTarget": 500,
+  "seaZoneTarget": 80,
+  "lloydIterations": 3
+}

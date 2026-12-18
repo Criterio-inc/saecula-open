@@ -1,0 +1,5719 @@
+[
+  {
+    "id": "england",
+    "name": {
+      "sv": "England",
+      "en": "England"
+    },
+    "color": "#a8323a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#a8323a",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "west:west-royal-henry-vi",
+      "reconstruction-west:west-royal-henry-vi"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "scotland",
+    "name": {
+      "sv": "Skottland",
+      "en": "Scotland"
+    },
+    "color": "#5a5f9e",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#5a5f9e",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "west:west-royal-james-ii",
+      "reconstruction-west:west-royal-james-ii"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "france",
+    "name": {
+      "sv": "Frankrike",
+      "en": "France"
+    },
+    "color": "#2d58a6",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#2d58a6",
+        "#e7ddbc",
+        "#b6856c"
+      ]
+    },
+    "source": [
+      "west:west-bnf-charles-vii",
+      "west:west-royal-henry-vi",
+      "reconstruction-west:west-bnf-charles-vii",
+      "reconstruction-west:west-royal-henry-vi"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "burgundy",
+    "name": {
+      "sv": "Burgund",
+      "en": "Burgundy"
+    },
+    "color": "#7a3d6e",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#7a3d6e",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "west:west-met-burgundy",
+      "reconstruction-west:west-met-burgundy"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "castile",
+    "name": {
+      "sv": "Kastilien",
+      "en": "Castile"
+    },
+    "color": "#d2a23a",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#d2a23a",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "west:west-bnf-juan-ii",
+      "west:west-shepherd-iberia",
+      "reconstruction-west:west-bnf-juan-ii",
+      "reconstruction-west:west-shepherd-iberia"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "aragon",
+    "name": {
+      "sv": "Aragonien",
+      "en": "Aragon"
+    },
+    "color": "#d9792e",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#d9792e",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "west:west-dara-alfonso-v",
+      "west:west-aca-alfonso-v",
+      "reconstruction-west:west-dara-alfonso-v",
+      "reconstruction-west:west-aca-alfonso-v"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "portugal",
+    "name": {
+      "sv": "Portugal",
+      "en": "Portugal"
+    },
+    "color": "#3f8a52",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3f8a52",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "west:west-aml-afonso-v",
+      "west:west-shepherd-iberia",
+      "reconstruction-west:west-aml-afonso-v",
+      "reconstruction-west:west-shepherd-iberia"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "sweden",
+    "name": {
+      "sv": "Sverige",
+      "en": "Sweden"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "central:lex-christopher",
+      "reconstruction-central:lex-christopher",
+      "reconstruction-central:lex-kalmar"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": "kalmar-union"
+  },
+  {
+    "id": "denmark",
+    "name": {
+      "sv": "Danmark",
+      "en": "Denmark"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "central:lex-christopher",
+      "reconstruction-central:lex-christopher",
+      "reconstruction-central:lex-kalmar"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": "kalmar-union"
+  },
+  {
+    "id": "norway",
+    "name": {
+      "sv": "Norge",
+      "en": "Norway"
+    },
+    "color": "#c9713c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c9713c",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "central:lex-christopher",
+      "reconstruction-central:lex-christopher",
+      "reconstruction-central:lex-kalmar"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": "kalmar-union"
+  },
+  {
+    "id": "austria",
+    "name": {
+      "sv": "Österrike",
+      "en": "Austria"
+    },
+    "color": "#c9b48c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c9b48c",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "central:habsburg-ladislaus",
+      "reconstruction-central:habsburg-ladislaus",
+      "reconstruction-central:habsburg-guardian",
+      "reconstruction-central:habsburg-frederick",
+      "reconstruction-central:central-tyrol",
+      "reconstruction-central:central-graz-seat"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "venice",
+    "name": {
+      "sv": "Venedig",
+      "en": "Venice"
+    },
+    "color": "#3f8f88",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3f8f88",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "central:treccani-venice",
+      "reconstruction-central:treccani-venice",
+      "reconstruction-central:treccani-terraferma",
+      "reconstruction-central:asv-crete"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "genoa",
+    "name": {
+      "sv": "Genua",
+      "en": "Genoa"
+    },
+    "color": "#c95b6b",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c95b6b",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "central:treccani-genoa",
+      "reconstruction-central:treccani-genoa"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "brandenburg",
+    "name": {
+      "sv": "Brandenburg",
+      "en": "Brandenburg"
+    },
+    "color": "#4d82a6",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#4d82a6",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "central:ndb-brandenburg",
+      "reconstruction-central:ndb-brandenburg"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "milan",
+    "name": {
+      "sv": "Milano",
+      "en": "Milan"
+    },
+    "color": "#8c6c9e",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#8c6c9e",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "central:lombardy-milan",
+      "reconstruction-central:lombardy-milan",
+      "reconstruction-central:treccani-terraferma"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "ferrara",
+    "name": {
+      "sv": "Ferrara",
+      "en": "Ferrara"
+    },
+    "color": "#7a3d6e",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7a3d6e",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "central:treccani-ferrara",
+      "reconstruction-central:treccani-ferrara"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "mantua",
+    "name": {
+      "sv": "Mantua",
+      "en": "Mantua"
+    },
+    "color": "#8a9a5a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#8a9a5a",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "central:treccani-mantua",
+      "reconstruction-central:treccani-mantua"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "savoy",
+    "name": {
+      "sv": "Savojen",
+      "en": "Savoy"
+    },
+    "color": "#9a8a3a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a8a3a",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "central:treccani-savoy",
+      "reconstruction-central:treccani-savoy"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "urbino",
+    "name": {
+      "sv": "Urbino",
+      "en": "Urbino"
+    },
+    "color": "#3f8f88",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3f8f88",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "central:treccani-urbino",
+      "reconstruction-central:treccani-urbino"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "florence",
+    "name": {
+      "sv": "Florens",
+      "en": "Florence"
+    },
+    "color": "#9a4fa0",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a4fa0",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "central:treccani-florence",
+      "reconstruction-central:treccani-florence"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "papal-states",
+    "name": {
+      "sv": "Kyrkostaten",
+      "en": "Papal States"
+    },
+    "color": "#d8bf5c",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#d8bf5c",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "central:treccani-pope",
+      "reconstruction-central:treccani-pope",
+      "reconstruction-central:treccani-terraferma"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "bavaria-munich",
+    "name": {
+      "sv": "Bayern-München",
+      "en": "Bavaria-Munich"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#b6856c"
+      ]
+    },
+    "source": [
+      "central:ndb-munich",
+      "reconstruction-central:ndb-munich"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "bavaria-landshut",
+    "name": {
+      "sv": "Bayern-Landshut",
+      "en": "Bavaria-Landshut"
+    },
+    "color": "#5f8f3f",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#5f8f3f",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "central:ndb-landshut",
+      "reconstruction-central:ndb-landshut"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "saxony",
+    "name": {
+      "sv": "Sachsen",
+      "en": "Saxony"
+    },
+    "color": "#8c3f90",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#8c3f90",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "central:ndb-saxony",
+      "reconstruction-central:ndb-saxony"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "palatinate",
+    "name": {
+      "sv": "Kurpfalz",
+      "en": "Electoral Palatinate"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "central:ndb-palatinate",
+      "reconstruction-central:ndb-palatinate"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "zurich",
+    "name": {
+      "sv": "Zürich",
+      "en": "Zurich"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#b6856c"
+      ]
+    },
+    "source": [
+      "central:hls-confederation",
+      "reconstruction-central:hls-confederation",
+      "reconstruction-central:hls-zurich-war"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "bern",
+    "name": {
+      "sv": "Bern",
+      "en": "Bern"
+    },
+    "color": "#3f8a52",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#3f8a52",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "central:hls-confederation",
+      "reconstruction-central:hls-confederation"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "schwyz",
+    "name": {
+      "sv": "Schwyz",
+      "en": "Schwyz"
+    },
+    "color": "#c45a8a",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#c45a8a",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "central:hls-confederation",
+      "reconstruction-central:hls-confederation"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "uri",
+    "name": {
+      "sv": "Uri",
+      "en": "Uri"
+    },
+    "color": "#5f8f3f",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5f8f3f",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "central:hls-confederation",
+      "reconstruction-central:hls-confederation"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "glarus",
+    "name": {
+      "sv": "Glarus",
+      "en": "Glarus"
+    },
+    "color": "#5a8fb8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5a8fb8",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "central:hls-confederation",
+      "reconstruction-central:hls-confederation"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "zug",
+    "name": {
+      "sv": "Zug",
+      "en": "Zug"
+    },
+    "color": "#b79861",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#b79861",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "central:hls-confederation",
+      "reconstruction-central:hls-confederation"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "lucerne",
+    "name": {
+      "sv": "Luzern",
+      "en": "Lucerne"
+    },
+    "color": "#b9843e",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b9843e",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "central:hls-confederation",
+      "reconstruction-central:hls-confederation"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "unterwalden",
+    "name": {
+      "sv": "Unterwalden",
+      "en": "Unterwalden"
+    },
+    "color": "#617e8c",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#617e8c",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "central:hls-confederation",
+      "reconstruction-central:hls-confederation"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "appenzell",
+    "name": {
+      "sv": "Appenzell",
+      "en": "Appenzell"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "central:hls-appenzell",
+      "reconstruction-central:hls-appenzell"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "poland",
+    "name": {
+      "sv": "Polen",
+      "en": "Poland"
+    },
+    "color": "#c4566f",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c4566f",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "east:E1",
+      "reconstruction-east:re-east-E1"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "hungary",
+    "name": {
+      "sv": "Ungern",
+      "en": "Hungary"
+    },
+    "color": "#9a6a3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a6a3c",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "east:E1",
+      "reconstruction-east:re-east-E1"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "lithuania",
+    "name": {
+      "sv": "Litauen",
+      "en": "Lithuania"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "east:E2",
+      "reconstruction-east:re-east-E2"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "muscovy",
+    "name": {
+      "sv": "Moskvariket",
+      "en": "Muscovy"
+    },
+    "color": "#2f7353",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#2f7353",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "east:E3",
+      "reconstruction-east:re-east-E3"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "novgorod",
+    "name": {
+      "sv": "Novgorod",
+      "en": "Novgorod"
+    },
+    "color": "#9c8a48",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9c8a48",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "east:E2",
+      "east:E4",
+      "reconstruction-east:re-east-E2",
+      "reconstruction-east:re-east-E4"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "bohemia",
+    "name": {
+      "sv": "Böhmen",
+      "en": "Bohemia"
+    },
+    "color": "#c2a83c",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c2a83c",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "east:E5",
+      "reconstruction-east:re-east-E5"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "ottomans",
+    "name": {
+      "sv": "Osmanska riket",
+      "en": "Ottoman realm"
+    },
+    "color": "#5f8f3f",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#5f8f3f",
+        "#e7ddbc",
+        "#b6856c"
+      ]
+    },
+    "source": [
+      "east:E6",
+      "reconstruction-east:re-east-E6"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "serbia",
+    "name": {
+      "sv": "Serbiska despotatet",
+      "en": "Serbian Despotate"
+    },
+    "color": "#b6856c",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b6856c",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "east:E6",
+      "reconstruction-east:re-east-E6"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "unresolved",
+    "ownerAssignmentAllowed": false,
+    "union": null
+  },
+  {
+    "id": "karaman",
+    "name": {
+      "sv": "Karaman",
+      "en": "Karaman"
+    },
+    "color": "#5a8fb8",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#5a8fb8",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "east:E7",
+      "reconstruction-east:re-east-E7"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "mamluks",
+    "name": {
+      "sv": "Mamluksultanatet",
+      "en": "Mamluk Sultanate"
+    },
+    "color": "#c9a050",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c9a050",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "east:E8",
+      "reconstruction-east:re-east-E8"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "aq-qoyunlu",
+    "name": {
+      "sv": "Aq Qoyunlu",
+      "en": "Aq Qoyunlu"
+    },
+    "color": "#b59a72",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b59a72",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "east:E9",
+      "reconstruction-east:re-east-E9"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "qara-qoyunlu",
+    "name": {
+      "sv": "Qara Qoyunlu",
+      "en": "Qara Qoyunlu"
+    },
+    "color": "#6c6aa6",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#6c6aa6",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "east:E10",
+      "reconstruction-east:re-east-E10"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "hafsids",
+    "name": {
+      "sv": "Hafsidernas rike",
+      "en": "Hafsid realm"
+    },
+    "color": "#c27d5a",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#c27d5a",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "east:E11",
+      "reconstruction-west:rw-maghreb"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "marinids",
+    "name": {
+      "sv": "Marinidernas rike",
+      "en": "Marinid realm"
+    },
+    "color": "#8c6c9e",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#8c6c9e",
+        "#e7ddbc",
+        "#b6856c"
+      ]
+    },
+    "source": [
+      "east:E11",
+      "reconstruction-west:rw-marinid"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "zayyanids",
+    "name": {
+      "sv": "Zayyanidernas rike",
+      "en": "Zayyanid realm"
+    },
+    "color": "#5a9a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5a9a8a",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "east:E11",
+      "east:E12",
+      "reconstruction-west:rw-maghreb"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "brittany",
+    "name": {
+      "sv": "Bretagne",
+      "en": "Brittany"
+    },
+    "color": "#3f8a52",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#3f8a52",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-west:rw-brittany"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "navarre",
+    "name": {
+      "sv": "Navarra",
+      "en": "Navarre"
+    },
+    "color": "#8b5aa0",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#8b5aa0",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-west:rw-navarre"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "granada",
+    "name": {
+      "sv": "Granada",
+      "en": "Granada"
+    },
+    "color": "#6a4f9a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#6a4f9a",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-west:rw-maghreb"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "desmond-earldom",
+    "name": {
+      "sv": "Grevskapet Desmond",
+      "en": "Earldom of Desmond"
+    },
+    "color": "#c49a6c",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c49a6c",
+        "#e7ddbc",
+        "#b6856c"
+      ]
+    },
+    "source": [
+      "reconstruction-west:rw-irish-desmond"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "ormond",
+    "name": {
+      "sv": "Ormond",
+      "en": "Ormond"
+    },
+    "color": "#9a6a3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a6a3c",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-west:rw-irish-ormond"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "bourbon",
+    "name": {
+      "sv": "Bourbon",
+      "en": "Bourbon"
+    },
+    "color": "#c45a8a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c45a8a",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-west:rw-bourbon"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "orleans",
+    "name": {
+      "sv": "Orléans",
+      "en": "Orléans"
+    },
+    "color": "#3f8f88",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#3f8f88",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-west:rw-orleans"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "foix-bearn",
+    "name": {
+      "sv": "Foix–Béarn",
+      "en": "Foix–Béarn"
+    },
+    "color": "#5b6b80",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#5b6b80",
+        "#e7ddbc",
+        "#b6856c"
+      ]
+    },
+    "source": [
+      "reconstruction-west:rw-foix-bearn"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "schleswig-holstein",
+    "name": {
+      "sv": "Slesvig-Holstein",
+      "en": "Schleswig-Holstein"
+    },
+    "color": "#6c94c4",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#6c94c4",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-schleswig"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "nuremberg",
+    "name": {
+      "sv": "Nürnberg",
+      "en": "Nuremberg"
+    },
+    "color": "#8a9a5a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#8a9a5a",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-franconia-cities"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "rothenburg",
+    "name": {
+      "sv": "Rothenburg",
+      "en": "Rothenburg"
+    },
+    "color": "#d2a23a",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#d2a23a",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-rothenburg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "schweinfurt",
+    "name": {
+      "sv": "Schweinfurt",
+      "en": "Schweinfurt"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-franconia-cities"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "weissenburg",
+    "name": {
+      "sv": "Weißenburg",
+      "en": "Weissenburg"
+    },
+    "color": "#4f9da3",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#4f9da3",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-franconia-cities"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "windsheim",
+    "name": {
+      "sv": "Windsheim",
+      "en": "Windsheim"
+    },
+    "color": "#b79861",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#b79861",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-franconia-cities"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "augsburg",
+    "name": {
+      "sv": "Augsburg",
+      "en": "Augsburg"
+    },
+    "color": "#2f7353",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#2f7353",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-augsburg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "kaufbeuren",
+    "name": {
+      "sv": "Kaufbeuren",
+      "en": "Kaufbeuren"
+    },
+    "color": "#9a4fa0",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#9a4fa0",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-kaufbeuren"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "kempten-city",
+    "name": {
+      "sv": "Kemptens rikstad",
+      "en": "Imperial City of Kempten"
+    },
+    "color": "#809eab",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#809eab",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-kempten-city"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "kempten-abbey",
+    "name": {
+      "sv": "Kemptens furstkloster",
+      "en": "Princely Abbey of Kempten"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-kempten-abbey"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "lindau",
+    "name": {
+      "sv": "Lindau",
+      "en": "Lindau"
+    },
+    "color": "#7b9160",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#7b9160",
+        "#e7ddbc",
+        "#b6856c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-lindau"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "ulm",
+    "name": {
+      "sv": "Ulm",
+      "en": "Ulm"
+    },
+    "color": "#7a3d6e",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#7a3d6e",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-ulm"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "nordlingen",
+    "name": {
+      "sv": "Nördlingen",
+      "en": "Noerdlingen"
+    },
+    "color": "#7a5a4a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#7a5a4a",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-nordlingen"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "bamberg",
+    "name": {
+      "sv": "Bambergs högstift",
+      "en": "Prince-Bishopric of Bamberg"
+    },
+    "color": "#b06a8a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b06a8a",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-bamberg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "wurzburg",
+    "name": {
+      "sv": "Würzburgs högstift",
+      "en": "Prince-Bishopric of Wurzburg"
+    },
+    "color": "#6c6aa6",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#6c6aa6",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-wurzburg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "eichstatt",
+    "name": {
+      "sv": "Eichstätts högstift",
+      "en": "Prince-Bishopric of Eichstaett"
+    },
+    "color": "#617e8c",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#617e8c",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-eichstatt"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "freising",
+    "name": {
+      "sv": "Freisings högstift",
+      "en": "Prince-Bishopric of Freising"
+    },
+    "color": "#c45a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c45a8a",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-freising"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "salzburg",
+    "name": {
+      "sv": "Salzburgs ärkestift",
+      "en": "Prince-Archbishopric of Salzburg"
+    },
+    "color": "#7a8a9a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7a8a9a",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-salzburg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "ansbach",
+    "name": {
+      "sv": "Brandenburg-Ansbach",
+      "en": "Brandenburg-Ansbach"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-ansbach-kulmbach"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "kulmbach",
+    "name": {
+      "sv": "Brandenburg-Kulmbach",
+      "en": "Brandenburg-Kulmbach"
+    },
+    "color": "#4f9da3",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#4f9da3",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-ansbach-kulmbach"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "hesse",
+    "name": {
+      "sv": "Hessen",
+      "en": "Hesse"
+    },
+    "color": "#b06a8a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b06a8a",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-hesse"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "baden",
+    "name": {
+      "sv": "Baden",
+      "en": "Baden"
+    },
+    "color": "#8c3f90",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#8c3f90",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-baden"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "wurttemberg-stuttgart",
+    "name": {
+      "sv": "Württemberg-Stuttgart",
+      "en": "Wurttemberg-Stuttgart"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-wurttemberg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "wurttemberg-urach",
+    "name": {
+      "sv": "Württemberg-Urach",
+      "en": "Wurttemberg-Urach"
+    },
+    "color": "#4f9da3",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#4f9da3",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-wurttemberg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "mecklenburg",
+    "name": {
+      "sv": "Mecklenburg-Schwerin",
+      "en": "Mecklenburg-Schwerin"
+    },
+    "color": "#c45a8a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c45a8a",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-mecklenburg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "pomerania-wolgast",
+    "name": {
+      "sv": "Pommern-Wolgast",
+      "en": "Pomerania-Wolgast"
+    },
+    "color": "#d2a23a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#d2a23a",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-pomerania-wolgast"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "pomerania-stettin",
+    "name": {
+      "sv": "Pommern-Stettin",
+      "en": "Pomerania-Stettin"
+    },
+    "color": "#5a9a8a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#5a9a8a",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-pomerania-stettin"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "lubeck",
+    "name": {
+      "sv": "Lübeck",
+      "en": "Luebeck"
+    },
+    "color": "#c27d5a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c27d5a",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-lubeck"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "hamburg",
+    "name": {
+      "sv": "Hamburg",
+      "en": "Hamburg"
+    },
+    "color": "#3f8f88",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#3f8f88",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-hamburg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "bremen",
+    "name": {
+      "sv": "Bremen",
+      "en": "Bremen"
+    },
+    "color": "#d2a23a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#d2a23a",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-bremen"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "mainz",
+    "name": {
+      "sv": "Mainz ärkestift",
+      "en": "Electorate of Mainz"
+    },
+    "color": "#2f7353",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#2f7353",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-mainz"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "trier",
+    "name": {
+      "sv": "Triers ärkestift",
+      "en": "Electorate of Trier"
+    },
+    "color": "#c9713c",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#c9713c",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-trier"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "cologne",
+    "name": {
+      "sv": "Kölns ärkestift",
+      "en": "Electorate of Cologne"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-cologne"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "lucca",
+    "name": {
+      "sv": "Lucca",
+      "en": "Lucca"
+    },
+    "color": "#9a6a3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a6a3c",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-lucca"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "siena",
+    "name": {
+      "sv": "Siena",
+      "en": "Siena"
+    },
+    "color": "#c9713c",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c9713c",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-siena"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "saluzzo",
+    "name": {
+      "sv": "Saluzzo",
+      "en": "Saluzzo"
+    },
+    "color": "#b06a8a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b06a8a",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-saluzzo"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "montferrat",
+    "name": {
+      "sv": "Monferrato",
+      "en": "Montferrat"
+    },
+    "color": "#5a8fb8",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#5a8fb8",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-montferrat"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "rimini",
+    "name": {
+      "sv": "Rimini",
+      "en": "Rimini"
+    },
+    "color": "#5b6b80",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5b6b80",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-rimini"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "pesaro",
+    "name": {
+      "sv": "Pesaro",
+      "en": "Pesaro"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-pesaro"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "piombino",
+    "name": {
+      "sv": "Piombino",
+      "en": "Piombino"
+    },
+    "color": "#2f7353",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#2f7353",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-piombino"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "solothurn",
+    "name": {
+      "sv": "Solothurn",
+      "en": "Solothurn"
+    },
+    "color": "#a33c4c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a33c4c",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-solothurn"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "schaffhausen",
+    "name": {
+      "sv": "Schaffhausen",
+      "en": "Schaffhausen"
+    },
+    "color": "#6c6aa6",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#6c6aa6",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-schaffhausen"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "stgallen-city",
+    "name": {
+      "sv": "Sankt Gallens stad",
+      "en": "City of St Gallen"
+    },
+    "color": "#9b819d",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#9b819d",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-stgallen"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "stgallen-abbey",
+    "name": {
+      "sv": "Sankt Gallens furstkloster",
+      "en": "Princely Abbey of St Gallen"
+    },
+    "color": "#9b819d",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#9b819d",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-stgallen"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "valais",
+    "name": {
+      "sv": "Övre Valais",
+      "en": "Upper Valais"
+    },
+    "color": "#d0905a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#d0905a",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-valais"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "regensburg",
+    "name": {
+      "sv": "Regensburg",
+      "en": "Regensburg"
+    },
+    "color": "#7a3d6e",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#7a3d6e",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-regensburg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "memmingen",
+    "name": {
+      "sv": "Memmingen",
+      "en": "Memmingen"
+    },
+    "color": "#6a8fb0",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#6a8fb0",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-memmingen"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "dinkelsbuhl",
+    "name": {
+      "sv": "Dinkelsbühl",
+      "en": "Dinkelsbuehl"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-dinkelsbuhl"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "heilbronn",
+    "name": {
+      "sv": "Heilbronn",
+      "en": "Heilbronn"
+    },
+    "color": "#7a8a9a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7a8a9a",
+        "#e7ddbc",
+        "#b6856c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-heilbronn"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "reutlingen",
+    "name": {
+      "sv": "Reutlingen",
+      "en": "Reutlingen"
+    },
+    "color": "#9eaa8c",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#9eaa8c",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-reutlingen"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "rottweil",
+    "name": {
+      "sv": "Rottweil",
+      "en": "Rottweil"
+    },
+    "color": "#2f7353",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#2f7353",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-rottweil"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "schwabisch-hall",
+    "name": {
+      "sv": "Hall",
+      "en": "Hall"
+    },
+    "color": "#7b9160",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#7b9160",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-schwabisch-hall"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "konstanz",
+    "name": {
+      "sv": "Konstanz",
+      "en": "Constance"
+    },
+    "color": "#9a4fa0",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#9a4fa0",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-konstanz"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "ravensburg",
+    "name": {
+      "sv": "Ravensburg",
+      "en": "Ravensburg"
+    },
+    "color": "#d0905a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#d0905a",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-ravensburg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "biberach",
+    "name": {
+      "sv": "Biberach",
+      "en": "Biberach"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-biberach"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "isny",
+    "name": {
+      "sv": "Isny",
+      "en": "Isny"
+    },
+    "color": "#986e72",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#986e72",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-isny"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "wangen",
+    "name": {
+      "sv": "Wangen",
+      "en": "Wangen"
+    },
+    "color": "#9b819d",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#9b819d",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-wangen"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "uberlingen",
+    "name": {
+      "sv": "Überlingen",
+      "en": "Ueberlingen"
+    },
+    "color": "#808d62",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#808d62",
+        "#e7ddbc",
+        "#b6856c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-uberlingen"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "strasbourg",
+    "name": {
+      "sv": "Strasbourg",
+      "en": "Strasbourg"
+    },
+    "color": "#c27d5a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c27d5a",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-strasbourg"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "metz",
+    "name": {
+      "sv": "Metz",
+      "en": "Metz"
+    },
+    "color": "#6c6aa6",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#6c6aa6",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-city-metz"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "colmar",
+    "name": {
+      "sv": "Colmar",
+      "en": "Colmar"
+    },
+    "color": "#c95b6b",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c95b6b",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-decapole-charter"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "kaysersberg",
+    "name": {
+      "sv": "Kaysersberg",
+      "en": "Kaysersberg"
+    },
+    "color": "#b6856c",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#b6856c",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-decapole-charter"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "mulhouse",
+    "name": {
+      "sv": "Mulhouse",
+      "en": "Mulhouse"
+    },
+    "color": "#b6856c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b6856c",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-decapole-charter"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "munster-alsace",
+    "name": {
+      "sv": "Munster i Alsace",
+      "en": "Munster in Alsace"
+    },
+    "color": "#b79861",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b79861",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-decapole-charter"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "obernai",
+    "name": {
+      "sv": "Obernai",
+      "en": "Obernai"
+    },
+    "color": "#b6856c",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#b6856c",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-decapole-charter"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "rosheim",
+    "name": {
+      "sv": "Rosheim",
+      "en": "Rosheim"
+    },
+    "color": "#617e8c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#617e8c",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-decapole-charter"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "selestat",
+    "name": {
+      "sv": "Sélestat",
+      "en": "Selestat"
+    },
+    "color": "#617e8c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#617e8c",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-decapole-charter"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "turckheim",
+    "name": {
+      "sv": "Turckheim",
+      "en": "Turckheim"
+    },
+    "color": "#9b819d",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#9b819d",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-decapole-charter"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "wissembourg",
+    "name": {
+      "sv": "Wissembourg",
+      "en": "Wissembourg"
+    },
+    "color": "#617e8c",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#617e8c",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-decapole-charter"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "haguenau",
+    "name": {
+      "sv": "Haguenau",
+      "en": "Haguenau"
+    },
+    "color": "#b6856c",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#b6856c",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-central:central-decapole-charter"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "tver",
+    "name": {
+      "sv": "Tver",
+      "en": "Tver"
+    },
+    "color": "#b06a8a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b06a8a",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-tver"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "pskov",
+    "name": {
+      "sv": "Pskov",
+      "en": "Pskov"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-pskov"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "ryazan",
+    "name": {
+      "sv": "Rjazan",
+      "en": "Ryazan"
+    },
+    "color": "#6c94c4",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#6c94c4",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-ryazan"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "yaroslavl",
+    "name": {
+      "sv": "Jaroslavl",
+      "en": "Yaroslavl"
+    },
+    "color": "#8c3f90",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#8c3f90",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-ivan"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "rostov",
+    "name": {
+      "sv": "Rostov",
+      "en": "Rostov"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-ivan"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "candar",
+    "name": {
+      "sv": "Candar",
+      "en": "Candar"
+    },
+    "color": "#7a5a4a",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#7a5a4a",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-candar"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "dulkadir",
+    "name": {
+      "sv": "Dulkadir",
+      "en": "Dulkadir"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-dulkadir"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "ramazan",
+    "name": {
+      "sv": "Ramazan",
+      "en": "Ramazan"
+    },
+    "color": "#8c3f90",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#8c3f90",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-ramazan"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "unresolved",
+    "ownerAssignmentAllowed": false,
+    "union": null
+  },
+  {
+    "id": "trebizond",
+    "name": {
+      "sv": "Trapezunt",
+      "en": "Trebizond"
+    },
+    "color": "#c9713c",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c9713c",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-anatolia"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "byzantium",
+    "name": {
+      "sv": "Bysantinska riket",
+      "en": "Byzantine Empire"
+    },
+    "color": "#8c3f90",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#8c3f90",
+        "#e7ddbc",
+        "#b79861"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-istanbul",
+      "reconstruction-east:re-east-anatolia"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "morea",
+    "name": {
+      "sv": "Morea",
+      "en": "Morea"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-morea"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "rhodes",
+    "name": {
+      "sv": "Johanniterorden",
+      "en": "Knights Hospitaller"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-rhodes"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "cyprus",
+    "name": {
+      "sv": "Cypern",
+      "en": "Cyprus"
+    },
+    "color": "#8c3f90",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#8c3f90",
+        "#e7ddbc",
+        "#986e72"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-cyprus",
+      "reconstruction-east:re-east-famagusta"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "georgia",
+    "name": {
+      "sv": "Georgien",
+      "en": "Georgia"
+    },
+    "color": "#c45a8a",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#c45a8a",
+        "#e7ddbc",
+        "#9eaa8c"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-anatolia"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "timurids",
+    "name": {
+      "sv": "Timuridernas rike",
+      "en": "Timurid realm"
+    },
+    "color": "#4f9da3",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#4f9da3",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-herat",
+      "reconstruction-east:re-east-E10"
+    ],
+    "confidence": "hög",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "bosnia",
+    "name": {
+      "sv": "Bosnien",
+      "en": "Bosnia"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "quartered",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-bosnia"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "wallachia",
+    "name": {
+      "sv": "Valakiet",
+      "en": "Wallachia"
+    },
+    "color": "#6a8fb0",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#6a8fb0",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-wallachia",
+      "reconstruction-east:re-east-E6"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "crimea",
+    "name": {
+      "sv": "Krim",
+      "en": "Crimea"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#809eab"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-crimea"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "unresolved",
+    "ownerAssignmentAllowed": false,
+    "union": null
+  },
+  {
+    "id": "kazan",
+    "name": {
+      "sv": "Kazan",
+      "en": "Kazan"
+    },
+    "color": "#8a5a8c",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#8a5a8c",
+        "#e7ddbc",
+        "#9b819d"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-kazan"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "unresolved",
+    "ownerAssignmentAllowed": false,
+    "union": null
+  },
+  {
+    "id": "golden-horde",
+    "name": {
+      "sv": "Gyllene horden",
+      "en": "Golden Horde"
+    },
+    "color": "#c49a6c",
+    "flag": {
+      "pattern": "cross",
+      "colors": [
+        "#c49a6c",
+        "#e7ddbc",
+        "#617e8c"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-anatolia",
+      "reconstruction-east:re-east-crimea"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "unresolved",
+    "ownerAssignmentAllowed": false,
+    "union": null
+  },
+  {
+    "id": "hasankeyf",
+    "name": {
+      "sv": "Hasankeyf",
+      "en": "Hasankeyf"
+    },
+    "color": "#c95b6b",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c95b6b",
+        "#e7ddbc",
+        "#808d62"
+      ]
+    },
+    "source": [
+      "reconstruction-east:re-east-E9"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "naples",
+    "name": {
+      "sv": "Neapel",
+      "en": "Naples"
+    },
+    "color": "#6b8fc4",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#6b8fc4",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "masovia",
+    "name": {
+      "sv": "Masovien",
+      "en": "Masovia"
+    },
+    "color": "#8c3f90",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#8c3f90",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "ragusa",
+    "name": {
+      "sv": "Ragusa",
+      "en": "Ragusa"
+    },
+    "color": "#5a8fb8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5a8fb8",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "cleves",
+    "name": {
+      "sv": "Kleve",
+      "en": "Cleves"
+    },
+    "color": "#2f7353",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#2f7353",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "julich-berg",
+    "name": {
+      "sv": "Jülich-Berg",
+      "en": "Jülich-Berg"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "brunswick-luneburg",
+    "name": {
+      "sv": "Braunschweig-Lüneburg",
+      "en": "Brunswick-Lüneburg"
+    },
+    "color": "#9a4fa0",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a4fa0",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "brunswick-wolfenbuttel",
+    "name": {
+      "sv": "Braunschweig-Wolfenbüttel",
+      "en": "Brunswick-Wolfenbüttel"
+    },
+    "color": "#c4a070",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c4a070",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "brunswick-calenberg",
+    "name": {
+      "sv": "Calenberg",
+      "en": "Calenberg"
+    },
+    "color": "#a33c4c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a33c4c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "oldenburg",
+    "name": {
+      "sv": "Oldenburg",
+      "en": "Oldenburg"
+    },
+    "color": "#c45a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c45a8a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "east-frisia",
+    "name": {
+      "sv": "Ostfriesland",
+      "en": "East Frisia"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "magdeburg",
+    "name": {
+      "sv": "Magdeburgs ärkestift",
+      "en": "Archbishopric of Magdeburg"
+    },
+    "color": "#c4566f",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c4566f",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "munster",
+    "name": {
+      "sv": "Münsters högstift",
+      "en": "Prince-Bishopric of Münster"
+    },
+    "color": "#c4a070",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c4a070",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "osnabruck",
+    "name": {
+      "sv": "Osnabrücks högstift",
+      "en": "Prince-Bishopric of Osnabrück"
+    },
+    "color": "#6a8fb0",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#6a8fb0",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "paderborn",
+    "name": {
+      "sv": "Paderborns högstift",
+      "en": "Prince-Bishopric of Paderborn"
+    },
+    "color": "#5a9a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5a9a8a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "hildesheim",
+    "name": {
+      "sv": "Hildesheims högstift",
+      "en": "Prince-Bishopric of Hildesheim"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "anhalt",
+    "name": {
+      "sv": "Anhalt",
+      "en": "Anhalt"
+    },
+    "color": "#7a5a4a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7a5a4a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "fulda",
+    "name": {
+      "sv": "Fulda",
+      "en": "Fulda"
+    },
+    "color": "#5f8f3f",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5f8f3f",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "nassau",
+    "name": {
+      "sv": "Nassau",
+      "en": "Nassau"
+    },
+    "color": "#5a8fb8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5a8fb8",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "frankfurt",
+    "name": {
+      "sv": "Frankfurt",
+      "en": "Frankfurt"
+    },
+    "color": "#9a6a3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a6a3c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "aachen",
+    "name": {
+      "sv": "Aachen",
+      "en": "Aachen"
+    },
+    "color": "#c4566f",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c4566f",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "dortmund",
+    "name": {
+      "sv": "Dortmund",
+      "en": "Dortmund"
+    },
+    "color": "#7a5a4a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7a5a4a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "basel",
+    "name": {
+      "sv": "Basel",
+      "en": "Basel"
+    },
+    "color": "#5e6371",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5e6371",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "grisons",
+    "name": {
+      "sv": "Graubünden",
+      "en": "Grisons"
+    },
+    "color": "#7a5a4a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7a5a4a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "trent",
+    "name": {
+      "sv": "Trients högstift",
+      "en": "Prince-Bishopric of Trent"
+    },
+    "color": "#a05a3a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a05a3a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "gorizia",
+    "name": {
+      "sv": "Görz",
+      "en": "Gorizia"
+    },
+    "color": "#c45a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c45a8a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "cilli",
+    "name": {
+      "sv": "Cilli",
+      "en": "Celje"
+    },
+    "color": "#c9713c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c9713c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "bavaria-ingolstadt",
+    "name": {
+      "sv": "Bayern-Ingolstadt",
+      "en": "Bavaria-Ingolstadt"
+    },
+    "color": "#d2a23a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#d2a23a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "palatinate-neumarkt",
+    "name": {
+      "sv": "Pfalz-Neumarkt",
+      "en": "Palatinate-Neumarkt"
+    },
+    "color": "#c9713c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c9713c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "palatinate-zweibrucken",
+    "name": {
+      "sv": "Pfalz-Zweibrücken",
+      "en": "Palatinate-Zweibrücken"
+    },
+    "color": "#9a8a3a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a8a3a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "passau",
+    "name": {
+      "sv": "Passaus högstift",
+      "en": "Prince-Bishopric of Passau"
+    },
+    "color": "#b06a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b06a8a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "mecklenburg-stargard",
+    "name": {
+      "sv": "Mecklenburg-Stargard",
+      "en": "Mecklenburg-Stargard"
+    },
+    "color": "#5f8f3f",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5f8f3f",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "pomerania-stolp",
+    "name": {
+      "sv": "Pommern-Stolp",
+      "en": "Pomerania-Stolp"
+    },
+    "color": "#c4a070",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c4a070",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "teutonic-order",
+    "name": {
+      "sv": "Tyska orden",
+      "en": "Teutonic Order"
+    },
+    "color": "#5e6371",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5e6371",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "livonian-order",
+    "name": {
+      "sv": "Livländska orden",
+      "en": "Livonian Order"
+    },
+    "color": "#7b9160",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7b9160",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "riga",
+    "name": {
+      "sv": "Ärkestiftet Riga",
+      "en": "Archbishopric of Riga"
+    },
+    "color": "#c9713c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c9713c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "dorpat",
+    "name": {
+      "sv": "Stiftet Dorpat",
+      "en": "Bishopric of Dorpat"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "osel-wiek",
+    "name": {
+      "sv": "Ösel-Wiek",
+      "en": "Ösel-Wiek"
+    },
+    "color": "#8c3f90",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#8c3f90",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "theodoro",
+    "name": {
+      "sv": "Theodoro",
+      "en": "Theodoro"
+    },
+    "color": "#4f7a3a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#4f7a3a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "vyatka",
+    "name": {
+      "sv": "Vjatka",
+      "en": "Vyatka"
+    },
+    "color": "#c9713c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c9713c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "great-perm",
+    "name": {
+      "sv": "Stora Perm",
+      "en": "Great Perm"
+    },
+    "color": "#5b6b80",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5b6b80",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "nogai",
+    "name": {
+      "sv": "Nogajhorden",
+      "en": "Nogai Horde"
+    },
+    "color": "#b8383d",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b8383d",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "circassia",
+    "name": {
+      "sv": "Tjerkessien",
+      "en": "Circassia"
+    },
+    "color": "#5e6371",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5e6371",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "dithmarschen",
+    "name": {
+      "sv": "Dithmarschen",
+      "en": "Dithmarschen"
+    },
+    "color": "#5f8f3f",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5f8f3f",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "saxe-lauenburg",
+    "name": {
+      "sv": "Sachsen-Lauenburg",
+      "en": "Saxe-Lauenburg"
+    },
+    "color": "#9a8a3a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a8a3a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "moldavia",
+    "name": {
+      "sv": "Moldavien",
+      "en": "Moldavia"
+    },
+    "color": "#8a5a8c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#8a5a8c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "kastrioti",
+    "name": {
+      "sv": "Kastrioti",
+      "en": "Kastrioti"
+    },
+    "color": "#c27d5a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c27d5a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "epirus",
+    "name": {
+      "sv": "Despotatet Epirus",
+      "en": "Despotate of Epirus"
+    },
+    "color": "#5e6371",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5e6371",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "athens",
+    "name": {
+      "sv": "Hertigdömet Aten",
+      "en": "Duchy of Athens"
+    },
+    "color": "#c2a83c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c2a83c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "naxos",
+    "name": {
+      "sv": "Hertigdömet Arkipelagen",
+      "en": "Duchy of the Archipelago"
+    },
+    "color": "#8c3f90",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#8c3f90",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "hum",
+    "name": {
+      "sv": "Hum (Kosača)",
+      "en": "Hum (Kosača)"
+    },
+    "color": "#b06a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b06a8a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "shirvan",
+    "name": {
+      "sv": "Shirvan",
+      "en": "Shirvan"
+    },
+    "color": "#3f8a52",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3f8a52",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "hejaz",
+    "name": {
+      "sv": "Sharifatet Mecka",
+      "en": "Sharifate of Mecca"
+    },
+    "color": "#c45a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c45a8a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "hormuz",
+    "name": {
+      "sv": "Hormuz",
+      "en": "Hormuz"
+    },
+    "color": "#c9713c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c9713c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "nabhanids",
+    "name": {
+      "sv": "Nabhaniderna",
+      "en": "Nabhanids"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "zaydi-imamate",
+    "name": {
+      "sv": "Zayditiska imamatet",
+      "en": "Zaydi Imamate"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "mushasha",
+    "name": {
+      "sv": "Musha’sha’",
+      "en": "Musha'sha'"
+    },
+    "color": "#9a6a3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a6a3c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "gilan",
+    "name": {
+      "sv": "Gilan",
+      "en": "Gilan"
+    },
+    "color": "#7a5a4a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7a5a4a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "mazandaran",
+    "name": {
+      "sv": "Mazandaran",
+      "en": "Mazandaran"
+    },
+    "color": "#c2a83c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c2a83c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "jabrids",
+    "name": {
+      "sv": "Jabriderna",
+      "en": "Jabrids"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "kathiri",
+    "name": {
+      "sv": "Kathiri",
+      "en": "Kathiri"
+    },
+    "color": "#d2a23a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#d2a23a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "provence",
+    "name": {
+      "sv": "Anjou-Provence",
+      "en": "Anjou-Provence"
+    },
+    "color": "#7a5a4a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7a5a4a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "lorraine",
+    "name": {
+      "sv": "Lothringen",
+      "en": "Lorraine"
+    },
+    "color": "#7b9160",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7b9160",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "armagnac",
+    "name": {
+      "sv": "Armagnac",
+      "en": "Armagnac"
+    },
+    "color": "#c49a6c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c49a6c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "albret",
+    "name": {
+      "sv": "Albret",
+      "en": "Albret"
+    },
+    "color": "#7b9160",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7b9160",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "nevers",
+    "name": {
+      "sv": "Nevers",
+      "en": "Nevers"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "cambrai",
+    "name": {
+      "sv": "Cambrai",
+      "en": "Cambrai"
+    },
+    "color": "#9a6a3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a6a3c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "verdun",
+    "name": {
+      "sv": "Verdun",
+      "en": "Verdun"
+    },
+    "color": "#c95b6b",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c95b6b",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "liege",
+    "name": {
+      "sv": "Lüttich",
+      "en": "Liège"
+    },
+    "color": "#d2a23a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#d2a23a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "utrecht",
+    "name": {
+      "sv": "Utrecht",
+      "en": "Utrecht"
+    },
+    "color": "#b06a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b06a8a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "guelders",
+    "name": {
+      "sv": "Geldern",
+      "en": "Guelders"
+    },
+    "color": "#5f8f3f",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5f8f3f",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "frisia",
+    "name": {
+      "sv": "Friesland",
+      "en": "Frisia"
+    },
+    "color": "#d2a23a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#d2a23a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "groningen",
+    "name": {
+      "sv": "Groningen",
+      "en": "Groningen"
+    },
+    "color": "#7a5a4a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7a5a4a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "lord-of-the-isles",
+    "name": {
+      "sv": "Öarnas herre",
+      "en": "Lordship of the Isles"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "tyrone",
+    "name": {
+      "sv": "Tír Eoghain",
+      "en": "Tyrone"
+    },
+    "color": "#c9713c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c9713c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "tyrconnell",
+    "name": {
+      "sv": "Tír Chonaill",
+      "en": "Tyrconnell"
+    },
+    "color": "#7a5a4a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#7a5a4a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "fermanagh",
+    "name": {
+      "sv": "Fermanagh",
+      "en": "Fermanagh"
+    },
+    "color": "#5a9a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5a9a8a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "breifne",
+    "name": {
+      "sv": "Bréifne",
+      "en": "Breifne"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "oriel",
+    "name": {
+      "sv": "Airgíalla",
+      "en": "Oriel"
+    },
+    "color": "#9a8a3a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#9a8a3a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "connacht",
+    "name": {
+      "sv": "Connacht",
+      "en": "Connacht"
+    },
+    "color": "#d0905a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#d0905a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "clanricarde",
+    "name": {
+      "sv": "Clanricarde",
+      "en": "Clanricarde"
+    },
+    "color": "#5f8f3f",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#5f8f3f",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "mayo",
+    "name": {
+      "sv": "Mayo",
+      "en": "Mayo"
+    },
+    "color": "#c45a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#c45a8a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "thomond",
+    "name": {
+      "sv": "Thomond",
+      "en": "Thomond"
+    },
+    "color": "#8c6c9e",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#8c6c9e",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "mccarthy-mor",
+    "name": {
+      "sv": "Desmond (MacCarthy Mór)",
+      "en": "MacCarthy Mór"
+    },
+    "color": "#b06a8a",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#b06a8a",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "leinster",
+    "name": {
+      "sv": "Leinster (MacMurrough)",
+      "en": "MacMurrough Kavanagh"
+    },
+    "color": "#6c94c4",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#6c94c4",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "offaly",
+    "name": {
+      "sv": "Uí Failghe",
+      "en": "Offaly"
+    },
+    "color": "#2f7353",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#2f7353",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "kildare",
+    "name": {
+      "sv": "Kildare",
+      "en": "Kildare"
+    },
+    "color": "#a3ac3c",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#a3ac3c",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  },
+  {
+    "id": "canarians",
+    "name": {
+      "sv": "Kanarierna",
+      "en": "Canarians"
+    },
+    "color": "#3c6db8",
+    "flag": {
+      "pattern": "bands",
+      "colors": [
+        "#3c6db8",
+        "#e7ddbc",
+        "#3a2a1a"
+      ]
+    },
+    "source": [
+      "map2:seeds"
+    ],
+    "confidence": "medel",
+    "confidenceScope": "identity-only",
+    "geometryConfidence": "låg",
+    "ownerAssignmentAllowed": true,
+    "union": null
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "source": "own-simplified-environment-model",
+  "confidence": "låg",
+  "references": [
+    {"id":"physical-natural-earth","title":"Natural Earth physical geography regions","publisher":"Natural Earth","url":"https://www.naturalearthdata.com/about/terms-of-use/","reuse":"public-domain"},
+    {"id":"climate-noaa","title":"Climate Zones","publisher":"NOAA","url":"https://www.noaa.gov/jetstream/global/climate-zones","reuse":"facts-only-reference"},
+    {"id":"boreal-nasa","title":"The Migrating Boreal Forest","publisher":"NASA Earth Observatory","url":"https://science.nasa.gov/earth/earth-observatory/the-migrating-boreal-forest/","reuse":"facts-only-reference"}
+  ],
+  "rules": {
+    "coldLatitude": 60,
+    "mountainColdLatitude": 45,
+    "forestBounds": [5, 55, 50, 65],
+    "dryBounds": [-18, 15, 65, 32]
+  },
+  "limitations": [
+    "Own coarse gameplay classes, not an imported Köppen map or a measured reconstruction for 1444.",
+    "Natural Earth mountain and desert membership is tested at the province's representative point, not a percentage of its surface.",
+    "Remaining ground defaults to open terrain; this does not prove a flat or treeless historical landscape.",
+    "Forest potential and cold/dry thresholds are explicit broad approximations. Altitude, coastal microclimate, irrigation and historical land use are not modelled."
+  ]
+}

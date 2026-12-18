@@ -1,0 +1,1570 @@
+[
+  {
+    "id": "west:west-royal-henry-vi",
+    "title": "Henry VI (r.1422–1461 and 1470–1471)",
+    "url": "https://www.royal.uk/henry-vi",
+    "publisher": "The Royal Household",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "west:west-royal-james-ii",
+    "title": "James II (r.1437–1460)",
+    "url": "https://www.royal.uk/james-ii-r-1437-1460",
+    "publisher": "The Royal Household",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "west:west-bnf-charles-vii",
+    "title": "Les arts en France sous Charles VII (1422–1461)",
+    "url": "https://www.bnf.fr/fr/agenda/les-arts-en-france-sous-charles-vii-1422-1461",
+    "publisher": "Bibliothèque nationale de France",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "west:west-met-burgundy",
+    "title": "Burgundian Netherlands: Court Life and Patronage",
+    "url": "https://www.metmuseum.org/essays/burgundian-netherlands-court-life-and-patronage",
+    "publisher": "The Metropolitan Museum of Art",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "west:west-bnf-juan-ii",
+    "title": "Authority FRBNF12386667: Jean II (1405–1454; roi de Castille)",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb123866670",
+    "publisher": "Bibliothèque nationale de France",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "west:west-dara-alfonso-v",
+    "title": "Alfonso V el Magnánimo (1416–1458)",
+    "url": "https://dara.aragon.es/opac/doma/rey19-AlfonsoV.jsp",
+    "publisher": "Gobierno de Aragón / DARA",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "west:west-aca-alfonso-v",
+    "title": "La caída de Constantinopla",
+    "url": "https://www.cultura.gob.es/archivos-aca/actividades/documentos-para-la-historia-de-europa/caida-constantinopla.html",
+    "publisher": "Ministerio de Cultura / Archivo de la Corona de Aragón",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "west:west-aml-afonso-v",
+    "title": "Authority record: Afonso V. 1432–1481, rei de Portugal",
+    "url": "https://arquivomunicipal3.cm-lisboa.pt/X-arqWEB/Result.aspx?id=12194&type=Autoridade",
+    "publisher": "Arquivo Municipal de Lisboa",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "west:west-shepherd-iberia",
+    "title": "Historical Atlas (1911), Spain 910–1492, pp.82–83",
+    "url": "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-082-083.jpg",
+    "publisher": "Henry Holt and Company; digitized by University of Texas Libraries",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:lex-christopher",
+    "title": "Christoffer 3. af Bayern, 1416–1448",
+    "url": "https://danmarkshistorien.lex.dk/Christoffer_3._af_Bayern%2C_1416-1448",
+    "publisher": "Danmarkshistorien / Lex",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:lex-kalmar",
+    "title": "Kalmarunionen, 1397–1523",
+    "url": "https://danmarkshistorien.lex.dk/Kalmarunionen%2C_1397-1523",
+    "publisher": "Danmarkshistorien / Lex",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:lex-erik-gotland",
+    "title": "Erik af Pommern",
+    "url": "https://lex.dk/Erik_af_Pommern",
+    "publisher": "Lex",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:habsburg-ladislaus",
+    "title": "Ladislaus Postumus",
+    "url": "https://www.habsburger.net/en/persons/habsburg/ladislaus-postumus",
+    "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:habsburg-guardian",
+    "title": "The posthumous prince and his guardian",
+    "url": "https://www.habsburger.net/en/chapter/posthumous-prince-and-his-guardian",
+    "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:habsburg-frederick",
+    "title": "Frederick III",
+    "url": "https://www.habsburger.net/en/persons/habsburg-emperor/frederick-iii",
+    "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:ndb-brandenburg",
+    "title": "Friedrich II. der Eiserne",
+    "url": "https://www.deutsche-biographie.de/sfz52986.html#ndbcontent",
+    "publisher": "Deutsche Biographie / Historische Kommission bei der Bayerischen Akademie der Wissenschaften",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:treccani-venice",
+    "title": "Foscari, Francesco",
+    "url": "https://www.treccani.it/enciclopedia/francesco-foscari_%28Dizionario-di-Storia%29/",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:treccani-genoa",
+    "title": "ADORNO, Raffaele",
+    "url": "https://www.treccani.it/enciclopedia/raffaele-adorno_%28Dizionario-Biografico%29/",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:asv-crete",
+    "title": "Guida generale degli Archivi di Stato: Venezia, Duca di Candia",
+    "url": "https://www.archiviodistatovenezia.it/images/file-pdf/Venezia_Guida_Generale.pdf",
+    "publisher": "Archivio di Stato di Venezia / Italian Ministry of Culture",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:treccani-terraferma",
+    "title": "La conquista della terraferma",
+    "url": "https://www.treccani.it/enciclopedia/la-conquista-della-terraferma_%28Storia-di-Venezia%29/",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:treccani-overseas",
+    "title": "Colonie d’oltremare",
+    "url": "https://www.treccani.it/enciclopedia/colonie-d-oltremare_%28Storia-di-Venezia%29/",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:lombardy-milan",
+    "title": "Visconti Filippo Maria",
+    "url": "https://www.lombardiabeniculturali.it/archivi/soggetti-produttori/persona/MIDC000AA2/",
+    "publisher": "Lombardia Beni Culturali / Regione Lombardia",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:treccani-ferrara",
+    "title": "ESTE, Leonello d’",
+    "url": "https://www.treccani.it/enciclopedia/leonello-d-este_%28Dizionario-Biografico%29/",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:treccani-mantua",
+    "title": "GIANFRANCESCO I Gonzaga, marchese di Mantova",
+    "url": "https://www.treccani.it/enciclopedia/gianfrancesco-i-gonzaga-marchese-di-mantova_%28Dizionario-Biografico%29/",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:treccani-savoy",
+    "title": "AMEDEO VIII, duca di Savoia",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-viii-duca-di-savoia_%28Enciclopedia-Italiana%29/",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:treccani-urbino",
+    "title": "FEDERICO da Montefeltro, duca di Urbino",
+    "url": "https://www.treccani.it/enciclopedia/federico-da-montefeltro-duca-di-urbino_%28Dizionario-Biografico%29/",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:treccani-florence",
+    "title": "MEDICI, Cosimo de’, detto il Vecchio",
+    "url": "https://www.treccani.it/enciclopedia/medici-cosimo-de-detto-il-vecchio_%28Enciclopedia-Italiana%29/",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:treccani-pope",
+    "title": "Eugenio IV",
+    "url": "https://www.treccani.it/enciclopedia/eugenio-iv_%28Dizionario-di-Storia%29/",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:ndb-munich",
+    "title": "Albrecht III. der Gütige",
+    "url": "https://www.deutsche-biographie.de/sfz35132.html#ndbcontent",
+    "publisher": "Deutsche Biographie",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:ndb-landshut",
+    "title": "Heinrich XVI. der Reiche",
+    "url": "https://www.deutsche-biographie.de/sfz70058.html#ndbcontent",
+    "publisher": "Deutsche Biographie",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:ndb-saxony",
+    "title": "Friedrich II. der Sanftmütige",
+    "url": "https://www.deutsche-biographie.de/gnd100127509.html#ndbcontent",
+    "publisher": "Deutsche Biographie",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:ndb-palatinate",
+    "title": "Ludwig IV.",
+    "url": "https://www.deutsche-biographie.de/sfz57502.html#ndbcontent",
+    "publisher": "Deutsche Biographie",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:hls-confederation",
+    "title": "Eidgenossenschaft",
+    "url": "https://hls-dhs-dss.ch/de/articles/026413/2012-02-08/",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:hls-zurich-war",
+    "title": "Alter Zürichkrieg",
+    "url": "https://hls-dhs-dss.ch/de/articles/008877/2015-05-04/",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "central:hls-appenzell",
+    "title": "Appenzell (Kanton)",
+    "url": "https://hls-dhs-dss.ch/articles/007389/2019-10-25/",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E1",
+    "title": "Magyar Nemzeti Levéltár: Varna, 10 November 1444",
+    "url": "https://mnl.gov.hu/a_het_dokumentuma/1444_november_10en_tortent_a_varnai_csata.html",
+    "publisher": "Magyar Nemzeti Levéltár",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E2",
+    "title": "VLE: Kazimieras Jogailaitis",
+    "url": "https://www.vle.lt/straipsnis/kazimieras-jogailaitis/",
+    "publisher": "VLE",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E3",
+    "title": "Moscow Kremlin Museums: Rulers of Russia",
+    "url": "https://kreml.ru/ru/education/educators/facts/praviteli-rossii",
+    "publisher": "Moscow Kremlin Museums",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E4",
+    "title": "Great Russian Encyclopedia: Novgorod Republic",
+    "url": "https://bigenc.ru/c/novgorodskaia-respublika-b2e780",
+    "publisher": "Great Russian Encyclopedia",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E5",
+    "title": "Czech National Bank: Jiří z Poděbrad",
+    "url": "https://www.cnb.cz/cs/bankovky-a-mince/numizmatika/plan-emise-pametnich-minci-v-letech-20012005/psm-jiri-z-podebrad-soutez/",
+    "publisher": "Czech National Bank",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E6",
+    "title": "Halil İnalcık, TDV: Murad II",
+    "url": "https://islamansiklopedisi.org.tr/murad-ii",
+    "publisher": "Halil İnalcık, TDV",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E7",
+    "title": "Faruk Sümer, TDV: Karamanoğulları",
+    "url": "https://islamansiklopedisi.org.tr/karamanogullari",
+    "publisher": "Faruk Sümer, TDV",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E8",
+    "title": "Asri Çubukcu, TDV: Çakmak",
+    "url": "https://islamansiklopedisi.org.tr/cakmak-el-melikuz-zahir",
+    "publisher": "Asri Çubukcu, TDV",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E9",
+    "title": "Rosemarie Quiring-Zoche, Iranica: Aq Qoyunlu",
+    "url": "https://www.iranicaonline.org/articles/aq-qoyunlu-confederation/",
+    "publisher": "Rosemarie Quiring-Zoche, Iranica",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E10",
+    "title": "Metropolitan Museum of Art: Iran 1400–1600",
+    "url": "https://www.metmuseum.org/toah/ht/08/wai",
+    "publisher": "Metropolitan Museum of Art",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E11",
+    "title": "Metropolitan Museum of Art: Maghrib 1400–1600",
+    "url": "https://www.metmuseum.org/toah/ht/08/afw",
+    "publisher": "Metropolitan Museum of Art",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "east:E12",
+    "title": "Erdoğan Merçil, TDV: Abdülvâdîler",
+    "url": "https://islamansiklopedisi.org.tr/abdulvadiler",
+    "publisher": "Erdoğan Merçil, TDV",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:west-royal-henry-vi",
+    "title": "Henry VI (r.1422–1461 and 1470–1471)",
+    "publisher": "The Royal Household",
+    "url": "https://www.royal.uk/henry-vi",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:west-royal-james-ii",
+    "title": "James II (r.1437–1460)",
+    "publisher": "The Royal Household",
+    "url": "https://www.royal.uk/james-ii-r-1437-1460",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:west-bnf-charles-vii",
+    "title": "Les arts en France sous Charles VII (1422–1461)",
+    "publisher": "Bibliothèque nationale de France",
+    "url": "https://www.bnf.fr/fr/agenda/les-arts-en-france-sous-charles-vii-1422-1461",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:west-met-burgundy",
+    "title": "Burgundian Netherlands: Court Life and Patronage",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/burgundian-netherlands-court-life-and-patronage",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:west-bnf-juan-ii",
+    "title": "Authority FRBNF12386667: Jean II (1405–1454; roi de Castille)",
+    "publisher": "Bibliothèque nationale de France",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb123866670",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:west-dara-alfonso-v",
+    "title": "Alfonso V el Magnánimo (1416–1458)",
+    "publisher": "Gobierno de Aragón / DARA",
+    "url": "https://dara.aragon.es/opac/doma/rey19-AlfonsoV.jsp",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:west-aca-alfonso-v",
+    "title": "La caída de Constantinopla",
+    "publisher": "Ministerio de Cultura / Archivo de la Corona de Aragón",
+    "url": "https://www.cultura.gob.es/archivos-aca/actividades/documentos-para-la-historia-de-europa/caida-constantinopla.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:west-aml-afonso-v",
+    "title": "Authority record: Afonso V. 1432–1481, rei de Portugal",
+    "publisher": "Arquivo Municipal de Lisboa",
+    "url": "https://arquivomunicipal3.cm-lisboa.pt/X-arqWEB/Result.aspx?id=12194&type=Autoridade",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:west-shepherd-iberia",
+    "title": "Historical Atlas (1911), Spain 910–1492, pp.82–83",
+    "publisher": "Henry Holt and Company; digitized by University of Texas Libraries",
+    "url": "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-082-083.jpg",
+    "reuse": "public-domain"
+  },
+  {
+    "id": "reconstruction-west:rw-burgundy-somme",
+    "title": "Vie itinérante et résidences d’Isabelle de Portugal, duchesse de Bourgogne (1430–1471), p.7",
+    "publisher": "Monique Sommé / Revue du Nord 79(319), 1997 / Persée",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1997_num_79_319_5204",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-lux-city",
+    "title": "Histoire de la Ville: capture bourguignonne de 1443",
+    "publisher": "Ville de Luxembourg",
+    "url": "https://www.vdl.lu/fr/la-ville/en-bref/histoire-de-la-ville",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-france-control",
+    "title": "French lands of the English kings: Calais 1347–1558, Normandy and Gascony",
+    "publisher": "The National Archives, UK",
+    "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/french-lands-english-kings/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-normandy-guyenne",
+    "title": "Des pouvoirs en France (1300–1500): reconquests 1449–1450 and 1453",
+    "publisher": "Presses de l’École normale supérieure",
+    "url": "https://presses.ens.psl.eu/media/upload/document/Des%20pouvoirs%20en%20France-secure.pdf",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-wales",
+    "title": "Conquest of Wales: Statute of Rhuddlan 1284",
+    "publisher": "Amgueddfa Cymru / Welsh Government Hwb",
+    "url": "https://hwb.gov.wales/api/storage/08fdd21b-1774-4ab0-8be1-06010fa54e5e/ConquestofWalesPDF.pdf",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-irish-desmond",
+    "title": "Fitzgerald, James fitz Gerald: earl of Desmond 1420–1462",
+    "publisher": "David Beresford / Royal Irish Academy, Dictionary of Irish Biography",
+    "url": "https://www.dib.ie/index.php/biography/fitzgerald-james-fitz-gerald-a3155",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-irish-ormond",
+    "title": "Butler, James: fourth earl of Ormond 1405–1452",
+    "publisher": "Royal Irish Academy, Dictionary of Irish Biography",
+    "url": "https://www.dib.ie/biography/butler-james-a1253",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-irish-lordships",
+    "title": "Maritime Lordship in Late-Medieval Gaelic Ireland, 2017, doi:10.1080/00766097.2017.1295919",
+    "publisher": "Colin Breen / Medieval Archaeology / Taylor & Francis",
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/00766097.2017.1295919",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-brittany",
+    "title": "Femmes de pouvoirs, femmes au pouvoir en Bretagne au XVème siècle, table of ducal archival dates p.84",
+    "publisher": "Elodie Chaudet / Université d’Angers, 2016",
+    "url": "https://dune.univ-angers.fr/system/files/depots/20102687/20162MHD5618/5618F.pdf",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-navarre",
+    "title": "Juan II: retained Navarra following Blanca’s death in 1441",
+    "publisher": "Gobierno de Aragón, DARA",
+    "url": "https://dara.aragon.es/opac/doma/rey20-JuanII.jsp",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-antequera",
+    "title": "VI Centenario de la Incorporación de la Ciudad a la Corona de Castilla, 1410",
+    "publisher": "Ayuntamiento de Antequera",
+    "url": "https://www.antequera.es/noticias/buscador-de-noticias/Se-ultima-la-conmemoracion-central-del-VI-Centenario",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-ceuta",
+    "title": "Fondos del Archivo: Portuguese conquest 1415 and municipal institutions",
+    "publisher": "Ciudad Autónoma de Ceuta",
+    "url": "https://www.ceuta.es/ceuta/fondos-archivo",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-madeira",
+    "title": "History: Porto Santo1418, Madeira1419, colonisation beginning1425",
+    "publisher": "Madeira Islands Tourism Board",
+    "url": "https://visitmadeira.com/en/what-to-do/culture-passionates/history/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-azores",
+    "title": "São Miguel: royal settlement charter of 2 July 1439",
+    "publisher": "Governo Regional dos Açores, tourism portal",
+    "url": "https://turismo.azores.gov.pt/sao-miguel/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-maghreb",
+    "title": "Western North Africa (The Maghrib), 1400–1600 A.D.: dynastic intervals",
+    "publisher": "The Metropolitan Museum of Art, 2002",
+    "url": "https://www.metmuseum.org/toah/ht/08/afw.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-marinid",
+    "title": "Architectural panel, curatorial notes: Marinid Morocco 1244–1465",
+    "publisher": "Los Angeles County Museum of Art",
+    "url": "https://collections.lacma.org/object/115227",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-tlemcen",
+    "title": "Historical Dimension of Tlemcen … to the Fall of the Zayyanid State (676–1554)",
+    "publisher": "Khaled Belarbi / Études humaines et sociales 15(2), 2026 / CERIST",
+    "url": "https://asjp.cerist.dz/en/article/295953",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-orkney",
+    "title": "Kirkwall Conservation Area Appraisal, p.26: Norwegian sovereignty until 1468",
+    "publisher": "Orkney Islands Council",
+    "url": "https://www.orkney.gov.uk/media/i1snj5i3/kirkwall_conservation_area_appraisal.pdf",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-canaries",
+    "title": "Historia y Patrimonio de Canarias, vol.2: phased island conquests from 1402",
+    "publisher": "Gobierno de Canarias, educación",
+    "url": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/programas-redes-educativas/_galerias/galeria_documentos/ensenas/historia-y-patrimonio-vol2-primaria-1.pdf",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-bourbon",
+    "title": "Actes princiers: Charles Ier, duc de Bourbonnais et d’Auvergne; dated truce extensions1434",
+    "publisher": "LaMOP CNRS-Paris1 / CRH CNRS-EHESS / Jean-Damien Généro",
+    "url": "https://actesprinciers.huma-num.fr/corpus/Bourbon/Charles_i",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-orleans",
+    "title": "Les archives de la Chambre des Comptes de Blois: Charles returned1440 and established residence at Blois",
+    "publisher": "Georges Tessier / Bibliothèque de l’École des chartes 123(1), 1965, p.179–186 / Persée",
+    "url": "https://www.persee.fr/doc/bec_0373-6237_1965_num_123_1_449696",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-foix-bearn",
+    "title": "Les grandes figures du château: GastonIV inherited Foix and Béarn1436",
+    "publisher": "Musée national et domaine du château de Pau",
+    "url": "https://chateau-pau.fr/collection/periode/les-grandes-figures-du-chateau",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-westminster",
+    "title": "The Middle Ages: Palace of Westminster as seat of government and royal authority",
+    "publisher": "UK Parliament",
+    "url": "https://www.parliament.uk/about/living-heritage/building/palace/estatehistory/the-middle-ages/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-paris-control",
+    "title": "La guerre de Cent Ans: English withdrawal from Paris1436",
+    "publisher": "Bibliothèque nationale de France, Essentiels",
+    "url": "https://essentiels.bnf.fr/fr/article/6e6e48ab-6af5-4e58-8167-e2914a0b0098-guerre-cent-ans",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-moulins",
+    "title": "Trésors enluminés des ducs et duchesses de Bourbon: court at Moulins",
+    "publisher": "Bibliothèque nationale de France",
+    "url": "https://www.bnf.fr/fr/agenda/tresors-enlumines-des-ducs-et-duchesses-de-bourbon",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-pamplona",
+    "title": "Archivo Municipal de Pamplona: archive founded1423; capital or Cabeza del Reino",
+    "publisher": "Ayuntamiento de Pamplona",
+    "url": "https://www.pamplona.es/fr/node/8982",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-west:rw-castilian-cortes",
+    "title": "Cortes de los antiguos Reinos de León y de Castilla: Valladolid, cuaderno dated28April1442",
+    "publisher": "Biblioteca Virtual Miguel de Cervantes, historical edition of the Cortes",
+    "url": "https://www.cervantesvirtual.com/obra-visor/cortes-de-los-antiguos-reinos-de-leon-y-de-castilla--2/html/fefc50d0-82b1-11df-acc7-002185ce6064_102.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:lex-christopher",
+    "title": "Christoffer 3. af Bayern, 1416–1448",
+    "publisher": "Danmarkshistorien / Lex",
+    "url": "https://danmarkshistorien.lex.dk/Christoffer_3._af_Bayern%2C_1416-1448",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:lex-kalmar",
+    "title": "Kalmarunionen, 1397–1523",
+    "publisher": "Danmarkshistorien / Lex",
+    "url": "https://danmarkshistorien.lex.dk/Kalmarunionen%2C_1397-1523",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:lex-erik-gotland",
+    "title": "Erik af Pommern",
+    "publisher": "Lex",
+    "url": "https://lex.dk/Erik_af_Pommern",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:habsburg-ladislaus",
+    "title": "Ladislaus Postumus",
+    "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+    "url": "https://www.habsburger.net/en/persons/habsburg/ladislaus-postumus",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:habsburg-guardian",
+    "title": "The posthumous prince and his guardian",
+    "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+    "url": "https://www.habsburger.net/en/chapter/posthumous-prince-and-his-guardian",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:habsburg-frederick",
+    "title": "Frederick III",
+    "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+    "url": "https://www.habsburger.net/en/persons/habsburg-emperor/frederick-iii",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:ndb-brandenburg",
+    "title": "Friedrich II. der Eiserne",
+    "publisher": "Deutsche Biographie / Historische Kommission bei der Bayerischen Akademie der Wissenschaften",
+    "url": "https://www.deutsche-biographie.de/sfz52986.html#ndbcontent",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:treccani-venice",
+    "title": "Foscari, Francesco",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/francesco-foscari_%28Dizionario-di-Storia%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:treccani-genoa",
+    "title": "ADORNO, Raffaele",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/raffaele-adorno_%28Dizionario-Biografico%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:asv-crete",
+    "title": "Guida generale degli Archivi di Stato: Venezia, Duca di Candia",
+    "publisher": "Archivio di Stato di Venezia / Italian Ministry of Culture",
+    "url": "https://www.archiviodistatovenezia.it/images/file-pdf/Venezia_Guida_Generale.pdf",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:treccani-terraferma",
+    "title": "La conquista della terraferma",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/la-conquista-della-terraferma_%28Storia-di-Venezia%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:treccani-overseas",
+    "title": "Colonie d’oltremare",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/colonie-d-oltremare_%28Storia-di-Venezia%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:lombardy-milan",
+    "title": "Visconti Filippo Maria",
+    "publisher": "Lombardia Beni Culturali / Regione Lombardia",
+    "url": "https://www.lombardiabeniculturali.it/archivi/soggetti-produttori/persona/MIDC000AA2/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:treccani-ferrara",
+    "title": "ESTE, Leonello d’",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/leonello-d-este_%28Dizionario-Biografico%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:treccani-mantua",
+    "title": "GIANFRANCESCO I Gonzaga, marchese di Mantova",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/gianfrancesco-i-gonzaga-marchese-di-mantova_%28Dizionario-Biografico%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:treccani-savoy",
+    "title": "AMEDEO VIII, duca di Savoia",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-viii-duca-di-savoia_%28Enciclopedia-Italiana%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:treccani-urbino",
+    "title": "FEDERICO da Montefeltro, duca di Urbino",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/federico-da-montefeltro-duca-di-urbino_%28Dizionario-Biografico%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:treccani-florence",
+    "title": "MEDICI, Cosimo de’, detto il Vecchio",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/medici-cosimo-de-detto-il-vecchio_%28Enciclopedia-Italiana%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:treccani-pope",
+    "title": "Eugenio IV",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/eugenio-iv_%28Dizionario-di-Storia%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:ndb-munich",
+    "title": "Albrecht III. der Gütige",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/sfz35132.html#ndbcontent",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:ndb-landshut",
+    "title": "Heinrich XVI. der Reiche",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/sfz70058.html#ndbcontent",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:ndb-saxony",
+    "title": "Friedrich II. der Sanftmütige",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/gnd100127509.html#ndbcontent",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:ndb-palatinate",
+    "title": "Ludwig IV.",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/sfz57502.html#ndbcontent",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:hls-confederation",
+    "title": "Eidgenossenschaft",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "url": "https://hls-dhs-dss.ch/de/articles/026413/2012-02-08/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:hls-zurich-war",
+    "title": "Alter Zürichkrieg",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "url": "https://hls-dhs-dss.ch/de/articles/008877/2015-05-04/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:hls-appenzell",
+    "title": "Appenzell (Kanton)",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "url": "https://hls-dhs-dss.ch/articles/007389/2019-10-25/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-uib-norway",
+    "title": "Kong Magnus’ rike: Norge og Skattlandene",
+    "publisher": "Universitetet i Bergen / Landslovjubileet",
+    "url": "https://landslovjubileet.uib.no/introduksjon/magnusrike",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-finland-border",
+    "title": "Tracing Finland’s eastern border",
+    "publisher": "ThisisFINLAND / Finland Promotion Board",
+    "url": "https://finland.fi/life-society/tracing-finlands-eastern-border/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-finland-history",
+    "title": "Main outlines of Finnish history",
+    "publisher": "ThisisFINLAND / Finland Promotion Board",
+    "url": "https://finland.fi/life-society/main-outlines-of-finnish-history/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-orkney-council",
+    "title": "Kirkwall Conservation Area Appraisal",
+    "publisher": "Orkney Islands Council",
+    "url": "https://www.orkney.gov.uk/media/i1snj5i3/kirkwall_conservation_area_appraisal.pdf",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-shetland-hes",
+    "title": "History and stories: Jarlshof",
+    "publisher": "Historic Environment Scotland",
+    "url": "https://www.historicenvironment.scot/visit/all/jarlshof-prehistoric-and-norse-settlement/history-and-stories/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-faroe",
+    "title": "Færøyenes historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/F%C3%A6r%C3%B8yenes_historie",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-iceland",
+    "title": "Islands historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Islands_historie",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-skane",
+    "title": "Skåne",
+    "publisher": "Lex",
+    "url": "https://lex.dk/Sk%C3%A5ne",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-schleswig",
+    "title": "Adolf 8.",
+    "publisher": "Lex",
+    "url": "https://lex.dk/Adolf_8.",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-tyrol",
+    "title": "Sigismund the Rich in Coin",
+    "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+    "url": "https://www.habsburger.net/en/persons/habsburg/sigismund-rich-coin",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-franconia-cities",
+    "title": "Städte in Franken (Mittelalter/Frühe Neuzeit)",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Artikel_45558",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-rothenburg",
+    "title": "Rothenburg, Reichsstadt",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Rothenburg%2C_Reichsstadt",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-augsburg",
+    "title": "Augsburg, Reichsstadt: Politische und soziale Entwicklung",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Artikel_45414",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-kaufbeuren",
+    "title": "Kaufbeuren, Reichsstadt",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Kaufbeuren%2C_Reichsstadt",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-kempten-city",
+    "title": "Kempten, Reichsstadt",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Kempten%2C_Reichsstadt",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-kempten-abbey",
+    "title": "Kempten, Fürstabtei: Politische Geschichte (Spätmittelalter)",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Kempten%2C_F%C3%BCrstabtei%3A_Politische_Geschichte_%28Sp%C3%A4tmittelalter%29",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-lindau",
+    "title": "Lindau, Reichsstadt",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Lindau%2C_Reichsstadt",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-ulm",
+    "title": "Ulm, Reichsstadt",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Ulm%2C_Reichsstadt",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-nordlingen",
+    "title": "Nördlingen, Reichsstadt",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/N%C3%B6rdlingen%2C_Reichsstadt",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-bamberg",
+    "title": "Bamberg, Hochstift: Territorium und Struktur",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bamberg%2C_Hochstift%3A_Territorium_und_Struktur",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-wurzburg",
+    "title": "Würzburg, Hochstift: Verwaltung",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/W%C3%BCrzburg%2C_Hochstift%3A_Verwaltung",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-eichstatt",
+    "title": "Eichstätt, Hochstift: Territorium und Struktur",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Eichst%C3%A4tt%2C_Hochstift%3A_Territorium_und_Struktur",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-freising",
+    "title": "Freising, Bistum: Politische Geschichte (Spätmittelalter)",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Freising%2C_Bistum%3A_Politische_Geschichte_%28Sp%C3%A4tmittelalter%29",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-salzburg",
+    "title": "Igelbund, 1403",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Igelbund%2C_1403",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-ansbach-kulmbach",
+    "title": "Nürnberg, Burggrafschaft",
+    "publisher": "Historisches Lexikon Bayerns",
+    "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/N%C3%BCrnberg%2C_Burggrafschaft",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-hesse",
+    "title": "Ludwig I. der Friedsame",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/sfz54744.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-baden",
+    "title": "Jakob I.",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/gnd137069170.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-wurttemberg",
+    "title": "Ulrich V.",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/gnd121765482.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-mecklenburg",
+    "title": "Mecklenburg",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/gnd14268130X.html?language=en",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-pomerania-wolgast",
+    "title": "Wartislaw IX.",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/gnd137502532.html?language=en",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-pomerania-stettin",
+    "title": "Greifen",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/gnd118697501.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-lubeck",
+    "title": "Lübecks Weg zur Reichsfreiheit",
+    "publisher": "Hansestadt Lübeck / Stadtarchiv",
+    "url": "https://www2.luebeck.de/de/stadtleben/tourismus/luebeck/geschichte/luebecks-weg-zur-reichsfreiheit.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-hamburg",
+    "title": "Entwicklung des Hamburger Stadtrechts",
+    "publisher": "Universität Hamburg",
+    "url": "https://www.spaetmittelalter.uni-hamburg.de/spaetmittelalter/Lehre/Ergebnisse/Hamburg/themen/EntwicklungDesHamburgerStadtrechts.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-bremen",
+    "title": "Ein Spaziergang durch Bremens Altstadt",
+    "publisher": "Bremen.de / Bremer Touristik",
+    "url": "https://www.bremen.de/tourismus/erlebnisse/audioguides/kostenloser-audioguide-bremer-altstadt",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-mainz",
+    "title": "67 1434–1459 Dietrich Schenk von Erbach",
+    "publisher": "Institut für Mainzer Kirchengeschichte / Bistum Mainz",
+    "url": "https://bistummainz.de/kunst-gebaeude-geschichte/kirchengeschichte/bischofsviten/viten-mainzer-erz-bischoefe/mainzer-kurfuerst-erzbischoefe-1381-bis-1514/67-14341459-dietrich-schenk-von-erbach/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-trier",
+    "title": "Jakob I. von Sirck",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/sfz36892.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-cologne",
+    "title": "Dietrich II. von Moers",
+    "publisher": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/sfz60901.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-lucca",
+    "title": "Lucca",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/lucca_%28Enciclopedia-Italiana%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-siena",
+    "title": "Siena",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/siena_%28Enciclopedia-Italiana%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-saluzzo",
+    "title": "Il Marchesato di Saluzzo",
+    "publisher": "Archivio di Stato di Torino / Italian Ministry of Culture",
+    "url": "https://archiviodistatotorino.cultura.gov.it/percorsi-tra-le-carte/storie-d-archivio/marchesato-di-saluzzo/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-montferrat",
+    "title": "Piemonte",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/piemonte_%28Enciclopedia-Italiana%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-rimini",
+    "title": "Itinerario Rinascimentale",
+    "publisher": "Rimini Turismo / Comune di Rimini",
+    "url": "https://riminiturismo.it/cosa-fare/itinerari/itinerari-storici-culturali/itinerario-rinascimentale",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-pesaro",
+    "title": "MALATESTA, Galeazzo",
+    "publisher": "Istituto della Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/galeazzo-malatesta_%28Dizionario-Biografico%29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-piombino",
+    "title": "Principato di Piombino",
+    "publisher": "Archivio di Stato di Firenze / Italian Ministry of Culture",
+    "url": "https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/n45_principato_piombino.pdf",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-solothurn",
+    "title": "Solothurn (Gemeinde)",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "url": "https://hls-dhs-dss.ch/de/articles/001174/2012-12-20/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-schaffhausen",
+    "title": "Schaffhausen (Gemeinde)",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "url": "https://hls-dhs-dss.ch/de/articles/001281/2015-07-31/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-stgallen",
+    "title": "St. Gallen (Kanton)",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "url": "https://hls-dhs-dss.ch/de/articles/007390/2017-05-11/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-valais",
+    "title": "Wallis",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "url": "https://hls-dhs-dss.ch/de/articles/007396/2022-04-04/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-stockholm-seat",
+    "title": "Stockholm blir en stad",
+    "publisher": "Stockholmskällan / Stockholms stad",
+    "url": "https://stockholmskallan.stockholm.se/teman/stockholms-aldsta-historia/stockholm-blir-en-stad/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-copenhagen-seat",
+    "title": "Hvornår blev København hovedstad",
+    "publisher": "Københavns Biblioteker / Københavns Kommune",
+    "url": "https://bibliotek.kk.dk/articles/historie/kobenhavns-historie/hvornar-blev-kobenhavn-hovedstad",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-oslo-seat",
+    "title": "Oslo – historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Oslo_-_historie",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-graz-seat",
+    "title": "Frederick V: from Duke of Styria to head of the dynasty",
+    "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+    "url": "https://www.habsburger.net/en/chapter/frederick-v-duke-styria-head-dynasty",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-tangermunde-seat",
+    "title": "Integriertes Stadtentwicklungskonzept: Entwicklung und Gliederung",
+    "publisher": "Stadt Tangermünde",
+    "url": "https://www.tangermuende.de/de/datei/anzeigen/id/45050%2C1229/isek_tgm_mai_19_onlineversion.pdf",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-venice-seat",
+    "title": "Vita da Doge",
+    "publisher": "Fondazione Musei Civici di Venezia",
+    "url": "https://archivio-palazzoducale.visitmuve.it/it/eventi/archivio-eventi/vita-da-doge/2023/07/23115/vita-da-doge/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-genoa-seat",
+    "title": "The palace across the centuries",
+    "publisher": "Palazzo Ducale Genova Fondazione per la Cultura",
+    "url": "https://palazzoducale.genova.it/en/il-palazzo/la-storia/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-regensburg",
+    "title": "Chronik der Stadt Regensburg",
+    "publisher": "Stadt Regensburg",
+    "url": "https://www.regensburg.de/fm/121/jahrbuch-2001.pdf",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-memmingen",
+    "title": "Stadtchronik und Erinnerungsarbeit",
+    "publisher": "Stadt Memmingen / Stadtarchiv",
+    "url": "https://www.memmingen.de/hier-leben/kultur/stadtchronik-erinnerungsarbeit.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-dinkelsbuhl",
+    "title": "Städteprofil Dinkelsbühl",
+    "publisher": "Johannes Gutenberg-Universität Mainz / Regesta Civitatum Imperialium",
+    "url": "https://regesta-civitatum-imperialium.uni-mainz.de/die-staedte/staedteprofil-dinkelsbuehl/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-heilbronn",
+    "title": "Stadtgeschichte 741 bis 1803",
+    "publisher": "Stadtarchiv Heilbronn",
+    "url": "https://stadtarchiv.heilbronn.de/stadtgeschichte/stadtgeschichte-im-ueberblick/stadtgeschichte-741-1803.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-reutlingen",
+    "title": "Stadterhebung und Reichsstadt",
+    "publisher": "Stadt Reutlingen / Stadtarchiv",
+    "url": "https://www.reutlingen.de/de/Kultur/Stadtarchiv/Stadtgeschichte/Streifzug-durch-die-Stadtgeschichte/Stadterhebung-und-Reichsstadt",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-rottweil",
+    "title": "Über Rottweil",
+    "publisher": "Stadt Rottweil / Tourist-Information",
+    "url": "https://www.visitrottweil.de/ueber-rottweil/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-schwabisch-hall",
+    "title": "Schwäbisch Hall im Überblick",
+    "publisher": "Stadt Schwäbisch Hall",
+    "url": "https://www.schwaebischhall.de/de/unsere-stadt/geschichte/schwaebisch-hall/im-ueberblick",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-konstanz",
+    "title": "Stadtgeschichte",
+    "publisher": "Stadt Konstanz",
+    "url": "https://www.konstanz.de/leben%2Bin%2Bkonstanz/stadtportraet/stadtgeschichte",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-ravensburg",
+    "title": "Stadtportrait und Stadtgeschichte",
+    "publisher": "Stadt Ravensburg",
+    "url": "https://www.ravensburg.de/rv/buergerservice-verwaltung/stadtportrait/stadtportrait.php",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-biberach",
+    "title": "Stadtchronik",
+    "publisher": "Stadt Biberach",
+    "url": "https://www.biberach-riss.de/Stadt-und-Politik/Stadtportrait/Stadtchronik/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-isny",
+    "title": "Isny im Allgäu und seine Stadtgeschichte",
+    "publisher": "Stadt Isny / Isny Marketing",
+    "url": "https://www.isny.de/kultur-kunst/museen-geschichte/stadtgeschichte.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-wangen",
+    "title": "Chronik",
+    "publisher": "Stadt Wangen im Allgäu",
+    "url": "https://www.wangen.de/buerger/stadt-ortschaften/zeitreise/chronik",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-uberlingen",
+    "title": "Stadtgeschichtliche Themen",
+    "publisher": "Städtisches Museum Überlingen",
+    "url": "https://museum.ueberlingen.de/og1-stadtgeschichtliche-themen",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-strasbourg",
+    "title": "Blason de la Ville de Strasbourg",
+    "publisher": "Musées de la Ville de Strasbourg",
+    "url": "https://collections.musees.strasbourg.eu/fr/document/blason-de-la-ville-de-strasbourg/68a450e1dc5b87512c336d14",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-city-metz",
+    "title": "Histoire de la ville",
+    "publisher": "Ville de Metz",
+    "url": "https://metz.fr/decouvrir-partager/histoire.php",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-central:central-decapole-charter",
+    "title": "La Décapole",
+    "publisher": "Archives d’Alsace / Collectivité européenne d’Alsace",
+    "url": "https://archives.alsace.eu/votre-recherche/histoire-de-lalsace/histoire-de-lalsace-en-videos/le-moyen-age/la-decapole/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-E1",
+    "title": "Magyar Nemzeti Levéltár: Varna, 10 November 1444",
+    "publisher": "Magyar Nemzeti Levéltár",
+    "url": "https://mnl.gov.hu/a_het_dokumentuma/1444_november_10en_tortent_a_varnai_csata.html",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-E2",
+    "title": "VLE: Kazimieras Jogailaitis",
+    "publisher": "Visuotinė lietuvių enciklopedija",
+    "url": "https://www.vle.lt/straipsnis/kazimieras-jogailaitis/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-E3",
+    "title": "Moscow Kremlin Museums: Rulers of Russia",
+    "publisher": "Moscow Kremlin Museums",
+    "url": "https://kreml.ru/ru/education/educators/facts/praviteli-rossii",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-E4",
+    "title": "Great Russian Encyclopedia: Novgorod Republic",
+    "publisher": "Great Russian Encyclopedia",
+    "url": "https://bigenc.ru/c/novgorodskaia-respublika-b2e780",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-E5",
+    "title": "Czech National Bank: Jiří z Poděbrad",
+    "publisher": "Česká národní banka",
+    "url": "https://www.cnb.cz/cs/bankovky-a-mince/numizmatika/plan-emise-pametnich-minci-v-letech-20012005/psm-jiri-z-podebrad-soutez/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-E6",
+    "title": "Halil İnalcık, TDV: Murad II",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/murad-ii",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-E7",
+    "title": "Faruk Sümer, TDV: Karamanoğulları",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/karamanogullari",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-E8",
+    "title": "Asri Çubukcu, TDV: Çakmak",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/cakmak-el-melikuz-zahir",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-E9",
+    "title": "Rosemarie Quiring-Zoche, Iranica: Aq Qoyunlu",
+    "publisher": "Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/aq-qoyunlu-confederation/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-E10",
+    "title": "Metropolitan Museum of Art: Iran 1400–1600",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/toah/ht/08/wai",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-smolensk",
+    "title": "Smolensko istorija",
+    "publisher": "Visuotinė lietuvių enciklopedija",
+    "url": "https://www.vle.lt/straipsnis/smolensko-istorija/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-kyiv",
+    "title": "Kijevo istorija",
+    "publisher": "Visuotinė lietuvių enciklopedija",
+    "url": "https://www.vle.lt/straipsnis/kijevo-istorija/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-ruthenia",
+    "title": "Ukrainos santykiai su Lietuva",
+    "publisher": "Visuotinė lietuvių enciklopedija",
+    "url": "https://www.vle.lt/straipsnis/ukrainos-santykiai-su-lietuva/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-tver",
+    "title": "Tverė",
+    "publisher": "Visuotinė lietuvių enciklopedija",
+    "url": "https://www.vle.lt/straipsnis/tvere/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-pskov",
+    "title": "Pskovo istorija",
+    "publisher": "Visuotinė lietuvių enciklopedija",
+    "url": "https://www.vle.lt/straipsnis/pskovo-istorija/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-ryazan",
+    "title": "Riazanė",
+    "publisher": "Visuotinė lietuvių enciklopedija",
+    "url": "https://www.vle.lt/straipsnis/riazane/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-ivan",
+    "title": "Ivanas III: annexation chronology",
+    "publisher": "Visuotinė lietuvių enciklopedija",
+    "url": "https://www.vle.lt/straipsnis/ivanas-iii/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-candar",
+    "title": "Yaşar Yücel: Candaroğulları",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/candarogullari",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-dulkadir",
+    "title": "Refet Yinanç: Dulkadıroğulları",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/dulkadirogullari",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-ramazan",
+    "title": "Faruk Sümer: Ramazanoğulları",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/ramazanogullari",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-anatolia",
+    "title": "Anatolia and the Caucasus, 1400–1600",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/toah/ht/08/waa",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-istanbul",
+    "title": "İstanbul: Byzantine and Ottoman periods",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/istanbul",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-morea",
+    "title": "Archaeological Site of Mystras",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/511",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-rhodes",
+    "title": "Medieval City of Rhodes",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/493",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-famagusta",
+    "title": "Michel Balard: Les mercenaires de Famagouste sous domination génoise au XVe siècle (2015)",
+    "publisher": "Académie des Inscriptions et Belles-Lettres / Persée",
+    "url": "https://www.persee.fr/doc/crai_0065-0536_2015_num_159_3_94859",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-cyprus",
+    "title": "The Exchange of Gifts between Christians and Muslims on Lusignan and Venetian Cyprus 1192–1517 (2023)",
+    "publisher": "Religions, peer-reviewed original research",
+    "url": "https://www.mdpi.com/2077-1444/14/9/1163",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-crimea",
+    "title": "Halil İnalcık: Kırım",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/kirim",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-kazan",
+    "title": "İsmail Türkoğlu: Kazan Hanlığı",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/kazan-hanligi",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-herat",
+    "title": "HERAT iii. History, medieval period",
+    "publisher": "Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/herat-iii/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-bosnia",
+    "title": "Branislav Djurdjev: Bosna-Hersek, historical section",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/bosna-hersek",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-wallachia",
+    "title": "Eflak, medieval chronology",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/eflak",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-serbia",
+    "title": "Sırbistan, medieval history including Hungarian Belgrade",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/sirbistan",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-mamluk-region",
+    "title": "Memlükler (1250–1517): Egypt, Syria and Hejaz",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/memlukler",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-capital-krakow",
+    "title": "Historic Centre of Kraków",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/29/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-capital-buda",
+    "title": "Buda Castle Quarter: medieval royal palace",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/400/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-capital-prague",
+    "title": "History of Prague Castle",
+    "publisher": "Office of the President of the Czech Republic",
+    "url": "https://www.hrad.cz/en/prague-castle-for-visitors/other/history-of-prague-castle-10340",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-capital-vilnius",
+    "title": "Vilnius Historic Centre: political centre of the Grand Duchy",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/541/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-capital-moscow",
+    "title": "Kremlin and Red Square, Moscow: princely residence",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/545/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-capital-novgorod",
+    "title": "Novgorod: historic city republic",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/604/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "reconstruction-east:re-east-capital-edirne",
+    "title": "Edirne: Murad II period",
+    "publisher": "TDV İslâm Araştırmaları Merkezi",
+    "url": "https://islamansiklopedisi.org.tr/edirne",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "physical-natural-earth",
+    "title": "Natural Earth physical geography regions",
+    "publisher": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "reuse": "public-domain"
+  },
+  {
+    "id": "climate-noaa",
+    "title": "Climate Zones",
+    "publisher": "NOAA",
+    "url": "https://www.noaa.gov/jetstream/global/climate-zones",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "boreal-nasa",
+    "title": "The Migrating Boreal Forest",
+    "publisher": "NASA Earth Observatory",
+    "url": "https://science.nasa.gov/earth/earth-observatory/the-migrating-boreal-forest/",
+    "reuse": "facts-only-reference"
+  },
+  {
+    "id": "map2:seeds",
+    "title": "Saecula: provinsorter och ägare 1 januari 1444, egen sammanställning med motivering per osäkert val (data/map2/seeds-*.json) på Natural Earth admin-1 och Terrarium-höjddata",
+    "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "publisher": "Saecula (egen bedömning) / Natural Earth",
+    "reuse": "public-domain"
+  }
+]

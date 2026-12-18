@@ -1,0 +1,104 @@
+{
+  "schemaPurpose": "Research draft, not an import of verified political boundaries",
+  "asOf": "1444-01-01",
+  "reviewedAt": "2026-10-13",
+  "geometryPolicy": "No geometry has been supplied. These country-existence records cannot assign province owners. Snapshot maps at other dates cannot be silently relabelled 1444.",
+  "countries": [
+    {
+      "id": "england",
+      "nameSv": "England",
+      "nameEn": "England",
+      "asOf": "1444-01-01",
+      "confidence": "high",
+      "geometryConfidence": "unresolved",
+      "geometry": null,
+      "source": ["west-royal-henry-vi"],
+      "basis": "The Royal Household dates Henry VI's first reign to 1422–1461, an interval containing the start date.",
+      "limitations": ["Confidence concerns the country and reign only, not its territory.", "The English claim to the French crown is not evidence of control of all France.", "Normandy, Gascony, Calais, Wales and English-held Scottish castles need separate territorial review."]
+    },
+    {
+      "id": "scotland",
+      "nameSv": "Skottland",
+      "nameEn": "Scotland",
+      "asOf": "1444-01-01",
+      "confidence": "high",
+      "geometryConfidence": "unresolved",
+      "geometry": null,
+      "source": ["west-royal-james-ii"],
+      "basis": "The Royal Household dates James II's reign to 1437–1460, encompassing the start date.",
+      "limitations": ["James was a minor in 1444; personal government started later.", "The source specifically describes Roxburgh as English-held before its 1460 siege. A modern Scottish outline would hide that control distinction.", "Northern isles, western lordships and the frontier have not been reconstructed."]
+    },
+    {
+      "id": "france",
+      "nameSv": "Frankrike",
+      "nameEn": "France",
+      "asOf": "1444-01-01",
+      "confidence": "high",
+      "geometryConfidence": "unresolved",
+      "geometry": null,
+      "source": ["west-bnf-charles-vii", "west-royal-henry-vi"],
+      "basis": "BnF's institutional exhibition page dates Charles VII's reign to 1422–1461. The English institutional account also confirms the competing French crown and English possessions.",
+      "limitations": ["The French crown, royal domain, appanages and actual wartime control require distinct treatment.", "Shepherd's France 1453 map follows major reconquests and cannot be used as the 1444 start outline."]
+    },
+    {
+      "id": "burgundy",
+      "nameSv": "Burgund",
+      "nameEn": "Burgundy",
+      "asOf": "1444-01-01",
+      "confidence": "high",
+      "geometryConfidence": "unresolved",
+      "geometry": null,
+      "source": ["west-met-burgundy"],
+      "basis": "The Metropolitan Museum dates Philip the Good's rule to 1419–1467 and describes Burgundian territorial holdings and a travelling court based in Brussels from 1441.",
+      "limitations": ["A composite of distinct fiefs, not a single modern sovereign state.", "The museum overview does not enumerate boundaries and acquisitions as of 1 January 1444.", "Holland, Brabant, Luxembourg, disputed succession rights and disconnected territories require individual dated evidence."]
+    },
+    {
+      "id": "castile",
+      "nameSv": "Kastilien",
+      "nameEn": "Castile",
+      "asOf": "1444-01-01",
+      "confidence": "high",
+      "geometryConfidence": "unresolved",
+      "geometry": null,
+      "source": ["west-bnf-juan-ii", "west-shepherd-iberia"],
+      "basis": "BnF authority FRBNF12386667 identifies Juan II as king of Castile and León during 1406–1454.",
+      "limitations": ["The authority catalogue establishes reign, not territory.", "Shepherd's Iberian map combines dates 1212–1492. Its Granada fill is explicitly for 1492 and its Gibraltar conquest is labelled 1462.", "Granada frontier, Antequera, Gibraltar, Canary Islands and Portuguese border enclaves still need dated review."]
+    },
+    {
+      "id": "aragon",
+      "nameSv": "Aragonien",
+      "nameEn": "Aragon",
+      "asOf": "1444-01-01",
+      "confidence": "high",
+      "geometryConfidence": "unresolved",
+      "geometry": null,
+      "source": ["west-dara-alfonso-v", "west-aca-alfonso-v"],
+      "basis": "Government of Aragon's DARA archive dates Alfonso V's reign to 1416–1458. Archivo de la Corona de Aragón describes his Aragonese, Sicilian and Neapolitan kingship.",
+      "limitations": ["A composite crown; the word Aragon must not collapse the constituent kingdoms into modern Spain.", "Aragon, Catalonia, Valencia, Balearic islands, Sicily, Sardinia and Naples need separate extent/control review.", "ACA's educational page says conquest of the kingdom of Naples in 1443; exact conquest/recognition dates must be resolved before assigning full territory."]
+    },
+    {
+      "id": "portugal",
+      "nameSv": "Portugal",
+      "nameEn": "Portugal",
+      "asOf": "1444-01-01",
+      "confidence": "high",
+      "geometryConfidence": "unresolved",
+      "geometry": null,
+      "source": ["west-aml-afonso-v", "west-shepherd-iberia"],
+      "basis": "Lisbon Municipal Archives' authority record gives Afonso V's reign as 1438–1481 and identifies Pedro's regency, encompassing the start date.",
+      "limitations": ["Country existence is secure; territory is not validated here.", "Ceuta and Atlantic islands must be separately evidenced. Later Portuguese North African conquests must not be included at start.", "Olivenza and the continental frontier cannot be borrowed from modern political data."]
+    }
+  ],
+  "sources": [
+    {"id":"west-royal-henry-vi","publisher":"The Royal Household","title":"Henry VI (r.1422–1461 and 1470–1471)","url":"https://www.royal.uk/henry-vi","license":"Factual reference only; no source prose, images or geometry copied","access":"Full article read"},
+    {"id":"west-royal-james-ii","publisher":"The Royal Household","title":"James II (r.1437–1460)","url":"https://www.royal.uk/james-ii-r-1437-1460","license":"Factual reference only; no source prose, images or geometry copied","access":"Full article read"},
+    {"id":"west-bnf-charles-vii","publisher":"Bibliothèque nationale de France","title":"Les arts en France sous Charles VII (1422–1461)","url":"https://www.bnf.fr/fr/agenda/les-arts-en-france-sous-charles-vii-1422-1461","license":"Factual reference only; no source prose, images or geometry copied","access":"Institutional page read"},
+    {"id":"west-met-burgundy","publisher":"The Metropolitan Museum of Art","author":"Jacob Wisse","title":"Burgundian Netherlands: Court Life and Patronage","publishedAt":"2002-10-01","url":"https://www.metmuseum.org/essays/burgundian-netherlands-court-life-and-patronage","license":"Factual reference only; no source prose, images or geometry copied","access":"Full essay read"},
+    {"id":"west-bnf-juan-ii","publisher":"Bibliothèque nationale de France","title":"Authority FRBNF12386667: Jean II (1405–1454; roi de Castille)","url":"https://catalogue.bnf.fr/ark:/12148/cb123866670","license":"Factual reference only; no source prose, images or geometry copied","access":"Search index returned full authority text; direct open unavailable"},
+    {"id":"west-dara-alfonso-v","publisher":"Gobierno de Aragón / DARA","title":"Alfonso V el Magnánimo (1416–1458)","url":"https://dara.aragon.es/opac/doma/rey19-AlfonsoV.jsp","license":"Factual reference only; no source prose, images or geometry copied","access":"Archive page read"},
+    {"id":"west-aca-alfonso-v","publisher":"Ministerio de Cultura / Archivo de la Corona de Aragón","title":"La caída de Constantinopla","url":"https://www.cultura.gob.es/archivos-aca/actividades/documentos-para-la-historia-de-europa/caida-constantinopla.html","license":"Factual reference only; no source prose, images or geometry copied","access":"Institutional article read"},
+    {"id":"west-aml-afonso-v","publisher":"Arquivo Municipal de Lisboa","title":"Authority record: Afonso V. 1432–1481, rei de Portugal","url":"https://arquivomunicipal3.cm-lisboa.pt/X-arqWEB/Result.aspx?id=12194&type=Autoridade","license":"Factual reference only; no source prose, images or geometry copied","access":"Full authority record read"},
+    {"id":"west-shepherd-iberia","publisher":"Henry Holt and Company; digitized by University of Texas Libraries","author":"William R. Shepherd","title":"Historical Atlas (1911), Spain 910–1492, pp.82–83","url":"https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-082-083.jpg","license":"Original 1911 atlas public domain; University of Texas Libraries FAQ allows copying of unmarked public-domain maps and requests source credit","licenseUrl":"https://maps.lib.utexas.edu/maps/faq.html","access":"Downloaded to temporary inspection file and visually inspected; no geometry imported","dateCoverage":"Four panels; final panel combines 1212–1492 and explicitly depicts Granada in 1492"}
+  ],
+  "regions": []
+}

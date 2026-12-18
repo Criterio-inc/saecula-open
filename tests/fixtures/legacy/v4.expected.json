@@ -1,0 +1,7533 @@
+{
+  "commit": "467ec2b",
+  "fingerprint": "f9be5232931b738b7b0db35033b2eac9d78732d68a8b551958581f46d17a2a37",
+  "date": "1445-02-11",
+  "rngState": 3003944369,
+  "playerId": "sweden",
+  "ownership": {
+    "p0001": null,
+    "p0002": null,
+    "p0003": null,
+    "p0004": null,
+    "p0005": null,
+    "p0006": null,
+    "p0007": null,
+    "p0008": null,
+    "p0009": null,
+    "p0010": null,
+    "p0011": null,
+    "p0012": null,
+    "p0013": null,
+    "p0014": null,
+    "p0015": null,
+    "p0016": null,
+    "p0017": null,
+    "p0018": null,
+    "p0019": null,
+    "p0020": "colmar",
+    "p0021": "haguenau",
+    "p0022": "kaysersberg",
+    "p0023": "mulhouse",
+    "p0024": "munster-alsace",
+    "p0025": "obernai",
+    "p0026": "rosheim",
+    "p0027": "selestat",
+    "p0028": "turckheim",
+    "p0029": "wissembourg",
+    "p0030": "biberach",
+    "p0031": "dinkelsbuhl",
+    "p0032": "heilbronn",
+    "p0033": "isny",
+    "p0034": "konstanz",
+    "p0035": "memmingen",
+    "p0036": "metz",
+    "p0037": "ravensburg",
+    "p0038": "regensburg",
+    "p0039": "reutlingen",
+    "p0040": "rottweil",
+    "p0041": "schwabisch-hall",
+    "p0042": "strasbourg",
+    "p0043": "uberlingen",
+    "p0044": "wangen",
+    "p0045": "solothurn",
+    "p0046": "stgallen-city",
+    "p0047": null,
+    "p0048": null,
+    "p0049": null,
+    "p0050": null,
+    "p0051": null,
+    "p0052": null,
+    "p0053": null,
+    "p0054": null,
+    "p0055": null,
+    "p0056": null,
+    "p0057": null,
+    "p0058": null,
+    "p0059": null,
+    "p0060": null,
+    "p0061": null,
+    "p0062": null,
+    "p0063": null,
+    "p0064": null,
+    "p0065": null,
+    "p0066": null,
+    "p0067": null,
+    "p0068": null,
+    "p0069": null,
+    "p0070": null,
+    "p0071": null,
+    "p0072": null,
+    "p0073": null,
+    "p0074": null,
+    "p0075": null,
+    "p0076": null,
+    "p0077": null,
+    "p0078": null,
+    "p0079": null,
+    "p0080": null,
+    "p0081": null,
+    "p0082": null,
+    "p0083": null,
+    "p0084": null,
+    "p0085": null,
+    "p0086": null,
+    "p0087": null,
+    "p0088": null,
+    "p0089": null,
+    "p0090": null,
+    "p0091": null,
+    "p0092": null,
+    "p0093": null,
+    "p0094": null,
+    "p0095": null,
+    "p0096": null,
+    "p0097": null,
+    "p0098": null,
+    "p0099": null,
+    "p0100": null,
+    "p0101": null,
+    "p0102": null,
+    "p0103": null,
+    "p0104": null,
+    "p0105": "appenzell",
+    "p0106": "augsburg",
+    "p0107": "bern",
+    "p0108": "bremen",
+    "p0109": "glarus",
+    "p0110": "hamburg",
+    "p0111": "kaufbeuren",
+    "p0112": "kempten-city",
+    "p0113": "lindau",
+    "p0114": "lubeck",
+    "p0115": "lucca",
+    "p0116": "lucerne",
+    "p0117": "nordlingen",
+    "p0118": "nuremberg",
+    "p0119": "pesaro",
+    "p0120": "piombino",
+    "p0121": "rimini",
+    "p0122": "rothenburg",
+    "p0123": "schaffhausen",
+    "p0124": "schweinfurt",
+    "p0125": "schwyz",
+    "p0126": "ulm",
+    "p0127": "unterwalden",
+    "p0128": "uri",
+    "p0129": "weissenburg",
+    "p0130": "windsheim",
+    "p0131": "zug",
+    "p0132": "zurich",
+    "p0133": "aq-qoyunlu",
+    "p0134": "hungary",
+    "p0135": "bosnia",
+    "p0136": "candar",
+    "p0137": "byzantium",
+    "p0138": "dulkadir",
+    "p0139": "genoa",
+    "p0140": "georgia",
+    "p0141": "hasankeyf",
+    "p0142": "morea",
+    "p0143": "pskov",
+    "p0144": "rhodes",
+    "p0145": "rostov",
+    "p0146": "ryazan",
+    "p0147": "lithuania",
+    "p0148": "tver",
+    "p0149": "yaroslavl",
+    "p0150": "castile",
+    "p0151": null,
+    "p0152": "england",
+    "p0153": "portugal",
+    "p0154": null,
+    "p0155": null,
+    "p0156": "burgundy",
+    "p0157": "england",
+    "p0158": "urbino",
+    "p0159": "venice",
+    "p0160": null,
+    "p0161": null,
+    "p0162": null,
+    "p0163": "mantua",
+    "p0164": null,
+    "p0165": null,
+    "p0166": null,
+    "p0167": null,
+    "p0168": null,
+    "p0169": null,
+    "p0170": null,
+    "p0171": null,
+    "p0172": null,
+    "p0173": null,
+    "p0174": null,
+    "p0175": null,
+    "p0176": null,
+    "p0177": null,
+    "p0178": null,
+    "p0179": null,
+    "p0180": null,
+    "p0181": null,
+    "p0182": null,
+    "p0183": null,
+    "p0184": null,
+    "p0185": null,
+    "p0186": null,
+    "p0187": null,
+    "p0188": null,
+    "p0189": null,
+    "p0190": null,
+    "p0191": null,
+    "p0192": "ansbach",
+    "p0193": "baden",
+    "p0194": "bamberg",
+    "p0195": "cologne",
+    "p0196": "eichstatt",
+    "p0197": "freising",
+    "p0198": "hesse",
+    "p0199": "kempten-abbey",
+    "p0200": "kulmbach",
+    "p0201": "mainz",
+    "p0202": "mecklenburg",
+    "p0203": "montferrat",
+    "p0204": "pomerania-stettin",
+    "p0205": "pomerania-wolgast",
+    "p0206": "saluzzo",
+    "p0207": "salzburg",
+    "p0208": "siena",
+    "p0209": "stgallen-abbey",
+    "p0210": "trier",
+    "p0211": "valais",
+    "p0212": "wurttemberg-stuttgart",
+    "p0213": "wurttemberg-urach",
+    "p0214": "wurzburg",
+    "p0215": null,
+    "p0216": "norway",
+    "p0217": "norway",
+    "p0218": "norway",
+    "p0219": "norway",
+    "p0220": "foix-bearn",
+    "p0221": "bourbon",
+    "p0222": "foix-bearn",
+    "p0223": "castile",
+    "p0224": "castile",
+    "p0225": "burgundy",
+    "p0226": "navarre",
+    "p0227": "orleans",
+    "p0228": "ferrara",
+    "p0229": "ferrara",
+    "p0230": "burgundy",
+    "p0231": "burgundy",
+    "p0232": null,
+    "p0233": "venice",
+    "p0234": "venice",
+    "p0235": "aragon",
+    "p0236": "aragon",
+    "p0237": "burgundy",
+    "p0238": "aragon",
+    "p0239": "aragon",
+    "p0240": "aragon",
+    "p0241": "burgundy",
+    "p0242": "brittany",
+    "p0243": "burgundy",
+    "p0244": "burgundy",
+    "p0245": "desmond-earldom",
+    "p0246": "burgundy",
+    "p0247": "burgundy",
+    "p0248": "england",
+    "p0249": "granada",
+    "p0250": "burgundy",
+    "p0251": "portugal",
+    "p0252": "england",
+    "p0253": "ormond",
+    "p0254": "portugal",
+    "p0255": "portugal",
+    "p0256": "aragon",
+    "p0257": "aragon",
+    "p0258": "aragon",
+    "p0259": "england",
+    "p0260": "england",
+    "p0261": "norway",
+    "p0262": "norway",
+    "p0263": "norway",
+    "p0264": "norway",
+    "p0265": "norway",
+    "p0266": "denmark",
+    "p0267": "denmark",
+    "p0268": "denmark",
+    "p0269": "palatinate",
+    "p0270": "schleswig-holstein",
+    "p0271": "schleswig-holstein",
+    "p0272": "schleswig-holstein",
+    "p0273": "schleswig-holstein",
+    "p0274": "schleswig-holstein",
+    "p0275": "bavaria-landshut",
+    "p0276": "bavaria-munich",
+    "p0277": "genoa",
+    "p0278": "denmark",
+    "p0279": "milan",
+    "p0280": "denmark",
+    "p0281": "denmark",
+    "p0282": "denmark",
+    "p0283": "denmark",
+    "p0284": "sweden",
+    "p0285": "sweden",
+    "p0286": "sweden",
+    "p0287": "sweden",
+    "p0288": "sweden",
+    "p0289": "sweden",
+    "p0290": "denmark",
+    "p0291": "denmark",
+    "p0292": "denmark",
+    "p0293": "florence",
+    "p0294": "norway",
+    "p0295": "norway",
+    "p0296": "norway",
+    "p0297": "norway",
+    "p0298": "norway",
+    "p0299": "norway",
+    "p0300": "norway",
+    "p0301": "norway",
+    "p0302": "norway",
+    "p0303": "norway",
+    "p0304": "norway",
+    "p0305": "norway",
+    "p0306": "norway",
+    "p0307": "norway",
+    "p0308": "norway",
+    "p0309": "norway",
+    "p0310": "norway",
+    "p0311": "sweden",
+    "p0312": "sweden",
+    "p0313": null,
+    "p0314": null,
+    "p0315": null,
+    "p0316": "austria",
+    "p0317": "austria",
+    "p0318": "austria",
+    "p0319": "austria",
+    "p0320": "brandenburg",
+    "p0321": "savoy",
+    "p0322": "saxony",
+    "p0323": "saxony",
+    "p0324": "venice",
+    "p0325": null,
+    "p0326": null,
+    "p0327": null,
+    "p0328": "papal-states",
+    "p0329": "cyprus",
+    "p0330": "hungary",
+    "p0331": "hungary",
+    "p0332": "hungary",
+    "p0333": "hungary",
+    "p0334": "karaman",
+    "p0335": "karaman",
+    "p0336": "lithuania",
+    "p0337": "lithuania",
+    "p0338": "lithuania",
+    "p0339": "lithuania",
+    "p0340": "mamluks",
+    "p0341": "mamluks",
+    "p0342": "mamluks",
+    "p0343": "mamluks",
+    "p0344": "muscovy",
+    "p0345": "muscovy",
+    "p0346": "novgorod",
+    "p0347": "novgorod",
+    "p0348": "ottomans",
+    "p0349": "ottomans",
+    "p0350": "ottomans",
+    "p0351": "ottomans",
+    "p0352": "ottomans",
+    "p0353": "ottomans",
+    "p0354": "ottomans",
+    "p0355": "ottomans",
+    "p0356": "ottomans",
+    "p0357": "ottomans",
+    "p0358": "poland",
+    "p0359": "poland",
+    "p0360": "poland",
+    "p0361": "poland",
+    "p0362": "poland",
+    "p0363": "qara-qoyunlu",
+    "p0364": "qara-qoyunlu",
+    "p0365": "lithuania",
+    "p0366": "timurids",
+    "p0367": "timurids",
+    "p0368": "trebizond",
+    "p0369": "wallachia",
+    "p0370": "castile",
+    "p0371": "castile",
+    "p0372": "castile",
+    "p0373": "england",
+    "p0374": "england",
+    "p0375": "england",
+    "p0376": "england",
+    "p0377": "france",
+    "p0378": "france",
+    "p0379": "france",
+    "p0380": "hafsids",
+    "p0381": "hafsids",
+    "p0382": "marinids",
+    "p0383": "marinids",
+    "p0384": "aragon",
+    "p0385": "aragon",
+    "p0386": "scotland",
+    "p0387": "scotland",
+    "p0388": "scotland",
+    "p0389": "scotland",
+    "p0390": "zayyanids",
+    "p0391": "zayyanids",
+    "p0392": "bohemia",
+    "p0393": "bohemia",
+    "p0394": null,
+    "p0395": null,
+    "p0396": null,
+    "p0397": null,
+    "p0398": null,
+    "p0399": null,
+    "p0400": null,
+    "p0401": null,
+    "p0402": null,
+    "p0403": null,
+    "p0404": null,
+    "p0405": null,
+    "p0406": null,
+    "p0407": null,
+    "p0408": null,
+    "p0409": null,
+    "p0410": null,
+    "p0411": null,
+    "p0412": null,
+    "p0413": null,
+    "p0414": null,
+    "p0415": null,
+    "p0416": null,
+    "p0417": null,
+    "p0418": null,
+    "p0419": null,
+    "p0420": null,
+    "p0421": null,
+    "p0422": null,
+    "p0423": null,
+    "p0424": null,
+    "p0425": null,
+    "p0426": null,
+    "p0427": null,
+    "p0428": null,
+    "p0429": null,
+    "p0430": null,
+    "p0431": null,
+    "p0432": null,
+    "p0433": null,
+    "p0434": null,
+    "p0435": null,
+    "p0436": null,
+    "p0437": null,
+    "p0438": null,
+    "p0439": null,
+    "p0440": null,
+    "p0441": null,
+    "p0442": null,
+    "p0443": null,
+    "p0444": null,
+    "p0445": null,
+    "p0446": null,
+    "p0447": null,
+    "p0448": null,
+    "p0449": null,
+    "p0450": null,
+    "p0451": null,
+    "p0452": null,
+    "p0453": null,
+    "p0454": null,
+    "p0455": null,
+    "p0456": null,
+    "p0457": null,
+    "p0458": null,
+    "p0459": null,
+    "p0460": null,
+    "p0461": null,
+    "p0462": null,
+    "p0463": null,
+    "p0464": null,
+    "p0465": null,
+    "p0466": null,
+    "p0467": null,
+    "p0468": null,
+    "p0469": null,
+    "p0470": null,
+    "p0471": null,
+    "p0472": null,
+    "p0473": null,
+    "p0474": null,
+    "p0475": null,
+    "p0476": null,
+    "p0477": null,
+    "p0478": null,
+    "p0479": null,
+    "p0480": null,
+    "p0481": null,
+    "p0482": null,
+    "p0483": null,
+    "p0484": null,
+    "p0485": null,
+    "p0486": null,
+    "p0487": null,
+    "p0488": null,
+    "p0489": null,
+    "p0490": null,
+    "p0491": null,
+    "p0492": null,
+    "p0493": null,
+    "p0494": null,
+    "p0495": null,
+    "p0496": null,
+    "p0497": null,
+    "p0498": null,
+    "p0499": null,
+    "p0500": null
+  },
+  "rulers": {
+    "henry-vi-england": {
+      "id": "henry-vi-england",
+      "alive": true
+    },
+    "charles-vii-france": {
+      "id": "charles-vii-france",
+      "alive": true
+    },
+    "john-ii-castile": {
+      "id": "john-ii-castile",
+      "alive": true
+    },
+    "alfonso-v-aragon": {
+      "id": "alfonso-v-aragon",
+      "alive": true
+    },
+    "afonso-v-portugal": {
+      "id": "afonso-v-portugal",
+      "alive": true
+    },
+    "philip-iii-burgundy": {
+      "id": "philip-iii-burgundy",
+      "alive": true
+    },
+    "james-ii-scotland": {
+      "id": "james-ii-scotland",
+      "alive": true
+    },
+    "pedro-coimbra-portugal": {
+      "id": "pedro-coimbra-portugal",
+      "alive": true
+    },
+    "francis-i-brittany": {
+      "id": "francis-i-brittany",
+      "alive": true
+    },
+    "john-ii-navarre": {
+      "id": "john-ii-navarre",
+      "alive": true
+    },
+    "muhammad-ix-granada": {
+      "id": "muhammad-ix-granada",
+      "alive": true
+    },
+    "charles-i-bourbon": {
+      "id": "charles-i-bourbon",
+      "alive": true
+    },
+    "charles-orleans": {
+      "id": "charles-orleans",
+      "alive": true
+    },
+    "gaston-iv-foix-bearn": {
+      "id": "gaston-iv-foix-bearn",
+      "alive": true
+    },
+    "james-fitzgerald-desmond": {
+      "id": "james-fitzgerald-desmond",
+      "alive": true
+    },
+    "james-butler-ormond": {
+      "id": "james-butler-ormond",
+      "alive": true
+    },
+    "christopher-bavaria": {
+      "id": "christopher-bavaria",
+      "alive": true
+    },
+    "ladislaus-posthumous": {
+      "id": "ladislaus-posthumous",
+      "alive": true
+    },
+    "frederick-habsburg": {
+      "id": "frederick-habsburg",
+      "alive": true
+    },
+    "francesco-foscari": {
+      "id": "francesco-foscari",
+      "alive": true
+    },
+    "raffaele-adorno": {
+      "id": "raffaele-adorno",
+      "alive": true
+    },
+    "frederick-ii-brandenburg": {
+      "id": "frederick-ii-brandenburg",
+      "alive": true
+    },
+    "filippo-maria-visconti": {
+      "id": "filippo-maria-visconti",
+      "alive": true
+    },
+    "leonello-este": {
+      "id": "leonello-este",
+      "alive": true
+    },
+    "gianfrancesco-gonzaga": {
+      "id": "gianfrancesco-gonzaga",
+      "alive": true
+    },
+    "louis-savoy": {
+      "id": "louis-savoy",
+      "alive": true
+    },
+    "oddantonio-montefeltro": {
+      "id": "oddantonio-montefeltro",
+      "alive": true
+    },
+    "eugene-iv": {
+      "id": "eugene-iv",
+      "alive": true
+    },
+    "albrecht-iii-bavaria": {
+      "id": "albrecht-iii-bavaria",
+      "alive": true
+    },
+    "heinrich-xvi-bavaria": {
+      "id": "heinrich-xvi-bavaria",
+      "alive": true
+    },
+    "frederick-ii-saxony": {
+      "id": "frederick-ii-saxony",
+      "alive": true
+    },
+    "ludwig-iv-palatinate": {
+      "id": "ludwig-iv-palatinate",
+      "alive": true
+    },
+    "ludwig-i-hesse": {
+      "id": "ludwig-i-hesse",
+      "alive": true
+    },
+    "jakob-i-baden": {
+      "id": "jakob-i-baden",
+      "alive": true
+    },
+    "ulrich-v-wurttemberg": {
+      "id": "ulrich-v-wurttemberg",
+      "alive": true
+    },
+    "ludwig-i-wurttemberg": {
+      "id": "ludwig-i-wurttemberg",
+      "alive": true
+    },
+    "albrecht-achilles": {
+      "id": "albrecht-achilles",
+      "alive": true
+    },
+    "johann-alchemist": {
+      "id": "johann-alchemist",
+      "alive": true
+    },
+    "dietrich-erbach": {
+      "id": "dietrich-erbach",
+      "alive": true
+    },
+    "jakob-sierck": {
+      "id": "jakob-sierck",
+      "alive": true
+    },
+    "dietrich-moers": {
+      "id": "dietrich-moers",
+      "alive": true
+    },
+    "wladyslaw-iii-jagiellon": {
+      "id": "wladyslaw-iii-jagiellon",
+      "alive": true
+    },
+    "casimir-jagiellon": {
+      "id": "casimir-jagiellon",
+      "alive": true
+    },
+    "vasily-ii-rurik": {
+      "id": "vasily-ii-rurik",
+      "alive": true
+    },
+    "murad-ii-osman": {
+      "id": "murad-ii-osman",
+      "alive": true
+    },
+    "stjepan-tomas-bosnia": {
+      "id": "stjepan-tomas-bosnia",
+      "alive": true
+    },
+    "ibrahim-karaman": {
+      "id": "ibrahim-karaman",
+      "alive": true
+    },
+    "ismail-candar": {
+      "id": "ismail-candar",
+      "alive": true
+    },
+    "suleyman-dulkadir": {
+      "id": "suleyman-dulkadir",
+      "alive": true
+    },
+    "john-ii-cyprus": {
+      "id": "john-ii-cyprus",
+      "alive": true
+    },
+    "jahanshah-qara-qoyunlu": {
+      "id": "jahanshah-qara-qoyunlu",
+      "alive": true
+    },
+    "shah-rukh-timurid": {
+      "id": "shah-rukh-timurid",
+      "alive": true
+    },
+    "jaqmaq-mamluk": {
+      "id": "jaqmaq-mamluk",
+      "alive": true
+    }
+  },
+  "countries": {
+    "england": {
+      "treasury": 114300,
+      "ledger": {
+        "opening": 57360,
+        "tax": 7410,
+        "production": 54730,
+        "administration": 5200,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "scotland": {
+      "treasury": 43690,
+      "ledger": {
+        "opening": 22344,
+        "tax": 3120,
+        "production": 21086,
+        "administration": 2860,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "france": {
+      "treasury": 30180,
+      "ledger": {
+        "opening": 15672,
+        "tax": 2340,
+        "production": 14638,
+        "administration": 2470,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "burgundy": {
+      "treasury": 151435,
+      "ledger": {
+        "opening": 75372,
+        "tax": 8190,
+        "production": 73463,
+        "administration": 5590,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "castile": {
+      "treasury": 85460,
+      "ledger": {
+        "opening": 42768,
+        "tax": 3900,
+        "production": 42432,
+        "administration": 3640,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "aragon": {
+      "treasury": 143525,
+      "ledger": {
+        "opening": 71388,
+        "tax": 7410,
+        "production": 69927,
+        "administration": 5200,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "portugal": {
+      "treasury": 56390,
+      "ledger": {
+        "opening": 28440,
+        "tax": 2730,
+        "production": 28080,
+        "administration": 2860,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "sweden": {
+      "treasury": 120380,
+      "ledger": {
+        "opening": 60480,
+        "tax": 3120,
+        "production": 62400,
+        "administration": 4420,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 1200,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "denmark": {
+      "treasury": 151360,
+      "ledger": {
+        "opening": 75336,
+        "tax": 5070,
+        "production": 76544,
+        "administration": 5590,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "norway": {
+      "treasury": 359185,
+      "ledger": {
+        "opening": 177900,
+        "tax": 15990,
+        "production": 176735,
+        "administration": 11440,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "austria": {
+      "treasury": 67265,
+      "ledger": {
+        "opening": 33660,
+        "tax": 1950,
+        "production": 34515,
+        "administration": 2860,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "venice": {
+      "treasury": 56615,
+      "ledger": {
+        "opening": 28548,
+        "tax": 3120,
+        "production": 27807,
+        "administration": 2860,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "genoa": {
+      "treasury": 24570,
+      "ledger": {
+        "opening": 12792,
+        "tax": 1560,
+        "production": 12298,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "brandenburg": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "milan": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "ferrara": {
+      "treasury": 24370,
+      "ledger": {
+        "opening": 12696,
+        "tax": 1170,
+        "production": 12584,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "mantua": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "savoy": {
+      "treasury": 13135,
+      "ledger": {
+        "opening": 7116,
+        "tax": 390,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "urbino": {
+      "treasury": 10310,
+      "ledger": {
+        "opening": 5760,
+        "tax": 390,
+        "production": 5850,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "florence": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "papal-states": {
+      "treasury": 9935,
+      "ledger": {
+        "opening": 5580,
+        "tax": 780,
+        "production": 5265,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "bavaria-munich": {
+      "treasury": 21560,
+      "ledger": {
+        "opening": 11160,
+        "tax": 390,
+        "production": 11700,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "bavaria-landshut": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "saxony": {
+      "treasury": 23445,
+      "ledger": {
+        "opening": 12252,
+        "tax": 1560,
+        "production": 11713,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "palatinate": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "zurich": {
+      "treasury": 10310,
+      "ledger": {
+        "opening": 5760,
+        "tax": 390,
+        "production": 5850,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "bern": {
+      "treasury": 10310,
+      "ledger": {
+        "opening": 5760,
+        "tax": 390,
+        "production": 5850,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "schwyz": {
+      "treasury": 10310,
+      "ledger": {
+        "opening": 5760,
+        "tax": 390,
+        "production": 5850,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "uri": {
+      "treasury": 14810,
+      "ledger": {
+        "opening": 7920,
+        "tax": 390,
+        "production": 8190,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "glarus": {
+      "treasury": 13135,
+      "ledger": {
+        "opening": 7116,
+        "tax": 390,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "zug": {
+      "treasury": 21560,
+      "ledger": {
+        "opening": 11160,
+        "tax": 390,
+        "production": 11700,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "lucerne": {
+      "treasury": 13135,
+      "ledger": {
+        "opening": 7116,
+        "tax": 390,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "unterwalden": {
+      "treasury": 13135,
+      "ledger": {
+        "opening": 7116,
+        "tax": 390,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "appenzell": {
+      "treasury": 13135,
+      "ledger": {
+        "opening": 7116,
+        "tax": 390,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "poland": {
+      "treasury": 68425,
+      "ledger": {
+        "opening": 34404,
+        "tax": 3900,
+        "production": 33371,
+        "administration": 3250,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "hungary": {
+      "treasury": 84350,
+      "ledger": {
+        "opening": 42048,
+        "tax": 3120,
+        "production": 42432,
+        "administration": 3250,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "lithuania": {
+      "treasury": 76660,
+      "ledger": {
+        "opening": 38544,
+        "tax": 4290,
+        "production": 37466,
+        "administration": 3640,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "muscovy": {
+      "treasury": 29420,
+      "ledger": {
+        "opening": 15120,
+        "tax": 780,
+        "production": 15600,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "novgorod": {
+      "treasury": 29420,
+      "ledger": {
+        "opening": 15120,
+        "tax": 780,
+        "production": 15600,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "bohemia": {
+      "treasury": 23445,
+      "ledger": {
+        "opening": 12252,
+        "tax": 1560,
+        "production": 11713,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "ottomans": {
+      "treasury": 133625,
+      "ledger": {
+        "opening": 66636,
+        "tax": 7800,
+        "production": 64389,
+        "administration": 5200,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "serbia": {
+      "treasury": 0,
+      "ledger": {
+        "opening": 0,
+        "tax": 0,
+        "production": 0,
+        "administration": 0,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 0,
+        "diplomacy": 0,
+        "military": 0
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "karaman": {
+      "treasury": 20995,
+      "ledger": {
+        "opening": 11076,
+        "tax": 1170,
+        "production": 10829,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "mamluks": {
+      "treasury": 39340,
+      "ledger": {
+        "opening": 20256,
+        "tax": 1950,
+        "production": 19994,
+        "administration": 2860,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "aq-qoyunlu": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "qara-qoyunlu": {
+      "treasury": 25120,
+      "ledger": {
+        "opening": 13056,
+        "tax": 1560,
+        "production": 12584,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "hafsids": {
+      "treasury": 20795,
+      "ledger": {
+        "opening": 10980,
+        "tax": 780,
+        "production": 11115,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "marinids": {
+      "treasury": 32045,
+      "ledger": {
+        "opening": 16380,
+        "tax": 780,
+        "production": 16965,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "zayyanids": {
+      "treasury": 23620,
+      "ledger": {
+        "opening": 12336,
+        "tax": 780,
+        "production": 12584,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "brittany": {
+      "treasury": 9935,
+      "ledger": {
+        "opening": 5580,
+        "tax": 780,
+        "production": 5265,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "navarre": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "granada": {
+      "treasury": 14810,
+      "ledger": {
+        "opening": 7920,
+        "tax": 390,
+        "production": 8190,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "desmond-earldom": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "ormond": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "bourbon": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "orleans": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "foix-bearn": {
+      "treasury": 24745,
+      "ledger": {
+        "opening": 12876,
+        "tax": 780,
+        "production": 13169,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "schleswig-holstein": {
+      "treasury": 65975,
+      "ledger": {
+        "opening": 33228,
+        "tax": 3510,
+        "production": 32487,
+        "administration": 3250,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "nuremberg": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "rothenburg": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "schweinfurt": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "weissenburg": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "windsheim": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "augsburg": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "kaufbeuren": {
+      "treasury": 14810,
+      "ledger": {
+        "opening": 7920,
+        "tax": 390,
+        "production": 8190,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "kempten-city": {
+      "treasury": 13135,
+      "ledger": {
+        "opening": 7116,
+        "tax": 390,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "kempten-abbey": {
+      "treasury": 14810,
+      "ledger": {
+        "opening": 7920,
+        "tax": 390,
+        "production": 8190,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "lindau": {
+      "treasury": 21560,
+      "ledger": {
+        "opening": 11160,
+        "tax": 390,
+        "production": 11700,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "ulm": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "nordlingen": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "bamberg": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "wurzburg": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "eichstatt": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "freising": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "salzburg": {
+      "treasury": 21560,
+      "ledger": {
+        "opening": 11160,
+        "tax": 390,
+        "production": 11700,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "ansbach": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "kulmbach": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "hesse": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "baden": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "wurttemberg-stuttgart": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "wurttemberg-urach": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "mecklenburg": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "pomerania-wolgast": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "pomerania-stettin": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "lubeck": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "hamburg": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "bremen": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "mainz": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "trier": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "cologne": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "lucca": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "siena": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "saluzzo": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "montferrat": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "rimini": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "pesaro": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "piombino": {
+      "treasury": 9935,
+      "ledger": {
+        "opening": 5580,
+        "tax": 780,
+        "production": 5265,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "solothurn": {
+      "treasury": 21560,
+      "ledger": {
+        "opening": 11160,
+        "tax": 390,
+        "production": 11700,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "schaffhausen": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "stgallen-city": {
+      "treasury": 10310,
+      "ledger": {
+        "opening": 5760,
+        "tax": 390,
+        "production": 5850,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "stgallen-abbey": {
+      "treasury": 14810,
+      "ledger": {
+        "opening": 7920,
+        "tax": 390,
+        "production": 8190,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "valais": {
+      "treasury": 13135,
+      "ledger": {
+        "opening": 7116,
+        "tax": 390,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "regensburg": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "memmingen": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "dinkelsbuhl": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "heilbronn": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "reutlingen": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "rottweil": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "schwabisch-hall": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "konstanz": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "ravensburg": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "biberach": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "isny": {
+      "treasury": 10310,
+      "ledger": {
+        "opening": 5760,
+        "tax": 390,
+        "production": 5850,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "wangen": {
+      "treasury": 13135,
+      "ledger": {
+        "opening": 7116,
+        "tax": 390,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "uberlingen": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "strasbourg": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "metz": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "colmar": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "kaysersberg": {
+      "treasury": 13135,
+      "ledger": {
+        "opening": 7116,
+        "tax": 390,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "mulhouse": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "munster-alsace": {
+      "treasury": 10310,
+      "ledger": {
+        "opening": 5760,
+        "tax": 390,
+        "production": 5850,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "obernai": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "rosheim": {
+      "treasury": 13135,
+      "ledger": {
+        "opening": 7116,
+        "tax": 390,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "selestat": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "turckheim": {
+      "treasury": 10310,
+      "ledger": {
+        "opening": 5760,
+        "tax": 390,
+        "production": 5850,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "wissembourg": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "haguenau": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "tver": {
+      "treasury": 15560,
+      "ledger": {
+        "opening": 8280,
+        "tax": 390,
+        "production": 8580,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "pskov": {
+      "treasury": 12560,
+      "ledger": {
+        "opening": 6840,
+        "tax": 390,
+        "production": 7020,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "ryazan": {
+      "treasury": 8260,
+      "ledger": {
+        "opening": 4776,
+        "tax": 780,
+        "production": 4394,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "yaroslavl": {
+      "treasury": 12560,
+      "ledger": {
+        "opening": 6840,
+        "tax": 390,
+        "production": 7020,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "rostov": {
+      "treasury": 12560,
+      "ledger": {
+        "opening": 6840,
+        "tax": 390,
+        "production": 7020,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "candar": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "dulkadir": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "ramazan": {
+      "treasury": 0,
+      "ledger": {
+        "opening": 0,
+        "tax": 0,
+        "production": 0,
+        "administration": 0,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 0,
+        "diplomacy": 0,
+        "military": 0
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "trebizond": {
+      "treasury": 9185,
+      "ledger": {
+        "opening": 5220,
+        "tax": 390,
+        "production": 5265,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "byzantium": {
+      "treasury": 9935,
+      "ledger": {
+        "opening": 5580,
+        "tax": 780,
+        "production": 5265,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "morea": {
+      "treasury": 9385,
+      "ledger": {
+        "opening": 5316,
+        "tax": 780,
+        "production": 4979,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "rhodes": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "cyprus": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "georgia": {
+      "treasury": 16685,
+      "ledger": {
+        "opening": 8820,
+        "tax": 780,
+        "production": 8775,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "timurids": {
+      "treasury": 16120,
+      "ledger": {
+        "opening": 8736,
+        "tax": 975,
+        "production": 8489,
+        "administration": 2080,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "bosnia": {
+      "treasury": 21560,
+      "ledger": {
+        "opening": 11160,
+        "tax": 390,
+        "production": 11700,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "wallachia": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "crimea": {
+      "treasury": 0,
+      "ledger": {
+        "opening": 0,
+        "tax": 0,
+        "production": 0,
+        "administration": 0,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 0,
+        "diplomacy": 0,
+        "military": 0
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "kazan": {
+      "treasury": 0,
+      "ledger": {
+        "opening": 0,
+        "tax": 0,
+        "production": 0,
+        "administration": 0,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 0,
+        "diplomacy": 0,
+        "military": 0
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "golden-horde": {
+      "treasury": 0,
+      "ledger": {
+        "opening": 0,
+        "tax": 0,
+        "production": 0,
+        "administration": 0,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 0,
+        "diplomacy": 0,
+        "military": 0
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    },
+    "hasankeyf": {
+      "treasury": 13885,
+      "ledger": {
+        "opening": 7476,
+        "tax": 780,
+        "production": 7319,
+        "administration": 1690,
+        "advisors": 0,
+        "interest": 0,
+        "development": 0,
+        "loansTaken": 0,
+        "loansRepaid": 0,
+        "unpaidExpenses": 0,
+        "recruitment": 0,
+        "armyMaintenance": 0,
+        "fleetMaintenance": 0,
+        "fortMaintenance": 0,
+        "forts": 0,
+        "leaders": 0,
+        "exerciseGrant": 0,
+        "diplomacyReceived": 0,
+        "diplomacyPaid": 0
+      },
+      "power": {
+        "administration": 165,
+        "diplomacy": 165,
+        "military": 165
+      },
+      "powerLedger": {
+        "earned": {
+          "administration": 65,
+          "diplomacy": 65,
+          "military": 65
+        },
+        "spent": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        },
+        "overflow": {
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    }
+  }
+}

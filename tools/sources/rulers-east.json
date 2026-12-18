@@ -1,0 +1,970 @@
+{
+  "rulers": [
+    {
+      "id": "wladyslaw-iii-jagiellon",
+      "name": {
+        "sv": "Vladislav III",
+        "en": "Władysław III"
+      },
+      "birthDate": "1424-10-31",
+      "birthYear": 1424,
+      "dynasty": "Jagiellon",
+      "source": [
+        "ruler-east-vle-wladyslaw",
+        "ruler-east-mnwr-wladyslaw",
+        "ruler-east-mhp-wladyslaw"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Samma person är polsk kung Vladislav/Władysław III från 1434 och ungersk kung Ulászló I från 1440; båda länderna ska referera samma person-ID.",
+        "Det senare tillnamnet Warneńczyk/Varnietis kommer av Varna efter startdatumet och ingår därför inte i startnamnet.",
+        "Födelsedatum återges enligt institutionskällorna utan en obevisad omräkning av medeltida kalender.",
+        "Regentrådet för hans polska minderårighet dateras 1434–1438 av VLE. Oleśnickis fortsatta faktiska inflytande betyder inte att en formell ensamregent ska uppfinnas för januari 1444.",
+        "Ingen historisk dödsdag, senare seger eller nederlag används som tvingad spelhändelse."
+      ]
+    },
+    {
+      "id": "casimir-jagiellon",
+      "name": {
+        "sv": "Kasimir Jogailaitis",
+        "en": "Casimir Jagiellon"
+      },
+      "birthDate": "1427-11-30",
+      "birthYear": 1427,
+      "dynasty": "Jagiellon",
+      "source": [
+        "ruler-east-vle-casimir"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Litauens storfurste från 1440. Polsk kung Kasimir IV blir han först 1447; det senare polska kunganumret är inte starttiteln.",
+        "VLE belägger att stormannarådet under Jonas Goštautas styrde under minderårigheten. Källan daterar inte ett formellt ensamregentskap på 1 januari 1444; regentId lämnas därför null.",
+        "Lokala rivaler och rådsinflytande kvarstår som historiska begränsningar; den belagda storfurstetiteln avgör inte all provinsiell kontroll.",
+        "Födelsedatum återges enligt VLE utan en obevisad kalenderomräkning."
+      ]
+    },
+    {
+      "id": "vasily-ii-rurik",
+      "name": {
+        "sv": "Vasilij II",
+        "en": "Vasily II"
+      },
+      "birthDate": "1415-03-10",
+      "birthYear": 1415,
+      "dynasty": "Rurik",
+      "source": [
+        "ruler-east-vle-vasily",
+        "ruler-east-bre-vasily"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Nationalencyklopedin daterar ett regeringsintervall 1434–1446, vilket omfattar januari 1444, inom ett längre och upprepade gånger avbrutet styre.",
+        "Dynastin anges som Moskvas Rurikider i nationalencyklopedin.",
+        "Den senare blindheten och tillnamnet den blinde/Tamsusis hör till 1446 och får inte bli ett påstående om hans tillstånd i januari 1444.",
+        "Födelsedatum återges enligt VLE och nationalencyklopedin, utan obevisad omräkning mellan juliansk och gregoriansk kalender.",
+        "Inbördeskrigets lokala kontroll kan avvika från storfurstens titel; ingen överordnad personlig regent är belagd här för januari 1444."
+      ]
+    },
+    {
+      "id": "murad-ii-osman",
+      "name": {
+        "sv": "Murad II",
+        "en": "Murad II"
+      },
+      "birthDate": null,
+      "birthYear": 1404,
+      "dynasty": "Osman",
+      "source": [
+        "ruler-east-tdv-murad"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "TDV anger födelse i juni 1404, inte en säker dag; ett godtyckligt datum i juni eller 1 januari ska inte skapas.",
+        "Murad II är osmansk sultan på startdatumet. Abdikationen till Mehmed II sker först i augusti 1444.",
+        "Den dynastiska identiteten Osman sammanfattar osmanska sultanhuset; källan anger Murads far som Mehmed I.",
+        "Vezirernas inflytande är inte ett belägg för en personlig regent i januari 1444."
+      ]
+    },
+    {
+      "id": "stjepan-tomas-bosnia",
+      "name": {
+        "sv": "Stjepan Tomaš",
+        "en": "Stjepan Tomaš"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "ruler-east-extra-bosnia"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "TDV daterar kungastyret 1443–1461, vilket omfattar 1 januari 1444.",
+        "Hans kungatitel avgör inte stormännens rättigheter och lokala osmanska garnisonsområden. Dynasti lämnas null eftersom denna begränsade personkontroll inte verifierar familjeposten separat.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "ibrahim-karaman",
+      "name": {
+        "sv": "Ibrahim Bey",
+        "en": "Ibrahim Bey"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Karaman",
+      "source": [
+        "ruler-east-extra-E7"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "TDV belägger Tâceddin İbrâhim som Karamans bey under 1433,1435,1442 och 1444.",
+        "Augustifredens osmanska underordning och den senare tronföljden används inte som januaristart eller tvingad spelhändelse.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "ismail-candar",
+      "name": {
+        "sv": "Ismail Bey",
+        "en": "İsmail Bey"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Candar",
+      "source": [
+        "ruler-east-extra-candar"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "İsmâil efterträdde sin far İbrahim i 1443 enligt TDV.",
+        "Intern rivalitet med Kızıl Ahmed är belagd; posten är inte ett bevis för obestridd kontroll över alla tidigare dynastiska områden.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "suleyman-dulkadir",
+      "name": {
+        "sv": "Süleyman Bey",
+        "en": "Süleyman Bey"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Dulkadir",
+      "source": [
+        "ruler-east-extra-dulkadir"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "TDV belägger att Süleyman efterträdde Mehmed 1442 och att hans styre fortsatte under 1450-talet.",
+        "Överhöghet och allianser skiljs från personidentiteten; ingen kroppslig beskrivning eller modern prestationsbedömning omvandlas till förmågebetyg.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "john-ii-cyprus",
+      "name": {
+        "sv": "Johan II",
+        "en": "John II"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Lusignan",
+      "source": [
+        "ruler-east-extra-cyprus"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Den tidigare använda forskningsartikeln om gåvoutbyte och tribut anger John II:s succession efter Janus 1432.",
+        "Personkopplingen återger Lusignanrikets kung. Den genuesiska kontrollen över Famagusta och tribut till Mamlukerna gäller andra frågor.",
+        "Direkt artikelöppning misslyckades i den tidigare granskningen; dateringsbelägget lästes i artikelns indexerade saktext.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "jahanshah-qara-qoyunlu",
+      "name": {
+        "sv": "Jahanshah",
+        "en": "Jahanshah"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Qara Qoyunlu",
+      "source": [
+        "ruler-east-extra-E10"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Mets Iran-kronologi anger Jahanshah som härskare 1439–1467, vilket omfattar starten.",
+        "Expansionen i Fars och Kirman efter 1447 får inte bakåtflyttas; personposten bevisar inte senare maximumterritorium.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "shah-rukh-timurid",
+      "name": {
+        "sv": "Shah Rukh",
+        "en": "Shah Rukh"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Timurid",
+      "source": [
+        "ruler-east-extra-herat"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Iranica belägger Shah Rukh som överordnad timuridisk härskare efter 1405–1409 och fram till 1447.",
+        "Prinsar och emirer hade relativt självständiga rättigheter; ett centralt person-ID gör inte hela riket till odelat direktstyre.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "jaqmaq-mamluk",
+      "name": {
+        "sv": "Jaqmaq",
+        "en": "Jaqmaq"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "ruler-east-extra-E8"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "TDV belägger Çakmak/Jaqmaq som mamluksultan 1438–1453.",
+        "En uppgiven ålder vid hans senare bortgång används inte för att räkna fram ett gissat exakt födelseår.",
+        "Mamlukregimen och Burji-perioden är inte automatiskt en ärftlig biologisk dynasti; dynastifältet lämnas null.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    }
+  ],
+  "governments": [
+    {
+      "countryId": "poland",
+      "rulerId": "wladyslaw-iii-jagiellon",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-vle-wladyslaw",
+        "ruler-east-mhp-wladyslaw"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kungens identitet och regeringsintervall är väl belagda; feudal-monarchy är en grov spelkategori för krona, råd och stånd, inte en exakt historisk författningsklass.",
+        "Kungens ungerska titel representeras med samma person-ID; detta gör inte Polen och Ungern till ett enda land.",
+        "Ingen minoritetsregent efter 1438 införs automatiskt. Faktiskt stormannainflytande dokumenteras utan att förväxlas med formell ensamregentskap."
+      ]
+    },
+    {
+      "countryId": "hungary",
+      "rulerId": "wladyslaw-iii-jagiellon",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-vle-wladyslaw",
+        "ruler-east-mnl-varna"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Ungersk titel Ulászló I från 1440 avser samma person som Polens Władysław III; januari ligger före Varna.",
+        "Hunyadis senare regentskap eller efterföljande tronläge flyttas inte bakåt till startdatumet.",
+        "Den begränsade spelkategorin förenklar kronans, stormännens och rivaliserande tronanspråks rättigheter; rikets delade territoriella kontroll är inte löst av denna personpost."
+      ]
+    },
+    {
+      "countryId": "lithuania",
+      "rulerId": "casimir-jagiellon",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-vle-casimir"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Storfursten är Kasimir, inte hans polsk-ungerske bror. Personunionen med Polen från 1447 gäller inte januari 1444.",
+        "Storfurstendöme, stormannaråd och lokala furstar sammanfattas i en grov monarkikategori.",
+        "Null i regentId betyder att denna utredning inte fastställer en namngiven ensamregent för dagen. Det betyder inte att rådsstyre eller rådets inflytande saknades."
+      ]
+    },
+    {
+      "countryId": "muscovy",
+      "rulerId": "vasily-ii-rurik",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-vle-vasily",
+        "ruler-east-bre-vasily"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Vasilij II:s belagda intervall 1434–1446 omfattar starten. En dynastisk storfurstetitel förenklas i monarkikategorin.",
+        "Inbördeskrig, delade fursterättigheter och beroende av hordens makt kan inte representeras som obestridd full statlig kontroll genom denna post.",
+        "Modern tsartitel, 1446 års blindhet och framtida centralisering ingår inte i startbeskrivningen."
+      ]
+    },
+    {
+      "countryId": "novgorod",
+      "rulerId": null,
+      "regentId": null,
+      "government": "noble-republic",
+      "source": [
+        "ruler-east-unesco-novgorod"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "UNESCO belägger stadsaristokrati, vetje/församling, republikens maktstruktur och inbjudna furstar. Ingen ensam kung eller fingerad namngiven republikchef läggs till.",
+        "Noble-republic är en grov kategori för republikens aristokratiska maktstruktur. Handelns betydelse kvarstår; kategorin betyder inte att Novgorod saknade köpmän eller att dess institutioner motsvarade senare västeuropeiska adelsrepubliker.",
+        "RulerId null beskriver en kollektiv institutionell representation och otillräckligt belagd ensam befattningshavare på dagen, inte att fursteroll, posadniker eller ärkebiskop saknades.",
+        "RegentId null innebär inte monarkisk regentskap eller att republikens kollektiva makt ersätts av en fiktiv person."
+      ]
+    },
+    {
+      "countryId": "ottomans",
+      "rulerId": "murad-ii-osman",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-tdv-murad"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Det dynastiska sultanatet under Murad II sammanfattas i monarkikategorin som en spelteknisk förenkling, inte en exakt likställning med västeuropeisk feodal författning.",
+        "Mehmed II:s första sultanperiod börjar först efter augustiabdikationen 1444 och ska inte ersätta Murad vid januaristarten.",
+        "Ingen utsedd personlig regent för Murad II beläggs här."
+      ]
+    },
+    {
+      "countryId": "bohemia",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-cnb-bohemia"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "CNB beskriver att landet stod utan kung efter Albrechts död 1439, med olika adelsförbund och lokala maktgrupper. Kategori monarki avser den kvarvarande kronan under interregnum, inte en namngiven regerande kung.",
+        "Ladislaus senare erkända och krönta kungamakt representeras inte som löst ensamstyre på 1 januari 1444.",
+        "Jiří övertog den östböhmiska ledningen efter Hynce Ptáčeks död senare 1444 och blev landsföreståndare senare; varken kung eller regent läggs till retroaktivt.",
+        "Hynce Ptáčeks lokala ledning och andra förbund motsvarar inte en gemensam personlig regent för hela kronan."
+      ]
+    },
+    {
+      "countryId": "bosnia",
+      "rulerId": "stjepan-tomas-bosnia",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-bosnia"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kronstyret sammanfattas i en grov monarkikategori. Lokala stormän, olika konfessioner, tribut och främmande garnisoner modelleras inte som verifierat enhetlig kungamakt.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "karaman",
+      "rulerId": "ibrahim-karaman",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-E7"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Ett dynastiskt beylik under İbrahim beläggs. Monarkikategorin är en spelteknisk förenkling av ulu bey, familjemedlemmars områden och divan.",
+        "Den osmanska underordningen genom augustifreden 1444 är inte januaritillståndet.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "candar",
+      "rulerId": "ismail-candar",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-candar"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastiskt beylik under İsmâil efter 1443. Den grova kategorin löser inte familjerivalitet och tidigare delningar.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "dulkadir",
+      "rulerId": "suleyman-dulkadir",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-dulkadir"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Süleymans dynastiska beylik hade mamluksk och osmansk påverkan. Kategori monarki innebär inte full självständighet eller direkt centralmakt över varje stam.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "cyprus",
+      "rulerId": "john-ii-cyprus",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-cyprus",
+        "ruler-east-extra-famagusta"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Lusignanrikets kung John II hålls skild från Genuas Famagusta. Mamluksk tribut är inte ett personligt regentskap eller direktövertagande av ön.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "qara-qoyunlu",
+      "rulerId": "jahanshah-qara-qoyunlu",
+      "regentId": null,
+      "government": "tribal",
+      "source": [
+        "ruler-east-extra-E9",
+        "ruler-east-extra-E10"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Jahanshah är belagd som dynastisk ledare; tribal sammanfattar den turkmenska konfederationen och är ingen värdering av komplexitet eller civilisation.",
+        "Timuridisk nominell överhöghet och lokala dynastiska rättigheter förenklas; självständighetsutvecklingen efter 1447 införs inte retroaktivt.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "timurids",
+      "rulerId": "shah-rukh-timurid",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-herat"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Shah Rukh är överordnad härskare; den breda kategorin förenklar en dynastisk stat med prinsar, emirer och privilegierade regionala innehav.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "mamluks",
+      "rulerId": "jaqmaq-mamluk",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-E8",
+        "ruler-east-extra-mamluk-region"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Jaqmaqs sultanat under en militär mamlukelit sammanfattas i monarkikategorin. Det är inte ett påstående om västeuropeisk feodal författning eller stabil blodsdynasti.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "tver",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-tver"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Furstendömets separata historiska institution är belagd före 1485; tidigare underlag fastställer inte en person på 1 januari 1444.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "ryazan",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-ryazan"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Furstendöme med Perejaslavl-Rjazanskij som centrum är belagt; tidigare regionalt underlag innehåller inte en daterad ledare för startdagen.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "yaroslavl",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-ivan"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Senare annektering 1463 belägger furstendömesidentitet, men avgör inte dess personliga ledare och beroenden i januari 1444.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "rostov",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-ivan"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Furstendömet och senare annektering 1474 är belagda. Tidigare delade rättigheter och ledare vid starten är inte fastställda.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "trebizond",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-anatolia"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Komnenoi-rikets institution 1204–1461 är belagd; tidigare underlag fastställer inte en daterad enskild kejsare för startdagen.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "byzantium",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-istanbul",
+        "ruler-east-extra-anatolia"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kejsardöme och fortsatt bysantinskt styre i Konstantinopel före 1453 är belagda. Den tidigare regionala faktakällan fastställer inte en personpost för 1 januari 1444.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "morea",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-morea"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Mystras och despotatsinstitutionen är belagda från 1348. Ingen enskild despot ersätter odokumenterat ett delat styre. Kategorien monarki avser dynastiskt despotat, inte automatiskt full suveränitet gentemot kejsaren.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "georgia",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-anatolia"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kungarikets period 1330–1491 är belagd; enskild kung och lokala härskares januariroller fastställs inte av periodtabellen.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "wallachia",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-wallachia",
+        "ruler-east-tdv-murad"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Vojvodskap och boyarstyre är belagda. Den tidigare artikeln namnger inte säkert just startdagens vojvod; Vlad III:s 1456-styre får inte förväxlas med januari 1444.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "hasankeyf",
+      "rulerId": null,
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-E9"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Ett ayyubidiskt furstendöme fortlevde före erövringen 1462. Namn på startdagens härskare saknas i det tidigare belägget.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "pskov",
+      "rulerId": null,
+      "regentId": null,
+      "government": "noble-republic",
+      "source": [
+        "ruler-east-extra-pskov"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "VLE beskriver Pskov som republikens huvudort från mitten av 1200-talet till 1510 samt fursteroll och Hansaanknytning. Noble-republic är en grov spelmodell av ett kollektivt republikstyre, inte en verifierad exakt klassificering av alla institutioner. Ingen ensam befattningshavare för januari 1444 har fastställts.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "rhodes",
+      "rulerId": null,
+      "regentId": null,
+      "government": "theocracy",
+      "source": [
+        "ruler-east-extra-rhodes"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Johanniterordens innehav från 1309 är belagt. Theocracy är en bred spelkategori för religiös militärorden, inte en exakt samhällsförfattning.",
+        "Det tidigare UNESCO-underlaget identifierar inte en daterad stormästare på startdagen; en senare namngiven stormästare tilldelas inte bakåt.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "aq-qoyunlu",
+      "rulerId": null,
+      "regentId": null,
+      "government": "tribal",
+      "source": [
+        "ruler-east-extra-E9"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Iranica beskriver konfederationens successionstvister efter 1438–1439 och Hamza som starkast bland flera ledare före sin död under 1444.",
+        "Källan stöder inte ett obestritt odelat ensamstyre. Hamza, Jahangir eller den senare Uzun Hasan görs därför inte till säker riksgemensam januarimonark.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "crimea",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "ruler-east-extra-crimea"
+      ],
+      "confidence": "låg",
+      "notes": [
+        "Hacı Girays mynt 1441–1442 belägger en ledaridentitet, men inte full eller obestridd kontroll över hela landposten i januari 1444. Person-/styreskopplingen förblir olöst.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "kazan",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "ruler-east-extra-kazan"
+      ],
+      "confidence": "låg",
+      "notes": [
+        "TDV anger alternativa grundningsdatum 1437 och 1445; säker självständig stat, ensam ledare och institution på 1 januari 1444 fastställs inte.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "ramazan",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "ruler-east-extra-ramazan"
+      ],
+      "confidence": "låg",
+      "notes": [
+        "Eylüks död 1439–1440 och otillräcklig belagd senare succession gör startstyret osäkert. Ingen kandidat väljs för att fylla ett fält.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "serbia",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "ruler-east-tdv-murad",
+        "ruler-east-extra-serbia"
+      ],
+      "confidence": "låg",
+      "notes": [
+        "Junifreden 1444 återställde despotens områden. Den föreliggande januariregionens faktiska kontroll och aktivt styre förblir olösta; en exilhärskares titel blandas inte med verifierad territoriell makt.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "golden-horde",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "ruler-east-extra-anatolia",
+        "ruler-east-extra-crimea"
+      ],
+      "confidence": "låg",
+      "notes": [
+        "Gyllene hordens identitet är belagd, men rivaliserande khaner och framväxande efterföljare avgörs inte genom en enda säker personpost.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ruler-east-vle-wladyslaw",
+      "title": "Vladislovas Varnietis",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/vladislovas-varnietis/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-mnwr-wladyslaw",
+      "title": "Władysław III Warneńczyk (2020)",
+      "publisher": "Muzeum Narodowe we Wrocławiu",
+      "url": "https://mnwr.pl/wladyslaw-iii-warnenczyk/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-mhp-wladyslaw",
+      "title": "Władysław Warneńczyk – potężny biskup, tragiczna krucjata i ścięta głowa (2025)",
+      "publisher": "Muzeum Historii Polski",
+      "url": "https://mediateka.muzhp.pl/wladyslaw-warnenczyk-potezny-biskup-tragiczna-krucjata-i-scieta-glowa",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-mnl-varna",
+      "title": "1444. november 10-én történt a várnai csata (2014)",
+      "publisher": "Magyar Nemzeti Levéltár",
+      "url": "https://mnl.gov.hu/a_het_dokumentuma/1444_november_10en_tortent_a_varnai_csata.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-vle-casimir",
+      "title": "Kazimieras Jogailaitis",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/kazimieras-jogailaitis/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-vle-vasily",
+      "title": "Vasilijus II Tamsusis",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/vasilijus-ii-tamsusis/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-bre-vasily",
+      "title": "Василий II Васильевич",
+      "publisher": "Большая российская энциклопедия",
+      "url": "https://bigenc.ru/c/vasilii-ii-vasil-evich-205283",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-tdv-murad",
+      "title": "Halil İnalcık: Murad II (2006)",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/murad-ii",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-cnb-bohemia",
+      "title": "PSM Jiří z Poděbrad – soutěž: historical background (2001)",
+      "publisher": "Česká národní banka",
+      "url": "https://www.cnb.cz/cs/bankovky-a-mince/numizmatika/plan-emise-pametnich-minci-v-letech-20012005/psm-jiri-z-podebrad-soutez/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-unesco-novgorod",
+      "title": "Historic Monuments of Novgorod and Surroundings: Outstanding Universal Value",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/604/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-bosnia",
+      "title": "Branislav Djurdjev: Bosna-Hersek, historical section",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/bosna-hersek",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-E7",
+      "title": "Faruk Sümer, TDV: Karamanoğulları",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/karamanogullari",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-candar",
+      "title": "Yaşar Yücel: Candaroğulları",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/candarogullari",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-dulkadir",
+      "title": "Refet Yinanç: Dulkadıroğulları",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/dulkadirogullari",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-cyprus",
+      "title": "The Exchange of Gifts between Christians and Muslims on Lusignan and Venetian Cyprus 1192–1517 (2023)",
+      "publisher": "Religions, peer-reviewed original research",
+      "url": "https://www.mdpi.com/2077-1444/14/9/1163",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-E10",
+      "title": "Metropolitan Museum of Art: Iran 1400–1600",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/ht/08/wai",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-herat",
+      "title": "HERAT iii. History, medieval period",
+      "publisher": "Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/herat-iii/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-E8",
+      "title": "Asri Çubukcu, TDV: Çakmak",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/cakmak-el-melikuz-zahir",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-famagusta",
+      "title": "Michel Balard: Les mercenaires de Famagouste sous domination génoise au XVe siècle (2015)",
+      "publisher": "Académie des Inscriptions et Belles-Lettres / Persée",
+      "url": "https://www.persee.fr/doc/crai_0065-0536_2015_num_159_3_94859",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-E9",
+      "title": "Rosemarie Quiring-Zoche, Iranica: Aq Qoyunlu",
+      "publisher": "Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/aq-qoyunlu-confederation/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-mamluk-region",
+      "title": "Memlükler (1250–1517): Egypt, Syria and Hejaz",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/memlukler",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-tver",
+      "title": "Tverė",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/tvere/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-ryazan",
+      "title": "Riazanė",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/riazane/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-ivan",
+      "title": "Ivanas III: annexation chronology",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/ivanas-iii/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-anatolia",
+      "title": "Anatolia and the Caucasus, 1400–1600",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/ht/08/waa",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-istanbul",
+      "title": "İstanbul: Byzantine and Ottoman periods",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/istanbul",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-morea",
+      "title": "Archaeological Site of Mystras",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/511",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-wallachia",
+      "title": "Eflak, medieval chronology",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/eflak",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-pskov",
+      "title": "Pskovo istorija",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/pskovo-istorija/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-rhodes",
+      "title": "Medieval City of Rhodes",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/493",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-crimea",
+      "title": "Halil İnalcık: Kırım",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/kirim",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-kazan",
+      "title": "İsmail Türkoğlu: Kazan Hanlığı",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/kazan-hanligi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-ramazan",
+      "title": "Faruk Sümer: Ramazanoğulları",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/ramazanogullari",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-serbia",
+      "title": "Sırbistan, medieval history including Hungarian Belgrade",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/sirbistan",
+      "reuse": "facts-only-reference"
+    }
+  ]
+}

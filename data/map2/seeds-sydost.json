@@ -1,0 +1,4237 @@
+{
+ "region": "sydost",
+ "countries": [
+  {
+   "id": "moldavia",
+   "name": {
+    "sv": "Moldavien",
+    "en": "Moldavia"
+   },
+   "color": "#c08a4e",
+   "note": "Furstendömet Moldavien under Stefan II, som 1443 avsatte och bländade brodern Ilie och regerade ensam."
+  },
+  {
+   "id": "kastrioti",
+   "name": {
+    "sv": "Kastrioti",
+    "en": "Kastrioti"
+   },
+   "color": "#a8483e",
+   "note": "Skanderbeg (Gjergj Kastrioti) bröt med osmanerna i november 1443 och tog Kruja; Lezhëförbundet bildades först i mars 1444."
+  },
+  {
+   "id": "epirus",
+   "name": {
+    "sv": "Despotatet Epirus",
+    "en": "Despotate of Epirus"
+   },
+   "color": "#5f8f73",
+   "note": "Carlo II Tocco, despot i Arta och greve palatin av Kefalonia och Zakynthos; Arta föll till osmanerna 1449."
+  },
+  {
+   "id": "athens",
+   "name": {
+    "sv": "Hertigdömet Aten",
+    "en": "Duchy of Athens"
+   },
+   "color": "#c9a24a",
+   "note": "Hertigdömet under Nerio II Acciaioli, osmansk skattskyldig vasall."
+  },
+  {
+   "id": "naxos",
+   "name": {
+    "sv": "Hertigdömet Arkipelagen",
+    "en": "Duchy of the Archipelago"
+   },
+   "color": "#4f7fa3",
+   "note": "Hertigdömet Naxos under Giacomo II Crispo (1437–1447), i praktiken under venetianskt beskydd."
+  },
+  {
+   "id": "hum",
+   "name": {
+    "sv": "Hum (Kosača)",
+    "en": "Hum (Kosača)"
+   },
+   "color": "#7b5aa0",
+   "note": "Stjepan Vukčić Kosačas länder i Hum, formellt under Bosniens krona men i öppen strid med kung Stefan Tomaš 1443–1446."
+  },
+  {
+   "id": "shirvan",
+   "name": {
+    "sv": "Shirvan",
+    "en": "Shirvan"
+   },
+   "color": "#b5677a",
+   "note": "Shirvanshahernas rike under Khalilullah I (1417–1465) med Shamakhi som huvudstad."
+  },
+  {
+   "id": "hejaz",
+   "name": {
+    "sv": "Sharifatet Mecka",
+    "en": "Sharifate of Mecca"
+   },
+   "color": "#5a9a8a",
+   "note": "Shariferna i Mecka styrde Hejaz som mamlukiska vasaller."
+  },
+  {
+   "id": "hormuz",
+   "name": {
+    "sv": "Hormuz",
+    "en": "Hormuz"
+   },
+   "color": "#3f8fa0",
+   "note": "Kungadömet Hormuz, handelsrike på ön Hormuz med kuster och öar i Persiska viken."
+  },
+  {
+   "id": "nabhanids",
+   "name": {
+    "sv": "Nabhaniderna",
+    "en": "Nabhanids"
+   },
+   "color": "#a0703c",
+   "note": "Nabhanidiska kungar i Omans inland med säte i Bahla; kuststäderna lydde Hormuz."
+  },
+  {
+   "id": "zaydi-imamate",
+   "name": {
+    "sv": "Zayditiska imamatet",
+    "en": "Zaydi Imamate"
+   },
+   "color": "#6e8a3a",
+   "note": "Zayditiska imamer i Jemens nordliga högland med fäste i Sa’da."
+  },
+  {
+   "id": "mushasha",
+   "name": {
+    "sv": "Musha’sha’",
+    "en": "Musha'sha'"
+   },
+   "color": "#8c5a3c",
+   "note": "Shiitiskt furstendöme i Khuzistan grundat av Muhammad ibn Falah kring 1440 med säte i Hoveyzeh."
+  },
+  {
+   "id": "gilan",
+   "name": {
+    "sv": "Gilan",
+    "en": "Gilan"
+   },
+   "color": "#4e9c6e",
+   "note": "Kar-Kiya-sayyiderna i Lahijan (östra Gilan), lokal dynasti under timuridisk överhöghet."
+  },
+  {
+   "id": "mazandaran",
+   "name": {
+    "sv": "Mazandaran",
+    "en": "Mazandaran"
+   },
+   "color": "#7f9c48",
+   "note": "Marashi-sayyiderna i Mazandaran, lokal dynasti under timuridisk överhöghet."
+  },
+  {
+   "id": "jabrids",
+   "name": {
+    "sv": "Jabriderna",
+    "en": "Jabrids"
+   },
+   "color": "#c07a5a",
+   "note": "Beduinsk dynasti i al-Hasa; tidpunkten för maktövertagandet från Jarwaniderna är osäker."
+  },
+  {
+   "id": "kathiri",
+   "name": {
+    "sv": "Kathiri",
+    "en": "Kathiri"
+   },
+   "color": "#b08a5a",
+   "note": "Kathiriska sultaner i Hadramawt med fäste i Tarim och Shibam."
+  }
+ ],
+ "provinces": [
+  {
+   "id": "constantinople",
+   "name": {
+    "sv": "Konstantinopel",
+    "en": "Constantinople"
+   },
+   "town": "Konstantinopel",
+   "lonLat": [
+    28.97,
+    41.01
+   ],
+   "owner": "byzantium",
+   "confidence": "hög"
+  },
+  {
+   "id": "selymbria",
+   "name": {
+    "sv": "Selymbria",
+    "en": "Selymbria"
+   },
+   "town": "Selymbria",
+   "lonLat": [
+    28.25,
+    41.08
+   ],
+   "owner": "byzantium",
+   "confidence": "hög"
+  },
+  {
+   "id": "mesembria",
+   "name": {
+    "sv": "Mesembria",
+    "en": "Mesembria"
+   },
+   "town": "Mesembria",
+   "lonLat": [
+    27.73,
+    42.66
+   ],
+   "owner": "byzantium",
+   "confidence": "medel",
+   "note": "Mesembria och Anchialos hörde till Bysans fram till 1453 enligt de flesta framställningar; gränsen mot osmanskt land är oklar."
+  },
+  {
+   "id": "lemnos",
+   "name": {
+    "sv": "Lemnos",
+    "en": "Lemnos"
+   },
+   "town": "Myrina",
+   "lonLat": [
+    25.06,
+    39.87
+   ],
+   "owner": "byzantium",
+   "confidence": "medel",
+   "note": "Lemnos var bysantinskt men under inflytande av Gattilusio, som tog över ön först senare på 1450-talet."
+  },
+  {
+   "id": "edirne",
+   "name": {
+    "sv": "Adrianopel",
+    "en": "Adrianople"
+   },
+   "town": "Adrianopel",
+   "lonLat": [
+    26.56,
+    41.68
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "rodosto",
+   "name": {
+    "sv": "Rodosto",
+    "en": "Rhaedestus"
+   },
+   "town": "Rodosto",
+   "lonLat": [
+    27.51,
+    40.98
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "gallipoli",
+   "name": {
+    "sv": "Gallipoli",
+    "en": "Gallipoli"
+   },
+   "town": "Gallipoli",
+   "lonLat": [
+    26.67,
+    40.41
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "ainos",
+   "name": {
+    "sv": "Ainos",
+    "en": "Ainos"
+   },
+   "town": "Ainos",
+   "lonLat": [
+    26.08,
+    40.73
+   ],
+   "owner": "genoa",
+   "confidence": "medel",
+   "note": "Ainos styrdes av Palamede Gattilusio, genuesisk herre under osmansk tributplikt; räknas till Genua som Lesbos."
+  },
+  {
+   "id": "komotini",
+   "name": {
+    "sv": "Rhodope",
+    "en": "Rhodope"
+   },
+   "town": "Gümülcine",
+   "lonLat": [
+    25.4,
+    41.12
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "philippopolis",
+   "name": {
+    "sv": "Filippopel",
+    "en": "Philippopolis"
+   },
+   "town": "Filippopel",
+   "lonLat": [
+    24.75,
+    42.15
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "zagora",
+   "name": {
+    "sv": "Zagora",
+    "en": "Zagora"
+   },
+   "town": "Eski Zağra",
+   "lonLat": [
+    25.63,
+    42.42
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "sofia",
+   "name": {
+    "sv": "Sofia",
+    "en": "Sofia"
+   },
+   "town": "Sofia",
+   "lonLat": [
+    23.32,
+    42.7
+   ],
+   "owner": "ottomans",
+   "confidence": "medel",
+   "note": "Hunyadis långa fälttåg tog Sofia i december 1443 men drog sig tillbaka över Balkanbergen före nyåret; staden förblev osmansk."
+  },
+  {
+   "id": "kyustendil",
+   "name": {
+    "sv": "Velbazjd",
+    "en": "Velbazhd"
+   },
+   "town": "Köstendil",
+   "lonLat": [
+    22.69,
+    42.28
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "vidin",
+   "name": {
+    "sv": "Vidin",
+    "en": "Vidin"
+   },
+   "town": "Vidin",
+   "lonLat": [
+    22.88,
+    43.99
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "nikopol",
+   "name": {
+    "sv": "Nikopolis",
+    "en": "Nicopolis"
+   },
+   "town": "Nikopolis",
+   "lonLat": [
+    24.89,
+    43.7
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "tarnovo",
+   "name": {
+    "sv": "Tarnovo",
+    "en": "Tarnovo"
+   },
+   "town": "Tarnovo",
+   "lonLat": [
+    25.63,
+    43.08
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "shumen",
+   "name": {
+    "sv": "Sjumen",
+    "en": "Shumen"
+   },
+   "town": "Sjumen",
+   "lonLat": [
+    26.93,
+    43.27
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "varna",
+   "name": {
+    "sv": "Varna",
+    "en": "Varna"
+   },
+   "town": "Varna",
+   "lonLat": [
+    27.91,
+    43.21
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "silistra",
+   "name": {
+    "sv": "Silistra",
+    "en": "Silistra"
+   },
+   "town": "Silistra",
+   "lonLat": [
+    27.26,
+    44.12
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "dobruja",
+   "name": {
+    "sv": "Dobrudzja",
+    "en": "Dobruja"
+   },
+   "town": "Babadağ",
+   "lonLat": [
+    28.71,
+    44.89
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "thessalonica",
+   "name": {
+    "sv": "Thessalonike",
+    "en": "Thessalonica"
+   },
+   "town": "Saloniki",
+   "lonLat": [
+    22.94,
+    40.64
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "serres",
+   "name": {
+    "sv": "Serres",
+    "en": "Serres"
+   },
+   "town": "Serres",
+   "lonLat": [
+    23.55,
+    41.09
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "christoupolis",
+   "name": {
+    "sv": "Christoupolis",
+    "en": "Christoupolis"
+   },
+   "town": "Christoupolis",
+   "lonLat": [
+    24.41,
+    40.94
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "chalcidice",
+   "name": {
+    "sv": "Chalkidike",
+    "en": "Chalcidice"
+   },
+   "town": "Kassandreia",
+   "lonLat": [
+    23.33,
+    40.27
+   ],
+   "owner": "ottomans",
+   "confidence": "medel",
+   "note": "Halvön med Athos var osmansk sedan 1430; klostren på Athos hade eget självstyre under sultanen."
+  },
+  {
+   "id": "veria",
+   "name": {
+    "sv": "Bottiaia",
+    "en": "Bottiaea"
+   },
+   "town": "Veria",
+   "lonLat": [
+    22.2,
+    40.52
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "kastoria",
+   "name": {
+    "sv": "Kastoria",
+    "en": "Kastoria"
+   },
+   "town": "Kastoria",
+   "lonLat": [
+    21.27,
+    40.52
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "pelagonia",
+   "name": {
+    "sv": "Pelagonien",
+    "en": "Pelagonia"
+   },
+   "town": "Monastir",
+   "lonLat": [
+    21.33,
+    41.03
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "ohrid",
+   "name": {
+    "sv": "Ohrid",
+    "en": "Ohrid"
+   },
+   "town": "Ohrid",
+   "lonLat": [
+    20.8,
+    41.12
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "skopje",
+   "name": {
+    "sv": "Skopje",
+    "en": "Skopje"
+   },
+   "town": "Üsküb",
+   "lonLat": [
+    21.43,
+    42
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "stip",
+   "name": {
+    "sv": "Štip",
+    "en": "Štip"
+   },
+   "town": "Štip",
+   "lonLat": [
+    22.19,
+    41.74
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "larissa",
+   "name": {
+    "sv": "Thessalien",
+    "en": "Thessaly"
+   },
+   "town": "Larissa",
+   "lonLat": [
+    22.42,
+    39.64
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "trikala",
+   "name": {
+    "sv": "Trikala",
+    "en": "Trikala"
+   },
+   "town": "Trikala",
+   "lonLat": [
+    21.77,
+    39.55
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "magnesia-thessaly",
+   "name": {
+    "sv": "Magnesia",
+    "en": "Magnesia"
+   },
+   "town": "Volos",
+   "lonLat": [
+    22.95,
+    39.36
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "salona",
+   "name": {
+    "sv": "Salona",
+    "en": "Salona"
+   },
+   "town": "Salona",
+   "lonLat": [
+    22.38,
+    38.53
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "thebes",
+   "name": {
+    "sv": "Boiotien",
+    "en": "Boeotia"
+   },
+   "town": "Thebe",
+   "lonLat": [
+    23.32,
+    38.32
+   ],
+   "owner": "athens",
+   "confidence": "hög"
+  },
+  {
+   "id": "attica",
+   "name": {
+    "sv": "Attika",
+    "en": "Attica"
+   },
+   "town": "Athen",
+   "lonLat": [
+    23.73,
+    37.97
+   ],
+   "owner": "athens",
+   "confidence": "hög"
+  },
+  {
+   "id": "negroponte",
+   "name": {
+    "sv": "Negroponte",
+    "en": "Negroponte"
+   },
+   "town": "Negroponte",
+   "lonLat": [
+    23.6,
+    38.46
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "ioannina",
+   "name": {
+    "sv": "Epirus",
+    "en": "Epirus"
+   },
+   "town": "Ioannina",
+   "lonLat": [
+    20.85,
+    39.66
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "arta",
+   "name": {
+    "sv": "Arta",
+    "en": "Arta"
+   },
+   "town": "Arta",
+   "lonLat": [
+    20.98,
+    39.16
+   ],
+   "owner": "epirus",
+   "confidence": "hög"
+  },
+  {
+   "id": "acarnania",
+   "name": {
+    "sv": "Akarnanien",
+    "en": "Acarnania"
+   },
+   "town": "Angelokastron",
+   "lonLat": [
+    21.32,
+    38.56
+   ],
+   "owner": "epirus",
+   "confidence": "medel",
+   "note": "Tocco höll Angelokastron och Vonitsa i Akarnanien, men osmanska räder hade redan krympt området."
+  },
+  {
+   "id": "argyrokastron",
+   "name": {
+    "sv": "Argyrokastron",
+    "en": "Gjirokastër"
+   },
+   "town": "Argyrokastron",
+   "lonLat": [
+    20.14,
+    40.08
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "valona",
+   "name": {
+    "sv": "Valona",
+    "en": "Vlorë"
+   },
+   "town": "Valona",
+   "lonLat": [
+    19.49,
+    40.47
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "berat",
+   "name": {
+    "sv": "Berat",
+    "en": "Berat"
+   },
+   "town": "Berat",
+   "lonLat": [
+    19.95,
+    40.7
+   ],
+   "owner": "ottomans",
+   "confidence": "medel",
+   "note": "Mellersta Albanien låg under sandjaken Albanien, men Arianiti-familjen höll delar av bergsbygden i uppror."
+  },
+  {
+   "id": "durazzo",
+   "name": {
+    "sv": "Durazzo",
+    "en": "Durrës"
+   },
+   "town": "Durazzo",
+   "lonLat": [
+    19.45,
+    41.31
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "kruja",
+   "name": {
+    "sv": "Kruja",
+    "en": "Krujë"
+   },
+   "town": "Kruja",
+   "lonLat": [
+    19.79,
+    41.51
+   ],
+   "owner": "kastrioti",
+   "confidence": "medel",
+   "note": "Skanderbeg intog Kruja i slutet av november 1443 och höll den den 1 januari 1444; övriga albanska herrar anslöt i Lezhë först i mars."
+  },
+  {
+   "id": "alessio",
+   "name": {
+    "sv": "Alessio",
+    "en": "Lezhë"
+   },
+   "town": "Alessio",
+   "lonLat": [
+    19.64,
+    41.78
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "scutari",
+   "name": {
+    "sv": "Scutari",
+    "en": "Shkodër"
+   },
+   "town": "Scutari",
+   "lonLat": [
+    19.51,
+    42.07
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "antivari",
+   "name": {
+    "sv": "Antivari",
+    "en": "Bar"
+   },
+   "town": "Antivari",
+   "lonLat": [
+    19.1,
+    42.09
+   ],
+   "owner": "venice",
+   "confidence": "medel",
+   "note": "Venedig tog Antivari och kusten i Zeta 1443 efter att despoten förlorat Serbien."
+  },
+  {
+   "id": "cattaro",
+   "name": {
+    "sv": "Cattaro",
+    "en": "Kotor"
+   },
+   "town": "Cattaro",
+   "lonLat": [
+    18.77,
+    42.42
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "zeta",
+   "name": {
+    "sv": "Zeta",
+    "en": "Zeta"
+   },
+   "town": "Žabljak",
+   "lonLat": [
+    19.15,
+    42.32
+   ],
+   "owner": "hum",
+   "confidence": "låg",
+   "note": "Övre Zeta togs av Stjepan Vukčić Kosača efter Serbiens fall 1441; lokala herrar som Crnojević bytte sida och Venedig gjorde anspråk."
+  },
+  {
+   "id": "jajce",
+   "name": {
+    "sv": "Övre Bosnien",
+    "en": "Upper Bosnia"
+   },
+   "town": "Jajce",
+   "lonLat": [
+    17.27,
+    44.34
+   ],
+   "owner": "bosnia",
+   "confidence": "hög"
+  },
+  {
+   "id": "bobovac",
+   "name": {
+    "sv": "Bosnien",
+    "en": "Bosnia"
+   },
+   "town": "Bobovac",
+   "lonLat": [
+    18.23,
+    44.1
+   ],
+   "owner": "bosnia",
+   "confidence": "hög"
+  },
+  {
+   "id": "usora",
+   "name": {
+    "sv": "Usora",
+    "en": "Usora"
+   },
+   "town": "Soli",
+   "lonLat": [
+    18.67,
+    44.54
+   ],
+   "owner": "bosnia",
+   "confidence": "medel",
+   "note": "Usora och Soli var bosniska men gränsade mot ungerska banat och osmanska räder; Srebrenica i öster var omstritt mellan Bosnien och osmanerna."
+  },
+  {
+   "id": "hum",
+   "name": {
+    "sv": "Hum",
+    "en": "Hum"
+   },
+   "town": "Blagaj",
+   "lonLat": [
+    17.88,
+    43.26
+   ],
+   "owner": "hum",
+   "confidence": "medel",
+   "note": "Kosača var formellt vasall under Bosnien men förde krig mot kungen 1443–1446 och räknas som egen ägare."
+  },
+  {
+   "id": "upper-drina",
+   "name": {
+    "sv": "Övre Drina",
+    "en": "Upper Drina"
+   },
+   "town": "Foča",
+   "lonLat": [
+    18.78,
+    43.51
+   ],
+   "owner": "hum",
+   "confidence": "medel",
+   "note": "Övre Drina med Foča hörde till Kosačas länder; den exakta gränsen mot Pavlovićs och osmanska områden är osäker."
+  },
+  {
+   "id": "belgrade",
+   "name": {
+    "sv": "Belgrad",
+    "en": "Belgrade"
+   },
+   "town": "Belgrad",
+   "lonLat": [
+    20.46,
+    44.82
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "smederevo",
+   "name": {
+    "sv": "Smederevo",
+    "en": "Smederevo"
+   },
+   "town": "Smederevo",
+   "lonLat": [
+    20.93,
+    44.66
+   ],
+   "owner": "ottomans",
+   "confidence": "medel",
+   "note": "Despotatets huvudstad föll 1439 och återlämnades till Đurađ Branković först genom freden i Szeged sommaren 1444."
+  },
+  {
+   "id": "rudnik",
+   "name": {
+    "sv": "Šumadija",
+    "en": "Šumadija"
+   },
+   "town": "Rudnik",
+   "lonLat": [
+    20.51,
+    44.13
+   ],
+   "owner": "ottomans",
+   "confidence": "medel",
+   "note": "Serbien var osmanskt från 1439–1441 till Szegedfreden; korsfararna 1443 höll inget land kvar i januari 1444."
+  },
+  {
+   "id": "uzice",
+   "name": {
+    "sv": "Užice",
+    "en": "Užice"
+   },
+   "town": "Užice",
+   "lonLat": [
+    19.85,
+    43.86
+   ],
+   "owner": "ottomans",
+   "confidence": "medel",
+   "note": "Västra Serbien var osmanskt fram till Szegedfreden 1444."
+  },
+  {
+   "id": "krusevac",
+   "name": {
+    "sv": "Kruševac",
+    "en": "Kruševac"
+   },
+   "town": "Kruševac",
+   "lonLat": [
+    21.33,
+    43.58
+   ],
+   "owner": "ottomans",
+   "confidence": "medel",
+   "note": "Serbien var osmanskt fram till Szegedfreden 1444."
+  },
+  {
+   "id": "nis",
+   "name": {
+    "sv": "Niš",
+    "en": "Niš"
+   },
+   "town": "Niš",
+   "lonLat": [
+    21.9,
+    43.32
+   ],
+   "owner": "ottomans",
+   "confidence": "medel",
+   "note": "Hunyadi segrade vid Niš i november 1443 men staden hölls inte; osmanerna kontrollerade den i januari 1444."
+  },
+  {
+   "id": "ras",
+   "name": {
+    "sv": "Raška",
+    "en": "Raška"
+   },
+   "town": "Ras",
+   "lonLat": [
+    20.51,
+    43.14
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "novo-brdo",
+   "name": {
+    "sv": "Novo Brdo",
+    "en": "Novo Brdo"
+   },
+   "town": "Novo Brdo",
+   "lonLat": [
+    21.43,
+    42.61
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "pec",
+   "name": {
+    "sv": "Metochien",
+    "en": "Metohija"
+   },
+   "town": "Peć",
+   "lonLat": [
+    20.29,
+    42.66
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "prizren",
+   "name": {
+    "sv": "Prizren",
+    "en": "Prizren"
+   },
+   "town": "Prizren",
+   "lonLat": [
+    20.74,
+    42.21
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "syrmia",
+   "name": {
+    "sv": "Syrmien",
+    "en": "Syrmia"
+   },
+   "town": "Szávaszentdemeter",
+   "lonLat": [
+    19.61,
+    44.97
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "bacs",
+   "name": {
+    "sv": "Bács",
+    "en": "Bács"
+   },
+   "town": "Bács",
+   "lonLat": [
+    19.24,
+    45.39
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "torontal",
+   "name": {
+    "sv": "Torontál",
+    "en": "Torontál"
+   },
+   "town": "Becskerek",
+   "lonLat": [
+    20.39,
+    45.38
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "temes",
+   "name": {
+    "sv": "Temes",
+    "en": "Temes"
+   },
+   "town": "Temesvár",
+   "lonLat": [
+    21.23,
+    45.75
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "szoreny",
+   "name": {
+    "sv": "Szörény",
+    "en": "Severin"
+   },
+   "town": "Szörény",
+   "lonLat": [
+    22.66,
+    44.63
+   ],
+   "owner": "hungary",
+   "confidence": "medel",
+   "note": "Banatet Szörény var ungerskt men utsatt för osmanska räder och tidvis utlänat till valakiska furstar."
+  },
+  {
+   "id": "bihar",
+   "name": {
+    "sv": "Bihar",
+    "en": "Bihar"
+   },
+   "town": "Nagyvárad",
+   "lonLat": [
+    21.92,
+    47.06
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "szatmar",
+   "name": {
+    "sv": "Szatmár",
+    "en": "Szatmár"
+   },
+   "town": "Szatmár",
+   "lonLat": [
+    22.88,
+    47.79
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "maramaros",
+   "name": {
+    "sv": "Máramaros",
+    "en": "Maramureș"
+   },
+   "town": "Máramarossziget",
+   "lonLat": [
+    23.89,
+    47.93
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "kolozs",
+   "name": {
+    "sv": "Kolozs",
+    "en": "Cluj"
+   },
+   "town": "Kolozsvár",
+   "lonLat": [
+    23.59,
+    46.77
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "alba",
+   "name": {
+    "sv": "Fehér",
+    "en": "Alba"
+   },
+   "town": "Gyulafehérvár",
+   "lonLat": [
+    23.58,
+    46.07
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "szeklerland",
+   "name": {
+    "sv": "Szeklerland",
+    "en": "Székely Land"
+   },
+   "town": "Marosvásárhely",
+   "lonLat": [
+    24.56,
+    46.54
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "hermannstadt",
+   "name": {
+    "sv": "Hermannstadt",
+    "en": "Sibiu"
+   },
+   "town": "Hermannstadt",
+   "lonLat": [
+    24.15,
+    45.79
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "burzenland",
+   "name": {
+    "sv": "Burzenland",
+    "en": "Burzenland"
+   },
+   "town": "Kronstadt",
+   "lonLat": [
+    25.59,
+    45.65
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "tirgoviste",
+   "name": {
+    "sv": "Valakiet",
+    "en": "Wallachia"
+   },
+   "town": "Târgoviște",
+   "lonLat": [
+    25.46,
+    44.93
+   ],
+   "owner": "wallachia",
+   "confidence": "hög"
+  },
+  {
+   "id": "arges",
+   "name": {
+    "sv": "Argeș",
+    "en": "Argeș"
+   },
+   "town": "Argeș",
+   "lonLat": [
+    24.68,
+    45.14
+   ],
+   "owner": "wallachia",
+   "confidence": "hög"
+  },
+  {
+   "id": "oltenia",
+   "name": {
+    "sv": "Oltenien",
+    "en": "Oltenia"
+   },
+   "town": "Craiova",
+   "lonLat": [
+    23.8,
+    44.32
+   ],
+   "owner": "wallachia",
+   "confidence": "hög"
+  },
+  {
+   "id": "buzau",
+   "name": {
+    "sv": "Buzău",
+    "en": "Buzău"
+   },
+   "town": "Buzău",
+   "lonLat": [
+    26.82,
+    45.15
+   ],
+   "owner": "wallachia",
+   "confidence": "hög"
+  },
+  {
+   "id": "braila",
+   "name": {
+    "sv": "Brăila",
+    "en": "Brăila"
+   },
+   "town": "Brăila",
+   "lonLat": [
+    27.96,
+    45.27
+   ],
+   "owner": "wallachia",
+   "confidence": "hög"
+  },
+  {
+   "id": "suceava",
+   "name": {
+    "sv": "Moldavien",
+    "en": "Moldavia"
+   },
+   "town": "Suceava",
+   "lonLat": [
+    26.25,
+    47.65
+   ],
+   "owner": "moldavia",
+   "confidence": "hög"
+  },
+  {
+   "id": "roman",
+   "name": {
+    "sv": "Roman",
+    "en": "Roman"
+   },
+   "town": "Roman",
+   "lonLat": [
+    26.92,
+    46.92
+   ],
+   "owner": "moldavia",
+   "confidence": "hög"
+  },
+  {
+   "id": "iasi",
+   "name": {
+    "sv": "Iași",
+    "en": "Iași"
+   },
+   "town": "Iași",
+   "lonLat": [
+    27.59,
+    47.16
+   ],
+   "owner": "moldavia",
+   "confidence": "hög"
+  },
+  {
+   "id": "barlad",
+   "name": {
+    "sv": "Tutova",
+    "en": "Tutova"
+   },
+   "town": "Bârlad",
+   "lonLat": [
+    27.67,
+    46.23
+   ],
+   "owner": "moldavia",
+   "confidence": "hög"
+  },
+  {
+   "id": "soroca",
+   "name": {
+    "sv": "Soroca",
+    "en": "Soroca"
+   },
+   "town": "Soroca",
+   "lonLat": [
+    28.3,
+    48.16
+   ],
+   "owner": "moldavia",
+   "confidence": "hög"
+  },
+  {
+   "id": "orhei",
+   "name": {
+    "sv": "Orhei",
+    "en": "Orhei"
+   },
+   "town": "Orhei",
+   "lonLat": [
+    28.82,
+    47.38
+   ],
+   "owner": "moldavia",
+   "confidence": "hög"
+  },
+  {
+   "id": "tighina",
+   "name": {
+    "sv": "Tighina",
+    "en": "Tighina"
+   },
+   "town": "Tighina",
+   "lonLat": [
+    29.47,
+    46.83
+   ],
+   "owner": "moldavia",
+   "confidence": "hög"
+  },
+  {
+   "id": "mystras",
+   "name": {
+    "sv": "Lakonien",
+    "en": "Laconia"
+   },
+   "town": "Mistra",
+   "lonLat": [
+    22.37,
+    37.07
+   ],
+   "owner": "morea",
+   "confidence": "hög"
+  },
+  {
+   "id": "monemvasia",
+   "name": {
+    "sv": "Monemvasia",
+    "en": "Monemvasia"
+   },
+   "town": "Monemvasia",
+   "lonLat": [
+    23.05,
+    36.69
+   ],
+   "owner": "morea",
+   "confidence": "hög"
+  },
+  {
+   "id": "messenia",
+   "name": {
+    "sv": "Messenien",
+    "en": "Messenia"
+   },
+   "town": "Androusa",
+   "lonLat": [
+    21.93,
+    37.13
+   ],
+   "owner": "morea",
+   "confidence": "hög"
+  },
+  {
+   "id": "corinth",
+   "name": {
+    "sv": "Korinth",
+    "en": "Corinth"
+   },
+   "town": "Korinth",
+   "lonLat": [
+    22.93,
+    37.91
+   ],
+   "owner": "morea",
+   "confidence": "hög"
+  },
+  {
+   "id": "patras",
+   "name": {
+    "sv": "Achaia",
+    "en": "Achaea"
+   },
+   "town": "Patras",
+   "lonLat": [
+    21.73,
+    38.25
+   ],
+   "owner": "morea",
+   "confidence": "medel",
+   "note": "Patras var bysantinskt sedan 1430; venetianska Lepanto på norra stranden ligger för nära för en egen ort och får ingen egen provins."
+  },
+  {
+   "id": "elis",
+   "name": {
+    "sv": "Elis",
+    "en": "Elis"
+   },
+   "town": "Glarentza",
+   "lonLat": [
+    21.24,
+    37.92
+   ],
+   "owner": "morea",
+   "confidence": "hög"
+  },
+  {
+   "id": "nauplia",
+   "name": {
+    "sv": "Argolis",
+    "en": "Argolis"
+   },
+   "town": "Nauplion",
+   "lonLat": [
+    22.8,
+    37.57
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "modon",
+   "name": {
+    "sv": "Modon och Koron",
+    "en": "Modon and Coron"
+   },
+   "town": "Modon",
+   "lonLat": [
+    21.7,
+    36.82
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "corfu",
+   "name": {
+    "sv": "Korfu",
+    "en": "Corfu"
+   },
+   "town": "Korfu",
+   "lonLat": [
+    19.92,
+    39.62
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "leucas",
+   "name": {
+    "sv": "Santa Maura",
+    "en": "Leucas"
+   },
+   "town": "Santa Maura",
+   "lonLat": [
+    20.71,
+    38.83
+   ],
+   "owner": "epirus",
+   "confidence": "hög"
+  },
+  {
+   "id": "cephalonia",
+   "name": {
+    "sv": "Kefalonia",
+    "en": "Cephalonia"
+   },
+   "town": "Sankt Georg",
+   "lonLat": [
+    20.55,
+    38.13
+   ],
+   "owner": "epirus",
+   "confidence": "hög"
+  },
+  {
+   "id": "zante",
+   "name": {
+    "sv": "Zakynthos",
+    "en": "Zante"
+   },
+   "town": "Zakynthos",
+   "lonLat": [
+    20.9,
+    37.78
+   ],
+   "owner": "epirus",
+   "confidence": "hög"
+  },
+  {
+   "id": "cerigo",
+   "name": {
+    "sv": "Cerigo",
+    "en": "Cerigo"
+   },
+   "town": "Cerigo",
+   "lonLat": [
+    22.99,
+    36.15
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "naxos",
+   "name": {
+    "sv": "Naxos",
+    "en": "Naxos"
+   },
+   "town": "Naxos",
+   "lonLat": [
+    25.38,
+    37.1
+   ],
+   "owner": "naxos",
+   "confidence": "hög"
+  },
+  {
+   "id": "andros",
+   "name": {
+    "sv": "Andros",
+    "en": "Andros"
+   },
+   "town": "Andros",
+   "lonLat": [
+    24.94,
+    37.84
+   ],
+   "owner": "naxos",
+   "confidence": "medel",
+   "note": "Andros styrdes av släkten Sommaripa som vasaller under hertigen av Naxos."
+  },
+  {
+   "id": "milos",
+   "name": {
+    "sv": "Milos",
+    "en": "Milos"
+   },
+   "town": "Milos",
+   "lonLat": [
+    24.43,
+    36.73
+   ],
+   "owner": "naxos",
+   "confidence": "hög"
+  },
+  {
+   "id": "tinos",
+   "name": {
+    "sv": "Tinos",
+    "en": "Tinos"
+   },
+   "town": "Tinos",
+   "lonLat": [
+    25.15,
+    37.54
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "thasos",
+   "name": {
+    "sv": "Thasos",
+    "en": "Thasos"
+   },
+   "town": "Thasos",
+   "lonLat": [
+    24.71,
+    40.78
+   ],
+   "owner": "genoa",
+   "confidence": "medel",
+   "note": "Thasos innehades av Gattilusio i Ainos; räknas till Genua som de andra Gattilusio-öarna."
+  },
+  {
+   "id": "lesbos",
+   "name": {
+    "sv": "Lesbos",
+    "en": "Lesbos"
+   },
+   "town": "Mytilene",
+   "lonLat": [
+    26.56,
+    39.11
+   ],
+   "owner": "genoa",
+   "confidence": "medel",
+   "note": "Lesbos var Gattilusio-familjens herradöme under bysantinsk och osmansk överhöghet; räknas här till Genua."
+  },
+  {
+   "id": "chios",
+   "name": {
+    "sv": "Chios",
+    "en": "Chios"
+   },
+   "town": "Chios",
+   "lonLat": [
+    26.14,
+    38.37
+   ],
+   "owner": "genoa",
+   "confidence": "hög"
+  },
+  {
+   "id": "samos",
+   "name": {
+    "sv": "Samos",
+    "en": "Samos"
+   },
+   "town": "Samos",
+   "lonLat": [
+    26.97,
+    37.69
+   ],
+   "owner": "genoa",
+   "confidence": "medel",
+   "note": "Samos lydde under Maonan på Chios men var glest befolkat efter turkiska räder."
+  },
+  {
+   "id": "kos",
+   "name": {
+    "sv": "Kos",
+    "en": "Kos"
+   },
+   "town": "Narangia",
+   "lonLat": [
+    27.29,
+    36.89
+   ],
+   "owner": "rhodes",
+   "confidence": "hög"
+  },
+  {
+   "id": "rhodes",
+   "name": {
+    "sv": "Rhodos",
+    "en": "Rhodes"
+   },
+   "town": "Rhodos",
+   "lonLat": [
+    28.22,
+    36.44
+   ],
+   "owner": "rhodes",
+   "confidence": "hög"
+  },
+  {
+   "id": "karpathos",
+   "name": {
+    "sv": "Scarpanto",
+    "en": "Karpathos"
+   },
+   "town": "Scarpanto",
+   "lonLat": [
+    27.21,
+    35.51
+   ],
+   "owner": "venice",
+   "confidence": "medel",
+   "note": "Scarpanto ägdes av den venetianska släkten Cornaro under Venedigs överhöghet."
+  },
+  {
+   "id": "chania",
+   "name": {
+    "sv": "Chania",
+    "en": "Chania"
+   },
+   "town": "La Canea",
+   "lonLat": [
+    24.02,
+    35.51
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "candia",
+   "name": {
+    "sv": "Candia",
+    "en": "Candia"
+   },
+   "town": "Candia",
+   "lonLat": [
+    25.13,
+    35.34
+   ],
+   "owner": "venice",
+   "confidence": "hög"
+  },
+  {
+   "id": "nicosia",
+   "name": {
+    "sv": "Nicosia",
+    "en": "Nicosia"
+   },
+   "town": "Nicosia",
+   "lonLat": [
+    33.36,
+    35.17
+   ],
+   "owner": "cyprus",
+   "confidence": "hög"
+  },
+  {
+   "id": "famagusta",
+   "name": {
+    "sv": "Famagusta",
+    "en": "Famagusta"
+   },
+   "town": "Famagusta",
+   "lonLat": [
+    33.94,
+    35.12
+   ],
+   "owner": "genoa",
+   "confidence": "hög"
+  },
+  {
+   "id": "limassol",
+   "name": {
+    "sv": "Limassol",
+    "en": "Limassol"
+   },
+   "town": "Limassol",
+   "lonLat": [
+    33.04,
+    34.68
+   ],
+   "owner": "cyprus",
+   "confidence": "hög"
+  },
+  {
+   "id": "paphos",
+   "name": {
+    "sv": "Pafos",
+    "en": "Paphos"
+   },
+   "town": "Pafos",
+   "lonLat": [
+    32.42,
+    34.77
+   ],
+   "owner": "cyprus",
+   "confidence": "hög"
+  },
+  {
+   "id": "bithynia",
+   "name": {
+    "sv": "Bithynien",
+    "en": "Bithynia"
+   },
+   "town": "Bursa",
+   "lonLat": [
+    29.06,
+    40.19
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "nicomedia",
+   "name": {
+    "sv": "Nikomedia",
+    "en": "Nicomedia"
+   },
+   "town": "İzmit",
+   "lonLat": [
+    29.92,
+    40.77
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "germiyan",
+   "name": {
+    "sv": "Germiyan",
+    "en": "Germiyan"
+   },
+   "town": "Kütahya",
+   "lonLat": [
+    29.98,
+    39.42
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "karahisar",
+   "name": {
+    "sv": "Karahisar",
+    "en": "Karahisar"
+   },
+   "town": "Karahisar",
+   "lonLat": [
+    30.54,
+    38.76
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "karesi",
+   "name": {
+    "sv": "Karesi",
+    "en": "Karasi"
+   },
+   "town": "Balıkesir",
+   "lonLat": [
+    27.89,
+    39.65
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "troad",
+   "name": {
+    "sv": "Troas",
+    "en": "Troad"
+   },
+   "town": "Biga",
+   "lonLat": [
+    27.24,
+    40.23
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "saruhan",
+   "name": {
+    "sv": "Saruhan",
+    "en": "Saruhan"
+   },
+   "town": "Manisa",
+   "lonLat": [
+    27.43,
+    38.61
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "phocaea",
+   "name": {
+    "sv": "Fokaia",
+    "en": "Phocaea"
+   },
+   "town": "Nya Fokaia",
+   "lonLat": [
+    26.75,
+    38.67
+   ],
+   "owner": "genoa",
+   "confidence": "medel",
+   "note": "Nya Fokaia med alunbrotten arrenderades av genuesiska Gattilusio och Maonan fram till 1455."
+  },
+  {
+   "id": "smyrna",
+   "name": {
+    "sv": "Smyrna",
+    "en": "Smyrna"
+   },
+   "town": "Smyrna",
+   "lonLat": [
+    27.14,
+    38.42
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "aydin",
+   "name": {
+    "sv": "Aydın",
+    "en": "Aydin"
+   },
+   "town": "Ayasoluk",
+   "lonLat": [
+    27.37,
+    37.95
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "ladik",
+   "name": {
+    "sv": "Lâdik",
+    "en": "Laodicea"
+   },
+   "town": "Denizli",
+   "lonLat": [
+    29.09,
+    37.78
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "mentese",
+   "name": {
+    "sv": "Menteşe",
+    "en": "Mentese"
+   },
+   "town": "Milas",
+   "lonLat": [
+    27.78,
+    37.32
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "hamid",
+   "name": {
+    "sv": "Hamid",
+    "en": "Hamid"
+   },
+   "town": "Isparta",
+   "lonLat": [
+    30.55,
+    37.76
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "teke",
+   "name": {
+    "sv": "Teke",
+    "en": "Teke"
+   },
+   "town": "Antalya",
+   "lonLat": [
+    30.71,
+    36.89
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "bolu",
+   "name": {
+    "sv": "Bolu",
+    "en": "Bolu"
+   },
+   "town": "Bolu",
+   "lonLat": [
+    31.6,
+    40.73
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "amastris",
+   "name": {
+    "sv": "Amastris",
+    "en": "Amastris"
+   },
+   "town": "Samastro",
+   "lonLat": [
+    32.39,
+    41.75
+   ],
+   "owner": "genoa",
+   "confidence": "hög"
+  },
+  {
+   "id": "ankara",
+   "name": {
+    "sv": "Ankara",
+    "en": "Ankara"
+   },
+   "town": "Ankara",
+   "lonLat": [
+    32.86,
+    39.93
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "kastamonu",
+   "name": {
+    "sv": "Kastamonu",
+    "en": "Kastamonu"
+   },
+   "town": "Kastamonu",
+   "lonLat": [
+    33.78,
+    41.38
+   ],
+   "owner": "candar",
+   "confidence": "hög"
+  },
+  {
+   "id": "sinop",
+   "name": {
+    "sv": "Sinope",
+    "en": "Sinope"
+   },
+   "town": "Sinop",
+   "lonLat": [
+    35.15,
+    42.03
+   ],
+   "owner": "candar",
+   "confidence": "hög"
+  },
+  {
+   "id": "samsun",
+   "name": {
+    "sv": "Canik",
+    "en": "Canik"
+   },
+   "town": "Samsun",
+   "lonLat": [
+    36.33,
+    41.29
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "amasya",
+   "name": {
+    "sv": "Amasya",
+    "en": "Amasya"
+   },
+   "town": "Amasya",
+   "lonLat": [
+    35.83,
+    40.65
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "tokat",
+   "name": {
+    "sv": "Tokat",
+    "en": "Tokat"
+   },
+   "town": "Tokat",
+   "lonLat": [
+    36.55,
+    40.31
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "sivas",
+   "name": {
+    "sv": "Sivas",
+    "en": "Sivas"
+   },
+   "town": "Sivas",
+   "lonLat": [
+    37.02,
+    39.75
+   ],
+   "owner": "ottomans",
+   "confidence": "hög"
+  },
+  {
+   "id": "trebizond",
+   "name": {
+    "sv": "Trapezunt",
+    "en": "Trebizond"
+   },
+   "town": "Trapezunt",
+   "lonLat": [
+    39.72,
+    41
+   ],
+   "owner": "trebizond",
+   "confidence": "hög"
+  },
+  {
+   "id": "kerasous",
+   "name": {
+    "sv": "Kerasous",
+    "en": "Kerasous"
+   },
+   "town": "Kerasous",
+   "lonLat": [
+    38.39,
+    40.91
+   ],
+   "owner": "trebizond",
+   "confidence": "hög"
+  },
+  {
+   "id": "konya",
+   "name": {
+    "sv": "Karamanien",
+    "en": "Karamania"
+   },
+   "town": "Konya",
+   "lonLat": [
+    32.49,
+    37.87
+   ],
+   "owner": "karaman",
+   "confidence": "hög"
+  },
+  {
+   "id": "larende",
+   "name": {
+    "sv": "Larende",
+    "en": "Larende"
+   },
+   "town": "Larende",
+   "lonLat": [
+    33.22,
+    37.18
+   ],
+   "owner": "karaman",
+   "confidence": "hög"
+  },
+  {
+   "id": "aksehir",
+   "name": {
+    "sv": "Akşehir",
+    "en": "Aksehir"
+   },
+   "town": "Akşehir",
+   "lonLat": [
+    31.42,
+    38.36
+   ],
+   "owner": "karaman",
+   "confidence": "medel",
+   "note": "Akşehir och Beyşehir väster om Konya bytte ägare flera gånger mellan Karaman och osmanerna; Karaman höll dem när kriget 1443–1444 pågick."
+  },
+  {
+   "id": "kayseri",
+   "name": {
+    "sv": "Kayseri",
+    "en": "Kayseri"
+   },
+   "town": "Kayseri",
+   "lonLat": [
+    35.48,
+    38.72
+   ],
+   "owner": "karaman",
+   "confidence": "medel",
+   "note": "Kayseri var omstritt mellan Karaman, Dulkadir och mamlukerna under 1430- och 1440-talen."
+  },
+  {
+   "id": "silifke",
+   "name": {
+    "sv": "Isaurien",
+    "en": "Isauria"
+   },
+   "town": "Silifke",
+   "lonLat": [
+    33.93,
+    36.38
+   ],
+   "owner": "karaman",
+   "confidence": "medel",
+   "note": "Silifke var karamanidiskt, men grannborgen Korykos hölls av Cypern fram till 1448 och ryms inte som egen ort."
+  },
+  {
+   "id": "alanya",
+   "name": {
+    "sv": "Alaiye",
+    "en": "Alanya"
+   },
+   "town": "Alaiye",
+   "lonLat": [
+    32,
+    36.54
+   ],
+   "owner": "karaman",
+   "confidence": "låg",
+   "note": "Alaiye styrdes av lokala furstar under Karaman; staden såldes enligt uppgift till mamlukerna 1427, och hur länge det varade är oklart."
+  },
+  {
+   "id": "adana",
+   "name": {
+    "sv": "Adana",
+    "en": "Adana"
+   },
+   "town": "Adana",
+   "lonLat": [
+    35.32,
+    37
+   ],
+   "owner": "ramazan",
+   "confidence": "hög"
+  },
+  {
+   "id": "sis",
+   "name": {
+    "sv": "Sis",
+    "en": "Sis"
+   },
+   "town": "Sis",
+   "lonLat": [
+    35.81,
+    37.45
+   ],
+   "owner": "mamluks",
+   "confidence": "medel",
+   "note": "Sis i Kilikien hade mamlukisk ståthållare sedan erövringen 1375 men låg nära Ramazans land."
+  },
+  {
+   "id": "elbistan",
+   "name": {
+    "sv": "Elbistan",
+    "en": "Elbistan"
+   },
+   "town": "Elbistan",
+   "lonLat": [
+    37.2,
+    38.2
+   ],
+   "owner": "dulkadir",
+   "confidence": "hög"
+  },
+  {
+   "id": "maras",
+   "name": {
+    "sv": "Maraş",
+    "en": "Marash"
+   },
+   "town": "Maraş",
+   "lonLat": [
+    36.93,
+    37.58
+   ],
+   "owner": "dulkadir",
+   "confidence": "hög"
+  },
+  {
+   "id": "harput",
+   "name": {
+    "sv": "Harput",
+    "en": "Harput"
+   },
+   "town": "Harput",
+   "lonLat": [
+    39.24,
+    38.7
+   ],
+   "owner": "dulkadir",
+   "confidence": "medel",
+   "note": "Harput hölls av Dulkadir tills Aq Qoyunlu tog den på 1460-talet; gränsen i området var oklar."
+  },
+  {
+   "id": "malatya",
+   "name": {
+    "sv": "Malatya",
+    "en": "Malatya"
+   },
+   "town": "Malatya",
+   "lonLat": [
+    38.32,
+    38.35
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "erzincan",
+   "name": {
+    "sv": "Erzincan",
+    "en": "Erzincan"
+   },
+   "town": "Erzincan",
+   "lonLat": [
+    39.49,
+    39.75
+   ],
+   "owner": "aq-qoyunlu",
+   "confidence": "låg",
+   "note": "Erzincan växlade mellan Qara Qoyunlu och Aq Qoyunlu efter Timur; vem som höll staden 1444 är osäkert."
+  },
+  {
+   "id": "erzurum",
+   "name": {
+    "sv": "Erzurum",
+    "en": "Erzurum"
+   },
+   "town": "Erzurum",
+   "lonLat": [
+    41.27,
+    39.91
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "medel",
+   "note": "Erzurum låg i gränszonen mellan Qara Qoyunlu och Aq Qoyunlu."
+  },
+  {
+   "id": "kars",
+   "name": {
+    "sv": "Kars",
+    "en": "Kars"
+   },
+   "town": "Kars",
+   "lonLat": [
+    43.1,
+    40.61
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "medel",
+   "note": "Kars var omstritt mellan Georgien och Qara Qoyunlu."
+  },
+  {
+   "id": "van",
+   "name": {
+    "sv": "Vaspurakan",
+    "en": "Vaspurakan"
+   },
+   "town": "Van",
+   "lonLat": [
+    43.38,
+    38.5
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "bitlis",
+   "name": {
+    "sv": "Bitlis",
+    "en": "Bitlis"
+   },
+   "town": "Bitlis",
+   "lonLat": [
+    42.11,
+    38.4
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "medel",
+   "note": "Bitlis styrdes av de kurdiska Rozhiki-emirerna som vasaller under Qara Qoyunlu."
+  },
+  {
+   "id": "amid",
+   "name": {
+    "sv": "Diyarbakır",
+    "en": "Diyarbekir"
+   },
+   "town": "Amid",
+   "lonLat": [
+    40.23,
+    37.91
+   ],
+   "owner": "aq-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "mardin",
+   "name": {
+    "sv": "Mardin",
+    "en": "Mardin"
+   },
+   "town": "Mardin",
+   "lonLat": [
+    40.74,
+    37.31
+   ],
+   "owner": "aq-qoyunlu",
+   "confidence": "medel",
+   "note": "Mardin togs av Aq Qoyunlu från Qara Qoyunlu på 1430-talet; gränsen var föränderlig."
+  },
+  {
+   "id": "hasankeyf",
+   "name": {
+    "sv": "Hasankeyf",
+    "en": "Hasankeyf"
+   },
+   "town": "Hasankeyf",
+   "lonLat": [
+    41.42,
+    37.71
+   ],
+   "owner": "hasankeyf",
+   "confidence": "hög"
+  },
+  {
+   "id": "edessa",
+   "name": {
+    "sv": "Edessa",
+    "en": "Edessa"
+   },
+   "town": "Ruha",
+   "lonLat": [
+    38.79,
+    37.15
+   ],
+   "owner": "aq-qoyunlu",
+   "confidence": "medel",
+   "note": "Ruha plundrades av mamlukerna 1429 men återgick till Aq Qoyunlu."
+  },
+  {
+   "id": "mosul",
+   "name": {
+    "sv": "Mosul",
+    "en": "Mosul"
+   },
+   "town": "Mosul",
+   "lonLat": [
+    43.13,
+    36.34
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "arbil",
+   "name": {
+    "sv": "Arbil",
+    "en": "Erbil"
+   },
+   "town": "Arbil",
+   "lonLat": [
+    44.01,
+    36.19
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "medel",
+   "note": "Kurdiska hövdingar styrde bergsbygden öster om Arbil under löst Qara Qoyunlu-styre."
+  },
+  {
+   "id": "kirkuk",
+   "name": {
+    "sv": "Shahrazur",
+    "en": "Shahrizor"
+   },
+   "town": "Kerkuk",
+   "lonLat": [
+    44.39,
+    35.47
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "medel",
+   "note": "Shahrazur och Kerkuk låg under Qara Qoyunlu men med lokala kurdiska och turkmenska hövdingar."
+  },
+  {
+   "id": "tikrit",
+   "name": {
+    "sv": "Tikrit",
+    "en": "Tikrit"
+   },
+   "town": "Tikrit",
+   "lonLat": [
+    43.68,
+    34.6
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "baghdad",
+   "name": {
+    "sv": "Bagdad",
+    "en": "Baghdad"
+   },
+   "town": "Bagdad",
+   "lonLat": [
+    44.38,
+    33.31
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "medel",
+   "note": "Bagdad styrdes av Jahan Shahs bror Ispend, som i praktiken var självständig."
+  },
+  {
+   "id": "hilla",
+   "name": {
+    "sv": "Hilla",
+    "en": "Hilla"
+   },
+   "town": "Hilla",
+   "lonLat": [
+    44.42,
+    32.48
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "wasit",
+   "name": {
+    "sv": "Wasit",
+    "en": "Wasit"
+   },
+   "town": "Wasit",
+   "lonLat": [
+    45.85,
+    32.19
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "låg",
+   "note": "Wasit belägrades av Musha’sha’ på 1440-talet; staden var i förfall och ägarförhållandet osäkert."
+  },
+  {
+   "id": "basra",
+   "name": {
+    "sv": "Basra",
+    "en": "Basra"
+   },
+   "town": "Basra",
+   "lonLat": [
+    47.81,
+    30.51
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "låg",
+   "note": "Basra låg under löst Qara Qoyunlu-styre men beduinemirer och Musha’sha’ konkurrerade om området."
+  },
+  {
+   "id": "ana",
+   "name": {
+    "sv": "Ana",
+    "en": "Anah"
+   },
+   "town": "Ana",
+   "lonLat": [
+    41.98,
+    34.47
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "låg",
+   "note": "Mellersta Eufrat styrdes av beduinemirer mellan mamlukernas och Qara Qoyunlus områden."
+  },
+  {
+   "id": "tbilisi",
+   "name": {
+    "sv": "Kartli",
+    "en": "Kartli"
+   },
+   "town": "Tiflis",
+   "lonLat": [
+    44.79,
+    41.69
+   ],
+   "owner": "georgia",
+   "confidence": "hög"
+  },
+  {
+   "id": "kakheti",
+   "name": {
+    "sv": "Kachetien",
+    "en": "Kakheti"
+   },
+   "town": "Telavi",
+   "lonLat": [
+    45.47,
+    41.92
+   ],
+   "owner": "georgia",
+   "confidence": "medel",
+   "note": "Kachetien var en del av Georgien men började glida mot egen statsbildning, som blev självständig 1465."
+  },
+  {
+   "id": "samtskhe",
+   "name": {
+    "sv": "Samtsche",
+    "en": "Samtskhe"
+   },
+   "town": "Achaltsiche",
+   "lonLat": [
+    42.99,
+    41.64
+   ],
+   "owner": "georgia",
+   "confidence": "medel",
+   "note": "Atabegerna av Samtsche (Jaqeli) var mäktiga georgiska vasaller som snart bröt sig loss."
+  },
+  {
+   "id": "imereti",
+   "name": {
+    "sv": "Imeretien",
+    "en": "Imereti"
+   },
+   "town": "Kutaisi",
+   "lonLat": [
+    42.7,
+    42.27
+   ],
+   "owner": "georgia",
+   "confidence": "hög"
+  },
+  {
+   "id": "guria",
+   "name": {
+    "sv": "Gurien",
+    "en": "Guria"
+   },
+   "town": "Ozurgeti",
+   "lonLat": [
+    42,
+    41.92
+   ],
+   "owner": "georgia",
+   "confidence": "medel",
+   "note": "Gurien styrdes av Gurieli-furstarna under georgisk krona."
+  },
+  {
+   "id": "mingrelia",
+   "name": {
+    "sv": "Mingrelien",
+    "en": "Mingrelia"
+   },
+   "town": "Zugdidi",
+   "lonLat": [
+    41.87,
+    42.51
+   ],
+   "owner": "georgia",
+   "confidence": "medel",
+   "note": "Mingrelien styrdes av Dadiani-furstarna under georgisk krona; huvudorten är vald som ungefärlig."
+  },
+  {
+   "id": "abkhazia",
+   "name": {
+    "sv": "Abchazien",
+    "en": "Abkhazia"
+   },
+   "town": "Sukhumi",
+   "lonLat": [
+    41.02,
+    43
+   ],
+   "owner": "georgia",
+   "confidence": "medel",
+   "note": "Abchazien styrdes av Sjarvasjidze-furstarna under georgisk och mingrelisk överhöghet; genuesisk handelsstation fanns i Sebastopolis."
+  },
+  {
+   "id": "erivan",
+   "name": {
+    "sv": "Erivan",
+    "en": "Erivan"
+   },
+   "town": "Erivan",
+   "lonLat": [
+    44.51,
+    40.18
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "nakhchivan",
+   "name": {
+    "sv": "Nachitjevan",
+    "en": "Nakhchivan"
+   },
+   "town": "Nachitjevan",
+   "lonLat": [
+    45.41,
+    39.21
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "ganja",
+   "name": {
+    "sv": "Ganja",
+    "en": "Ganja"
+   },
+   "town": "Ganja",
+   "lonLat": [
+    46.36,
+    40.68
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "karabakh",
+   "name": {
+    "sv": "Karabach",
+    "en": "Karabakh"
+   },
+   "town": "Barda",
+   "lonLat": [
+    47.12,
+    40.37
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "shirvan",
+   "name": {
+    "sv": "Shirvan",
+    "en": "Shirvan"
+   },
+   "town": "Shamakhi",
+   "lonLat": [
+    48.64,
+    40.63
+   ],
+   "owner": "shirvan",
+   "confidence": "hög"
+  },
+  {
+   "id": "baku",
+   "name": {
+    "sv": "Absheron",
+    "en": "Absheron"
+   },
+   "town": "Baku",
+   "lonLat": [
+    49.87,
+    40.37
+   ],
+   "owner": "shirvan",
+   "confidence": "hög"
+  },
+  {
+   "id": "shaki",
+   "name": {
+    "sv": "Shaki",
+    "en": "Shaki"
+   },
+   "town": "Shaki",
+   "lonLat": [
+    47.17,
+    41.19
+   ],
+   "owner": "shirvan",
+   "confidence": "medel",
+   "note": "Shaki hade egna härskare som omväxlande lydde Shirvan och var självständiga."
+  },
+  {
+   "id": "derbent",
+   "name": {
+    "sv": "Derbent",
+    "en": "Derbent"
+   },
+   "town": "Derbent",
+   "lonLat": [
+    48.29,
+    42.06
+   ],
+   "owner": "shirvan",
+   "confidence": "medel",
+   "note": "Derbent hörde till Shirvanshahernas rike; norra Dagestan stod under lokala furstar."
+  },
+  {
+   "id": "tabriz",
+   "name": {
+    "sv": "Azerbajdzjan",
+    "en": "Azerbaijan"
+   },
+   "town": "Tabriz",
+   "lonLat": [
+    46.29,
+    38.08
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "ardabil",
+   "name": {
+    "sv": "Ardabil",
+    "en": "Ardabil"
+   },
+   "town": "Ardabil",
+   "lonLat": [
+    48.29,
+    38.25
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "urmia",
+   "name": {
+    "sv": "Urmia",
+    "en": "Urmia"
+   },
+   "town": "Urmia",
+   "lonLat": [
+    45.07,
+    37.55
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "khoy",
+   "name": {
+    "sv": "Khoy",
+    "en": "Khoy"
+   },
+   "town": "Khoy",
+   "lonLat": [
+    44.95,
+    38.55
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "hög"
+  },
+  {
+   "id": "kermanshah",
+   "name": {
+    "sv": "Kermanshah",
+    "en": "Kermanshah"
+   },
+   "town": "Kermanshah",
+   "lonLat": [
+    47.06,
+    34.31
+   ],
+   "owner": "qara-qoyunlu",
+   "confidence": "låg",
+   "note": "Kurdiska hövdingar styrde Kermanshah mellan Qara Qoyunlu och timuriderna; underlaget är tunt."
+  },
+  {
+   "id": "qazvin",
+   "name": {
+    "sv": "Qazvin",
+    "en": "Qazvin"
+   },
+   "town": "Qazvin",
+   "lonLat": [
+    50,
+    36.27
+   ],
+   "owner": "timurids",
+   "confidence": "medel",
+   "note": "Qazvin var timuridiskt till 1447 och föll sedan till Qara Qoyunlu."
+  },
+  {
+   "id": "hamadan",
+   "name": {
+    "sv": "Hamadan",
+    "en": "Hamadan"
+   },
+   "town": "Hamadan",
+   "lonLat": [
+    48.51,
+    34.8
+   ],
+   "owner": "timurids",
+   "confidence": "medel",
+   "note": "Persiska Irak med Hamadan styrdes av timuriden Sultan Muhammad; Qara Qoyunlu tog området först efter 1447."
+  },
+  {
+   "id": "gilan",
+   "name": {
+    "sv": "Gilan",
+    "en": "Gilan"
+   },
+   "town": "Lahijan",
+   "lonLat": [
+    50,
+    37.2
+   ],
+   "owner": "gilan",
+   "confidence": "medel",
+   "note": "Gilan var delat mellan Kar-Kiya i Lahijan och Ishaqiderna i Fuman; här samlat under Lahijan."
+  },
+  {
+   "id": "amol",
+   "name": {
+    "sv": "Rustamdar",
+    "en": "Rustamdar"
+   },
+   "town": "Amol",
+   "lonLat": [
+    52.35,
+    36.47
+   ],
+   "owner": "mazandaran",
+   "confidence": "medel",
+   "note": "Amol och västra Mazandaran var omstritt mellan Marashi-sayyiderna och Paduspaniderna i Rustamdar."
+  },
+  {
+   "id": "sari",
+   "name": {
+    "sv": "Mazandaran",
+    "en": "Mazandaran"
+   },
+   "town": "Sari",
+   "lonLat": [
+    53.06,
+    36.56
+   ],
+   "owner": "mazandaran",
+   "confidence": "medel",
+   "note": "Marashi-sayyiderna styrde från Sari under timuridisk överhöghet."
+  },
+  {
+   "id": "astarabad",
+   "name": {
+    "sv": "Gorgan",
+    "en": "Gorgan"
+   },
+   "town": "Astarabad",
+   "lonLat": [
+    54.43,
+    36.84
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "rayy",
+   "name": {
+    "sv": "Rayy",
+    "en": "Ray"
+   },
+   "town": "Rayy",
+   "lonLat": [
+    51.43,
+    35.59
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "qum",
+   "name": {
+    "sv": "Qom",
+    "en": "Qom"
+   },
+   "town": "Qom",
+   "lonLat": [
+    50.88,
+    34.64
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "isfahan",
+   "name": {
+    "sv": "Isfahan",
+    "en": "Isfahan"
+   },
+   "town": "Isfahan",
+   "lonLat": [
+    51.67,
+    32.65
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "damghan",
+   "name": {
+    "sv": "Damghan",
+    "en": "Damghan"
+   },
+   "town": "Damghan",
+   "lonLat": [
+    54.34,
+    36.17
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "sabzevar",
+   "name": {
+    "sv": "Sabzevar",
+    "en": "Sabzevar"
+   },
+   "town": "Sabzevar",
+   "lonLat": [
+    57.68,
+    36.21
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "mashhad",
+   "name": {
+    "sv": "Tus",
+    "en": "Tus"
+   },
+   "town": "Mashhad",
+   "lonLat": [
+    59.6,
+    36.3
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "sarakhs",
+   "name": {
+    "sv": "Sarakhs",
+    "en": "Sarakhs"
+   },
+   "town": "Sarakhs",
+   "lonLat": [
+    61.16,
+    36.54
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "quhistan",
+   "name": {
+    "sv": "Quhistan",
+    "en": "Quhistan"
+   },
+   "town": "Qa’in",
+   "lonLat": [
+    59.17,
+    33.73
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "tabas",
+   "name": {
+    "sv": "Tabas",
+    "en": "Tabas"
+   },
+   "town": "Tabas",
+   "lonLat": [
+    56.92,
+    33.6
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "sistan",
+   "name": {
+    "sv": "Sistan",
+    "en": "Sistan"
+   },
+   "town": "Zaranj",
+   "lonLat": [
+    61.49,
+    31.03
+   ],
+   "owner": "timurids",
+   "confidence": "medel",
+   "note": "Sistan styrdes av de lokala Mihrabanid-malikerna som timuridiska vasaller."
+  },
+  {
+   "id": "yazd",
+   "name": {
+    "sv": "Yazd",
+    "en": "Yazd"
+   },
+   "town": "Yazd",
+   "lonLat": [
+    54.36,
+    31.9
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "kerman",
+   "name": {
+    "sv": "Kerman",
+    "en": "Kerman"
+   },
+   "town": "Kerman",
+   "lonLat": [
+    57.08,
+    30.28
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "bam",
+   "name": {
+    "sv": "Bam",
+    "en": "Bam"
+   },
+   "town": "Bam",
+   "lonLat": [
+    58.35,
+    29.1
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "shiraz",
+   "name": {
+    "sv": "Fars",
+    "en": "Fars"
+   },
+   "town": "Shiraz",
+   "lonLat": [
+    52.53,
+    29.61
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "darab",
+   "name": {
+    "sv": "Darabgerd",
+    "en": "Darabgerd"
+   },
+   "town": "Darab",
+   "lonLat": [
+    54.55,
+    28.75
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "lar",
+   "name": {
+    "sv": "Larestan",
+    "en": "Larestan"
+   },
+   "town": "Lar",
+   "lonLat": [
+    54.33,
+    27.68
+   ],
+   "owner": "timurids",
+   "confidence": "medel",
+   "note": "Lar styrdes av en lokal dynasti som lydde Fars och periodvis Hormuz."
+  },
+  {
+   "id": "luristan",
+   "name": {
+    "sv": "Lurestan",
+    "en": "Luristan"
+   },
+   "town": "Khorramabad",
+   "lonLat": [
+    48.35,
+    33.49
+   ],
+   "owner": "timurids",
+   "confidence": "medel",
+   "note": "Khurshidi-atabegerna i Lilla Lurestan var timuridiska vasaller med stort självstyre."
+  },
+  {
+   "id": "shushtar",
+   "name": {
+    "sv": "Shushtar",
+    "en": "Shushtar"
+   },
+   "town": "Shushtar",
+   "lonLat": [
+    48.85,
+    32.05
+   ],
+   "owner": "timurids",
+   "confidence": "medel",
+   "note": "Norra Khuzistan var timuridiskt men hotades av Musha’sha’ från söder."
+  },
+  {
+   "id": "hoveyzeh",
+   "name": {
+    "sv": "Khuzistan",
+    "en": "Khuzestan"
+   },
+   "town": "Hoveyzeh",
+   "lonLat": [
+    48.07,
+    31.46
+   ],
+   "owner": "mushasha",
+   "confidence": "medel",
+   "note": "Musha’sha’ tog Hoveyzeh omkring 1440; deras rike var nytt och gränserna flytande."
+  },
+  {
+   "id": "hormuz",
+   "name": {
+    "sv": "Hormuz",
+    "en": "Hormuz"
+   },
+   "town": "Hormuz",
+   "lonLat": [
+    56.46,
+    27.1
+   ],
+   "owner": "hormuz",
+   "confidence": "hög"
+  },
+  {
+   "id": "bahrain",
+   "name": {
+    "sv": "Bahrain",
+    "en": "Bahrain"
+   },
+   "town": "Bahrain",
+   "lonLat": [
+    50.58,
+    26.22
+   ],
+   "owner": "hormuz",
+   "confidence": "medel",
+   "note": "Bahrain lydde Hormuz tills Jabriderna tog öarna senare under 1400-talet."
+  },
+  {
+   "id": "hasa",
+   "name": {
+    "sv": "al-Hasa",
+    "en": "al-Hasa"
+   },
+   "town": "Hajar",
+   "lonLat": [
+    49.59,
+    25.38
+   ],
+   "owner": "jabrids",
+   "confidence": "låg",
+   "note": "Jabriderna övertog al-Hasa från Jarwaniderna under 1400-talets mitt; exakt år är osäkert."
+  },
+  {
+   "id": "julfar",
+   "name": {
+    "sv": "Julfar",
+    "en": "Julfar"
+   },
+   "town": "Julfar",
+   "lonLat": [
+    55.95,
+    25.79
+   ],
+   "owner": "hormuz",
+   "confidence": "medel",
+   "note": "Julfar och kusten mot Hormuzsundet lydde Hormuz."
+  },
+  {
+   "id": "sohar",
+   "name": {
+    "sv": "Sohar",
+    "en": "Sohar"
+   },
+   "town": "Sohar",
+   "lonLat": [
+    56.74,
+    24.36
+   ],
+   "owner": "hormuz",
+   "confidence": "medel",
+   "note": "Omans kuststäder var skattskyldiga under Hormuz."
+  },
+  {
+   "id": "qalhat",
+   "name": {
+    "sv": "Qalhat",
+    "en": "Qalhat"
+   },
+   "town": "Qalhat",
+   "lonLat": [
+    59.37,
+    22.7
+   ],
+   "owner": "hormuz",
+   "confidence": "medel",
+   "note": "Qalhat och Muskat var Hormuz viktigaste hamnar i Oman."
+  },
+  {
+   "id": "oman",
+   "name": {
+    "sv": "Oman",
+    "en": "Oman"
+   },
+   "town": "Bahla",
+   "lonLat": [
+    57.3,
+    22.97
+   ],
+   "owner": "nabhanids",
+   "confidence": "medel",
+   "note": "Nabhaniderna styrde Omans inland; imamatsrörelsen utmanade dem under 1400-talet."
+  },
+  {
+   "id": "hadramawt",
+   "name": {
+    "sv": "Hadramawt",
+    "en": "Hadramawt"
+   },
+   "town": "Shibam",
+   "lonLat": [
+    48.63,
+    15.93
+   ],
+   "owner": "kathiri",
+   "confidence": "låg",
+   "note": "Kathiri-sultanerna tog Hadramawt under 1400-talet; när de nådde Shibam är osäkert."
+  },
+  {
+   "id": "sanaa",
+   "name": {
+    "sv": "Sana’a",
+    "en": "Sanaa"
+   },
+   "town": "Sana’a",
+   "lonLat": [
+    44.21,
+    15.35
+   ],
+   "owner": "zaydi-imamate",
+   "confidence": "låg",
+   "note": "Sana’a växlade mellan zayditiska imamer och rasulidiska vasaller när Rasulidriket föll samman 1442–1454."
+  },
+  {
+   "id": "saada",
+   "name": {
+    "sv": "Sa’da",
+    "en": "Saada"
+   },
+   "town": "Sa’da",
+   "lonLat": [
+    43.76,
+    16.94
+   ],
+   "owner": "zaydi-imamate",
+   "confidence": "medel",
+   "note": "Sa’da var de zayditiska imamernas fäste, men imamatet var splittrat mellan rivaler."
+  },
+  {
+   "id": "mecca",
+   "name": {
+    "sv": "Mecka",
+    "en": "Mecca"
+   },
+   "town": "Mecka",
+   "lonLat": [
+    39.83,
+    21.42
+   ],
+   "owner": "hejaz",
+   "confidence": "hög"
+  },
+  {
+   "id": "taif",
+   "name": {
+    "sv": "Taif",
+    "en": "Taif"
+   },
+   "town": "Taif",
+   "lonLat": [
+    40.42,
+    21.27
+   ],
+   "owner": "hejaz",
+   "confidence": "hög"
+  },
+  {
+   "id": "jeddah",
+   "name": {
+    "sv": "Jidda",
+    "en": "Jeddah"
+   },
+   "town": "Jidda",
+   "lonLat": [
+    39.19,
+    21.49
+   ],
+   "owner": "mamluks",
+   "confidence": "medel",
+   "note": "Mamlukerna tog över tullarna och tillsatte egen ståthållare i Jidda från 1425."
+  },
+  {
+   "id": "medina",
+   "name": {
+    "sv": "Medina",
+    "en": "Medina"
+   },
+   "town": "Medina",
+   "lonLat": [
+    39.61,
+    24.47
+   ],
+   "owner": "hejaz",
+   "confidence": "medel",
+   "note": "Medina styrdes av egna emirer ur Husaynid-släkten under mamlukisk överhöghet."
+  },
+  {
+   "id": "yanbu",
+   "name": {
+    "sv": "Yanbu",
+    "en": "Yanbu"
+   },
+   "town": "Yanbu",
+   "lonLat": [
+    38.06,
+    24.09
+   ],
+   "owner": "hejaz",
+   "confidence": "hög"
+  },
+  {
+   "id": "aleppo",
+   "name": {
+    "sv": "Aleppo",
+    "en": "Aleppo"
+   },
+   "town": "Aleppo",
+   "lonLat": [
+    37.16,
+    36.2
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "ayntab",
+   "name": {
+    "sv": "Ayntab",
+    "en": "Aintab"
+   },
+   "town": "Ayntab",
+   "lonLat": [
+    37.38,
+    37.07
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "bira",
+   "name": {
+    "sv": "Bira",
+    "en": "Birecik"
+   },
+   "town": "al-Bira",
+   "lonLat": [
+    37.98,
+    37.03
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "antioch",
+   "name": {
+    "sv": "Antiochia",
+    "en": "Antioch"
+   },
+   "town": "Antiochia",
+   "lonLat": [
+    36.16,
+    36.2
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "latakia",
+   "name": {
+    "sv": "Latakia",
+    "en": "Latakia"
+   },
+   "town": "Latakia",
+   "lonLat": [
+    35.78,
+    35.52
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "hama",
+   "name": {
+    "sv": "Hama",
+    "en": "Hama"
+   },
+   "town": "Hama",
+   "lonLat": [
+    36.75,
+    35.13
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "homs",
+   "name": {
+    "sv": "Homs",
+    "en": "Homs"
+   },
+   "town": "Homs",
+   "lonLat": [
+    36.72,
+    34.73
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "tripoli-syria",
+   "name": {
+    "sv": "Tripoli",
+    "en": "Tripoli"
+   },
+   "town": "Tarabulus",
+   "lonLat": [
+    35.84,
+    34.44
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "baalbek",
+   "name": {
+    "sv": "Baalbek",
+    "en": "Baalbek"
+   },
+   "town": "Baalbek",
+   "lonLat": [
+    36.21,
+    34
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "beirut",
+   "name": {
+    "sv": "Beirut",
+    "en": "Beirut"
+   },
+   "town": "Beirut",
+   "lonLat": [
+    35.5,
+    33.89
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "damascus",
+   "name": {
+    "sv": "Damaskus",
+    "en": "Damascus"
+   },
+   "town": "Damaskus",
+   "lonLat": [
+    36.29,
+    33.51
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "hauran",
+   "name": {
+    "sv": "Hauran",
+    "en": "Hauran"
+   },
+   "town": "Bosra",
+   "lonLat": [
+    36.48,
+    32.52
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "palmyra",
+   "name": {
+    "sv": "Tadmur",
+    "en": "Palmyra"
+   },
+   "town": "Tadmur",
+   "lonLat": [
+    38.27,
+    34.56
+   ],
+   "owner": "mamluks",
+   "confidence": "medel",
+   "note": "Oasen Tadmur låg under mamlukisk överhöghet men kontrollerades i praktiken av beduinemirer."
+  },
+  {
+   "id": "rahba",
+   "name": {
+    "sv": "Rahba",
+    "en": "Rahba"
+   },
+   "town": "Rahba",
+   "lonLat": [
+    40.45,
+    35.01
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "acre",
+   "name": {
+    "sv": "Akko",
+    "en": "Acre"
+   },
+   "town": "Akko",
+   "lonLat": [
+    35.07,
+    32.93
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "nablus",
+   "name": {
+    "sv": "Nablus",
+    "en": "Nablus"
+   },
+   "town": "Nablus",
+   "lonLat": [
+    35.26,
+    32.22
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "ajlun",
+   "name": {
+    "sv": "Ajlun",
+    "en": "Ajloun"
+   },
+   "town": "Ajlun",
+   "lonLat": [
+    35.75,
+    32.33
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "jerusalem",
+   "name": {
+    "sv": "Jerusalem",
+    "en": "Jerusalem"
+   },
+   "town": "Jerusalem",
+   "lonLat": [
+    35.23,
+    31.78
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "gaza",
+   "name": {
+    "sv": "Gaza",
+    "en": "Gaza"
+   },
+   "town": "Gaza",
+   "lonLat": [
+    34.46,
+    31.5
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "karak",
+   "name": {
+    "sv": "Karak",
+    "en": "Kerak"
+   },
+   "town": "Karak",
+   "lonLat": [
+    35.7,
+    31.18
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "aqaba",
+   "name": {
+    "sv": "Ayla",
+    "en": "Aqaba"
+   },
+   "town": "Aqaba",
+   "lonLat": [
+    35,
+    29.53
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "sinai",
+   "name": {
+    "sv": "Sinai",
+    "en": "Sinai"
+   },
+   "town": "at-Tur",
+   "lonLat": [
+    33.62,
+    28.24
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "arish",
+   "name": {
+    "sv": "al-Arish",
+    "en": "El Arish"
+   },
+   "town": "al-Arish",
+   "lonLat": [
+    33.8,
+    31.13
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "cairo",
+   "name": {
+    "sv": "Kairo",
+    "en": "Cairo"
+   },
+   "town": "Kairo",
+   "lonLat": [
+    31.25,
+    30.05
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "alexandria",
+   "name": {
+    "sv": "Alexandria",
+    "en": "Alexandria"
+   },
+   "town": "Alexandria",
+   "lonLat": [
+    29.92,
+    31.2
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "rosetta",
+   "name": {
+    "sv": "Rosetta",
+    "en": "Rosetta"
+   },
+   "town": "Rashid",
+   "lonLat": [
+    30.42,
+    31.4
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "buhayra",
+   "name": {
+    "sv": "Buhayra",
+    "en": "Beheira"
+   },
+   "town": "Damanhur",
+   "lonLat": [
+    30.47,
+    31.03
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "minufiya",
+   "name": {
+    "sv": "Minufiya",
+    "en": "Monufia"
+   },
+   "town": "Minuf",
+   "lonLat": [
+    30.93,
+    30.46
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "daqahliya",
+   "name": {
+    "sv": "Daqahliya",
+    "en": "Dakahlia"
+   },
+   "town": "al-Mansura",
+   "lonLat": [
+    31.38,
+    31.04
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "damietta",
+   "name": {
+    "sv": "Damietta",
+    "en": "Damietta"
+   },
+   "town": "Dumyat",
+   "lonLat": [
+    31.81,
+    31.42
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "sharqiya",
+   "name": {
+    "sv": "Sharqiya",
+    "en": "Sharqia"
+   },
+   "town": "Bilbays",
+   "lonLat": [
+    31.56,
+    30.42
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "suez",
+   "name": {
+    "sv": "Suez",
+    "en": "Suez"
+   },
+   "town": "Suez",
+   "lonLat": [
+    32.55,
+    29.97
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "fayyum",
+   "name": {
+    "sv": "Fayyum",
+    "en": "Faiyum"
+   },
+   "town": "Madinat al-Fayyum",
+   "lonLat": [
+    30.84,
+    29.31
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "ashmunayn",
+   "name": {
+    "sv": "Ashmunayn",
+    "en": "Ashmunein"
+   },
+   "town": "al-Ashmunayn",
+   "lonLat": [
+    30.8,
+    27.78
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "asyut",
+   "name": {
+    "sv": "Asyut",
+    "en": "Asyut"
+   },
+   "town": "Manfalut",
+   "lonLat": [
+    31.18,
+    27.18
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "akhmim",
+   "name": {
+    "sv": "Akhmim",
+    "en": "Akhmim"
+   },
+   "town": "Akhmim",
+   "lonLat": [
+    31.75,
+    26.56
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "qus",
+   "name": {
+    "sv": "Qus",
+    "en": "Qus"
+   },
+   "town": "Qus",
+   "lonLat": [
+    32.76,
+    25.92
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "isna",
+   "name": {
+    "sv": "Esna",
+    "en": "Esna"
+   },
+   "town": "Isna",
+   "lonLat": [
+    32.55,
+    25.29
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "aswan",
+   "name": {
+    "sv": "Aswan",
+    "en": "Aswan"
+   },
+   "town": "Aswan",
+   "lonLat": [
+    32.9,
+    24.09
+   ],
+   "owner": "mamluks",
+   "confidence": "medel",
+   "note": "Aswan och Nilen söder därom plundrades av Hawwara- och Banu Kanz-beduiner; mamlukernas kontroll var svag."
+  },
+  {
+   "id": "qusayr",
+   "name": {
+    "sv": "al-Qusayr",
+    "en": "El Quseir"
+   },
+   "town": "al-Qusayr",
+   "lonLat": [
+    34.28,
+    26.1
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "kharga",
+   "name": {
+    "sv": "Västra oaserna",
+    "en": "Western Oases"
+   },
+   "town": "al-Kharga",
+   "lonLat": [
+    30.55,
+    25.45
+   ],
+   "owner": "mamluks",
+   "confidence": "hög"
+  },
+  {
+   "id": "siwa",
+   "name": {
+    "sv": "Siwa",
+    "en": "Siwa"
+   },
+   "town": "Siwa",
+   "lonLat": [
+    25.52,
+    29.2
+   ],
+   "owner": "mamluks",
+   "confidence": "medel",
+   "note": "Oasen Siwa betalade skatt till Kairo men styrdes av egna schejker."
+  },
+  {
+   "id": "barqa",
+   "name": {
+    "sv": "Barqa",
+    "en": "Cyrenaica"
+   },
+   "town": "Benghazi",
+   "lonLat": [
+    20.07,
+    32.12
+   ],
+   "owner": "mamluks",
+   "confidence": "låg",
+   "note": "Kyrenaika beboddes av beduinstammar under löst mamlukiskt anspråk; ingen fast statsmakt."
+  },
+  {
+   "id": "derna",
+   "name": {
+    "sv": "Derna",
+    "en": "Derna"
+   },
+   "town": "Derna",
+   "lonLat": [
+    22.6,
+    32.73
+   ],
+   "owner": "mamluks",
+   "confidence": "låg",
+   "note": "Östra Kyrenaika beboddes av beduinstammar under löst mamlukiskt anspråk."
+  },
+  {
+   "id": "tripoli",
+   "name": {
+    "sv": "Tripolitanien",
+    "en": "Tripolitania"
+   },
+   "town": "Tripoli",
+   "lonLat": [
+    13.18,
+    32.89
+   ],
+   "owner": "hafsids",
+   "confidence": "hög"
+  },
+  {
+   "id": "misrata",
+   "name": {
+    "sv": "Misrata",
+    "en": "Misrata"
+   },
+   "town": "Misrata",
+   "lonLat": [
+    15.09,
+    32.38
+   ],
+   "owner": "hafsids",
+   "confidence": "medel",
+   "note": "Misrata lydde hafsiderna via Tripoli men hade lokala schejker."
+  },
+  {
+   "id": "nafusa",
+   "name": {
+    "sv": "Jabal Nafusa",
+    "en": "Nafusa Mountains"
+   },
+   "town": "Jadu",
+   "lonLat": [
+    12.03,
+    31.95
+   ],
+   "owner": "hafsids",
+   "confidence": "medel",
+   "note": "Ibaditiska berber i Jabal Nafusa betalade skatt till Tripoli men styrde sig själva."
+  },
+  {
+   "id": "herat",
+   "name": {
+    "sv": "Herat",
+    "en": "Herat"
+   },
+   "town": "Herat",
+   "lonLat": [
+    62.2,
+    34.35
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "merv",
+   "name": {
+    "sv": "Merv",
+    "en": "Merv"
+   },
+   "town": "Merv",
+   "lonLat": [
+    61.83,
+    37.6
+   ],
+   "owner": "timurids",
+   "confidence": "hög"
+  },
+  {
+   "id": "khwarezm",
+   "name": {
+    "sv": "Khwarezm",
+    "en": "Khwarezm"
+   },
+   "town": "Urgench",
+   "lonLat": [
+    59.15,
+    42.33
+   ],
+   "owner": "timurids",
+   "confidence": "medel",
+   "note": "Timuridiskt under Shahrukh; Abu'l-Khayrs uzbeker plundrade Urgench först omkring 1446."
+  },
+  {
+   "id": "dihistan",
+   "name": {
+    "sv": "Dihistan",
+    "en": "Dihistan"
+   },
+   "town": "Dihistan",
+   "lonLat": [
+    54.65,
+    38.3
+   ],
+   "owner": "timurids",
+   "confidence": "låg",
+   "note": "Turkmeniska nomader öster om Kaspiska havet under löst timuridiskt styre."
+  }
+ ]
+}

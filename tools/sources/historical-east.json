@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-10-13",
+  "targetDate": "1444-01-01",
+  "status": "research-draft-not-owner-data",
+  "confidenceScope": "Only the stated identity or chronology, never territorial ownership",
+  "reuse": "Original fact compilation; no source article text, images or geometry imported",
+  "sources": [
+    {"id":"E1","title":"Magyar Nemzeti Levéltár: Varna, 10 November 1444","url":"https://mnl.gov.hu/a_het_dokumentuma/1444_november_10en_tortent_a_varnai_csata.html","reuse":"facts-only-no-content-import"},
+    {"id":"E2","title":"VLE: Kazimieras Jogailaitis","url":"https://www.vle.lt/straipsnis/kazimieras-jogailaitis/","reuse":"facts-only-no-content-import"},
+    {"id":"E3","title":"Moscow Kremlin Museums: Rulers of Russia","url":"https://kreml.ru/ru/education/educators/facts/praviteli-rossii","reuse":"facts-only-no-content-import"},
+    {"id":"E4","title":"Great Russian Encyclopedia: Novgorod Republic","url":"https://bigenc.ru/c/novgorodskaia-respublika-b2e780","reuse":"facts-only-no-content-import","access":"Search index only; direct fetch failed"},
+    {"id":"E5","title":"Czech National Bank: Jiří z Poděbrad","url":"https://www.cnb.cz/cs/bankovky-a-mince/numizmatika/plan-emise-pametnich-minci-v-letech-20012005/psm-jiri-z-podebrad-soutez/","reuse":"facts-only-no-content-import"},
+    {"id":"E6","title":"Halil İnalcık, TDV: Murad II","url":"https://islamansiklopedisi.org.tr/murad-ii","reuse":"facts-only-no-content-import"},
+    {"id":"E7","title":"Faruk Sümer, TDV: Karamanoğulları","url":"https://islamansiklopedisi.org.tr/karamanogullari","reuse":"facts-only-no-content-import"},
+    {"id":"E8","title":"Asri Çubukcu, TDV: Çakmak","url":"https://islamansiklopedisi.org.tr/cakmak-el-melikuz-zahir","reuse":"facts-only-no-content-import"},
+    {"id":"E9","title":"Rosemarie Quiring-Zoche, Iranica: Aq Qoyunlu","url":"https://www.iranicaonline.org/articles/aq-qoyunlu-confederation/","reuse":"facts-only-no-content-import"},
+    {"id":"E10","title":"Metropolitan Museum of Art: Iran 1400–1600","url":"https://www.metmuseum.org/toah/ht/08/wai","reuse":"facts-only-no-content-import"},
+    {"id":"E11","title":"Metropolitan Museum of Art: Maghrib 1400–1600","url":"https://www.metmuseum.org/toah/ht/08/afw","reuse":"facts-only-no-content-import"},
+    {"id":"E12","title":"Erdoğan Merçil, TDV: Abdülvâdîler","url":"https://islamansiklopedisi.org.tr/abdulvadiler","reuse":"facts-only-no-content-import"}
+  ],
+  "countries": [
+    {
+      "id":"poland","name":{"sv":"Polen","en":"Poland"},"source":["E1"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"Władysław/Ulászló held the Polish and Hungarian crowns before his death at Varna on 10 November 1444.",
+      "chronologyWarning":"Start date precedes Varna. Poland and Hungary are separate realms under the same monarch; Lithuania has another ruler.",
+      "gap":"Dated crown territories and dependent lands; no free January 1444 polygon verified."
+    },
+    {
+      "id":"hungary","name":{"sv":"Ungern","en":"Hungary"},"source":["E1"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"Ulászló was Hungarian king in 1440–1444 and also king of Poland.",
+      "chronologyWarning":"Do not initialize post-Varna interregnum or later Hunyadi regency on 1 January.",
+      "gap":"Actual control versus Ladislaus supporters, Croatian crown lands and border fortresses."
+    },
+    {
+      "id":"lithuania","name":{"sv":"Litauen","en":"Lithuania"},"source":["E2"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"Kazimieras was Grand Duke from 1440 to 1492 and became Polish king in 1447; VLE describes the Polish-Lithuanian union as broken in 1440.",
+      "chronologyWarning":"A shared Polish-Lithuanian monarch cannot be initialized for January 1444 from the 1447 union.",
+      "gap":"Ruthenian and Volhynian local control and eastern frontiers."
+    },
+    {
+      "id":"muscovy","name":{"sv":"Moskvariket","en":"Muscovy"},"source":["E3"],"confidence":"medium",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"The Kremlin museum records Vasily II succeeding Vasily I after the latter's death in 1425.",
+      "chronologyWarning":"This supports identity, not uninterrupted control of every province during the succession conflict.",
+      "gap":"Exact January 1444 control during civil war and separate principalities."
+    },
+    {
+      "id":"novgorod","name":{"sv":"Novgorod","en":"Novgorod"},"source":["E2","E4"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"VLE records Kazimieras making an agreement with Novgorod's nobles in 1442; the national encyclopedia dates the republic's end to 1478.",
+      "chronologyWarning":"Separate political identity is supported. Republican institutions coexisted with a prince; do not infer a modern sovereign republic model.",
+      "gap":"Territorial reach and distinctions between claims, dependencies and direct control."
+    },
+    {
+      "id":"bohemia","name":{"sv":"Böhmen","en":"Bohemia"},"source":["E5"],"confidence":"medium",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"CNB dates Jiří's leadership after Hynce Ptáček's death in 1444, and the governorship to 1452.",
+      "chronologyWarning":"Jiří must not be made king or national governor on 1 January 1444.",
+      "gap":"Crown status and competing local control; Moravia, Silesia and Lusatia cannot be assigned by a modern outline."
+    },
+    {
+      "id":"ottomans","name":{"sv":"Osmanska riket","en":"Ottoman realm"},"source":["E6"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"Murad II abdicated in favor of Mehmed II in August 1444.",
+      "chronologyWarning":"January 1444 has Murad II. The June treaty and subsequent territorial restitutions postdate the start.",
+      "gap":"Regional frontier reconstruction and temporary control during the winter 1443–1444 campaign."
+    },
+    {
+      "id":"serbia","name":{"sv":"Serbiska despotatet","en":"Serbian Despotate"},"source":["E6"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"The June 1444 treaty stipulated restitution of the Serbian despot's territory.",
+      "chronologyWarning":"A restored late-1444 despotate polygon is not valid for 1 January. This record is a polity/chronology reference, not an independent active start-owner approval.",
+      "gap":"Ottoman, Hungarian and crusader actual control during the preceding winter campaign."
+    },
+    {
+      "id":"karaman","name":{"sv":"Karaman","en":"Karaman"},"source":["E7"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"Karaman's August 1444 peace obligations established Ottoman dependence according to TDV.",
+      "chronologyWarning":"Do not apply the August dependence or the 1448 acquisition of Korikos at the January start.",
+      "gap":"January cities, fortresses and boundaries before the spring campaign."
+    },
+    {
+      "id":"mamluks","name":{"sv":"Mamluksultanatet","en":"Mamluk Sultanate"},"source":["E8"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"Çakmak ruled as Mamluk sultan in 1438–1453.",
+      "chronologyWarning":"Dynastic evidence is not a boundary or proof of direct control over every dependent region.",
+      "gap":"Egypt, Syria, Hejaz overlordship and desert control require separate treatment."
+    },
+    {
+      "id":"aq-qoyunlu","name":{"sv":"Aq Qoyunlu","en":"Aq Qoyunlu"},"source":["E9"],"confidence":"medium",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"Iranica documents the confederation and succession conflicts around 1438–1439 and 1452.",
+      "chronologyWarning":"Do not initialize its later territorial maximum or Uzun Hasan's later conquest.",
+      "gap":"Exact 1444 leadership, local control and border reconstruction."
+    },
+    {
+      "id":"qara-qoyunlu","name":{"sv":"Qara Qoyunlu","en":"Qara Qoyunlu"},"source":["E10"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"The Met records the Qara Qoyunlu under Jahanshah and expansion into Fars and Kirman after Shah Rukh's death in 1447.",
+      "chronologyWarning":"Fars, Shiraz and Kirman are not automatically Qara Qoyunlu territory in January 1444.",
+      "gap":"The exact contemporary territories shared or contested with Timurid and other rulers."
+    },
+    {
+      "id":"hafsids","name":{"sv":"Hafsidernas rike","en":"Hafsid realm"},"source":["E11"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"The Met dates the Hafsid dynasty to 1229–1574 and identifies Tunis as its capital.",
+      "chronologyWarning":"Timeline references to modern Tunisia and Libya describe location only.",
+      "gap":"Coastal cities, inland control and local dependencies; no exact dated polygon."
+    },
+    {
+      "id":"marinids","name":{"sv":"Marinidernas rike","en":"Marinid realm"},"source":["E11"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"The Met dates the Marinid dynasty to 1269–1465.",
+      "chronologyWarning":"A dynasty interval does not establish all territorial control.",
+      "gap":"Wattasid authority, local inland control and Portuguese Ceuta; no modern Morocco outline."
+    },
+    {
+      "id":"zayyanids","name":{"sv":"Zayyanidernas rike","en":"Zayyanid realm"},"source":["E11","E12"],"confidence":"high",
+      "geometry":null,"geometryConfidence":"unresolved","ownerAssignmentAllowed":false,
+      "fact":"The Met gives the dynasty as 1236–1555 and TDV as 1235–1550; both encompass January 1444.",
+      "chronologyWarning":"Existence is supported, but differing dynasty dates remain recorded; neither source licenses a modern Algeria polygon.",
+      "gap":"Tlemcen's dependencies, relations to Hafsids and local coastal rulers."
+    }
+  ],
+  "unreviewedPolities":["Wallachia","Moldavia","Bosnia","Ragusa","Byzantine Empire","Morea","Trebizond","Georgia","Candar","Dulkadir","Ramazan","Cyprus","Knights of Rhodes","Crimea","Golden Horde","Kazan","Timurids"],
+  "geometryCandidates":[
+    {"title":"Shepherd, Historical Atlas, 1911, pp.138–139: Growth of Russia 1300–1796","url":"https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-138-139.jpg","originalStatus":"public-domain-atlas-candidate","reviewStatus":"Catalog identified; not visually reviewed or digitized","applicableToStart":false},
+    {"title":"Shepherd, Historical Atlas, 1911, p.93: Ottoman Empire 1451–1481","url":"https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-093.jpg","originalStatus":"public-domain-atlas-candidate","reviewStatus":"Catalog identified; not visually reviewed or digitized","applicableToStart":false}
+  ]
+}

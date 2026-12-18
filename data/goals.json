@@ -1,0 +1,1293 @@
+{
+  "generic": [
+    {
+      "id": "common-grow",
+      "titleKey": "goal_common-grow_title",
+      "bodyKey": "goal_common-grow_body",
+      "condition": {
+        "kind": "realmDevelopment",
+        "gain": 6
+      },
+      "reward": {
+        "prestige": 5,
+        "treasury": 0,
+        "administration": 50,
+        "diplomacy": 0,
+        "military": 0
+      }
+    },
+    {
+      "id": "common-build",
+      "titleKey": "goal_common-build_title",
+      "bodyKey": "goal_common-build_body",
+      "condition": {
+        "kind": "buildings",
+        "count": 2
+      },
+      "reward": {
+        "prestige": 0,
+        "treasury": 100,
+        "administration": 0,
+        "diplomacy": 0,
+        "military": 0
+      }
+    },
+    {
+      "id": "common-army",
+      "titleKey": "goal_common-army_title",
+      "bodyKey": "goal_common-army_body",
+      "condition": {
+        "kind": "army",
+        "strength": 4000
+      },
+      "reward": {
+        "prestige": 0,
+        "treasury": 0,
+        "administration": 0,
+        "diplomacy": 0,
+        "military": 50
+      }
+    },
+    {
+      "id": "common-ally",
+      "titleKey": "goal_common-ally_title",
+      "bodyKey": "goal_common-ally_body",
+      "condition": {
+        "kind": "alliance",
+        "with": []
+      },
+      "reward": {
+        "prestige": 5,
+        "treasury": 0,
+        "administration": 0,
+        "diplomacy": 50,
+        "military": 0
+      }
+    },
+    {
+      "id": "common-treasury",
+      "titleKey": "goal_common-treasury_title",
+      "bodyKey": "goal_common-treasury_body",
+      "condition": {
+        "kind": "treasuryGain",
+        "amount": 2500
+      },
+      "reward": {
+        "prestige": 5,
+        "treasury": 0,
+        "administration": 0,
+        "diplomacy": 0,
+        "military": 0
+      }
+    },
+    {
+      "id": "common-learning",
+      "titleKey": "goal_common-learning_title",
+      "bodyKey": "goal_common-learning_body",
+      "condition": {
+        "kind": "technology",
+        "total": 3
+      },
+      "reward": {
+        "prestige": 0,
+        "treasury": 0,
+        "administration": 30,
+        "diplomacy": 30,
+        "military": 0
+      }
+    }
+  ],
+  "countries": {
+    "sweden": [
+      {
+        "id": "sweden-gotland",
+        "titleKey": "goal_sweden-gotland_title",
+        "bodyKey": "goal_sweden-gotland_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "gotland"
+          ]
+        },
+        "reward": {
+          "prestige": 15,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 50
+        }
+      },
+      {
+        "id": "sweden-stockholm",
+        "titleKey": "goal_sweden-stockholm_title",
+        "bodyKey": "goal_sweden-stockholm_body",
+        "condition": {
+          "kind": "develop",
+          "province": "stockholm",
+          "total": 13
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 150,
+          "administration": 50,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "sweden-fleet",
+        "titleKey": "goal_sweden-fleet_title",
+        "bodyKey": "goal_sweden-fleet_body",
+        "condition": {
+          "kind": "fleet",
+          "ships": 6
+        },
+        "reward": {
+          "prestige": 10,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 50
+        }
+      },
+      {
+        "id": "sweden-scania",
+        "titleKey": "goal_sweden-scania_title",
+        "bodyKey": "goal_sweden-scania_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "north-scania",
+            "halland"
+          ]
+        },
+        "reward": {
+          "prestige": 25,
+          "treasury": 0,
+          "administration": 100,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    ],
+    "france": [
+      {
+        "id": "france-normandy",
+        "titleKey": "goal_france-normandy_title",
+        "bodyKey": "goal_france-normandy_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "haute-normandie",
+            "basse-normandie",
+            "maine"
+          ]
+        },
+        "reward": {
+          "prestige": 20,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 100
+        }
+      },
+      {
+        "id": "france-guyenne",
+        "titleKey": "goal_france-guyenne_title",
+        "bodyKey": "goal_france-guyenne_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "bordelais",
+            "labourd"
+          ]
+        },
+        "reward": {
+          "prestige": 20,
+          "treasury": 300,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "france-paris",
+        "titleKey": "goal_france-paris_title",
+        "bodyKey": "goal_france-paris_body",
+        "condition": {
+          "kind": "develop",
+          "province": "ile-de-france",
+          "total": 15
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 80,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "france-army",
+        "titleKey": "goal_france-army_title",
+        "bodyKey": "goal_france-army_body",
+        "condition": {
+          "kind": "army",
+          "strength": 10000
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 80
+        }
+      }
+    ],
+    "england": [
+      {
+        "id": "england-paris",
+        "titleKey": "goal_england-paris_title",
+        "bodyKey": "goal_england-paris_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "ile-de-france"
+          ]
+        },
+        "reward": {
+          "prestige": 30,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 100
+        }
+      },
+      {
+        "id": "england-london",
+        "titleKey": "goal_england-london_title",
+        "bodyKey": "goal_england-london_body",
+        "condition": {
+          "kind": "develop",
+          "province": "middlesex",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "england-fleet",
+        "titleKey": "goal_england-fleet_title",
+        "bodyKey": "goal_england-fleet_body",
+        "condition": {
+          "kind": "fleet",
+          "ships": 8
+        },
+        "reward": {
+          "prestige": 10,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 50
+        }
+      },
+      {
+        "id": "england-burgundy",
+        "titleKey": "goal_england-burgundy_title",
+        "bodyKey": "goal_england-burgundy_body",
+        "condition": {
+          "kind": "alliance",
+          "with": [
+            "burgundy"
+          ]
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 80,
+          "military": 0
+        }
+      }
+    ],
+    "burgundy": [
+      {
+        "id": "burgundy-champagne",
+        "titleKey": "goal_burgundy-champagne_title",
+        "bodyKey": "goal_burgundy-champagne_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "champagne"
+          ]
+        },
+        "reward": {
+          "prestige": 20,
+          "treasury": 0,
+          "administration": 80,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "burgundy-brabant",
+        "titleKey": "goal_burgundy-brabant_title",
+        "bodyKey": "goal_burgundy-brabant_body",
+        "condition": {
+          "kind": "develop",
+          "province": "brabant",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 250,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "burgundy-treasury",
+        "titleKey": "goal_burgundy-treasury_title",
+        "bodyKey": "goal_burgundy-treasury_body",
+        "condition": {
+          "kind": "treasuryGain",
+          "amount": 4000
+        },
+        "reward": {
+          "prestige": 10,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    ],
+    "castile": [
+      {
+        "id": "castile-granada",
+        "titleKey": "goal_castile-granada_title",
+        "bodyKey": "goal_castile-granada_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "granada",
+            "ronda",
+            "almeria"
+          ]
+        },
+        "reward": {
+          "prestige": 30,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 100
+        }
+      },
+      {
+        "id": "castile-seville",
+        "titleKey": "goal_castile-seville_title",
+        "bodyKey": "goal_castile-seville_body",
+        "condition": {
+          "kind": "develop",
+          "province": "sevilla",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "castile-union",
+        "titleKey": "goal_castile-union_title",
+        "bodyKey": "goal_castile-union_body",
+        "condition": {
+          "kind": "alliance",
+          "with": [
+            "aragon",
+            "portugal"
+          ]
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 80,
+          "military": 0
+        }
+      }
+    ],
+    "aragon": [
+      {
+        "id": "aragon-naples",
+        "titleKey": "goal_aragon-naples_title",
+        "bodyKey": "goal_aragon-naples_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "naples"
+          ]
+        },
+        "reward": {
+          "prestige": 25,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 80,
+          "military": 0
+        }
+      },
+      {
+        "id": "aragon-barcelona",
+        "titleKey": "goal_aragon-barcelona_title",
+        "bodyKey": "goal_aragon-barcelona_body",
+        "condition": {
+          "kind": "develop",
+          "province": "barcelona",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "aragon-fleet",
+        "titleKey": "goal_aragon-fleet_title",
+        "bodyKey": "goal_aragon-fleet_body",
+        "condition": {
+          "kind": "fleet",
+          "ships": 8
+        },
+        "reward": {
+          "prestige": 10,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 50
+        }
+      }
+    ],
+    "portugal": [
+      {
+        "id": "portugal-tangier",
+        "titleKey": "goal_portugal-tangier_title",
+        "bodyKey": "goal_portugal-tangier_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "tangier"
+          ]
+        },
+        "reward": {
+          "prestige": 20,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 80
+        }
+      },
+      {
+        "id": "portugal-fleet",
+        "titleKey": "goal_portugal-fleet_title",
+        "bodyKey": "goal_portugal-fleet_body",
+        "condition": {
+          "kind": "fleet",
+          "ships": 8
+        },
+        "reward": {
+          "prestige": 15,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 50,
+          "military": 0
+        }
+      },
+      {
+        "id": "portugal-lisbon",
+        "titleKey": "goal_portugal-lisbon_title",
+        "bodyKey": "goal_portugal-lisbon_body",
+        "condition": {
+          "kind": "develop",
+          "province": "estremadura-pt",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    ],
+    "denmark": [
+      {
+        "id": "denmark-schleswig",
+        "titleKey": "goal_denmark-schleswig_title",
+        "bodyKey": "goal_denmark-schleswig_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "schleswig"
+          ]
+        },
+        "reward": {
+          "prestige": 20,
+          "treasury": 0,
+          "administration": 80,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "denmark-zealand",
+        "titleKey": "goal_denmark-zealand_title",
+        "bodyKey": "goal_denmark-zealand_body",
+        "condition": {
+          "kind": "develop",
+          "province": "zealand",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "denmark-fleet",
+        "titleKey": "goal_denmark-fleet_title",
+        "bodyKey": "goal_denmark-fleet_body",
+        "condition": {
+          "kind": "fleet",
+          "ships": 8
+        },
+        "reward": {
+          "prestige": 10,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 50
+        }
+      }
+    ],
+    "norway": [
+      {
+        "id": "norway-viken",
+        "titleKey": "goal_norway-viken_title",
+        "bodyKey": "goal_norway-viken_body",
+        "condition": {
+          "kind": "develop",
+          "province": "viken",
+          "total": 13
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 150,
+          "administration": 50,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "norway-fleet",
+        "titleKey": "goal_norway-fleet_title",
+        "bodyKey": "goal_norway-fleet_body",
+        "condition": {
+          "kind": "fleet",
+          "ships": 5
+        },
+        "reward": {
+          "prestige": 10,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 50
+        }
+      }
+    ],
+    "poland": [
+      {
+        "id": "poland-pomerelia",
+        "titleKey": "goal_poland-pomerelia_title",
+        "bodyKey": "goal_poland-pomerelia_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "danzig",
+            "kulm"
+          ]
+        },
+        "reward": {
+          "prestige": 25,
+          "treasury": 0,
+          "administration": 80,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "poland-krakow",
+        "titleKey": "goal_poland-krakow_title",
+        "bodyKey": "goal_poland-krakow_body",
+        "condition": {
+          "kind": "develop",
+          "province": "krakow",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "poland-lithuania",
+        "titleKey": "goal_poland-lithuania_title",
+        "bodyKey": "goal_poland-lithuania_body",
+        "condition": {
+          "kind": "alliance",
+          "with": [
+            "lithuania"
+          ]
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 100,
+          "military": 0
+        }
+      }
+    ],
+    "lithuania": [
+      {
+        "id": "lithuania-vilnius",
+        "titleKey": "goal_lithuania-vilnius_title",
+        "bodyKey": "goal_lithuania-vilnius_body",
+        "condition": {
+          "kind": "develop",
+          "province": "vilnius",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "lithuania-poland",
+        "titleKey": "goal_lithuania-poland_title",
+        "bodyKey": "goal_lithuania-poland_body",
+        "condition": {
+          "kind": "alliance",
+          "with": [
+            "poland"
+          ]
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 100,
+          "military": 0
+        }
+      },
+      {
+        "id": "lithuania-prussia",
+        "titleKey": "goal_lithuania-prussia_title",
+        "bodyKey": "goal_lithuania-prussia_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "tilsit"
+          ]
+        },
+        "reward": {
+          "prestige": 15,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 80
+        }
+      }
+    ],
+    "muscovy": [
+      {
+        "id": "muscovy-tver",
+        "titleKey": "goal_muscovy-tver_title",
+        "bodyKey": "goal_muscovy-tver_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "tver"
+          ]
+        },
+        "reward": {
+          "prestige": 20,
+          "treasury": 0,
+          "administration": 80,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "muscovy-novgorod",
+        "titleKey": "goal_muscovy-novgorod_title",
+        "bodyKey": "goal_muscovy-novgorod_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "novgorod"
+          ]
+        },
+        "reward": {
+          "prestige": 30,
+          "treasury": 0,
+          "administration": 100,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "muscovy-moscow",
+        "titleKey": "goal_muscovy-moscow_title",
+        "bodyKey": "goal_muscovy-moscow_body",
+        "condition": {
+          "kind": "develop",
+          "province": "moscow",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    ],
+    "novgorod": [
+      {
+        "id": "novgorod-city",
+        "titleKey": "goal_novgorod-city_title",
+        "bodyKey": "goal_novgorod-city_body",
+        "condition": {
+          "kind": "develop",
+          "province": "novgorod",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 250,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "novgorod-friends",
+        "titleKey": "goal_novgorod-friends_title",
+        "bodyKey": "goal_novgorod-friends_body",
+        "condition": {
+          "kind": "alliance",
+          "with": [
+            "lithuania",
+            "pskov"
+          ]
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 80,
+          "military": 0
+        }
+      },
+      {
+        "id": "novgorod-silver",
+        "titleKey": "goal_novgorod-silver_title",
+        "bodyKey": "goal_novgorod-silver_body",
+        "condition": {
+          "kind": "treasuryGain",
+          "amount": 3000
+        },
+        "reward": {
+          "prestige": 10,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    ],
+    "ottomans": [
+      {
+        "id": "ottomans-constantinople",
+        "titleKey": "goal_ottomans-constantinople_title",
+        "bodyKey": "goal_ottomans-constantinople_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "constantinople"
+          ]
+        },
+        "reward": {
+          "prestige": 40,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 150
+        }
+      },
+      {
+        "id": "ottomans-karaman",
+        "titleKey": "goal_ottomans-karaman_title",
+        "bodyKey": "goal_ottomans-karaman_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "konya"
+          ]
+        },
+        "reward": {
+          "prestige": 20,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 80
+        }
+      },
+      {
+        "id": "ottomans-edirne",
+        "titleKey": "goal_ottomans-edirne_title",
+        "bodyKey": "goal_ottomans-edirne_body",
+        "condition": {
+          "kind": "develop",
+          "province": "edirne",
+          "total": 15
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 250,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "ottomans-army",
+        "titleKey": "goal_ottomans-army_title",
+        "bodyKey": "goal_ottomans-army_body",
+        "condition": {
+          "kind": "army",
+          "strength": 15000
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 100
+        }
+      }
+    ],
+    "byzantium": [
+      {
+        "id": "byzantium-city",
+        "titleKey": "goal_byzantium-city_title",
+        "bodyKey": "goal_byzantium-city_body",
+        "condition": {
+          "kind": "develop",
+          "province": "constantinople",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 50,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "byzantium-allies",
+        "titleKey": "goal_byzantium-allies_title",
+        "bodyKey": "goal_byzantium-allies_body",
+        "condition": {
+          "kind": "alliance",
+          "with": [
+            "venice",
+            "genoa",
+            "hungary"
+          ]
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 100,
+          "military": 0
+        }
+      },
+      {
+        "id": "byzantium-thessalonica",
+        "titleKey": "goal_byzantium-thessalonica_title",
+        "bodyKey": "goal_byzantium-thessalonica_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "thessalonica"
+          ]
+        },
+        "reward": {
+          "prestige": 30,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 100
+        }
+      }
+    ],
+    "venice": [
+      {
+        "id": "venice-milan",
+        "titleKey": "goal_venice-milan_title",
+        "bodyKey": "goal_venice-milan_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "milan"
+          ]
+        },
+        "reward": {
+          "prestige": 25,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 80
+        }
+      },
+      {
+        "id": "venice-fleet",
+        "titleKey": "goal_venice-fleet_title",
+        "bodyKey": "goal_venice-fleet_body",
+        "condition": {
+          "kind": "fleet",
+          "ships": 10
+        },
+        "reward": {
+          "prestige": 15,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 50,
+          "military": 0
+        }
+      },
+      {
+        "id": "venice-city",
+        "titleKey": "goal_venice-city_title",
+        "bodyKey": "goal_venice-city_body",
+        "condition": {
+          "kind": "develop",
+          "province": "venice",
+          "total": 15
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 300,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "venice-treasury",
+        "titleKey": "goal_venice-treasury_title",
+        "bodyKey": "goal_venice-treasury_body",
+        "condition": {
+          "kind": "treasuryGain",
+          "amount": 5000
+        },
+        "reward": {
+          "prestige": 10,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    ],
+    "milan": [
+      {
+        "id": "milan-brescia",
+        "titleKey": "goal_milan-brescia_title",
+        "bodyKey": "goal_milan-brescia_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "brescia"
+          ]
+        },
+        "reward": {
+          "prestige": 20,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 80
+        }
+      },
+      {
+        "id": "milan-city",
+        "titleKey": "goal_milan-city_title",
+        "bodyKey": "goal_milan-city_body",
+        "condition": {
+          "kind": "develop",
+          "province": "milan",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      }
+    ],
+    "hungary": [
+      {
+        "id": "hungary-serbia",
+        "titleKey": "goal_hungary-serbia_title",
+        "bodyKey": "goal_hungary-serbia_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "smederevo"
+          ]
+        },
+        "reward": {
+          "prestige": 25,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 100
+        }
+      },
+      {
+        "id": "hungary-buda",
+        "titleKey": "goal_hungary-buda_title",
+        "bodyKey": "goal_hungary-buda_body",
+        "condition": {
+          "kind": "develop",
+          "province": "buda",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "hungary-army",
+        "titleKey": "goal_hungary-army_title",
+        "bodyKey": "goal_hungary-army_body",
+        "condition": {
+          "kind": "army",
+          "strength": 10000
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 100
+        }
+      }
+    ],
+    "austria": [
+      {
+        "id": "austria-bohemia",
+        "titleKey": "goal_austria-bohemia_title",
+        "bodyKey": "goal_austria-bohemia_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "prague"
+          ]
+        },
+        "reward": {
+          "prestige": 25,
+          "treasury": 0,
+          "administration": 100,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "austria-vienna",
+        "titleKey": "goal_austria-vienna_title",
+        "bodyKey": "goal_austria-vienna_body",
+        "condition": {
+          "kind": "develop",
+          "province": "vienna",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 200,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "austria-friends",
+        "titleKey": "goal_austria-friends_title",
+        "bodyKey": "goal_austria-friends_body",
+        "condition": {
+          "kind": "alliance",
+          "with": [
+            "hungary",
+            "bohemia"
+          ]
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 80,
+          "military": 0
+        }
+      }
+    ],
+    "teutonic-order": [
+      {
+        "id": "teutonic-danzig",
+        "titleKey": "goal_teutonic-danzig_title",
+        "bodyKey": "goal_teutonic-danzig_body",
+        "condition": {
+          "kind": "develop",
+          "province": "danzig",
+          "total": 14
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 250,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "teutonic-samogitia",
+        "titleKey": "goal_teutonic-samogitia_title",
+        "bodyKey": "goal_teutonic-samogitia_body",
+        "condition": {
+          "kind": "own",
+          "provinces": [
+            "samogitia"
+          ]
+        },
+        "reward": {
+          "prestige": 25,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 80
+        }
+      },
+      {
+        "id": "teutonic-livonia",
+        "titleKey": "goal_teutonic-livonia_title",
+        "bodyKey": "goal_teutonic-livonia_body",
+        "condition": {
+          "kind": "alliance",
+          "with": [
+            "livonian-order"
+          ]
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 80,
+          "military": 0
+        }
+      }
+    ],
+    "mamluks": [
+      {
+        "id": "mamluks-cairo",
+        "titleKey": "goal_mamluks-cairo_title",
+        "bodyKey": "goal_mamluks-cairo_body",
+        "condition": {
+          "kind": "develop",
+          "province": "cairo",
+          "total": 8
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 300,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 0
+        }
+      },
+      {
+        "id": "mamluks-fleet",
+        "titleKey": "goal_mamluks-fleet_title",
+        "bodyKey": "goal_mamluks-fleet_body",
+        "condition": {
+          "kind": "fleet",
+          "ships": 8
+        },
+        "reward": {
+          "prestige": 15,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 50
+        }
+      },
+      {
+        "id": "mamluks-army",
+        "titleKey": "goal_mamluks-army_title",
+        "bodyKey": "goal_mamluks-army_body",
+        "condition": {
+          "kind": "army",
+          "strength": 10000
+        },
+        "reward": {
+          "prestige": 0,
+          "treasury": 0,
+          "administration": 0,
+          "diplomacy": 0,
+          "military": 100
+        }
+      }
+    ]
+  }
+}

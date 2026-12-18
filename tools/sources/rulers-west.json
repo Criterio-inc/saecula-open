@@ -1,0 +1,773 @@
+{
+  "rulers": [
+    {
+      "id": "henry-vi-england",
+      "name": {
+        "sv": "Henrik VI",
+        "en": "Henry VI"
+      },
+      "birthDate": "1421-12-06",
+      "birthYear": 1421,
+      "dynasty": "Lancaster",
+      "source": [
+        "rw2-henry",
+        "rw2-henry-birth",
+        "rw2-lancaster"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kung av England på startdatumet; hans franska kungatitel var omtvistad och ersätter inte Karl VII i den franska landposten.",
+        "Födelsedag belagd av Westminster Abbey. Senare sjukdom och protektorat införs inte i startläget."
+      ]
+    },
+    {
+      "id": "charles-vii-france",
+      "name": {
+        "sv": "Karl VII",
+        "en": "Charles VII"
+      },
+      "birthDate": "1403-02-22",
+      "birthYear": 1403,
+      "dynasty": "Valois",
+      "source": [
+        "rw2-charles",
+        "rw2-charles-valois"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "BnF anger regentintervallet 1422–1461; det omfattar 1444-01-01.",
+        "Valoisgrenens tillhörighet beläggs uttryckligen av Cité Royale de Loches."
+      ]
+    },
+    {
+      "id": "john-ii-castile",
+      "name": {
+        "sv": "Johan II av Kastilien",
+        "en": "John II of Castile"
+      },
+      "birthDate": "1405-03-06",
+      "birthYear": 1405,
+      "dynasty": "Trastámara",
+      "source": [
+        "rw2-john",
+        "rw2-john-dynasty"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "BnF:s auktoritet ger exakt födelsedatum och regering över Kastilien och León 1406–1454.",
+        "Dynastinamnet stöds av RTVE:s institutionspublicerade personpresentation för en dramaproduktion; den används endast för denna enkla identitetsuppgift, inte för karaktärsbedömning eller statsregler."
+      ]
+    },
+    {
+      "id": "alfonso-v-aragon",
+      "name": {
+        "sv": "Alfons V av Aragonien",
+        "en": "Alfonso V of Aragon"
+      },
+      "birthDate": null,
+      "birthYear": 1396,
+      "dynasty": "Trastámara",
+      "source": [
+        "rw2-alfonso",
+        "rw2-alfonso-birth",
+        "rw2-alfonso-dynasty"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Endast födelseåret 1396 är belagt i det granskade underlaget; inget månad-/dagdatum fylls i.",
+        "Kung över den sammansatta Aragons krona sedan 1416. Hov i Neapel under perioden, med regionala ställföreträdare i de iberiska områdena."
+      ]
+    },
+    {
+      "id": "afonso-v-portugal",
+      "name": {
+        "sv": "Afonso V av Portugal",
+        "en": "Afonso V of Portugal"
+      },
+      "birthDate": "1432-01-15",
+      "birthYear": 1432,
+      "dynasty": "Avis",
+      "source": [
+        "rw2-afonso",
+        "rw2-pedro"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Nominell kung sedan 1438 men fortfarande barn den 1 januari 1444; Pedro av Coimbra sköter förmyndarregeringen.",
+        "Avis anges som dynastiskt sammanhang i CHAM:s redogörelse för den portugisiska kronan under Pedro/Afonso."
+      ]
+    },
+    {
+      "id": "philip-iii-burgundy",
+      "name": {
+        "sv": "Filip III den gode",
+        "en": "Philip III the Good"
+      },
+      "birthDate": "1396-07-31",
+      "birthYear": 1396,
+      "dynasty": "Valois",
+      "source": [
+        "rw2-philip",
+        "rw2-philip-irht",
+        "rw2-burgundy"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertig av Burgund sedan 1419; Valoisgrenens sammansatta förläningar är ingen modern enhetsstat.",
+        "Födelsedatumet överensstämmer mellan OSU:s fullständigt lästa presentation och CNRS/IRHT:s indexerade auktoritet; den senare gick inte att direktöppna."
+      ]
+    },
+    {
+      "id": "james-ii-scotland",
+      "name": {
+        "sv": "Jakob II",
+        "en": "James II"
+      },
+      "birthDate": "1430-10-16",
+      "birthYear": 1430,
+      "dynasty": "Stewart",
+      "source": [
+        "rw2-james",
+        "rw2-stewart"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kung av Skottland sedan 1437 och tretton år på startdatumet.",
+        "Institutionen beskriver minderårighet och rivaliserande familjers styre; ingen ensam förmyndare för just 1444-01-01 utses här."
+      ]
+    },
+    {
+      "id": "pedro-coimbra-portugal",
+      "name": {
+        "sv": "Pedro av Coimbra",
+        "en": "Pedro, Duke of Coimbra"
+      },
+      "birthDate": "1392-12-09",
+      "birthYear": 1392,
+      "dynasty": "Avis",
+      "source": [
+        "rw2-pedro",
+        "rw2-afonso"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Förmyndarregeringens ledare åt Afonso V; inte en alternativ kung.",
+        "Lisbonarkivet daterar valet till regent 1439 och efterträdandet av Leonor till 1440; CHAM anger regentskapet från 1440. Båda källorna stödjer rollen på startdatumet."
+      ]
+    },
+    {
+      "id": "francis-i-brittany",
+      "name": {
+        "sv": "Frans I av Bretagne",
+        "en": "Francis I of Brittany"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Montfort",
+      "source": [
+        "rw2-extra-brittany"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertig av Bretagne 1442–1450 enligt avhandlingens daterade arkivtabell.",
+        "Montfort-tillhörighet stöds av genealogin. Födelseår och födelsedag har inte fastställts i detta avgränsade underlag."
+      ]
+    },
+    {
+      "id": "john-ii-navarre",
+      "name": {
+        "sv": "Johan II av Navarra",
+        "en": "John II of Navarre"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "rw2-extra-navarre"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Behåller Navarras kungatitel efter Blancas död 1441, till nackdel för arvingen Carlos av Viana.",
+        "Han är ännu inte Aragoniens kung på 1444-01-01; den senare aragonska regeringens rubrik 1458–1479 får inte bli startdatum i Navarra.",
+        "Födelseuppgifter och dynastinamnet lämnas ofyllda i denna post. Konkurrerande arvsrätt får inte likställas med en förmyndare utsedd här."
+      ]
+    },
+    {
+      "id": "muhammad-ix-granada",
+      "name": {
+        "sv": "Muhammad IX",
+        "en": "Muhammad IX"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Nasrid",
+      "source": [
+        "rw2-extra-granada"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Artikelns kronologi och tabell placerar samma emir på tronen 1432–1445; detta omfattar 1444-01-01.",
+        "Det tidiga första regentintervallet anges olika i löptext och tabell, men inte det använda 1432–1445-intervallet. Inga slutsatser om födelsedatum eller förmågor härleds."
+      ]
+    },
+    {
+      "id": "charles-i-bourbon",
+      "name": {
+        "sv": "Karl I av Bourbon",
+        "en": "Charles I of Bourbon"
+      },
+      "birthDate": null,
+      "birthYear": 1401,
+      "dynasty": "Bourbon",
+      "source": [
+        "rw2-extra-bourbon-acts",
+        "rw2-extra-bourbon-birth"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertigens egna akter finns före och efter startdagen, bland annat november 1443.",
+        "BnF ger födelseåret 1401; exakt födelsedag har inte fyllts i. Ingen roll för en senare Bourbonkung förs bakåt."
+      ]
+    },
+    {
+      "id": "charles-orleans",
+      "name": {
+        "sv": "Karl av Orléans",
+        "en": "Charles, Duke of Orléans"
+      },
+      "birthDate": null,
+      "birthYear": 1394,
+      "dynasty": null,
+      "source": [
+        "rw2-extra-orleans",
+        "rw2-extra-orleans-birth"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Arkivforskningen belägger hertigens återkomst från England 1440 och därefter Blois som hans residens.",
+        "Födelseåret 1394 stöds av CNRS/IRHT:s indexerade auktoritet; direktöppning var inte möjlig. Exakt födelsedag och dynastinamnet är inte granskade här."
+      ]
+    },
+    {
+      "id": "gaston-iv-foix-bearn",
+      "name": {
+        "sv": "Gaston IV av Foix–Béarn",
+        "en": "Gaston IV of Foix–Béarn"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "rw2-extra-foix"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Museet anger att han blev greve av Foix och vicomte av Béarn 1436.",
+        "Uppgiften att han var tretton vid tillträdet ger endast ett ungefärligt födelseintervall; den görs inte till ett exakt födelseår. Han får ingen framtida navarrisk kungatitel på startdagen."
+      ]
+    },
+    {
+      "id": "james-fitzgerald-desmond",
+      "name": {
+        "sv": "James FitzGerald av Desmond",
+        "en": "James FitzGerald of Desmond"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "FitzGerald",
+      "source": [
+        "rw2-extra-desmond"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Formellt earl av Desmond från 1420, med makt före och efter 1444 enligt biografin.",
+        "Källan anger födelsen cirka 1380; årsfältet lämnas null för att inte göra ett cirkaår till exakt spelålder. Grevskapet skiljs från det gaeliska MacCarthy-kungadömet."
+      ]
+    },
+    {
+      "id": "james-butler-ormond",
+      "name": {
+        "sv": "James Butler av Ormond",
+        "en": "James Butler of Ormond"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Butler",
+      "source": [
+        "rw2-extra-ormond"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Fjärde earl av Ormond från september 1405 enligt den indexerade institutionsbiografin.",
+        "Födelsen anges cirka 1390, inte ett säkert år; födelsefälten lämnas null. Full direktöppning nekades, men biografins första stycke och ämbetsintervall lästes via sökindex."
+      ]
+    }
+  ],
+  "governments": [
+    {
+      "countryId": "england",
+      "rulerId": "henry-vi-england",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-henry",
+        "rw2-henry-birth"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Den vuxne Henrik VI är kung. Ingen ensam separat regent identifieras för startdagen i dessa källor.",
+        "Richard av Yorks senare protektorat gäller inte startdatumet; rådgivare är inte automatiskt regenter."
+      ]
+    },
+    {
+      "countryId": "france",
+      "rulerId": "charles-vii-france",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-charles"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Karl VII är den franska landpostens kung; Henrik VI:s konkurrerande rättsanspråk kvarstår som historiskt sammanhang.",
+        "Ingen förmyndarregering för den vuxne kungen har belagts i detta underlag."
+      ]
+    },
+    {
+      "countryId": "castile",
+      "rulerId": "john-ii-castile",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-john"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Johan II är kung. Gunstlingar och aristokratiska fraktioner görs inte utan särskilt belägg till formella regenter."
+      ]
+    },
+    {
+      "countryId": "aragon",
+      "rulerId": "alfonso-v-aragon",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-alfonso",
+        "rw2-alfonso-birth"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Alfons V regerar, med resande/sammansatt krona och hov i Neapel.",
+        "DARA beskriver drottning María och Juan som ställföreträdare; underlaget fastställer inte en enda person som regent över hela kronan just 1444-01-01. Deras regionala jurisdiktioner får inte kollapsas till en sådan post."
+      ]
+    },
+    {
+      "countryId": "portugal",
+      "rulerId": "afonso-v-portugal",
+      "regentId": "pedro-coimbra-portugal",
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-afonso",
+        "rw2-pedro"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Afonso V är den nominelle monarken; Pedro av Coimbra är den faktiske förmyndarregeringens ledare.",
+        "Drottning Leonors äldre regeringsroll förs inte vidare som aktuell ensam regent."
+      ]
+    },
+    {
+      "countryId": "burgundy",
+      "rulerId": "philip-iii-burgundy",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-philip",
+        "rw2-burgundy"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Filip den gode är regerande hertig, inte kung.",
+        "Flera territorier och rättsordningar under samma furste; ingen fransk eller nederländsk modern statsstruktur antas."
+      ]
+    },
+    {
+      "countryId": "scotland",
+      "rulerId": "james-ii-scotland",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-james"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Minderårig kung. regentId:null betyder här att en ensam säkert daterad regent INTE har kunnat fastställas; det betyder inte att Jakob regerar personligen.",
+        "Rivaliserande familjer och rådgivare får inte ersättas med en påhittad gemensam person. Senare personligt styre förs inte bakåt till startdatumet."
+      ]
+    },
+    {
+      "countryId": "brittany",
+      "rulerId": "francis-i-brittany",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-brittany"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Frans I är regerande hertig på startdagen; senare Pierre/Arthur/François II förs inte bakåt."
+      ]
+    },
+    {
+      "countryId": "navarre",
+      "rulerId": "john-ii-navarre",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-navarre"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Johan behåller kungatiteln, med Carlos av Vianas konkurrerande arvsrätt. regentId:null får inte användas för att påstå att arvstvisten var avgjord."
+      ]
+    },
+    {
+      "countryId": "granada",
+      "rulerId": "muhammad-ix-granada",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-granada"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Nasridisk emirmonarki. En regional islamisk institution översätts här till schemats grova monarkikategori, inte till ett identiskt europeiskt länssystem.",
+        "Senare 1445 års regentbyte är inte startregent och schemaläggs inte som ofrånkomlig framtid."
+      ]
+    },
+    {
+      "countryId": "bourbon",
+      "rulerId": "charles-i-bourbon",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-bourbon-acts"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Hertigens dokumenterade styre och kronvasallskap är skilda från den franska kungaposten."
+      ]
+    },
+    {
+      "countryId": "orleans",
+      "rulerId": "charles-orleans",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-orleans"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Hertigen är tillbaka från fångenskap före startdagen; hans regering visas skild från den franska kronans huvudpost."
+      ]
+    },
+    {
+      "countryId": "foix-bearn",
+      "rulerId": "gaston-iv-foix-bearn",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-foix"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Samma person bär två skilda titel-/rättskomplex. Han är inte kung av Navarra på startdatumet."
+      ]
+    },
+    {
+      "countryId": "desmond-earldom",
+      "rulerId": "james-fitzgerald-desmond",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-desmond"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Aristokratiskt grevskap under vidare kronanspråk; earl är inte en uppfunnen suverän kung.",
+        "Motsättningen med Ormond under 1444 görs inte till en efterdaterad ny startperson."
+      ]
+    },
+    {
+      "countryId": "ormond",
+      "rulerId": "james-butler-ormond",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-ormond"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Aristokratiskt herravälde; grevskapets härskare och den engelska kungens anspråk är olika poster."
+      ]
+    },
+    {
+      "countryId": "marinids",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rw2-extra-maghreb"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Marinid-dynastiskt styre under perioden stöds av institutionskronologin.",
+        "Namngiven faktisk och nominell härskare samt eventuell regent för exakt 1444-01-01 är inte tillräckligt granskade i detta dossier och lämnas null.",
+        "rulerId:null betyder en forskningslucka, INTE belagt kollektivstyre. Precist government-enum lämnas också null; ett dynastinamn räcker inte till en detaljerad statsklassificering."
+      ]
+    },
+    {
+      "countryId": "zayyanids",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rw2-extra-maghreb"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Zayyanid-dynastiskt styre under perioden stöds av institutionskronologin.",
+        "Namngiven faktisk och nominell härskare samt eventuell regent för exakt 1444-01-01 är inte tillräckligt granskade i detta dossier och lämnas null.",
+        "rulerId:null betyder en forskningslucka, INTE belagt kollektivstyre. Precist government-enum lämnas också null; ett dynastinamn räcker inte till en detaljerad statsklassificering."
+      ]
+    },
+    {
+      "countryId": "hafsids",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rw2-extra-maghreb"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Hafsid-dynastiskt styre under perioden stöds av institutionskronologin.",
+        "Namngiven faktisk och nominell härskare samt eventuell regent för exakt 1444-01-01 är inte tillräckligt granskade i detta dossier och lämnas null.",
+        "rulerId:null betyder en forskningslucka, INTE belagt kollektivstyre. Precist government-enum lämnas också null; ett dynastinamn räcker inte till en detaljerad statsklassificering."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rw2-henry",
+      "title": "Henry VI: reign1422–1461",
+      "publisher": "The Royal Household",
+      "url": "https://www.royal.uk/henry-vi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-henry-birth",
+      "title": "Henry VI: birth6December1421",
+      "publisher": "Westminster Abbey",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-vi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-lancaster",
+      "title": "The Lancastrians",
+      "publisher": "The Royal Household",
+      "url": "https://www.royal.uk/lancastrians",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-james",
+      "title": "James II: birth16October1430; minority and reign1437–1460",
+      "publisher": "The Royal Household",
+      "url": "https://www.royal.uk/james-ii-r-1437-1460",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-stewart",
+      "title": "The Stewarts",
+      "publisher": "The Royal Household",
+      "url": "https://www.royal.uk/stewarts-0",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-charles",
+      "title": "Authority FRBNF13320363: Charles VII, born1403-02-22, king1422–1461",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb133203637.public",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-charles-valois",
+      "title": "Charles VII: fifth king of the Valois branch",
+      "publisher": "Cité Royale de Loches / Département d’Indre-et-Loire",
+      "url": "https://citeroyaleloches.fr/decouvrez/personnages/charles-vii",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-john",
+      "title": "Authority FRBNF12386667: Jean II, born1405-03-06, king of Castile and León1406–1454",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb123866670",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-john-dynasty",
+      "title": "Juan II de Castilla: dynastic identification",
+      "publisher": "RTVE, Lab Isabel",
+      "url": "https://lab.rtve.es/isabel/arbol/temporada-uno/personajes/juan_castilla.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-alfonso",
+      "title": "Alfonso V el Magnánimo1416–1458: court and regional lieutenants",
+      "publisher": "Gobierno de Aragón / DARA",
+      "url": "https://dara.aragon.es/opac/doma/rey19-AlfonsoV.jsp",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-alfonso-birth",
+      "title": "Authority46839: Alfonso V, born1396",
+      "publisher": "Ministerio de Cultura / PARES",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46839",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-alfonso-dynasty",
+      "title": "Alfonso el Magnánimo y la divisa del libro abierto(I): Trastámara birth1396",
+      "publisher": "Biblioteca Nacional de España",
+      "url": "https://www.bne.es/es/blog/blog-bne/alfonso-el-magnanimo-y-la-divisa-del-libro-abierto-i",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-afonso",
+      "title": "Authority12194: Afonso V, born1432-01-15, reign1438–1481 and Pedro’s regency",
+      "publisher": "Arquivo Municipal de Lisboa",
+      "url": "https://arquivomunicipal3.cm-lisboa.pt/X-arqWEB/Result.aspx?id=12194&type=Autoridade",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-pedro",
+      "title": "Pedro, Infante D.: birth9December1392; regency and1443 royal acts",
+      "publisher": "João Paulo Oliveira e Costa / CHAM, published by Padrão dos Descobrimentos",
+      "url": "https://padraodosdescobrimentos.pt/wp-content/uploads/2020/05/Infante-D.-Pedro-CHAM.pdf",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-philip",
+      "title": "Philip III(The Good): birth31July1396 and rule1419–1467",
+      "publisher": "The Ohio State University, Department of History, eHistory",
+      "url": "https://ehistory.osu.edu/biographies/philip-iii-good",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-philip-irht",
+      "title": "Authority1570: Philippe le Bon, duc de Bourgogne, birth1396/07/31",
+      "publisher": "Institut de recherche et d’histoire des textes / CNRS",
+      "url": "https://personnes.irht.cnrs.fr/1570",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-burgundy",
+      "title": "Burgundian Netherlands: Court Life and Patronage",
+      "publisher": "Jacob Wisse / The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/burgundian-netherlands-court-life-and-patronage",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-brittany",
+      "title": "Femmes de pouvoirs, femmes au pouvoir en Bretagne au XVème siècle, reign table p.84 and Montfort genealogy pp.158–159",
+      "publisher": "Elodie Chaudet / Université d’Angers,2016",
+      "url": "https://dune.univ-angers.fr/system/files/depots/20102687/20162MHD5618/5618F.pdf",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-navarre",
+      "title": "Juan II: Navarra title retained after Blanca’s death1441",
+      "publisher": "Gobierno de Aragón / DARA",
+      "url": "https://dara.aragon.es/opac/doma/rey20-JuanII.jsp",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-granada",
+      "title": "El yihad de los sultanes nazaríes, pp.479 and484: Muhammad IX1432–1445; doi:10.24197/em.26.2025.459-502",
+      "publisher": "Javier Villaverde-Moreno / Edad Media. Revista de Historia26, Universidad de Valladolid,2025; original article hosted by Dialnet",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/10283623.pdf",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-bourbon-acts",
+      "title": "Actes princiers: Charles I, duke of Bourbon; dated acts1443–1444",
+      "publisher": "Jean-Damien Généro / LaMOP CNRS-Paris1 / CRH CNRS-EHESS",
+      "url": "https://actesprinciers.huma-num.fr/corpus/Bourbon/Charles_i",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-bourbon-birth",
+      "title": "Trésors enluminés des ducs et duchesses de Bourbon: Charles I(1401–1456)",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/fr/agenda/tresors-enlumines-des-ducs-et-duchesses-de-bourbon",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-orleans",
+      "title": "Les archives de la Chambre des Comptes de Blois,123(1),1965,pp.179–186: duke Charles returned1440",
+      "publisher": "Georges Tessier / Bibliothèque de l’École des chartes / Persée",
+      "url": "https://www.persee.fr/doc/bec_0373-6237_1965_num_123_1_449696",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-orleans-birth",
+      "title": "Authority4305: Charles d’Orléans(1394–1465)",
+      "publisher": "Institut de recherche et d’histoire des textes / CNRS",
+      "url": "https://personnes.irht.cnrs.fr/4305",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-foix",
+      "title": "Les grandes figures du château: Gaston IV, count of Foix and viscount of Béarn from1436",
+      "publisher": "Musée national et domaine du château de Pau",
+      "url": "https://chateau-pau.fr/collection/periode/les-grandes-figures-du-chateau",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-desmond",
+      "title": "Fitzgerald, James fitz Gerald: earl of Desmond from1420",
+      "publisher": "David Beresford / Royal Irish Academy, Dictionary of Irish Biography",
+      "url": "https://www.dib.ie/index.php/biography/fitzgerald-james-fitz-gerald-a3155",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-ormond",
+      "title": "Butler, James: fourth earl of Ormond from1405",
+      "publisher": "Royal Irish Academy, Dictionary of Irish Biography",
+      "url": "https://www.dib.ie/biography/butler-james-a1253",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-maghreb",
+      "title": "Western North Africa(The Maghrib),1400–1600A.D.: Marinid/Zayyanid/Hafsid institutional chronology",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/ht/08/afw.html",
+      "reuse": "facts-only-reference"
+    }
+  ]
+}

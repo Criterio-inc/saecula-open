@@ -1,0 +1,3038 @@
+{
+  "rulers": [
+    {
+      "id": "henry-vi-england",
+      "name": {
+        "sv": "Henrik VI",
+        "en": "Henry VI"
+      },
+      "birthDate": "1421-12-06",
+      "birthYear": 1421,
+      "dynasty": "Lancaster",
+      "source": [
+        "rw2-henry",
+        "rw2-henry-birth",
+        "rw2-lancaster"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kung av England på startdatumet; hans franska kungatitel var omtvistad och ersätter inte Karl VII i den franska landposten.",
+        "Födelsedag belagd av Westminster Abbey. Senare sjukdom och protektorat införs inte i startläget."
+      ]
+    },
+    {
+      "id": "charles-vii-france",
+      "name": {
+        "sv": "Karl VII",
+        "en": "Charles VII"
+      },
+      "birthDate": "1403-02-22",
+      "birthYear": 1403,
+      "dynasty": "Valois",
+      "source": [
+        "rw2-charles",
+        "rw2-charles-valois"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "BnF anger regentintervallet 1422–1461; det omfattar 1444-01-01.",
+        "Valoisgrenens tillhörighet beläggs uttryckligen av Cité Royale de Loches."
+      ]
+    },
+    {
+      "id": "john-ii-castile",
+      "name": {
+        "sv": "Johan II av Kastilien",
+        "en": "John II of Castile"
+      },
+      "birthDate": "1405-03-06",
+      "birthYear": 1405,
+      "dynasty": "Trastámara",
+      "source": [
+        "rw2-john",
+        "rw2-john-dynasty"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "BnF:s auktoritet ger exakt födelsedatum och regering över Kastilien och León 1406–1454.",
+        "Dynastinamnet stöds av RTVE:s institutionspublicerade personpresentation för en dramaproduktion; den används endast för denna enkla identitetsuppgift, inte för karaktärsbedömning eller statsregler."
+      ]
+    },
+    {
+      "id": "alfonso-v-aragon",
+      "name": {
+        "sv": "Alfons V av Aragonien",
+        "en": "Alfonso V of Aragon"
+      },
+      "birthDate": null,
+      "birthYear": 1396,
+      "dynasty": "Trastámara",
+      "source": [
+        "rw2-alfonso",
+        "rw2-alfonso-birth",
+        "rw2-alfonso-dynasty"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Endast födelseåret 1396 är belagt i det granskade underlaget; inget månad-/dagdatum fylls i.",
+        "Kung över den sammansatta Aragons krona sedan 1416. Hov i Neapel under perioden, med regionala ställföreträdare i de iberiska områdena."
+      ]
+    },
+    {
+      "id": "afonso-v-portugal",
+      "name": {
+        "sv": "Afonso V av Portugal",
+        "en": "Afonso V of Portugal"
+      },
+      "birthDate": "1432-01-15",
+      "birthYear": 1432,
+      "dynasty": "Avis",
+      "source": [
+        "rw2-afonso",
+        "rw2-pedro"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Nominell kung sedan 1438 men fortfarande barn den 1 januari 1444; Pedro av Coimbra sköter förmyndarregeringen.",
+        "Avis anges som dynastiskt sammanhang i CHAM:s redogörelse för den portugisiska kronan under Pedro/Afonso."
+      ]
+    },
+    {
+      "id": "philip-iii-burgundy",
+      "name": {
+        "sv": "Filip III den gode",
+        "en": "Philip III the Good"
+      },
+      "birthDate": "1396-07-31",
+      "birthYear": 1396,
+      "dynasty": "Valois",
+      "source": [
+        "rw2-philip",
+        "rw2-philip-irht",
+        "rw2-burgundy"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertig av Burgund sedan 1419; Valoisgrenens sammansatta förläningar är ingen modern enhetsstat.",
+        "Födelsedatumet överensstämmer mellan OSU:s fullständigt lästa presentation och CNRS/IRHT:s indexerade auktoritet; den senare gick inte att direktöppna."
+      ]
+    },
+    {
+      "id": "james-ii-scotland",
+      "name": {
+        "sv": "Jakob II",
+        "en": "James II"
+      },
+      "birthDate": "1430-10-16",
+      "birthYear": 1430,
+      "dynasty": "Stewart",
+      "source": [
+        "rw2-james",
+        "rw2-stewart"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kung av Skottland sedan 1437 och tretton år på startdatumet.",
+        "Institutionen beskriver minderårighet och rivaliserande familjers styre; ingen ensam förmyndare för just 1444-01-01 utses här."
+      ]
+    },
+    {
+      "id": "pedro-coimbra-portugal",
+      "name": {
+        "sv": "Pedro av Coimbra",
+        "en": "Pedro, Duke of Coimbra"
+      },
+      "birthDate": "1392-12-09",
+      "birthYear": 1392,
+      "dynasty": "Avis",
+      "source": [
+        "rw2-pedro",
+        "rw2-afonso"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Förmyndarregeringens ledare åt Afonso V; inte en alternativ kung.",
+        "Lisbonarkivet daterar valet till regent 1439 och efterträdandet av Leonor till 1440; CHAM anger regentskapet från 1440. Båda källorna stödjer rollen på startdatumet."
+      ]
+    },
+    {
+      "id": "francis-i-brittany",
+      "name": {
+        "sv": "Frans I av Bretagne",
+        "en": "Francis I of Brittany"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Montfort",
+      "source": [
+        "rw2-extra-brittany"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertig av Bretagne 1442–1450 enligt avhandlingens daterade arkivtabell.",
+        "Montfort-tillhörighet stöds av genealogin. Födelseår och födelsedag har inte fastställts i detta avgränsade underlag."
+      ]
+    },
+    {
+      "id": "john-ii-navarre",
+      "name": {
+        "sv": "Johan II av Navarra",
+        "en": "John II of Navarre"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "rw2-extra-navarre"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Behåller Navarras kungatitel efter Blancas död 1441, till nackdel för arvingen Carlos av Viana.",
+        "Han är ännu inte Aragoniens kung på 1444-01-01; den senare aragonska regeringens rubrik 1458–1479 får inte bli startdatum i Navarra.",
+        "Födelseuppgifter och dynastinamnet lämnas ofyllda i denna post. Konkurrerande arvsrätt får inte likställas med en förmyndare utsedd här."
+      ]
+    },
+    {
+      "id": "muhammad-ix-granada",
+      "name": {
+        "sv": "Muhammad IX",
+        "en": "Muhammad IX"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Nasrid",
+      "source": [
+        "rw2-extra-granada"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Artikelns kronologi och tabell placerar samma emir på tronen 1432–1445; detta omfattar 1444-01-01.",
+        "Det tidiga första regentintervallet anges olika i löptext och tabell, men inte det använda 1432–1445-intervallet. Inga slutsatser om födelsedatum eller förmågor härleds."
+      ]
+    },
+    {
+      "id": "charles-i-bourbon",
+      "name": {
+        "sv": "Karl I av Bourbon",
+        "en": "Charles I of Bourbon"
+      },
+      "birthDate": null,
+      "birthYear": 1401,
+      "dynasty": "Bourbon",
+      "source": [
+        "rw2-extra-bourbon-acts",
+        "rw2-extra-bourbon-birth"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertigens egna akter finns före och efter startdagen, bland annat november 1443.",
+        "BnF ger födelseåret 1401; exakt födelsedag har inte fyllts i. Ingen roll för en senare Bourbonkung förs bakåt."
+      ]
+    },
+    {
+      "id": "charles-orleans",
+      "name": {
+        "sv": "Karl av Orléans",
+        "en": "Charles, Duke of Orléans"
+      },
+      "birthDate": null,
+      "birthYear": 1394,
+      "dynasty": null,
+      "source": [
+        "rw2-extra-orleans",
+        "rw2-extra-orleans-birth"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Arkivforskningen belägger hertigens återkomst från England 1440 och därefter Blois som hans residens.",
+        "Födelseåret 1394 stöds av CNRS/IRHT:s indexerade auktoritet; direktöppning var inte möjlig. Exakt födelsedag och dynastinamnet är inte granskade här."
+      ]
+    },
+    {
+      "id": "gaston-iv-foix-bearn",
+      "name": {
+        "sv": "Gaston IV av Foix–Béarn",
+        "en": "Gaston IV of Foix–Béarn"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "rw2-extra-foix"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Museet anger att han blev greve av Foix och vicomte av Béarn 1436.",
+        "Uppgiften att han var tretton vid tillträdet ger endast ett ungefärligt födelseintervall; den görs inte till ett exakt födelseår. Han får ingen framtida navarrisk kungatitel på startdagen."
+      ]
+    },
+    {
+      "id": "james-fitzgerald-desmond",
+      "name": {
+        "sv": "James FitzGerald av Desmond",
+        "en": "James FitzGerald of Desmond"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "FitzGerald",
+      "source": [
+        "rw2-extra-desmond"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Formellt earl av Desmond från 1420, med makt före och efter 1444 enligt biografin.",
+        "Källan anger födelsen cirka 1380; årsfältet lämnas null för att inte göra ett cirkaår till exakt spelålder. Grevskapet skiljs från det gaeliska MacCarthy-kungadömet."
+      ]
+    },
+    {
+      "id": "james-butler-ormond",
+      "name": {
+        "sv": "James Butler av Ormond",
+        "en": "James Butler of Ormond"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Butler",
+      "source": [
+        "rw2-extra-ormond"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Fjärde earl av Ormond från september 1405 enligt den indexerade institutionsbiografin.",
+        "Födelsen anges cirka 1390, inte ett säkert år; födelsefälten lämnas null. Full direktöppning nekades, men biografins första stycke och ämbetsintervall lästes via sökindex."
+      ]
+    },
+    {
+      "id": "christopher-bavaria",
+      "name": {
+        "sv": "Kristofer av Bayern",
+        "en": "Christopher of Bavaria"
+      },
+      "birthDate": null,
+      "birthYear": 1416,
+      "dynasty": "Wittelsbach",
+      "source": [
+        "rulers-central-kristoffer",
+        "rulers-central-kristoffer-dob"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kung i Danmark från 1440, Sverige från 1441 och Norge från 1442; samma person skall användas i alla tre landposter.",
+        "Dansk Biografisk Leksikon anger födelsedagen 26 februari med frågetecken. Endast födelseåret registreras säkert; exakt datum är null.",
+        "Källan beskriver Wittelsbach/Pfalz-Neumarkt-bakgrunden. Inget härskarbetyg eller framtida dödsdatum ingår."
+      ]
+    },
+    {
+      "id": "ladislaus-posthumous",
+      "name": {
+        "sv": "Ladislaus Postumus",
+        "en": "Ladislaus the Posthumous"
+      },
+      "birthDate": "1440-02-22",
+      "birthYear": 1440,
+      "dynasty": "Habsburg",
+      "source": [
+        "rulers-central-ladislaus",
+        "rulers-central-guardian"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Nominell hertig av Österrike från födelsen; personligen styrande först 1452.",
+        "Minderårig vid starten och under Friedrichs förmyndarskap. Ungerska och böhmiska krontitlar innebär inte verifierad kontroll över båda rikena den 1 januari 1444."
+      ]
+    },
+    {
+      "id": "frederick-habsburg",
+      "name": {
+        "sv": "Friedrich av Habsburg",
+        "en": "Frederick of Habsburg"
+      },
+      "birthDate": "1415-09-21",
+      "birthYear": 1415,
+      "dynasty": "Habsburg",
+      "source": [
+        "rulers-central-frederick",
+        "rulers-central-habsburg-lands",
+        "rulers-central-guardian"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertig i Steiermark som Friedrich V och romersk-tysk kung vid startdatumet. Kejsarkröningen sker först 1452; visningsnamnet undviker en förtidig kejsartitel.",
+        "Förmyndare för Ladislaus och den minderårige Sigismund av Tyrolen; själv härskare över inre habsburgska arvländer.",
+        "Olika ordningstal hör till olika titlar. Person-ID är därför neutralt i förhållande till III/IV/V."
+      ]
+    },
+    {
+      "id": "francesco-foscari",
+      "name": {
+        "sv": "Francesco Foscari",
+        "en": "Francesco Foscari"
+      },
+      "birthDate": "1373-06-19",
+      "birthYear": 1373,
+      "dynasty": null,
+      "source": [
+        "rulers-central-foscari"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Född 19 juni 1373 i Venedig enligt den biografiska artikeln; vald till doge 15 april 1423.",
+        "Doge vid startdatumet. Foscari är en släkt, men det valda dogeämbetet är inte en ärftlig monarkisk dynasti; dynasty lämnas null."
+      ]
+    },
+    {
+      "id": "raffaele-adorno",
+      "name": {
+        "sv": "Raffaele Adorno",
+        "en": "Raffaele Adorno"
+      },
+      "birthDate": null,
+      "birthYear": 1375,
+      "dynasty": null,
+      "source": [
+        "rulers-central-adorno"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Född 1375 enligt Treccani; ingen månad eller dag beläggs i den lästa artikeln.",
+        "Vald till doge 28 januari 1443 och kvarstår genom startdatumet.",
+        "Adorno betecknar familjen; dogeämbetet är inte ärftlig monarki. Ingen framtida ämbetstid eller dödsdag tvingas in i simuleringen."
+      ]
+    },
+    {
+      "id": "frederick-ii-brandenburg",
+      "name": {
+        "sv": "Friedrich II av Brandenburg",
+        "en": "Frederick II of Brandenburg"
+      },
+      "birthDate": "1413-11-19",
+      "birthYear": 1413,
+      "dynasty": "Hohenzollern",
+      "source": [
+        "rulers-central-brandenburg"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kurfurste sedan 1440 efter faderns död; född 19 november 1413 enligt NDB.",
+        "Källan beskriver inledningsvis gemensam regering med den yngre brodern Friedrich. Denna samregering är inte ett minderårighetsförmyndarskap.",
+        "1447 års delning, 1445 års lokala förvärv och 1455 års Neumarkförvärv tidigareläggs inte."
+      ]
+    },
+    {
+      "id": "filippo-maria-visconti",
+      "name": {
+        "sv": "Filippo Maria Visconti",
+        "en": "Filippo Maria Visconti"
+      },
+      "birthDate": null,
+      "birthYear": 1392,
+      "dynasty": "Visconti",
+      "source": [
+        "rulers-central-milan-archive",
+        "rulers-central-milan-biography"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Hertig av Milano sedan 1412.",
+        "Källorna är oense om födelsedagen: arkivregistret anger 23 september, Treccani 3 september. Födelseåret 1392 bevaras; exakt datum är null."
+      ]
+    },
+    {
+      "id": "leonello-este",
+      "name": {
+        "sv": "Leonello d’Este",
+        "en": "Leonello d’Este"
+      },
+      "birthDate": "1407-09-21",
+      "birthYear": 1407,
+      "dynasty": "Este",
+      "source": [
+        "rulers-central-ferrara"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Acclamerad som herre över Ferrara, Modena och Reggio 28 december 1441."
+      ]
+    },
+    {
+      "id": "gianfrancesco-gonzaga",
+      "name": {
+        "sv": "Gianfrancesco I Gonzaga",
+        "en": "Gianfrancesco I Gonzaga"
+      },
+      "birthDate": null,
+      "birthYear": 1395,
+      "dynasty": "Gonzaga",
+      "source": [
+        "rulers-central-mantua"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Född i juni 1395; ingen säker dag anges.",
+        "Härskare sedan 1407, markgreve sedan 1433. Ludovico efterträder först senare under 1444."
+      ]
+    },
+    {
+      "id": "louis-savoy",
+      "name": {
+        "sv": "Ludovico av Savojen",
+        "en": "Louis of Savoy"
+      },
+      "birthDate": null,
+      "birthYear": 1413,
+      "dynasty": "Savoy",
+      "source": [
+        "rulers-central-savoy"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Ducal titel och regering övertagna 6 januari 1440 efter Amedeo VIII:s abdikation.",
+        "Källan belägger födelseåret 1413, ingen bestämd födelsedag."
+      ]
+    },
+    {
+      "id": "oddantonio-montefeltro",
+      "name": {
+        "sv": "Oddantonio da Montefeltro",
+        "en": "Oddantonio da Montefeltro"
+      },
+      "birthDate": "1427-01-18",
+      "birthYear": 1427,
+      "dynasty": "Montefeltro",
+      "source": [
+        "rulers-central-urbino"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Publikationens tryckta sida 83 anger födelsen 18 januari 1427; notapparaten förklarar omräkning av senesisk årsstil.",
+        "Tillträder under 1443 och är januaristartens unge hertig, före Federico."
+      ]
+    },
+    {
+      "id": "eugene-iv",
+      "name": {
+        "sv": "Eugenius IV",
+        "en": "Eugene IV"
+      },
+      "birthDate": null,
+      "birthYear": 1383,
+      "dynasty": null,
+      "source": [
+        "rulers-central-papal-states"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Gabriele Condulmer, vald till påve 3 mars 1431; födelseåret 1383 enligt DBI.",
+        "Påveämbetet är inte en ärftlig Condulmerdynasti."
+      ]
+    },
+    {
+      "id": "albrecht-iii-bavaria",
+      "name": {
+        "sv": "Albrecht III av Bayern-München",
+        "en": "Albert III of Bavaria-Munich"
+      },
+      "birthDate": "1401-03-27",
+      "birthYear": 1401,
+      "dynasty": "Wittelsbach",
+      "source": [
+        "rulers-central-munich"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertig av Bayern-München sedan 1438."
+      ]
+    },
+    {
+      "id": "heinrich-xvi-bavaria",
+      "name": {
+        "sv": "Heinrich XVI av Bayern-Landshut",
+        "en": "Henry XVI of Bavaria-Landshut"
+      },
+      "birthDate": null,
+      "birthYear": 1386,
+      "dynasty": "Wittelsbach",
+      "source": [
+        "rulers-central-landshut"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertig sedan 1393, självständig regering sedan 1404; endast födelseåret beläggs.",
+        "Ingolstads arv 1447 räknas inte som startterritorium."
+      ]
+    },
+    {
+      "id": "frederick-ii-saxony",
+      "name": {
+        "sv": "Friedrich II av Sachsen",
+        "en": "Frederick II of Saxony"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Wettin",
+      "source": [
+        "rulers-central-saxony"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kurfurste sedan 1428.",
+        "NDB anger 22 augusti 1412; äldre ADB på samma sida anger 1411. Både datum och år lämnas null enligt godkänt beslut att historiska motsägelser förblir olösta."
+      ]
+    },
+    {
+      "id": "ludwig-iv-palatinate",
+      "name": {
+        "sv": "Ludwig IV av Pfalz",
+        "en": "Louis IV of the Palatinate"
+      },
+      "birthDate": "1424-01-01",
+      "birthYear": 1424,
+      "dynasty": "Wittelsbach",
+      "source": [
+        "rulers-central-palatinate"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Födelsedagen 1 januari 1424 finns uttryckligen i ADB, inte som utfyllnad av okänt datum.",
+        "Egen kurfurstlig regering från början av 1442. Otto av Mosbachs tidigare förmyndarskap har upphört."
+      ]
+    },
+    {
+      "id": "ludwig-i-hesse",
+      "name": {
+        "sv": "Ludwig I av Hessen",
+        "en": "Louis I of Hesse"
+      },
+      "birthDate": "1402-02-06",
+      "birthYear": 1402,
+      "dynasty": "Brabant (Hessen)",
+      "source": [
+        "rulers-central-hesse"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Landgreve sedan 1413; vuxen vid starten."
+      ]
+    },
+    {
+      "id": "jakob-i-baden",
+      "name": {
+        "sv": "Jakob I av Baden",
+        "en": "James I of Baden"
+      },
+      "birthDate": "1407-03-15",
+      "birthYear": 1407,
+      "dynasty": "Baden",
+      "source": [
+        "rulers-central-baden"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Markgreve efter faderns död 1431."
+      ]
+    },
+    {
+      "id": "ulrich-v-wurttemberg",
+      "name": {
+        "sv": "Ulrich V av Württemberg",
+        "en": "Ulrich V of Württemberg"
+      },
+      "birthDate": null,
+      "birthYear": 1413,
+      "dynasty": "Württemberg",
+      "source": [
+        "rulers-central-wurttemberg"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Graf i Stuttgarterdelen efter den slutliga delningen 1442.",
+        "Födelseåret anges men ingen bestämd dag. Moderns förmyndarskap från 1419 fortsätter inte som regentpost 1444."
+      ]
+    },
+    {
+      "id": "ludwig-i-wurttemberg",
+      "name": {
+        "sv": "Ludwig I av Württemberg",
+        "en": "Louis I of Württemberg"
+      },
+      "birthDate": null,
+      "birthYear": 1412,
+      "dynasty": "Württemberg",
+      "source": [
+        "rulers-central-wurttemberg"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Ludwig, Ulrichs äldre bror, har Urachdelen efter delningen 1442. NDB:s genealogiska avsnitt belägger födelseåret 1412."
+      ]
+    },
+    {
+      "id": "albrecht-achilles",
+      "name": {
+        "sv": "Albrecht Achilles",
+        "en": "Albert Achilles"
+      },
+      "birthDate": "1414-11-09",
+      "birthYear": 1414,
+      "dynasty": "Hohenzollern",
+      "source": [
+        "rulers-central-ansbach",
+        "rulers-central-franconian-zollern"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Regerar i Ansbachs fränkiska Unterland sedan faderns fördelning 1437 och regeringstillträdet 1440."
+      ]
+    },
+    {
+      "id": "johann-alchemist",
+      "name": {
+        "sv": "Johann alkemisten",
+        "en": "John the Alchemist"
+      },
+      "birthDate": null,
+      "birthYear": 1406,
+      "dynasty": "Hohenzollern",
+      "source": [
+        "rulers-central-franconian-zollern"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Markgreve av Kulmbach-Bayreuth från 1437. Tabellen belägger födelseåret 1406, ingen dag."
+      ]
+    },
+    {
+      "id": "dietrich-erbach",
+      "name": {
+        "sv": "Dietrich Schenk von Erbach",
+        "en": "Dietrich Schenk von Erbach"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "rulers-central-mainz"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kurfurste-ärkebiskop sedan 1434. Födelsen anges omkring 1395; exakt födelseår lämnas null.",
+        "Schenk von Erbach betecknar släktbakgrund; kyrkoämbetet registreras inte som ärftlig dynasti."
+      ]
+    },
+    {
+      "id": "jakob-sierck",
+      "name": {
+        "sv": "Jakob I von Sierck",
+        "en": "James I of Sierck"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "rulers-central-trier"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kurfurste-ärkebiskop av Trier sedan 1439. NDB anger inget födelsedatum eller födelseår."
+      ]
+    },
+    {
+      "id": "dietrich-moers",
+      "name": {
+        "sv": "Dietrich II von Moers",
+        "en": "Dietrich II of Moers"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "rulers-central-cologne"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Ärkebiskop sedan 1414. Den lästa biografin ger inget säkert födelseår; ADB anger uttryckligen att födelseåret är okänt."
+      ]
+    },
+    {
+      "id": "wladyslaw-iii-jagiellon",
+      "name": {
+        "sv": "Vladislav III",
+        "en": "Władysław III"
+      },
+      "birthDate": "1424-10-31",
+      "birthYear": 1424,
+      "dynasty": "Jagiellon",
+      "source": [
+        "ruler-east-vle-wladyslaw",
+        "ruler-east-mnwr-wladyslaw",
+        "ruler-east-mhp-wladyslaw"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Samma person är polsk kung Vladislav/Władysław III från 1434 och ungersk kung Ulászló I från 1440; båda länderna ska referera samma person-ID.",
+        "Det senare tillnamnet Warneńczyk/Varnietis kommer av Varna efter startdatumet och ingår därför inte i startnamnet.",
+        "Födelsedatum återges enligt institutionskällorna utan en obevisad omräkning av medeltida kalender.",
+        "Regentrådet för hans polska minderårighet dateras 1434–1438 av VLE. Oleśnickis fortsatta faktiska inflytande betyder inte att en formell ensamregent ska uppfinnas för januari 1444.",
+        "Ingen historisk dödsdag, senare seger eller nederlag används som tvingad spelhändelse."
+      ]
+    },
+    {
+      "id": "casimir-jagiellon",
+      "name": {
+        "sv": "Kasimir Jogailaitis",
+        "en": "Casimir Jagiellon"
+      },
+      "birthDate": "1427-11-30",
+      "birthYear": 1427,
+      "dynasty": "Jagiellon",
+      "source": [
+        "ruler-east-vle-casimir"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Litauens storfurste från 1440. Polsk kung Kasimir IV blir han först 1447; det senare polska kunganumret är inte starttiteln.",
+        "VLE belägger att stormannarådet under Jonas Goštautas styrde under minderårigheten. Källan daterar inte ett formellt ensamregentskap på 1 januari 1444; regentId lämnas därför null.",
+        "Lokala rivaler och rådsinflytande kvarstår som historiska begränsningar; den belagda storfurstetiteln avgör inte all provinsiell kontroll.",
+        "Födelsedatum återges enligt VLE utan en obevisad kalenderomräkning."
+      ]
+    },
+    {
+      "id": "vasily-ii-rurik",
+      "name": {
+        "sv": "Vasilij II",
+        "en": "Vasily II"
+      },
+      "birthDate": "1415-03-10",
+      "birthYear": 1415,
+      "dynasty": "Rurik",
+      "source": [
+        "ruler-east-vle-vasily",
+        "ruler-east-bre-vasily"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Nationalencyklopedin daterar ett regeringsintervall 1434–1446, vilket omfattar januari 1444, inom ett längre och upprepade gånger avbrutet styre.",
+        "Dynastin anges som Moskvas Rurikider i nationalencyklopedin.",
+        "Den senare blindheten och tillnamnet den blinde/Tamsusis hör till 1446 och får inte bli ett påstående om hans tillstånd i januari 1444.",
+        "Födelsedatum återges enligt VLE och nationalencyklopedin, utan obevisad omräkning mellan juliansk och gregoriansk kalender.",
+        "Inbördeskrigets lokala kontroll kan avvika från storfurstens titel; ingen överordnad personlig regent är belagd här för januari 1444."
+      ]
+    },
+    {
+      "id": "murad-ii-osman",
+      "name": {
+        "sv": "Murad II",
+        "en": "Murad II"
+      },
+      "birthDate": null,
+      "birthYear": 1404,
+      "dynasty": "Osman",
+      "source": [
+        "ruler-east-tdv-murad"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "TDV anger födelse i juni 1404, inte en säker dag; ett godtyckligt datum i juni eller 1 januari ska inte skapas.",
+        "Murad II är osmansk sultan på startdatumet. Abdikationen till Mehmed II sker först i augusti 1444.",
+        "Den dynastiska identiteten Osman sammanfattar osmanska sultanhuset; källan anger Murads far som Mehmed I.",
+        "Vezirernas inflytande är inte ett belägg för en personlig regent i januari 1444."
+      ]
+    },
+    {
+      "id": "stjepan-tomas-bosnia",
+      "name": {
+        "sv": "Stjepan Tomaš",
+        "en": "Stjepan Tomaš"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "ruler-east-extra-bosnia"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "TDV daterar kungastyret 1443–1461, vilket omfattar 1 januari 1444.",
+        "Hans kungatitel avgör inte stormännens rättigheter och lokala osmanska garnisonsområden. Dynasti lämnas null eftersom denna begränsade personkontroll inte verifierar familjeposten separat.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "ibrahim-karaman",
+      "name": {
+        "sv": "Ibrahim Bey",
+        "en": "Ibrahim Bey"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Karaman",
+      "source": [
+        "ruler-east-extra-E7"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "TDV belägger Tâceddin İbrâhim som Karamans bey under 1433,1435,1442 och 1444.",
+        "Augustifredens osmanska underordning och den senare tronföljden används inte som januaristart eller tvingad spelhändelse.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "ismail-candar",
+      "name": {
+        "sv": "Ismail Bey",
+        "en": "İsmail Bey"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Candar",
+      "source": [
+        "ruler-east-extra-candar"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "İsmâil efterträdde sin far İbrahim i 1443 enligt TDV.",
+        "Intern rivalitet med Kızıl Ahmed är belagd; posten är inte ett bevis för obestridd kontroll över alla tidigare dynastiska områden.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "suleyman-dulkadir",
+      "name": {
+        "sv": "Süleyman Bey",
+        "en": "Süleyman Bey"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Dulkadir",
+      "source": [
+        "ruler-east-extra-dulkadir"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "TDV belägger att Süleyman efterträdde Mehmed 1442 och att hans styre fortsatte under 1450-talet.",
+        "Överhöghet och allianser skiljs från personidentiteten; ingen kroppslig beskrivning eller modern prestationsbedömning omvandlas till förmågebetyg.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "john-ii-cyprus",
+      "name": {
+        "sv": "Johan II",
+        "en": "John II"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Lusignan",
+      "source": [
+        "ruler-east-extra-cyprus"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Den tidigare använda forskningsartikeln om gåvoutbyte och tribut anger John II:s succession efter Janus 1432.",
+        "Personkopplingen återger Lusignanrikets kung. Den genuesiska kontrollen över Famagusta och tribut till Mamlukerna gäller andra frågor.",
+        "Direkt artikelöppning misslyckades i den tidigare granskningen; dateringsbelägget lästes i artikelns indexerade saktext.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "jahanshah-qara-qoyunlu",
+      "name": {
+        "sv": "Jahanshah",
+        "en": "Jahanshah"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Qara Qoyunlu",
+      "source": [
+        "ruler-east-extra-E10"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Mets Iran-kronologi anger Jahanshah som härskare 1439–1467, vilket omfattar starten.",
+        "Expansionen i Fars och Kirman efter 1447 får inte bakåtflyttas; personposten bevisar inte senare maximumterritorium.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "shah-rukh-timurid",
+      "name": {
+        "sv": "Shah Rukh",
+        "en": "Shah Rukh"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Timurid",
+      "source": [
+        "ruler-east-extra-herat"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Iranica belägger Shah Rukh som överordnad timuridisk härskare efter 1405–1409 och fram till 1447.",
+        "Prinsar och emirer hade relativt självständiga rättigheter; ett centralt person-ID gör inte hela riket till odelat direktstyre.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    },
+    {
+      "id": "jaqmaq-mamluk",
+      "name": {
+        "sv": "Jaqmaq",
+        "en": "Jaqmaq"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "ruler-east-extra-E8"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "TDV belägger Çakmak/Jaqmaq som mamluksultan 1438–1453.",
+        "En uppgiven ålder vid hans senare bortgång används inte för att räkna fram ett gissat exakt födelseår.",
+        "Mamlukregimen och Burji-perioden är inte automatiskt en ärftlig biologisk dynasti; dynastifältet lämnas null.",
+        "Det tidigare granskade underlaget fastställer ingen säker födelsedag eller födelseår; båda fälten lämnas null."
+      ]
+    }
+  ],
+  "governments": [
+    {
+      "countryId": "england",
+      "rulerId": "henry-vi-england",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-henry",
+        "rw2-henry-birth"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Den vuxne Henrik VI är kung. Ingen ensam separat regent identifieras för startdagen i dessa källor.",
+        "Richard av Yorks senare protektorat gäller inte startdatumet; rådgivare är inte automatiskt regenter."
+      ]
+    },
+    {
+      "countryId": "france",
+      "rulerId": "charles-vii-france",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-charles"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Karl VII är den franska landpostens kung; Henrik VI:s konkurrerande rättsanspråk kvarstår som historiskt sammanhang.",
+        "Ingen förmyndarregering för den vuxne kungen har belagts i detta underlag."
+      ]
+    },
+    {
+      "countryId": "castile",
+      "rulerId": "john-ii-castile",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-john"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Johan II är kung. Gunstlingar och aristokratiska fraktioner görs inte utan särskilt belägg till formella regenter."
+      ]
+    },
+    {
+      "countryId": "aragon",
+      "rulerId": "alfonso-v-aragon",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-alfonso",
+        "rw2-alfonso-birth"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Alfons V regerar, med resande/sammansatt krona och hov i Neapel.",
+        "DARA beskriver drottning María och Juan som ställföreträdare; underlaget fastställer inte en enda person som regent över hela kronan just 1444-01-01. Deras regionala jurisdiktioner får inte kollapsas till en sådan post."
+      ]
+    },
+    {
+      "countryId": "portugal",
+      "rulerId": "afonso-v-portugal",
+      "regentId": "pedro-coimbra-portugal",
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-afonso",
+        "rw2-pedro"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Afonso V är den nominelle monarken; Pedro av Coimbra är den faktiske förmyndarregeringens ledare.",
+        "Drottning Leonors äldre regeringsroll förs inte vidare som aktuell ensam regent."
+      ]
+    },
+    {
+      "countryId": "burgundy",
+      "rulerId": "philip-iii-burgundy",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-philip",
+        "rw2-burgundy"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Filip den gode är regerande hertig, inte kung.",
+        "Flera territorier och rättsordningar under samma furste; ingen fransk eller nederländsk modern statsstruktur antas."
+      ]
+    },
+    {
+      "countryId": "scotland",
+      "rulerId": "james-ii-scotland",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-james"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelklassificering av den belagda ärftliga kungliga/furstliga ordningen; den återger inte varje historiskt ämbete eller självständig lagordning.",
+        "Minderårig kung. regentId:null betyder här att en ensam säkert daterad regent INTE har kunnat fastställas; det betyder inte att Jakob regerar personligen.",
+        "Rivaliserande familjer och rådgivare får inte ersättas med en påhittad gemensam person. Senare personligt styre förs inte bakåt till startdatumet."
+      ]
+    },
+    {
+      "countryId": "brittany",
+      "rulerId": "francis-i-brittany",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-brittany"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Frans I är regerande hertig på startdagen; senare Pierre/Arthur/François II förs inte bakåt."
+      ]
+    },
+    {
+      "countryId": "navarre",
+      "rulerId": "john-ii-navarre",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-navarre"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Johan behåller kungatiteln, med Carlos av Vianas konkurrerande arvsrätt. regentId:null får inte användas för att påstå att arvstvisten var avgjord."
+      ]
+    },
+    {
+      "countryId": "granada",
+      "rulerId": "muhammad-ix-granada",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-granada"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Nasridisk emirmonarki. En regional islamisk institution översätts här till schemats grova monarkikategori, inte till ett identiskt europeiskt länssystem.",
+        "Senare 1445 års regentbyte är inte startregent och schemaläggs inte som ofrånkomlig framtid."
+      ]
+    },
+    {
+      "countryId": "bourbon",
+      "rulerId": "charles-i-bourbon",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-bourbon-acts"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Hertigens dokumenterade styre och kronvasallskap är skilda från den franska kungaposten."
+      ]
+    },
+    {
+      "countryId": "orleans",
+      "rulerId": "charles-orleans",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-orleans"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Hertigen är tillbaka från fångenskap före startdagen; hans regering visas skild från den franska kronans huvudpost."
+      ]
+    },
+    {
+      "countryId": "foix-bearn",
+      "rulerId": "gaston-iv-foix-bearn",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-foix"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Samma person bär två skilda titel-/rättskomplex. Han är inte kung av Navarra på startdatumet."
+      ]
+    },
+    {
+      "countryId": "desmond-earldom",
+      "rulerId": "james-fitzgerald-desmond",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-desmond"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Aristokratiskt grevskap under vidare kronanspråk; earl är inte en uppfunnen suverän kung.",
+        "Motsättningen med Ormond under 1444 görs inte till en efterdaterad ny startperson."
+      ]
+    },
+    {
+      "countryId": "ormond",
+      "rulerId": "james-butler-ormond",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rw2-extra-ormond"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "feudal-monarchy är en grov spelkategori för det belagda furstliga/aristokratiska styret, inte ett påstående om identiska institutioner eller modern suveränitet.",
+        "Aristokratiskt herravälde; grevskapets härskare och den engelska kungens anspråk är olika poster."
+      ]
+    },
+    {
+      "countryId": "marinids",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rw2-extra-maghreb"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Marinid-dynastiskt styre under perioden stöds av institutionskronologin.",
+        "Namngiven faktisk och nominell härskare samt eventuell regent för exakt 1444-01-01 är inte tillräckligt granskade i detta dossier och lämnas null.",
+        "rulerId:null betyder en forskningslucka, INTE belagt kollektivstyre. Precist government-enum lämnas också null; ett dynastinamn räcker inte till en detaljerad statsklassificering."
+      ]
+    },
+    {
+      "countryId": "zayyanids",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rw2-extra-maghreb"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Zayyanid-dynastiskt styre under perioden stöds av institutionskronologin.",
+        "Namngiven faktisk och nominell härskare samt eventuell regent för exakt 1444-01-01 är inte tillräckligt granskade i detta dossier och lämnas null.",
+        "rulerId:null betyder en forskningslucka, INTE belagt kollektivstyre. Precist government-enum lämnas också null; ett dynastinamn räcker inte till en detaljerad statsklassificering."
+      ]
+    },
+    {
+      "countryId": "hafsids",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rw2-extra-maghreb"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Hafsid-dynastiskt styre under perioden stöds av institutionskronologin.",
+        "Namngiven faktisk och nominell härskare samt eventuell regent för exakt 1444-01-01 är inte tillräckligt granskade i detta dossier och lämnas null.",
+        "rulerId:null betyder en forskningslucka, INTE belagt kollektivstyre. Precist government-enum lämnas också null; ett dynastinamn räcker inte till en detaljerad statsklassificering."
+      ]
+    },
+    {
+      "countryId": "sweden",
+      "rulerId": "christopher-bavaria",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-kristoffer",
+        "rulers-central-kristoffer-dob"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Samma unionskung men separat rike och rikets eget råd.",
+        "feudal-monarchy är en grov spelkategori för medeltida kungamakt; den belägger inte identiska läns-, val- eller rådssystem i de tre rikena.",
+        "Inget separat förmyndarskap är belagt vid startdatumet."
+      ]
+    },
+    {
+      "countryId": "denmark",
+      "rulerId": "christopher-bavaria",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-kristoffer",
+        "rulers-central-kristoffer-dob"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Samma unionskung men separat rike och rikets eget råd.",
+        "feudal-monarchy är en grov spelkategori för medeltida kungamakt; den belägger inte identiska läns-, val- eller rådssystem i de tre rikena.",
+        "Inget separat förmyndarskap är belagt vid startdatumet."
+      ]
+    },
+    {
+      "countryId": "norway",
+      "rulerId": "christopher-bavaria",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-kristoffer",
+        "rulers-central-kristoffer-dob"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Samma unionskung men separat rike och rikets eget råd.",
+        "feudal-monarchy är en grov spelkategori för medeltida kungamakt; den belägger inte identiska läns-, val- eller rådssystem i de tre rikena.",
+        "Inget separat förmyndarskap är belagt vid startdatumet."
+      ]
+    },
+    {
+      "countryId": "austria",
+      "rulerId": "ladislaus-posthumous",
+      "regentId": "frederick-habsburg",
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-ladislaus",
+        "rulers-central-habsburg-lands",
+        "rulers-central-guardian"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Ladislaus och Friedrich avser den nominella hertigen och förmyndaren i Österrike vid 1444-starten.",
+        "Kartägaren austria är redan en dokumenterad komposit: Ladislaus egna Donauland, Friedrichs inre arvländer och Sigismunds Tyrolen har skilda titel- och arvsförhållanden.",
+        "Ett enda rulerId kan inte fullt uttrycka hela kronlandskomplexet; kompositen behåller därför medelhög modelsäkerhet och denna begränsning.",
+        "Friedrich får ingen kejsartitel vid starten; 1452 ligger efter startdatumet."
+      ]
+    },
+    {
+      "countryId": "venice",
+      "rulerId": "francesco-foscari",
+      "regentId": null,
+      "heirId": null,
+      "government": "noble-republic",
+      "source": [
+        "rulers-central-foscari"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Treccanis biografiska artikel beskriver regimen vid valet 1423 som aristokratisk, med 41 slutliga elektorer och institutionaliserade råd.",
+        "noble-republic är här en tolkning av politiskt patricierstyre. Venedigs handelskaraktär kvarstår men är inte samma fråga som vem som hade tillträde till makten.",
+        "Dogen är ett valt statsöverhuvud och kan inte representeras som en ensam absolut monark."
+      ]
+    },
+    {
+      "countryId": "genoa",
+      "rulerId": "raffaele-adorno",
+      "regentId": null,
+      "heirId": null,
+      "government": "merchant-republic",
+      "source": [
+        "rulers-central-adorno",
+        "rulers-central-genoa-government"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Genua har Raffaele Adorno som doge vid starten; föregående fransk/milanesisk signoria innebär inte att januari 1444 skall ha en utländsk monark.",
+        "merchant-republic är en förenklad tolkning av maritim republik med den äldre, nominellt livslånga dogeinstitutionen och köpstarka råd/familjer.",
+        "Den uttryckligen aristokratiska ordningens tvåårsdoger efter 1528 tidigareläggs inte.",
+        "Avtalet med Alfonso som Adornos biografi daterar endast till år 1444 kan inte säkert läggas före 1 januari; ingen sådan startrelation införs."
+      ]
+    },
+    {
+      "countryId": "brandenburg",
+      "rulerId": "frederick-ii-brandenburg",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-brandenburg"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kurfurstlig dynastisk regering med ständer och län; feudal-monarchy är spelkategorins förenkling.",
+        "Den yngre brodern Friedrichs samregering finns i källan men det enkla schemat har inget coRuler-fält. regentId lämnas null, eftersom han inte är en belagd minderårighetsförmyndare."
+      ]
+    },
+    {
+      "countryId": "milan",
+      "rulerId": "filippo-maria-visconti",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-milan-archive",
+        "rulers-central-milan-biography"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Hertigdömets dynastiska styre förenklas till feudal-monarchy. Den ambrosianska republiken 1447 hör inte till januaristarten."
+      ]
+    },
+    {
+      "countryId": "ferrara",
+      "rulerId": "leonello-este",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-ferrara"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk signoria med markgrevlig titel; senare hertigtitlar tidigareläggs inte.",
+        "Borso och en krets rådsherrar deltar i regeringen. Schemat saknar samregeringsfält; Borso är inte en belagd minderårighetsregent."
+      ]
+    },
+    {
+      "countryId": "mantua",
+      "rulerId": "gianfrancesco-gonzaga",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-mantua"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk signoria och markgrevskap vid starten; ingen senare efterträdare används som januariregent."
+      ]
+    },
+    {
+      "countryId": "savoy",
+      "rulerId": "louis-savoy",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-savoy"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Amedeo VIII, nu Felix V, har fortsatt politiskt inflytande men ersätter inte den belagda hertigen Ludovico."
+      ]
+    },
+    {
+      "countryId": "urbino",
+      "rulerId": "oddantonio-montefeltro",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-urbino"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Federicos övertagande efter Oddantonios död i juli 1444 tidigareläggs inte.",
+        "Ingen formellt belagd förmyndare vid 1 januari har identifierats här; regentId är null och skall inte fyllas med en gissning."
+      ]
+    },
+    {
+      "countryId": "florence",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "merchant-republic",
+      "source": [
+        "rulers-central-florence"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Signoria och kollektiva magistraturer bevaras som institution, med Cosimo de’ Medicis dokumenterade politiska dominans sedan återkomsten 1434.",
+        "Källan anger att Cosimo endast är gonfaloniere under vissa tvåmånadersperioder 1435, 1439 och 1445, inte som ständig ämbetsinnehavare i januari 1444.",
+        "merchant-republic är en grov institutionell spelklass. Ingen tillfällig gonfaloniere eller ensam ärftlig härskare hittas på."
+      ]
+    },
+    {
+      "countryId": "papal-states",
+      "rulerId": "eugene-iv",
+      "regentId": null,
+      "heirId": null,
+      "government": "theocracy",
+      "source": [
+        "rulers-central-papal-states"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Eugenio IV anges som påvligt överhuvud; motpåven Felix V och det kvarstående konciliära schismat dokumenteras utan att undanröjas.",
+        "Titeln belägger inte likformig faktisk kontroll över alla påvliga anspråk eller lokala signorier."
+      ]
+    },
+    {
+      "countryId": "bavaria-munich",
+      "rulerId": "albrecht-iii-bavaria",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-munich"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin."
+      ]
+    },
+    {
+      "countryId": "bavaria-landshut",
+      "rulerId": "heinrich-xvi-bavaria",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-landshut"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin."
+      ]
+    },
+    {
+      "countryId": "saxony",
+      "rulerId": "frederick-ii-saxony",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-saxony"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin.",
+        "Wilhelm III deltar i regering utanför kurterritoriet. Schemat saknar samregering; han görs inte till minderårighetsregent. Delningen 1445 tidigareläggs inte."
+      ]
+    },
+    {
+      "countryId": "palatinate",
+      "rulerId": "ludwig-iv-palatinate",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-palatinate"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin.",
+        "Brodern Friedrichs dokumenterade inflytande från 1443 är inte ett belagt kvarstående förmyndarskap."
+      ]
+    },
+    {
+      "countryId": "hesse",
+      "rulerId": "ludwig-i-hesse",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-hesse"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin."
+      ]
+    },
+    {
+      "countryId": "baden",
+      "rulerId": "jakob-i-baden",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-baden"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin."
+      ]
+    },
+    {
+      "countryId": "wurttemberg-stuttgart",
+      "rulerId": "ulrich-v-wurttemberg",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-wurttemberg"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin."
+      ]
+    },
+    {
+      "countryId": "wurttemberg-urach",
+      "rulerId": "ludwig-i-wurttemberg",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-wurttemberg"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Urach och Stuttgart är skilda grevliga regeringar vid starten. Hertigtitlar från senare tid används inte."
+      ]
+    },
+    {
+      "countryId": "ansbach",
+      "rulerId": "albrecht-achilles",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-ansbach",
+        "rulers-central-franconian-zollern"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Senare innehav av Kulmbach 1464 och Brandenburg 1470 tidigareläggs inte."
+      ]
+    },
+    {
+      "countryId": "kulmbach",
+      "rulerId": "johann-alchemist",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-franconian-zollern"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kulmbach hålls skilt från brodern Albrechts Ansbach och Friedrichs Brandenburg."
+      ]
+    },
+    {
+      "countryId": "mainz",
+      "rulerId": "dietrich-erbach",
+      "regentId": null,
+      "heirId": null,
+      "government": "theocracy",
+      "source": [
+        "rulers-central-mainz"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Avser det världsliga ärkestiftet. Staden Mainz har eget råd och skråmajoritet från 1428, vilket det enkla landfältet inte fullt återger."
+      ]
+    },
+    {
+      "countryId": "trier",
+      "rulerId": "jakob-sierck",
+      "regentId": null,
+      "heirId": null,
+      "government": "theocracy",
+      "source": [
+        "rulers-central-trier"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Det andliga kurfurstendömet har kapitel och egna ständer; teokratikategorin förenklar institutionskomplexet.",
+        "Eugenius beslut 1445 om avsättning läggs inte före januaristarten."
+      ]
+    },
+    {
+      "countryId": "cologne",
+      "rulerId": "dietrich-moers",
+      "regentId": null,
+      "heirId": null,
+      "government": "theocracy",
+      "source": [
+        "rulers-central-cologne"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Avser kurfurstendömet och ärkestiftets världsliga land, inte att den separata staden Köln saknar självstyre.",
+        "Senare påvlig avsättning 1445 förläggs inte till starten."
+      ]
+    },
+    {
+      "countryId": "nuremberg",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "merchant-republic",
+      "source": [
+        "rulers-central-nuremberg"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Stadsråd och borgerskap styr riksstaden; det gamla rådet återställdes efter upproret 1348–1349.",
+        "merchant-republic är en grov republikklass för handelsstaden, inte ett påstående om demokratiskt deltagande eller den senare slutna adelskorporationen. Ingen borgmästare konstrueras."
+      ]
+    },
+    {
+      "countryId": "augsburg",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "merchant-republic",
+      "source": [
+        "rulers-central-augsburg"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Blandförfattningen från andra skråbrevet 16 december 1368 delar rådssäten mellan patricier och skrån och består till 1548.",
+        "merchant-republic är en förenkling av kollektivt stadsstyre; ingen enskild borgmästare på startdagen är belagd här."
+      ]
+    },
+    {
+      "countryId": "zurich",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell.",
+        "Zürichs skråförfattning dateras 1336. Det gamla Zürichkrigets splittring gör inte förbundet till en enhetlig centralregering."
+      ]
+    },
+    {
+      "countryId": "bern",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "schwyz",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "uri",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "glarus",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "zug",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "lucerne",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "unterwalden",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell.",
+        "Kartposten är redan en komposit för Obwalden och Nidwalden; ett enda personfält skulle dölja parallella institutioner."
+      ]
+    },
+    {
+      "countryId": "poland",
+      "rulerId": "wladyslaw-iii-jagiellon",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-vle-wladyslaw",
+        "ruler-east-mhp-wladyslaw"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kungens identitet och regeringsintervall är väl belagda; feudal-monarchy är en grov spelkategori för krona, råd och stånd, inte en exakt historisk författningsklass.",
+        "Kungens ungerska titel representeras med samma person-ID; detta gör inte Polen och Ungern till ett enda land.",
+        "Ingen minoritetsregent efter 1438 införs automatiskt. Faktiskt stormannainflytande dokumenteras utan att förväxlas med formell ensamregentskap."
+      ]
+    },
+    {
+      "countryId": "hungary",
+      "rulerId": "wladyslaw-iii-jagiellon",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-vle-wladyslaw",
+        "ruler-east-mnl-varna"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Ungersk titel Ulászló I från 1440 avser samma person som Polens Władysław III; januari ligger före Varna.",
+        "Hunyadis senare regentskap eller efterföljande tronläge flyttas inte bakåt till startdatumet.",
+        "Den begränsade spelkategorin förenklar kronans, stormännens och rivaliserande tronanspråks rättigheter; rikets delade territoriella kontroll är inte löst av denna personpost."
+      ]
+    },
+    {
+      "countryId": "lithuania",
+      "rulerId": "casimir-jagiellon",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-vle-casimir"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Storfursten är Kasimir, inte hans polsk-ungerske bror. Personunionen med Polen från 1447 gäller inte januari 1444.",
+        "Storfurstendöme, stormannaråd och lokala furstar sammanfattas i en grov monarkikategori.",
+        "Null i regentId betyder att denna utredning inte fastställer en namngiven ensamregent för dagen. Det betyder inte att rådsstyre eller rådets inflytande saknades."
+      ]
+    },
+    {
+      "countryId": "muscovy",
+      "rulerId": "vasily-ii-rurik",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-vle-vasily",
+        "ruler-east-bre-vasily"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Vasilij II:s belagda intervall 1434–1446 omfattar starten. En dynastisk storfurstetitel förenklas i monarkikategorin.",
+        "Inbördeskrig, delade fursterättigheter och beroende av hordens makt kan inte representeras som obestridd full statlig kontroll genom denna post.",
+        "Modern tsartitel, 1446 års blindhet och framtida centralisering ingår inte i startbeskrivningen."
+      ]
+    },
+    {
+      "countryId": "novgorod",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "noble-republic",
+      "source": [
+        "ruler-east-unesco-novgorod"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "UNESCO belägger stadsaristokrati, vetje/församling, republikens maktstruktur och inbjudna furstar. Ingen ensam kung eller fingerad namngiven republikchef läggs till.",
+        "Noble-republic är en grov kategori för republikens aristokratiska maktstruktur. Handelns betydelse kvarstår; kategorin betyder inte att Novgorod saknade köpmän eller att dess institutioner motsvarade senare västeuropeiska adelsrepubliker.",
+        "RulerId null beskriver en kollektiv institutionell representation och otillräckligt belagd ensam befattningshavare på dagen, inte att fursteroll, posadniker eller ärkebiskop saknades.",
+        "RegentId null innebär inte monarkisk regentskap eller att republikens kollektiva makt ersätts av en fiktiv person."
+      ]
+    },
+    {
+      "countryId": "ottomans",
+      "rulerId": "murad-ii-osman",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-tdv-murad"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Det dynastiska sultanatet under Murad II sammanfattas i monarkikategorin som en spelteknisk förenkling, inte en exakt likställning med västeuropeisk feodal författning.",
+        "Mehmed II:s första sultanperiod börjar först efter augustiabdikationen 1444 och ska inte ersätta Murad vid januaristarten.",
+        "Ingen utsedd personlig regent för Murad II beläggs här."
+      ]
+    },
+    {
+      "countryId": "bohemia",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-cnb-bohemia"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "CNB beskriver att landet stod utan kung efter Albrechts död 1439, med olika adelsförbund och lokala maktgrupper. Kategori monarki avser den kvarvarande kronan under interregnum, inte en namngiven regerande kung.",
+        "Ladislaus senare erkända och krönta kungamakt representeras inte som löst ensamstyre på 1 januari 1444.",
+        "Jiří övertog den östböhmiska ledningen efter Hynce Ptáčeks död senare 1444 och blev landsföreståndare senare; varken kung eller regent läggs till retroaktivt.",
+        "Hynce Ptáčeks lokala ledning och andra förbund motsvarar inte en gemensam personlig regent för hela kronan."
+      ]
+    },
+    {
+      "countryId": "bosnia",
+      "rulerId": "stjepan-tomas-bosnia",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-bosnia"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kronstyret sammanfattas i en grov monarkikategori. Lokala stormän, olika konfessioner, tribut och främmande garnisoner modelleras inte som verifierat enhetlig kungamakt.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "karaman",
+      "rulerId": "ibrahim-karaman",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-E7"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Ett dynastiskt beylik under İbrahim beläggs. Monarkikategorin är en spelteknisk förenkling av ulu bey, familjemedlemmars områden och divan.",
+        "Den osmanska underordningen genom augustifreden 1444 är inte januaritillståndet.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "candar",
+      "rulerId": "ismail-candar",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-candar"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastiskt beylik under İsmâil efter 1443. Den grova kategorin löser inte familjerivalitet och tidigare delningar.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "dulkadir",
+      "rulerId": "suleyman-dulkadir",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-dulkadir"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Süleymans dynastiska beylik hade mamluksk och osmansk påverkan. Kategori monarki innebär inte full självständighet eller direkt centralmakt över varje stam.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "cyprus",
+      "rulerId": "john-ii-cyprus",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-cyprus",
+        "ruler-east-extra-famagusta"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Lusignanrikets kung John II hålls skild från Genuas Famagusta. Mamluksk tribut är inte ett personligt regentskap eller direktövertagande av ön.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "qara-qoyunlu",
+      "rulerId": "jahanshah-qara-qoyunlu",
+      "regentId": null,
+      "heirId": null,
+      "government": "tribal",
+      "source": [
+        "ruler-east-extra-E9",
+        "ruler-east-extra-E10"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Jahanshah är belagd som dynastisk ledare; tribal sammanfattar den turkmenska konfederationen och är ingen värdering av komplexitet eller civilisation.",
+        "Timuridisk nominell överhöghet och lokala dynastiska rättigheter förenklas; självständighetsutvecklingen efter 1447 införs inte retroaktivt.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "timurids",
+      "rulerId": "shah-rukh-timurid",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-herat"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Shah Rukh är överordnad härskare; den breda kategorin förenklar en dynastisk stat med prinsar, emirer och privilegierade regionala innehav.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "mamluks",
+      "rulerId": "jaqmaq-mamluk",
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-E8",
+        "ruler-east-extra-mamluk-region"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Jaqmaqs sultanat under en militär mamlukelit sammanfattas i monarkikategorin. Det är inte ett påstående om västeuropeisk feodal författning eller stabil blodsdynasti.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "tver",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-tver"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Furstendömets separata historiska institution är belagd före 1485; tidigare underlag fastställer inte en person på 1 januari 1444.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "ryazan",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-ryazan"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Furstendöme med Perejaslavl-Rjazanskij som centrum är belagt; tidigare regionalt underlag innehåller inte en daterad ledare för startdagen.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "yaroslavl",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-ivan"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Senare annektering 1463 belägger furstendömesidentitet, men avgör inte dess personliga ledare och beroenden i januari 1444.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "rostov",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-ivan"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Furstendömet och senare annektering 1474 är belagda. Tidigare delade rättigheter och ledare vid starten är inte fastställda.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "trebizond",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-anatolia"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Komnenoi-rikets institution 1204–1461 är belagd; tidigare underlag fastställer inte en daterad enskild kejsare för startdagen.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "byzantium",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-istanbul",
+        "ruler-east-extra-anatolia"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kejsardöme och fortsatt bysantinskt styre i Konstantinopel före 1453 är belagda. Den tidigare regionala faktakällan fastställer inte en personpost för 1 januari 1444.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "morea",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-morea"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Mystras och despotatsinstitutionen är belagda från 1348. Ingen enskild despot ersätter odokumenterat ett delat styre. Kategorien monarki avser dynastiskt despotat, inte automatiskt full suveränitet gentemot kejsaren.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "georgia",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-anatolia"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kungarikets period 1330–1491 är belagd; enskild kung och lokala härskares januariroller fastställs inte av periodtabellen.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "wallachia",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-wallachia",
+        "ruler-east-tdv-murad"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Vojvodskap och boyarstyre är belagda. Den tidigare artikeln namnger inte säkert just startdagens vojvod; Vlad III:s 1456-styre får inte förväxlas med januari 1444.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "hasankeyf",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "ruler-east-extra-E9"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Ett ayyubidiskt furstendöme fortlevde före erövringen 1462. Namn på startdagens härskare saknas i det tidigare belägget.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "pskov",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "noble-republic",
+      "source": [
+        "ruler-east-extra-pskov"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "VLE beskriver Pskov som republikens huvudort från mitten av 1200-talet till 1510 samt fursteroll och Hansaanknytning. Noble-republic är en grov spelmodell av ett kollektivt republikstyre, inte en verifierad exakt klassificering av alla institutioner. Ingen ensam befattningshavare för januari 1444 har fastställts.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "rhodes",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "theocracy",
+      "source": [
+        "ruler-east-extra-rhodes"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Johanniterordens innehav från 1309 är belagt. Theocracy är en bred spelkategori för religiös militärorden, inte en exakt samhällsförfattning.",
+        "Det tidigare UNESCO-underlaget identifierar inte en daterad stormästare på startdagen; en senare namngiven stormästare tilldelas inte bakåt.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "aq-qoyunlu",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": "tribal",
+      "source": [
+        "ruler-east-extra-E9"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Iranica beskriver konfederationens successionstvister efter 1438–1439 och Hamza som starkast bland flera ledare före sin död under 1444.",
+        "Källan stöder inte ett obestritt odelat ensamstyre. Hamza, Jahangir eller den senare Uzun Hasan görs därför inte till säker riksgemensam januarimonark.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "crimea",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "ruler-east-extra-crimea"
+      ],
+      "confidence": "låg",
+      "notes": [
+        "Hacı Girays mynt 1441–1442 belägger en ledaridentitet, men inte full eller obestridd kontroll över hela landposten i januari 1444. Person-/styreskopplingen förblir olöst.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "kazan",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "ruler-east-extra-kazan"
+      ],
+      "confidence": "låg",
+      "notes": [
+        "TDV anger alternativa grundningsdatum 1437 och 1445; säker självständig stat, ensam ledare och institution på 1 januari 1444 fastställs inte.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "ramazan",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "ruler-east-extra-ramazan"
+      ],
+      "confidence": "låg",
+      "notes": [
+        "Eylüks död 1439–1440 och otillräcklig belagd senare succession gör startstyret osäkert. Ingen kandidat väljs för att fylla ett fält.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "serbia",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "ruler-east-tdv-murad",
+        "ruler-east-extra-serbia"
+      ],
+      "confidence": "låg",
+      "notes": [
+        "Junifreden 1444 återställde despotens områden. Den föreliggande januariregionens faktiska kontroll och aktivt styre förblir olösta; en exilhärskares titel blandas inte med verifierad territoriell makt.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    },
+    {
+      "countryId": "golden-horde",
+      "rulerId": null,
+      "regentId": null,
+      "heirId": null,
+      "government": null,
+      "source": [
+        "ruler-east-extra-anatolia",
+        "ruler-east-extra-crimea"
+      ],
+      "confidence": "låg",
+      "notes": [
+        "Gyllene hordens identitet är belagd, men rivaliserande khaner och framväxande efterföljare avgörs inte genom en enda säker personpost.",
+        "Ingen personlig regent fastställs i det tillgängliga daterade underlaget; regentId null betyder inte frånvaro av rådgivare eller andra maktaktörer."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rw2-henry",
+      "title": "Henry VI: reign1422–1461",
+      "url": "https://www.royal.uk/henry-vi",
+      "publisher": "The Royal Household",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-henry-birth",
+      "title": "Henry VI: birth6December1421",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-vi",
+      "publisher": "Westminster Abbey",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-lancaster",
+      "title": "The Lancastrians",
+      "url": "https://www.royal.uk/lancastrians",
+      "publisher": "The Royal Household",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-james",
+      "title": "James II: birth16October1430; minority and reign1437–1460",
+      "url": "https://www.royal.uk/james-ii-r-1437-1460",
+      "publisher": "The Royal Household",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-stewart",
+      "title": "The Stewarts",
+      "url": "https://www.royal.uk/stewarts-0",
+      "publisher": "The Royal Household",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-charles",
+      "title": "Authority FRBNF13320363: Charles VII, born1403-02-22, king1422–1461",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb133203637.public",
+      "publisher": "Bibliothèque nationale de France",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-charles-valois",
+      "title": "Charles VII: fifth king of the Valois branch",
+      "url": "https://citeroyaleloches.fr/decouvrez/personnages/charles-vii",
+      "publisher": "Cité Royale de Loches / Département d’Indre-et-Loire",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-john",
+      "title": "Authority FRBNF12386667: Jean II, born1405-03-06, king of Castile and León1406–1454",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb123866670",
+      "publisher": "Bibliothèque nationale de France",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-john-dynasty",
+      "title": "Juan II de Castilla: dynastic identification",
+      "url": "https://lab.rtve.es/isabel/arbol/temporada-uno/personajes/juan_castilla.html",
+      "publisher": "RTVE, Lab Isabel",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-alfonso",
+      "title": "Alfonso V el Magnánimo1416–1458: court and regional lieutenants",
+      "url": "https://dara.aragon.es/opac/doma/rey19-AlfonsoV.jsp",
+      "publisher": "Gobierno de Aragón / DARA",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-alfonso-birth",
+      "title": "Authority46839: Alfonso V, born1396",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46839",
+      "publisher": "Ministerio de Cultura / PARES",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-alfonso-dynasty",
+      "title": "Alfonso el Magnánimo y la divisa del libro abierto(I): Trastámara birth1396",
+      "url": "https://www.bne.es/es/blog/blog-bne/alfonso-el-magnanimo-y-la-divisa-del-libro-abierto-i",
+      "publisher": "Biblioteca Nacional de España",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-afonso",
+      "title": "Authority12194: Afonso V, born1432-01-15, reign1438–1481 and Pedro’s regency",
+      "url": "https://arquivomunicipal3.cm-lisboa.pt/X-arqWEB/Result.aspx?id=12194&type=Autoridade",
+      "publisher": "Arquivo Municipal de Lisboa",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-pedro",
+      "title": "Pedro, Infante D.: birth9December1392; regency and1443 royal acts",
+      "url": "https://padraodosdescobrimentos.pt/wp-content/uploads/2020/05/Infante-D.-Pedro-CHAM.pdf",
+      "publisher": "João Paulo Oliveira e Costa / CHAM, published by Padrão dos Descobrimentos",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-philip",
+      "title": "Philip III(The Good): birth31July1396 and rule1419–1467",
+      "url": "https://ehistory.osu.edu/biographies/philip-iii-good",
+      "publisher": "The Ohio State University, Department of History, eHistory",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-philip-irht",
+      "title": "Authority1570: Philippe le Bon, duc de Bourgogne, birth1396/07/31",
+      "url": "https://personnes.irht.cnrs.fr/1570",
+      "publisher": "Institut de recherche et d’histoire des textes / CNRS",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-burgundy",
+      "title": "Burgundian Netherlands: Court Life and Patronage",
+      "url": "https://www.metmuseum.org/essays/burgundian-netherlands-court-life-and-patronage",
+      "publisher": "Jacob Wisse / The Metropolitan Museum of Art",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-brittany",
+      "title": "Femmes de pouvoirs, femmes au pouvoir en Bretagne au XVème siècle, reign table p.84 and Montfort genealogy pp.158–159",
+      "url": "https://dune.univ-angers.fr/system/files/depots/20102687/20162MHD5618/5618F.pdf",
+      "publisher": "Elodie Chaudet / Université d’Angers,2016",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-navarre",
+      "title": "Juan II: Navarra title retained after Blanca’s death1441",
+      "url": "https://dara.aragon.es/opac/doma/rey20-JuanII.jsp",
+      "publisher": "Gobierno de Aragón / DARA",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-granada",
+      "title": "El yihad de los sultanes nazaríes, pp.479 and484: Muhammad IX1432–1445; doi:10.24197/em.26.2025.459-502",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/10283623.pdf",
+      "publisher": "Javier Villaverde-Moreno / Edad Media. Revista de Historia26, Universidad de Valladolid,2025; original article hosted by Dialnet",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-bourbon-acts",
+      "title": "Actes princiers: Charles I, duke of Bourbon; dated acts1443–1444",
+      "url": "https://actesprinciers.huma-num.fr/corpus/Bourbon/Charles_i",
+      "publisher": "Jean-Damien Généro / LaMOP CNRS-Paris1 / CRH CNRS-EHESS",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-bourbon-birth",
+      "title": "Trésors enluminés des ducs et duchesses de Bourbon: Charles I(1401–1456)",
+      "url": "https://www.bnf.fr/fr/agenda/tresors-enlumines-des-ducs-et-duchesses-de-bourbon",
+      "publisher": "Bibliothèque nationale de France",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-orleans",
+      "title": "Les archives de la Chambre des Comptes de Blois,123(1),1965,pp.179–186: duke Charles returned1440",
+      "url": "https://www.persee.fr/doc/bec_0373-6237_1965_num_123_1_449696",
+      "publisher": "Georges Tessier / Bibliothèque de l’École des chartes / Persée",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-orleans-birth",
+      "title": "Authority4305: Charles d’Orléans(1394–1465)",
+      "url": "https://personnes.irht.cnrs.fr/4305",
+      "publisher": "Institut de recherche et d’histoire des textes / CNRS",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-foix",
+      "title": "Les grandes figures du château: Gaston IV, count of Foix and viscount of Béarn from1436",
+      "url": "https://chateau-pau.fr/collection/periode/les-grandes-figures-du-chateau",
+      "publisher": "Musée national et domaine du château de Pau",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-desmond",
+      "title": "Fitzgerald, James fitz Gerald: earl of Desmond from1420",
+      "url": "https://www.dib.ie/index.php/biography/fitzgerald-james-fitz-gerald-a3155",
+      "publisher": "David Beresford / Royal Irish Academy, Dictionary of Irish Biography",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-ormond",
+      "title": "Butler, James: fourth earl of Ormond from1405",
+      "url": "https://www.dib.ie/biography/butler-james-a1253",
+      "publisher": "Royal Irish Academy, Dictionary of Irish Biography",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rw2-extra-maghreb",
+      "title": "Western North Africa(The Maghrib),1400–1600A.D.: Marinid/Zayyanid/Hafsid institutional chronology",
+      "url": "https://www.metmuseum.org/toah/ht/08/afw.html",
+      "publisher": "The Metropolitan Museum of Art",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-kristoffer",
+      "title": "Christoffer 3. af Bayern, 1416–1448",
+      "url": "https://danmarkshistorien.lex.dk/Christoffer_3._af_Bayern%2C_1416-1448",
+      "publisher": "Anders Bøgh / Danmarkshistorien, Lex",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-kristoffer-dob",
+      "title": "Christoffer 3. af Bayern",
+      "url": "https://biografiskleksikon.lex.dk/Christoffer_3._af_Bayern/",
+      "publisher": "Thelma Jexlev och Henry Bruun / Dansk Biografisk Leksikon, Lex",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-ladislaus",
+      "title": "Ladislaus Postumus",
+      "url": "https://www.habsburger.net/en/persons/habsburg/ladislaus-postumus",
+      "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-frederick",
+      "title": "Frederick III",
+      "url": "https://www.habsburger.net/en/persons/habsburg-emperor/frederick-iii",
+      "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-habsburg-lands",
+      "title": "Frederick V: from Duke of Styria to head of the dynasty",
+      "url": "https://www.habsburger.net/en/chapter/frederick-v-duke-styria-head-dynasty",
+      "publisher": "Martin Mutschlechner / Die Welt der Habsburger",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-guardian",
+      "title": "The posthumous prince and his guardian",
+      "url": "https://www.habsburger.net/en/chapter/posthumous-prince-and-his-guardian",
+      "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-foscari",
+      "title": "FOSCARI, Francesco",
+      "url": "https://www.treccani.it/enciclopedia/francesco-foscari_%28Dizionario-Biografico%29/",
+      "publisher": "Giuseppe Gullino / Dizionario Biografico degli Italiani, Treccani, vol.49 (1997)",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-adorno",
+      "title": "ADORNO, Raffaele",
+      "url": "https://www.treccani.it/enciclopedia/raffaele-adorno_%28Dizionario-Biografico%29/",
+      "publisher": "Giuseppe Oreste / Dizionario Biografico degli Italiani, Treccani, vol.1 (1960)",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-genoa-government",
+      "title": "Genova",
+      "url": "https://www.treccani.it/enciclopedia/genova/",
+      "publisher": "Istituto della Enciclopedia Italiana / Treccani",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-brandenburg",
+      "title": "Friedrich II. der Eiserne",
+      "url": "https://www.deutsche-biographie.de/sfz52986.html#ndbcontent",
+      "publisher": "Johannes Schultze / Neue Deutsche Biographie 5 (1961), pp.494–495",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-milan-archive",
+      "title": "Visconti Filippo Maria",
+      "url": "https://www.lombardiabeniculturali.it/archivi/soggetti-produttori/persona/MIDC000AA2/",
+      "publisher": "Carmela Santoro / Archivio di Stato di Milano, Lombardia Beni Culturali (2011)",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-milan-biography",
+      "title": "Visconti, Filippo Maria",
+      "url": "https://www.treccani.it/enciclopedia/filippo-maria-visconti_%28Enciclopedia-machiavelliana%29/",
+      "publisher": "Isabella Lazzarini / Treccani, Enciclopedia machiavelliana (2014)",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-ferrara",
+      "title": "ESTE, Leonello d'",
+      "url": "https://www.treccani.it/enciclopedia/leonello-d-este_%28Dizionario-Biografico%29/",
+      "publisher": "Giampiero Brunelli / Dizionario Biografico degli Italiani 43, Treccani (1993)",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-mantua",
+      "title": "GONZAGA, Gianfrancesco I, marchese di Mantova",
+      "url": "https://www.treccani.it/enciclopedia/gianfrancesco-i-gonzaga-marchese-di-mantova_%28Dizionario-Biografico%29/",
+      "publisher": "Isabella Lazzarini / Dizionario Biografico degli Italiani 54, Treccani (2000)",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-savoy",
+      "title": "LUDOVICO duca di Savoia",
+      "url": "https://www.treccani.it/enciclopedia/ludovico-duca-di-savoia_%28Enciclopedia-Italiana%29/",
+      "publisher": "Francesco Cognasso / Enciclopedia Italiana, Treccani (1934)",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-urbino",
+      "title": "Notizie su Oddantonio da Montefeltro primo Duca d’Urbino",
+      "url": "https://www.deputazionemarche.it/ita/img/atti/1946-1948/1946_serieVII_vol_I.pdf",
+      "publisher": "Gino Franceschini / Deputazione di Storia Patria per le Marche, Atti e Memorie VII/1 (1946), pp.83–108",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-florence",
+      "title": "MEDICI, Cosimo de’, detto il Vecchio",
+      "url": "https://www.treccani.it/enciclopedia/medici-cosimo-de-detto-il-vecchio_%28Enciclopedia-Italiana%29/",
+      "publisher": "Giovanni Battista Picotti / Enciclopedia Italiana, Treccani (1934)",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-papal-states",
+      "title": "EUGENIO IV, papa",
+      "url": "https://www.treccani.it/enciclopedia/papa-eugenio-iv_%28Dizionario-Biografico%29/",
+      "publisher": "Denys Hay / Dizionario Biografico degli Italiani 43, Treccani (1993)",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-munich",
+      "title": "Albrecht III., der Gütige",
+      "url": "https://www.deutsche-biographie.de/sfz35132.html",
+      "publisher": "Hans Rall / Neue Deutsche Biographie 1 (1953), pp.156–157",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-landshut",
+      "title": "Heinrich XVI. der Reiche",
+      "url": "https://www.deutsche-biographie.de/sfz70058.html",
+      "publisher": "Kurt Reindel / Neue Deutsche Biographie 8 (1969), p.346",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-saxony",
+      "title": "Friedrich II. der Sanftmütige",
+      "url": "https://www.deutsche-biographie.de/gnd100127509.html",
+      "publisher": "Gottfried Opitz / Neue Deutsche Biographie 5 (1961), p.568",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-palatinate",
+      "title": "Ludwig IV.",
+      "url": "https://www.deutsche-biographie.de/sfz57502.html",
+      "publisher": "Carl August Lückerath / Neue Deutsche Biographie 15 (1987), pp.411–412; ADB",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-hesse",
+      "title": "Ludwig I. der Friedsame",
+      "url": "https://www.deutsche-biographie.de/sfz54744.html",
+      "publisher": "Hans Philippi / Neue Deutsche Biographie 15 (1987), pp.388–389",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-baden",
+      "title": "Jakob I.",
+      "url": "https://www.deutsche-biographie.de/gnd137069170.html",
+      "publisher": "Konrad Krimm / Neue Deutsche Biographie 10 (1974), p.311",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-wurttemberg",
+      "title": "Ulrich V. („der Vielgeliebte“)",
+      "url": "https://www.deutsche-biographie.de/gnd121765482.html",
+      "publisher": "Thomas Fritz / Neue Deutsche Biographie 26 (2016), pp.598–600",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-ansbach",
+      "title": "Albrecht Achilles",
+      "url": "https://www.deutsche-biographie.de/downloadPDF?url=sfz56547.pdf",
+      "publisher": "Erich Freiherr von Guttenberg / Neue Deutsche Biographie 1 (1953), pp.161–163",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-franconian-zollern",
+      "title": "Nürnberg, Burggrafschaft",
+      "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/N%C3%BCrnberg%2C_Burggrafschaft",
+      "publisher": "Historisches Lexikon Bayerns / Bayerische Staatsbibliothek och Historische Kommission",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-mainz",
+      "title": "Dietrich (Theoderich) Schenk von Erbach",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/kirchengeschichte/bischofsviten/viten-mainzer-erz-bischoefe/mainzer-kurfuerst-erzbischoefe-1381-bis-1514/67-14341459-dietrich-schenk-von-erbach/",
+      "publisher": "Institut für Mainzer Kirchengeschichte / Bistum Mainz",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-trier",
+      "title": "Jakob I. von Si(e)rck",
+      "url": "https://www.deutsche-biographie.de/sfz36892.html",
+      "publisher": "Hartmut Boockmann / Neue Deutsche Biographie 10 (1974), pp.315–316",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-cologne",
+      "title": "Dietrich II. Graf von Mörs",
+      "url": "https://www.deutsche-biographie.de/sfz60901.html",
+      "publisher": "Erich Wisplinghoff och Hugo Altmann / Neue Deutsche Biographie 3 (1957), pp.677–678; ADB",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-nuremberg",
+      "title": "Nürnberg, Reichsstadt: Politische und soziale Entwicklung",
+      "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/N%C3%BCrnberg%2C_Reichsstadt%3A_Politische_und_soziale_Entwicklung",
+      "publisher": "Michael Diefenbacher / Historisches Lexikon Bayerns",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-augsburg",
+      "title": "Augsburg, Reichsstadt: Politische und soziale Entwicklung",
+      "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Artikel_45414",
+      "publisher": "Historisches Lexikon Bayerns / Bayerische Staatsbibliothek och Historische Kommission",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-swiss-institutions",
+      "title": "Eidgenossenschaft",
+      "url": "https://hls-dhs-dss.ch/de/articles/026413/2012-02-08/",
+      "publisher": "Andreas Würgler / Historisches Lexikon der Schweiz (2012)",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-vle-wladyslaw",
+      "title": "Vladislovas Varnietis",
+      "url": "https://www.vle.lt/straipsnis/vladislovas-varnietis/",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-mnwr-wladyslaw",
+      "title": "Władysław III Warneńczyk (2020)",
+      "url": "https://mnwr.pl/wladyslaw-iii-warnenczyk/",
+      "publisher": "Muzeum Narodowe we Wrocławiu",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-mhp-wladyslaw",
+      "title": "Władysław Warneńczyk – potężny biskup, tragiczna krucjata i ścięta głowa (2025)",
+      "url": "https://mediateka.muzhp.pl/wladyslaw-warnenczyk-potezny-biskup-tragiczna-krucjata-i-scieta-glowa",
+      "publisher": "Muzeum Historii Polski",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-mnl-varna",
+      "title": "1444. november 10-én történt a várnai csata (2014)",
+      "url": "https://mnl.gov.hu/a_het_dokumentuma/1444_november_10en_tortent_a_varnai_csata.html",
+      "publisher": "Magyar Nemzeti Levéltár",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-vle-casimir",
+      "title": "Kazimieras Jogailaitis",
+      "url": "https://www.vle.lt/straipsnis/kazimieras-jogailaitis/",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-vle-vasily",
+      "title": "Vasilijus II Tamsusis",
+      "url": "https://www.vle.lt/straipsnis/vasilijus-ii-tamsusis/",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-bre-vasily",
+      "title": "Василий II Васильевич",
+      "url": "https://bigenc.ru/c/vasilii-ii-vasil-evich-205283",
+      "publisher": "Большая российская энциклопедия",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-tdv-murad",
+      "title": "Halil İnalcık: Murad II (2006)",
+      "url": "https://islamansiklopedisi.org.tr/murad-ii",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-cnb-bohemia",
+      "title": "PSM Jiří z Poděbrad – soutěž: historical background (2001)",
+      "url": "https://www.cnb.cz/cs/bankovky-a-mince/numizmatika/plan-emise-pametnich-minci-v-letech-20012005/psm-jiri-z-podebrad-soutez/",
+      "publisher": "Česká národní banka",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-unesco-novgorod",
+      "title": "Historic Monuments of Novgorod and Surroundings: Outstanding Universal Value",
+      "url": "https://whc.unesco.org/en/list/604/",
+      "publisher": "UNESCO World Heritage Centre",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-bosnia",
+      "title": "Branislav Djurdjev: Bosna-Hersek, historical section",
+      "url": "https://islamansiklopedisi.org.tr/bosna-hersek",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-E7",
+      "title": "Faruk Sümer, TDV: Karamanoğulları",
+      "url": "https://islamansiklopedisi.org.tr/karamanogullari",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-candar",
+      "title": "Yaşar Yücel: Candaroğulları",
+      "url": "https://islamansiklopedisi.org.tr/candarogullari",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-dulkadir",
+      "title": "Refet Yinanç: Dulkadıroğulları",
+      "url": "https://islamansiklopedisi.org.tr/dulkadirogullari",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-cyprus",
+      "title": "The Exchange of Gifts between Christians and Muslims on Lusignan and Venetian Cyprus 1192–1517 (2023)",
+      "url": "https://www.mdpi.com/2077-1444/14/9/1163",
+      "publisher": "Religions, peer-reviewed original research",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-E10",
+      "title": "Metropolitan Museum of Art: Iran 1400–1600",
+      "url": "https://www.metmuseum.org/toah/ht/08/wai",
+      "publisher": "The Metropolitan Museum of Art",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-herat",
+      "title": "HERAT iii. History, medieval period",
+      "url": "https://www.iranicaonline.org/articles/herat-iii/",
+      "publisher": "Encyclopaedia Iranica",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-E8",
+      "title": "Asri Çubukcu, TDV: Çakmak",
+      "url": "https://islamansiklopedisi.org.tr/cakmak-el-melikuz-zahir",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-famagusta",
+      "title": "Michel Balard: Les mercenaires de Famagouste sous domination génoise au XVe siècle (2015)",
+      "url": "https://www.persee.fr/doc/crai_0065-0536_2015_num_159_3_94859",
+      "publisher": "Académie des Inscriptions et Belles-Lettres / Persée",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-E9",
+      "title": "Rosemarie Quiring-Zoche, Iranica: Aq Qoyunlu",
+      "url": "https://www.iranicaonline.org/articles/aq-qoyunlu-confederation/",
+      "publisher": "Encyclopaedia Iranica",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-mamluk-region",
+      "title": "Memlükler (1250–1517): Egypt, Syria and Hejaz",
+      "url": "https://islamansiklopedisi.org.tr/memlukler",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-tver",
+      "title": "Tverė",
+      "url": "https://www.vle.lt/straipsnis/tvere/",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-ryazan",
+      "title": "Riazanė",
+      "url": "https://www.vle.lt/straipsnis/riazane/",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-ivan",
+      "title": "Ivanas III: annexation chronology",
+      "url": "https://www.vle.lt/straipsnis/ivanas-iii/",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-anatolia",
+      "title": "Anatolia and the Caucasus, 1400–1600",
+      "url": "https://www.metmuseum.org/toah/ht/08/waa",
+      "publisher": "The Metropolitan Museum of Art",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-istanbul",
+      "title": "İstanbul: Byzantine and Ottoman periods",
+      "url": "https://islamansiklopedisi.org.tr/istanbul",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-morea",
+      "title": "Archaeological Site of Mystras",
+      "url": "https://whc.unesco.org/en/list/511",
+      "publisher": "UNESCO World Heritage Centre",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-wallachia",
+      "title": "Eflak, medieval chronology",
+      "url": "https://islamansiklopedisi.org.tr/eflak",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-pskov",
+      "title": "Pskovo istorija",
+      "url": "https://www.vle.lt/straipsnis/pskovo-istorija/",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-rhodes",
+      "title": "Medieval City of Rhodes",
+      "url": "https://whc.unesco.org/en/list/493",
+      "publisher": "UNESCO World Heritage Centre",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-crimea",
+      "title": "Halil İnalcık: Kırım",
+      "url": "https://islamansiklopedisi.org.tr/kirim",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-kazan",
+      "title": "İsmail Türkoğlu: Kazan Hanlığı",
+      "url": "https://islamansiklopedisi.org.tr/kazan-hanligi",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-ramazan",
+      "title": "Faruk Sümer: Ramazanoğulları",
+      "url": "https://islamansiklopedisi.org.tr/ramazanogullari",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "ruler-east-extra-serbia",
+      "title": "Sırbistan, medieval history including Hungarian Belgrade",
+      "url": "https://islamansiklopedisi.org.tr/sirbistan",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "reuse": "facts-only-reference"
+    }
+  ]
+}

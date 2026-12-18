@@ -1,0 +1,35 @@
+// Frozen project schema from 03971ff; migration boundary only.
+import {z} from 'zod';
+import {governmentSchema,rulerCatalogSchema} from './rulerSchema';
+import {countrySchema} from './countrySchema';
+import {validDate} from '../sim/calendar';
+const nonnegative=z.number().int().nonnegative(),money=z.number().int().nonnegative().safe();
+export const skillSchema=z.strictObject({administration:nonnegative.max(6),diplomacy:nonnegative.max(6),military:nonnegative.max(6)});
+const development=z.strictObject({tax:nonnegative,production:nonnegative,manpower:nonnegative});
+export const balanceSchema=z.strictObject({
+  version:z.literal(1),source:z.string(),confidence:z.literal('låg'),speedDaysPerSecond:z.tuple([z.number().positive(),z.number().positive(),z.number().positive(),z.number().positive(),z.number().positive()]),
+  initialSkills:skillSchema,adultAge:nonnegative.positive(),powerBase:nonnegative,powerCap:nonnegative,initialPower:nonnegative,advisorPower:nonnegative,advisorSalary:money,
+  taxPerLevel:money,productionPerLevel:z.number().nonnegative(),administrationBase:money,administrationPerProvince:money,initialTreasuryMonths:nonnegative,
+  developmentCoinFactor:money,developmentPowerCost:nonnegative,stabilityPowerCost:nonnegative,stabilityTaxFactor:z.number().nonnegative(),initialAutonomy:z.number().min(0).max(100),
+  taxRates:z.strictObject({low:z.number().positive(),normal:z.number().positive(),high:z.number().positive()}),taxUnrestPerMonth:z.strictObject({low:z.number(),normal:z.number(),high:z.number()}),
+  loanPrincipal:money.positive(),loanMonthlyInterest:z.number().nonnegative(),maximumLoans:nonnegative,
+  manpowerPerLevel:nonnegative,manpowerRecovery:z.number().min(0).max(1),populationPerDevelopment:nonnegative,annualPopulationGrowth:z.number().min(0).max(1),
+  monthlyMortality:z.strictObject({unknownAge:z.number().min(0).max(1),under40:z.number().min(0).max(1),under60:z.number().min(0).max(1),under75:z.number().min(0).max(1),older:z.number().min(0).max(1)}),
+  terrainDevelopment:z.strictObject({plains:z.tuple([nonnegative,nonnegative,nonnegative]),forest:z.tuple([nonnegative,nonnegative,nonnegative]),mountains:z.tuple([nonnegative,nonnegative,nonnegative]),desert:z.tuple([nonnegative,nonnegative,nonnegative]),unknown:z.tuple([nonnegative,nonnegative,nonnegative])}),
+  goods:z.array(z.strictObject({id:z.string(),name:z.strictObject({sv:z.string(),en:z.string()}),price:money.positive()})).min(1),
+});
+export const provinceStateSchema=z.strictObject({id:z.string(),development:development.nullable(),tradeGood:z.string().nullable(),population:nonnegative.nullable(),autonomy:z.number().min(0).max(100),unrest:z.number().min(0).max(100),source:z.string()});
+export const countryStateSchema=z.strictObject({
+  id:z.string(),government:governmentSchema.shape.government,rulerId:z.string().nullable(),regentId:z.string().nullable(),heirId:z.string().nullable(),treasury:money,stability:z.number().int().min(-3).max(3),prestige:z.number().min(-100).max(100),legitimacy:z.number().min(0).max(100),inflation:z.number().min(0).max(100),loans:nonnegative,
+  manpower:nonnegative,power:z.strictObject({administration:nonnegative,diplomacy:nonnegative,military:nonnegative}),advisors:z.strictObject({administration:z.boolean(),diplomacy:z.boolean(),military:z.boolean()}),taxRate:z.enum(['low','normal','high']),bankruptMonths:nonnegative,
+  ledger:z.strictObject({opening:money,tax:money,production:money,administration:money,advisors:money,interest:money,development:money,loansTaken:money,loansRepaid:money,unpaidExpenses:money}),
+  powerLedger:z.strictObject({earned:z.strictObject({administration:nonnegative,diplomacy:nonnegative,military:nonnegative}),spent:z.strictObject({administration:nonnegative,diplomacy:nonnegative,military:nonnegative}),overflow:z.strictObject({administration:nonnegative,diplomacy:nonnegative,military:nonnegative})}),
+});
+export const worldSchema=z.strictObject({version:z.literal(1),fingerprint:z.string(),startDate:z.string().refine(validDate),date:z.string().refine(validDate),provinceCount:nonnegative,endYear:z.number().int(),seed:nonnegative,rngState:nonnegative.max(0xffffffff),paused:z.boolean(),speed:z.number().int().min(1).max(5),playerId:z.string().nullable(),economyRevision:nonnegative,ownership:z.record(z.string(),z.string().nullable()),provinces:z.record(z.string(),provinceStateSchema),countries:z.record(z.string(),countryStateSchema),rulers:z.record(z.string(),z.strictObject({id:z.string(),alive:z.boolean()})),log:z.array(z.strictObject({date:z.string(),type:z.enum(['rulerDeath','bankruptcy']),countryId:z.string().nullable(),rulerId:z.string().nullable()})).max(50)});
+export const scenarioSchema=z.strictObject({countries:z.array(countrySchema),rulers:rulerCatalogSchema,balance:balanceSchema,fingerprint:z.string().min(1)});
+export type Balance=z.infer<typeof balanceSchema>;
+export type World=z.infer<typeof worldSchema>;
+export type CountryState=z.infer<typeof countryStateSchema>;
+export type ProvinceState=z.infer<typeof provinceStateSchema>;
+export type Scenario=z.infer<typeof scenarioSchema>;
+export type PowerKind=keyof CountryState['power'];

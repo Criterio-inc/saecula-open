@@ -1,0 +1,50 @@
+{
+  "name": "saecula",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.13.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "check": "tsc --noEmit && tsc -p tsconfig.worker.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate:data": "node --import tsx tools/validate-data.ts",
+    "map:fetch": "node tools/fetch-natural-earth.mjs",
+    "map:generate": "node --import tsx tools/generate-map.ts",
+    "catalog:compile": "node tools/compile-country-catalog.mjs",
+    "audit:phase1b": "node --import tsx tools/audit-phase1b.ts",
+    "build": "npm run check && npm run validate:data && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:browser": "playwright test",
+    "rulers:compile": "node --import tsx tools/compile-rulers.ts",
+    "sim": "node --import tsx tools/sim.ts",
+    "map2:check": "node --import tsx tools/map2/check-seeds.ts",
+    "map2:build": "node --max-old-space-size=12288 --import tsx tools/map2/generate.ts && node --import tsx tools/map2/palette.ts && node --max-old-space-size=12288 --import tsx tools/map2/export-game.ts && node --max-old-space-size=8192 --import tsx tools/map2/render-data.ts && node --max-old-space-size=12288 --import tsx tools/map2/bake.ts"
+  },
+  "dependencies": {
+    "pixi.js": "8.22.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "4.6.7",
+    "zustand": "5.0.15"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.0",
+    "@tauri-apps/cli": "^2.11.2",
+    "@types/d3-delaunay": "6.0.4",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "d3-delaunay": "6.0.4",
+    "polygon-clipping": "0.15.7",
+    "tsx": "^4.20.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.4",
+    "vitest": "5.0.4"
+  },
+  "license": "MIT"
+}

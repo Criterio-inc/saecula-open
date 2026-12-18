@@ -1,0 +1,4305 @@
+{
+ "region": "norr-ost",
+ "countries": [
+  {
+   "id": "teutonic-order",
+   "name": {
+    "sv": "Tyska orden",
+    "en": "Teutonic Order"
+   },
+   "color": "#5f6470",
+   "note": "Ordensstaten i Preussen med Pommerellen och Neumark, stormästare Konrad von Erlichshausen (vald 1441)."
+  },
+  {
+   "id": "livonian-order",
+   "name": {
+    "sv": "Livländska orden",
+    "en": "Livonian Order"
+   },
+   "color": "#7f9460",
+   "note": "Tyska ordens livländska gren, landsherre över större delen av Estland och Lettland."
+  },
+  {
+   "id": "riga",
+   "name": {
+    "sv": "Ärkestiftet Riga",
+    "en": "Archbishopric of Riga"
+   },
+   "color": "#c7922c",
+   "note": "Ärkebiskopens stiftsland kring Riga och längs Düna; staden Riga själv delades med orden."
+  },
+  {
+   "id": "dorpat",
+   "name": {
+    "sv": "Stiftet Dorpat",
+    "en": "Bishopric of Dorpat"
+   },
+   "color": "#7a67a6",
+   "note": "Furstbiskopsdöme i sydöstra Estland."
+  },
+  {
+   "id": "osel-wiek",
+   "name": {
+    "sv": "Ösel-Wiek",
+    "en": "Ösel-Wiek"
+   },
+   "color": "#a3618f",
+   "note": "Furstbiskopsdöme på Ösel och i Wiek med säte i Hapsal."
+  },
+  {
+   "id": "theodoro",
+   "name": {
+    "sv": "Theodoro",
+    "en": "Theodoro"
+   },
+   "color": "#8f4a68",
+   "note": "Grekiskt furstendöme i Krims bergsland med huvudstaden Mangup."
+  },
+  {
+   "id": "vyatka",
+   "name": {
+    "sv": "Vjatka",
+    "en": "Vyatka"
+   },
+   "color": "#5e8a4e",
+   "note": "Självstyrande Vjatkaland med Chlynov, i praktiken fristående från Moskva till 1489."
+  },
+  {
+   "id": "great-perm",
+   "name": {
+    "sv": "Stora Perm",
+    "en": "Great Perm"
+   },
+   "color": "#7a8c3c",
+   "note": "Komiskt furstendöme vid Kama, skattskyldigt till Moskva men eget fram till 1472."
+  },
+  {
+   "id": "nogai",
+   "name": {
+    "sv": "Nogajhorden",
+    "en": "Nogai Horde"
+   },
+   "color": "#b4864a",
+   "note": "Mangitstammarnas horde mellan Volga och Ural som skildes från Gyllene horden under 1440-talet."
+  },
+  {
+   "id": "circassia",
+   "name": {
+    "sv": "Tjerkessien",
+    "en": "Circassia"
+   },
+   "color": "#4e7c68",
+   "note": "Tjerkessiska (adygeiska) furstendömen vid Kuban och Svarta havet."
+  },
+  {
+   "id": "dithmarschen",
+   "name": {
+    "sv": "Dithmarschen",
+    "en": "Dithmarschen"
+   },
+   "color": "#b3634a",
+   "note": "Självstyrande bonderepublik vid Elbes mynning."
+  },
+  {
+   "id": "saxe-lauenburg",
+   "name": {
+    "sv": "Sachsen-Lauenburg",
+    "en": "Saxe-Lauenburg"
+   },
+   "color": "#c4889a",
+   "note": "Askaniskt hertigdöme med Ratzeburg och Lauenburg."
+  }
+ ],
+ "provinces": [
+  {
+   "id": "zealand",
+   "name": {
+    "sv": "Själland",
+    "en": "Zealand"
+   },
+   "town": "Köpenhamn",
+   "lonLat": [
+    12.57,
+    55.68
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "west-zealand",
+   "name": {
+    "sv": "Västsjälland",
+    "en": "West Zealand"
+   },
+   "town": "Kalundborg",
+   "lonLat": [
+    11.09,
+    55.68
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "funen",
+   "name": {
+    "sv": "Fyn",
+    "en": "Funen"
+   },
+   "town": "Odense",
+   "lonLat": [
+    10.39,
+    55.4
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "lolland-falster",
+   "name": {
+    "sv": "Lolland-Falster",
+    "en": "Lolland-Falster"
+   },
+   "town": "Nykøbing",
+   "lonLat": [
+    11.87,
+    54.77
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "north-jutland",
+   "name": {
+    "sv": "Vendsyssel",
+    "en": "Vendsyssel"
+   },
+   "town": "Aalborg",
+   "lonLat": [
+    9.92,
+    57.05
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "thy",
+   "name": {
+    "sv": "Thy",
+    "en": "Thy"
+   },
+   "town": "Thisted",
+   "lonLat": [
+    8.69,
+    56.96
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "mid-jutland",
+   "name": {
+    "sv": "Mellanjylland",
+    "en": "Central Jutland"
+   },
+   "town": "Viborg",
+   "lonLat": [
+    9.4,
+    56.45
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "aarhus",
+   "name": {
+    "sv": "Århus",
+    "en": "Aarhus"
+   },
+   "town": "Århus",
+   "lonLat": [
+    10.2,
+    56.16
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "ribe",
+   "name": {
+    "sv": "Ribe",
+    "en": "Ribe"
+   },
+   "town": "Ribe",
+   "lonLat": [
+    8.76,
+    55.33
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "bornholm",
+   "name": {
+    "sv": "Bornholm",
+    "en": "Bornholm"
+   },
+   "town": "Hammershus",
+   "lonLat": [
+    14.77,
+    55.27
+   ],
+   "owner": "denmark",
+   "confidence": "medel",
+   "note": "Bornholm var ärkebiskopen i Lunds län men under danska kronan."
+  },
+  {
+   "id": "scania",
+   "name": {
+    "sv": "Skåne",
+    "en": "Scania"
+   },
+   "town": "Lund",
+   "lonLat": [
+    13.19,
+    55.7
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "north-scania",
+   "name": {
+    "sv": "Göinge",
+    "en": "Göinge"
+   },
+   "town": "Kristianstad",
+   "lonLat": [
+    14.15,
+    56.03
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "blekinge",
+   "name": {
+    "sv": "Blekinge",
+    "en": "Blekinge"
+   },
+   "town": "Ronneby",
+   "lonLat": [
+    15.28,
+    56.21
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "halland",
+   "name": {
+    "sv": "Halland",
+    "en": "Halland"
+   },
+   "town": "Halmstad",
+   "lonLat": [
+    12.86,
+    56.67
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "north-halland",
+   "name": {
+    "sv": "Norra Halland",
+    "en": "North Halland"
+   },
+   "town": "Varberg",
+   "lonLat": [
+    12.25,
+    57.11
+   ],
+   "owner": "denmark",
+   "confidence": "hög"
+  },
+  {
+   "id": "gotland",
+   "name": {
+    "sv": "Gotland",
+    "en": "Gotland"
+   },
+   "town": "Visby",
+   "lonLat": [
+    18.29,
+    57.64
+   ],
+   "owner": "denmark",
+   "confidence": "låg",
+   "note": "Den avsatte unionskungen Erik av Pommern satt på Visborg till 1449; förenklat till danska kronan."
+  },
+  {
+   "id": "schleswig",
+   "name": {
+    "sv": "Slesvig",
+    "en": "Schleswig"
+   },
+   "town": "Slesvig",
+   "lonLat": [
+    9.57,
+    54.52
+   ],
+   "owner": "schleswig-holstein",
+   "confidence": "medel",
+   "note": "Hertigdömet Slesvig var danskt län i händerna på greve Adolf VIII av Holstein."
+  },
+  {
+   "id": "north-schleswig",
+   "name": {
+    "sv": "Sønderjylland",
+    "en": "North Schleswig"
+   },
+   "town": "Haderslev",
+   "lonLat": [
+    9.49,
+    55.25
+   ],
+   "owner": "schleswig-holstein",
+   "confidence": "medel",
+   "note": "Del av hertigdömet Slesvig under Adolf VIII."
+  },
+  {
+   "id": "holstein",
+   "name": {
+    "sv": "Holstein",
+    "en": "Holstein"
+   },
+   "town": "Kiel",
+   "lonLat": [
+    10.14,
+    54.32
+   ],
+   "owner": "schleswig-holstein",
+   "confidence": "hög"
+  },
+  {
+   "id": "south-holstein",
+   "name": {
+    "sv": "Stormarn",
+    "en": "Stormarn"
+   },
+   "town": "Segeberg",
+   "lonLat": [
+    10.31,
+    53.94
+   ],
+   "owner": "schleswig-holstein",
+   "confidence": "hög"
+  },
+  {
+   "id": "dithmarschen",
+   "name": {
+    "sv": "Dithmarschen",
+    "en": "Dithmarschen"
+   },
+   "town": "Meldorf",
+   "lonLat": [
+    9.07,
+    54.09
+   ],
+   "owner": "dithmarschen",
+   "confidence": "hög"
+  },
+  {
+   "id": "lubeck",
+   "name": {
+    "sv": "Lübeck",
+    "en": "Lübeck"
+   },
+   "town": "Lübeck",
+   "lonLat": [
+    10.69,
+    53.87
+   ],
+   "owner": "lubeck",
+   "confidence": "hög"
+  },
+  {
+   "id": "lauenburg",
+   "name": {
+    "sv": "Lauenburg",
+    "en": "Lauenburg"
+   },
+   "town": "Ratzeburg",
+   "lonLat": [
+    10.76,
+    53.6
+   ],
+   "owner": "saxe-lauenburg",
+   "confidence": "hög"
+  },
+  {
+   "id": "viken",
+   "name": {
+    "sv": "Viken",
+    "en": "Viken"
+   },
+   "town": "Oslo",
+   "lonLat": [
+    10.75,
+    59.91
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "borgarsyssel",
+   "name": {
+    "sv": "Borgarsyssel",
+    "en": "Borgarsyssel"
+   },
+   "town": "Sarpsborg",
+   "lonLat": [
+    11.11,
+    59.28
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "bohuslan",
+   "name": {
+    "sv": "Norra Bohuslän",
+    "en": "North Bohuslän"
+   },
+   "town": "Uddevalla",
+   "lonLat": [
+    11.94,
+    58.35
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "north-bohuslan",
+   "name": {
+    "sv": "Södra Bohuslän",
+    "en": "South Bohuslän"
+   },
+   "town": "Marstrand",
+   "lonLat": [
+    11.58,
+    57.89
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "tunsberg",
+   "name": {
+    "sv": "Vestfold",
+    "en": "Vestfold"
+   },
+   "town": "Tønsberg",
+   "lonLat": [
+    10.41,
+    59.27
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "telemark",
+   "name": {
+    "sv": "Telemark",
+    "en": "Telemark"
+   },
+   "town": "Skien",
+   "lonLat": [
+    9.61,
+    59.21
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "agder",
+   "name": {
+    "sv": "Agder",
+    "en": "Agder"
+   },
+   "town": "Mandal",
+   "lonLat": [
+    7.46,
+    58.03
+   ],
+   "owner": "norway",
+   "confidence": "medel",
+   "note": "Agder saknade egentlig stad 1444; Mandal står för bygden."
+  },
+  {
+   "id": "rogaland",
+   "name": {
+    "sv": "Rogaland",
+    "en": "Rogaland"
+   },
+   "town": "Stavanger",
+   "lonLat": [
+    5.73,
+    58.97
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "hordaland",
+   "name": {
+    "sv": "Hordaland",
+    "en": "Hordaland"
+   },
+   "town": "Bergen",
+   "lonLat": [
+    5.32,
+    60.39
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "sogn",
+   "name": {
+    "sv": "Sogn",
+    "en": "Sogn"
+   },
+   "town": "Kaupanger",
+   "lonLat": [
+    7.21,
+    61.19
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "more",
+   "name": {
+    "sv": "Møre",
+    "en": "Møre"
+   },
+   "town": "Veøy",
+   "lonLat": [
+    7.37,
+    62.65
+   ],
+   "owner": "norway",
+   "confidence": "medel",
+   "note": "Bygdecentrum i Romsdal; ingen köpstad fanns."
+  },
+  {
+   "id": "hedmark",
+   "name": {
+    "sv": "Hedmark",
+    "en": "Hedmark"
+   },
+   "town": "Hamar",
+   "lonLat": [
+    11.07,
+    60.79
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "oppland",
+   "name": {
+    "sv": "Gudbrandsdalen",
+    "en": "Gudbrandsdal"
+   },
+   "town": "Ringebu",
+   "lonLat": [
+    10.14,
+    61.53
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "trondelag",
+   "name": {
+    "sv": "Tröndelag",
+    "en": "Trøndelag"
+   },
+   "town": "Nidaros",
+   "lonLat": [
+    10.4,
+    63.43
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "namdalen",
+   "name": {
+    "sv": "Namdalen",
+    "en": "Namdalen"
+   },
+   "town": "Namsos",
+   "lonLat": [
+    11.5,
+    64.47
+   ],
+   "owner": "norway",
+   "confidence": "medel",
+   "note": "Glest befolkad bygd; Namsos som läge för dalen."
+  },
+  {
+   "id": "halogaland",
+   "name": {
+    "sv": "Hålogaland",
+    "en": "Hålogaland"
+   },
+   "town": "Vågan",
+   "lonLat": [
+    14.5,
+    68.2
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "helgeland",
+   "name": {
+    "sv": "Helgeland",
+    "en": "Helgeland"
+   },
+   "town": "Alstahaug",
+   "lonLat": [
+    12.55,
+    65.9
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "troms",
+   "name": {
+    "sv": "Troms",
+    "en": "Troms"
+   },
+   "town": "Tromsø",
+   "lonLat": [
+    18.96,
+    69.65
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "finnmark",
+   "name": {
+    "sv": "Finnmarken",
+    "en": "Finnmark"
+   },
+   "town": "Vardøhus",
+   "lonLat": [
+    31.1,
+    70.37
+   ],
+   "owner": "norway",
+   "confidence": "medel",
+   "note": "Norsk fästning i Vardø; inlandet var samiskt och skattlades även av Novgorod."
+  },
+  {
+   "id": "west-finnmark",
+   "name": {
+    "sv": "Västfinnmarken",
+    "en": "West Finnmark"
+   },
+   "town": "Hasvik",
+   "lonLat": [
+    22.15,
+    70.48
+   ],
+   "owner": "norway",
+   "confidence": "låg",
+   "note": "Fiskelägen längs kusten; ort vald för att täcka den långa kusten."
+  },
+  {
+   "id": "jamtland",
+   "name": {
+    "sv": "Jämtland",
+    "en": "Jämtland"
+   },
+   "town": "Frösön",
+   "lonLat": [
+    14.6,
+    63.18
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "harjedalen",
+   "name": {
+    "sv": "Härjedalen",
+    "en": "Härjedalen"
+   },
+   "town": "Sveg",
+   "lonLat": [
+    14.36,
+    62.03
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "iceland-south",
+   "name": {
+    "sv": "Södra Island",
+    "en": "South Iceland"
+   },
+   "town": "Skálholt",
+   "lonLat": [
+    -20.52,
+    64.13
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "iceland-north",
+   "name": {
+    "sv": "Norra Island",
+    "en": "North Iceland"
+   },
+   "town": "Hólar",
+   "lonLat": [
+    -19.0,
+    65.73
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "iceland-east",
+   "name": {
+    "sv": "Östra Island",
+    "en": "East Iceland"
+   },
+   "town": "Skriðuklaustur",
+   "lonLat": [
+    -14.95,
+    65.04
+   ],
+   "owner": "norway",
+   "confidence": "medel",
+   "note": "Klostret i Fljótsdalur står för östlandet."
+  },
+  {
+   "id": "faroes",
+   "name": {
+    "sv": "Färöarna",
+    "en": "Faroe Islands"
+   },
+   "town": "Tórshavn",
+   "lonLat": [
+    -6.77,
+    62.01
+   ],
+   "owner": "norway",
+   "confidence": "hög"
+  },
+  {
+   "id": "uppland",
+   "name": {
+    "sv": "Uppland",
+    "en": "Uppland"
+   },
+   "town": "Uppsala",
+   "lonLat": [
+    17.64,
+    59.86
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "stockholm",
+   "name": {
+    "sv": "Stockholm",
+    "en": "Stockholm"
+   },
+   "town": "Stockholm",
+   "lonLat": [
+    18.07,
+    59.33
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "roslagen",
+   "name": {
+    "sv": "Roslagen",
+    "en": "Roslagen"
+   },
+   "town": "Östhammar",
+   "lonLat": [
+    18.36,
+    60.26
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "sodermanland",
+   "name": {
+    "sv": "Södermanland",
+    "en": "Södermanland"
+   },
+   "town": "Nyköping",
+   "lonLat": [
+    17.0,
+    58.75
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "vastmanland",
+   "name": {
+    "sv": "Västmanland",
+    "en": "Västmanland"
+   },
+   "town": "Västerås",
+   "lonLat": [
+    16.54,
+    59.61
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "narke",
+   "name": {
+    "sv": "Närke",
+    "en": "Närke"
+   },
+   "town": "Örebro",
+   "lonLat": [
+    15.21,
+    59.27
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "ostergotland",
+   "name": {
+    "sv": "Östergötland",
+    "en": "Östergötland"
+   },
+   "town": "Linköping",
+   "lonLat": [
+    15.62,
+    58.41
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "kalmar",
+   "name": {
+    "sv": "Möre",
+    "en": "Möre"
+   },
+   "town": "Kalmar",
+   "lonLat": [
+    16.36,
+    56.66
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "tjust",
+   "name": {
+    "sv": "Tjust",
+    "en": "Tjust"
+   },
+   "town": "Västervik",
+   "lonLat": [
+    16.64,
+    57.76
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "varend",
+   "name": {
+    "sv": "Värend",
+    "en": "Värend"
+   },
+   "town": "Växjö",
+   "lonLat": [
+    14.81,
+    56.88
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "jonkoping",
+   "name": {
+    "sv": "Njudung och Vista",
+    "en": "Njudung"
+   },
+   "town": "Jönköping",
+   "lonLat": [
+    14.16,
+    57.78
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "finnveden",
+   "name": {
+    "sv": "Finnveden",
+    "en": "Finnveden"
+   },
+   "town": "Värnamo",
+   "lonLat": [
+    14.04,
+    57.18
+   ],
+   "owner": "sweden",
+   "confidence": "medel",
+   "note": "Värnamo som bygdecentrum för Finnveden."
+  },
+  {
+   "id": "oland",
+   "name": {
+    "sv": "Öland",
+    "en": "Öland"
+   },
+   "town": "Borgholm",
+   "lonLat": [
+    16.65,
+    56.88
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "vastergotland",
+   "name": {
+    "sv": "Västergötland",
+    "en": "Västergötland"
+   },
+   "town": "Skara",
+   "lonLat": [
+    13.44,
+    58.39
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "south-vastergotland",
+   "name": {
+    "sv": "Ätrads- och Mark",
+    "en": "Southern Västergötland"
+   },
+   "town": "Ulricehamn",
+   "lonLat": [
+    13.42,
+    57.79
+   ],
+   "owner": "sweden",
+   "confidence": "medel",
+   "note": "Bogesund (Ulricehamn) som köping för de södra häraderna."
+  },
+  {
+   "id": "lodose",
+   "name": {
+    "sv": "Lödöse",
+    "en": "Lödöse"
+   },
+   "town": "Lödöse",
+   "lonLat": [
+    12.15,
+    58.03
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "dalsland",
+   "name": {
+    "sv": "Dalsland",
+    "en": "Dalsland"
+   },
+   "town": "Åmål",
+   "lonLat": [
+    12.7,
+    59.05
+   ],
+   "owner": "sweden",
+   "confidence": "medel",
+   "note": "Åmål blev stad först 1643; bygden var svensk."
+  },
+  {
+   "id": "varmland",
+   "name": {
+    "sv": "Värmland",
+    "en": "Värmland"
+   },
+   "town": "Tingvalla",
+   "lonLat": [
+    13.5,
+    59.38
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "north-varmland",
+   "name": {
+    "sv": "Fryksdalen",
+    "en": "Fryksdal"
+   },
+   "town": "Sunne",
+   "lonLat": [
+    13.14,
+    59.84
+   ],
+   "owner": "sweden",
+   "confidence": "medel",
+   "note": "Glest skogsland, ort vald för norra Värmland."
+  },
+  {
+   "id": "dalarna",
+   "name": {
+    "sv": "Dalarna",
+    "en": "Dalarna"
+   },
+   "town": "Kopparberget",
+   "lonLat": [
+    15.63,
+    60.6
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "west-dalarna",
+   "name": {
+    "sv": "Västerdalarna",
+    "en": "West Dalarna"
+   },
+   "town": "Mora",
+   "lonLat": [
+    14.54,
+    61.0
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "gastrikland",
+   "name": {
+    "sv": "Gästrikland",
+    "en": "Gästrikland"
+   },
+   "town": "Gävle",
+   "lonLat": [
+    17.15,
+    60.67
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "halsingland",
+   "name": {
+    "sv": "Hälsingland",
+    "en": "Hälsingland"
+   },
+   "town": "Hälsingtuna",
+   "lonLat": [
+    17.0,
+    61.75
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "medelpad",
+   "name": {
+    "sv": "Medelpad",
+    "en": "Medelpad"
+   },
+   "town": "Selånger",
+   "lonLat": [
+    17.25,
+    62.42
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "angermanland",
+   "name": {
+    "sv": "Ångermanland",
+    "en": "Ångermanland"
+   },
+   "town": "Säbrå",
+   "lonLat": [
+    17.85,
+    62.68
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "inner-angermanland",
+   "name": {
+    "sv": "Ådalen",
+    "en": "Ådalen"
+   },
+   "town": "Ramsele",
+   "lonLat": [
+    16.48,
+    63.54
+   ],
+   "owner": "sweden",
+   "confidence": "medel",
+   "note": "Glest inland, ort vald för att täcka Ångermanälvens dal."
+  },
+  {
+   "id": "vasterbotten",
+   "name": {
+    "sv": "Västerbotten",
+    "en": "Västerbotten"
+   },
+   "town": "Umeå",
+   "lonLat": [
+    20.26,
+    63.83
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "skelleftea",
+   "name": {
+    "sv": "Skellefteå",
+    "en": "Skellefteå"
+   },
+   "town": "Skellefteå",
+   "lonLat": [
+    20.95,
+    64.75
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "norrbotten",
+   "name": {
+    "sv": "Norrbotten",
+    "en": "Norrbotten"
+   },
+   "town": "Luleå",
+   "lonLat": [
+    22.04,
+    65.65
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "lule-lappmark",
+   "name": {
+    "sv": "Lappmarken",
+    "en": "Lapland"
+   },
+   "town": "Jokkmokk",
+   "lonLat": [
+    19.83,
+    66.61
+   ],
+   "owner": "sweden",
+   "confidence": "låg",
+   "note": "Samiskt land som beskattades av birkarlar under svensk krona; Novgorod och Norge gjorde också anspråk."
+  },
+  {
+   "id": "ume-lappmark",
+   "name": {
+    "sv": "Södra Lappmarken",
+    "en": "South Lapland"
+   },
+   "town": "Lycksele",
+   "lonLat": [
+    18.67,
+    64.6
+   ],
+   "owner": "sweden",
+   "confidence": "låg",
+   "note": "Samiskt inland med svensk skattläggning."
+  },
+  {
+   "id": "torne",
+   "name": {
+    "sv": "Tornedalen",
+    "en": "Torne Valley"
+   },
+   "town": "Torneå",
+   "lonLat": [
+    24.15,
+    65.85
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "torne-lappmark",
+   "name": {
+    "sv": "Torne lappmark",
+    "en": "Torne Lapland"
+   },
+   "town": "Enontekis",
+   "lonLat": [
+    23.63,
+    68.38
+   ],
+   "owner": "sweden",
+   "confidence": "låg",
+   "note": "Samiskt land, beskattat av svenska birkarlar; gränserna mot Norge och Novgorod var oklara."
+  },
+  {
+   "id": "aland",
+   "name": {
+    "sv": "Åland",
+    "en": "Åland"
+   },
+   "town": "Kastelholm",
+   "lonLat": [
+    20.08,
+    60.23
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "finland-proper",
+   "name": {
+    "sv": "Egentliga Finland",
+    "en": "Finland Proper"
+   },
+   "town": "Åbo",
+   "lonLat": [
+    22.27,
+    60.45
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "satakunta",
+   "name": {
+    "sv": "Satakunda",
+    "en": "Satakunta"
+   },
+   "town": "Ulvsby",
+   "lonLat": [
+    21.87,
+    61.43
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "tavastia",
+   "name": {
+    "sv": "Tavastland",
+    "en": "Tavastia"
+   },
+   "town": "Tavastehus",
+   "lonLat": [
+    24.46,
+    61.0
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "north-tavastia",
+   "name": {
+    "sv": "Norra Tavastland",
+    "en": "North Tavastia"
+   },
+   "town": "Jämsä",
+   "lonLat": [
+    25.19,
+    61.86
+   ],
+   "owner": "sweden",
+   "confidence": "medel",
+   "note": "Glesbygd; ort vald för inlandet norr om Tavastland."
+  },
+  {
+   "id": "nyland",
+   "name": {
+    "sv": "Nyland",
+    "en": "Uusimaa"
+   },
+   "town": "Raseborg",
+   "lonLat": [
+    23.43,
+    60.03
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "east-nyland",
+   "name": {
+    "sv": "Östra Nyland",
+    "en": "East Uusimaa"
+   },
+   "town": "Borgå",
+   "lonLat": [
+    25.66,
+    60.39
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "viborg",
+   "name": {
+    "sv": "Viborgs län",
+    "en": "Vyborg"
+   },
+   "town": "Viborg",
+   "lonLat": [
+    28.75,
+    60.71
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "savolax",
+   "name": {
+    "sv": "Savolax",
+    "en": "Savonia"
+   },
+   "town": "S:t Michel",
+   "lonLat": [
+    27.27,
+    61.69
+   ],
+   "owner": "sweden",
+   "confidence": "medel",
+   "note": "Savolax koloniserades från Tavastland och låg på svensk sida enligt Nöteborgsfreden, men gränsen var omstridd."
+  },
+  {
+   "id": "north-savolax",
+   "name": {
+    "sv": "Norra Savolax",
+    "en": "North Savonia"
+   },
+   "town": "Pieksämäki",
+   "lonLat": [
+    27.15,
+    62.3
+   ],
+   "owner": "sweden",
+   "confidence": "låg",
+   "note": "Vildmark med svensk kolonisation; Novgorod gjorde anspråk."
+  },
+  {
+   "id": "ostrobothnia",
+   "name": {
+    "sv": "Österbotten",
+    "en": "Ostrobothnia"
+   },
+   "town": "Korsholm",
+   "lonLat": [
+    21.75,
+    63.1
+   ],
+   "owner": "sweden",
+   "confidence": "hög"
+  },
+  {
+   "id": "south-ostrobothnia",
+   "name": {
+    "sv": "Sydösterbotten",
+    "en": "South Ostrobothnia"
+   },
+   "town": "Ilmola",
+   "lonLat": [
+    22.56,
+    62.74
+   ],
+   "owner": "sweden",
+   "confidence": "medel",
+   "note": "Bondebygd i Kyro älvdal."
+  },
+  {
+   "id": "north-ostrobothnia",
+   "name": {
+    "sv": "Norra Österbotten",
+    "en": "North Ostrobothnia"
+   },
+   "town": "Uleå",
+   "lonLat": [
+    25.47,
+    65.01
+   ],
+   "owner": "sweden",
+   "confidence": "medel",
+   "note": "Enligt Nöteborgsfreden novgorodsk, men i praktiken svenskt koloniserat på 1400-talet."
+  },
+  {
+   "id": "kajaneland",
+   "name": {
+    "sv": "Kajanaland",
+    "en": "Kainuu"
+   },
+   "town": "Paltamo",
+   "lonLat": [
+    27.42,
+    64.4
+   ],
+   "owner": "sweden",
+   "confidence": "låg",
+   "note": "Vildmark där svenska och novgorodska skatteuppbördsmän möttes."
+  },
+  {
+   "id": "kemi-lappmark",
+   "name": {
+    "sv": "Kemi lappmark",
+    "en": "Kemi Lapland"
+   },
+   "town": "Sodankylä",
+   "lonLat": [
+    26.59,
+    67.42
+   ],
+   "owner": "sweden",
+   "confidence": "låg",
+   "note": "Samiskt land med svenska och novgorodska skatteanspråk."
+  },
+  {
+   "id": "korela",
+   "name": {
+    "sv": "Kexholm",
+    "en": "Korela"
+   },
+   "town": "Korela",
+   "lonLat": [
+    30.12,
+    61.03
+   ],
+   "owner": "novgorod",
+   "confidence": "hög"
+  },
+  {
+   "id": "north-karelia",
+   "name": {
+    "sv": "Norra Karelen",
+    "en": "North Karelia"
+   },
+   "town": "Pielisjärvi",
+   "lonLat": [
+    29.94,
+    63.15
+   ],
+   "owner": "novgorod",
+   "confidence": "låg",
+   "note": "Karelskt område öster om Nöteborgsgränsen; ort vald för att täcka Pielinen."
+  },
+  {
+   "id": "salmi",
+   "name": {
+    "sv": "Salmi",
+    "en": "Salmi"
+   },
+   "town": "Salmi",
+   "lonLat": [
+    31.86,
+    61.37
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Karelsk bygd norr om Ladoga under Novgorod."
+  },
+  {
+   "id": "olonets",
+   "name": {
+    "sv": "Olonets",
+    "en": "Olonets"
+   },
+   "town": "Olonets",
+   "lonLat": [
+    32.97,
+    60.98
+   ],
+   "owner": "novgorod",
+   "confidence": "hög"
+  },
+  {
+   "id": "obonezhye",
+   "name": {
+    "sv": "Obonezje",
+    "en": "Obonezhye"
+   },
+   "town": "Svjatoje",
+   "lonLat": [
+    35.0,
+    62.15
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Novgorods Obonezjskaja pjatina vid Onega; Svjatoje som kyrkby."
+  },
+  {
+   "id": "white-karelia",
+   "name": {
+    "sv": "Vita havets Karelen",
+    "en": "White Sea Karelia"
+   },
+   "town": "Kem",
+   "lonLat": [
+    34.6,
+    64.95
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Karelsk kust vid Vita havet under Novgorod och Solovetskijklostret."
+  },
+  {
+   "id": "kola",
+   "name": {
+    "sv": "Kola",
+    "en": "Kola"
+   },
+   "town": "Kola",
+   "lonLat": [
+    33.02,
+    68.88
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Novgorodskt skatteland (Tre) med pomorisk bosättning."
+  },
+  {
+   "id": "ter-coast",
+   "name": {
+    "sv": "Terska kusten",
+    "en": "Tersky Coast"
+   },
+   "town": "Varzuga",
+   "lonLat": [
+    36.37,
+    66.4
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Pomorisk bosättning vid Varzuga under Novgorod."
+  },
+  {
+   "id": "ladoga",
+   "name": {
+    "sv": "Ladoga",
+    "en": "Ladoga"
+   },
+   "town": "Ladoga",
+   "lonLat": [
+    32.3,
+    60.0
+   ],
+   "owner": "novgorod",
+   "confidence": "hög"
+  },
+  {
+   "id": "vod",
+   "name": {
+    "sv": "Votska femtedelen",
+    "en": "Vodskaya Pyatina"
+   },
+   "town": "Koporje",
+   "lonLat": [
+    29.05,
+    59.71
+   ],
+   "owner": "novgorod",
+   "confidence": "hög"
+  },
+  {
+   "id": "oreshek",
+   "name": {
+    "sv": "Nöteborg",
+    "en": "Oreshek"
+   },
+   "town": "Orešek",
+   "lonLat": [
+    31.04,
+    59.95
+   ],
+   "owner": "novgorod",
+   "confidence": "hög"
+  },
+  {
+   "id": "novgorod",
+   "name": {
+    "sv": "Novgorod",
+    "en": "Novgorod"
+   },
+   "town": "Novgorod",
+   "lonLat": [
+    31.27,
+    58.52
+   ],
+   "owner": "novgorod",
+   "confidence": "hög"
+  },
+  {
+   "id": "shelon",
+   "name": {
+    "sv": "Sjelon",
+    "en": "Shelon"
+   },
+   "town": "Porchov",
+   "lonLat": [
+    29.56,
+    57.77
+   ],
+   "owner": "novgorod",
+   "confidence": "hög"
+  },
+  {
+   "id": "russa",
+   "name": {
+    "sv": "Russa",
+    "en": "Russa"
+   },
+   "town": "Staraja Russa",
+   "lonLat": [
+    31.35,
+    57.99
+   ],
+   "owner": "novgorod",
+   "confidence": "hög"
+  },
+  {
+   "id": "derevskaya",
+   "name": {
+    "sv": "Derevska femtedelen",
+    "en": "Derevskaya Pyatina"
+   },
+   "town": "Demjansk",
+   "lonLat": [
+    32.47,
+    57.64
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Ort vald för Novgorods södra skogsbygd."
+  },
+  {
+   "id": "bezhetsk",
+   "name": {
+    "sv": "Bezjetsk",
+    "en": "Bezhetsk"
+   },
+   "town": "Bezjetskij Verch",
+   "lonLat": [
+    36.69,
+    57.79
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Bezjetska femtedelen; delvis delad med Tver och Moskva."
+  },
+  {
+   "id": "tikhvin",
+   "name": {
+    "sv": "Tichvin",
+    "en": "Tikhvin"
+   },
+   "town": "Tichvin",
+   "lonLat": [
+    33.6,
+    59.64
+   ],
+   "owner": "novgorod",
+   "confidence": "hög"
+  },
+  {
+   "id": "torzhok",
+   "name": {
+    "sv": "Torzjok",
+    "en": "Torzhok"
+   },
+   "town": "Torzjok",
+   "lonLat": [
+    34.96,
+    57.04
+   ],
+   "owner": "novgorod",
+   "confidence": "låg",
+   "note": "Torzjok förvaltades gemensamt av Novgorod och Tver; förenklat till Novgorod."
+  },
+  {
+   "id": "velikiye-luki",
+   "name": {
+    "sv": "Velikije Luki",
+    "en": "Velikiye Luki"
+   },
+   "town": "Velikije Luki",
+   "lonLat": [
+    30.53,
+    56.34
+   ],
+   "owner": "novgorod",
+   "confidence": "låg",
+   "note": "Novgorodsk stad som delvis skattade till Litauen."
+  },
+  {
+   "id": "kargopol",
+   "name": {
+    "sv": "Kargopol",
+    "en": "Kargopol"
+   },
+   "town": "Kargopol",
+   "lonLat": [
+    38.95,
+    61.5
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Novgorodskt område mot Beloozero."
+  },
+  {
+   "id": "dvina",
+   "name": {
+    "sv": "Dvinalandet",
+    "en": "Dvina Land"
+   },
+   "town": "Cholmogory",
+   "lonLat": [
+    41.98,
+    64.22
+   ],
+   "owner": "novgorod",
+   "confidence": "hög"
+  },
+  {
+   "id": "onega",
+   "name": {
+    "sv": "Onega",
+    "en": "Onega"
+   },
+   "town": "Onega",
+   "lonLat": [
+    38.12,
+    63.92
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Pomorisk kustbygd vid Onegas mynning."
+  },
+  {
+   "id": "mezen",
+   "name": {
+    "sv": "Mezen",
+    "en": "Mezen"
+   },
+   "town": "Mezen",
+   "lonLat": [
+    44.23,
+    65.84
+   ],
+   "owner": "novgorod",
+   "confidence": "låg",
+   "note": "Glesbygd med novgorodska pogoster."
+  },
+  {
+   "id": "pinega",
+   "name": {
+    "sv": "Pinega",
+    "en": "Pinega"
+   },
+   "town": "Pinega",
+   "lonLat": [
+    43.38,
+    64.7
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Novgorodsk bosättning i Dvinalandet."
+  },
+  {
+   "id": "vaga",
+   "name": {
+    "sv": "Vaga",
+    "en": "Vaga"
+   },
+   "town": "Sjenkursk",
+   "lonLat": [
+    42.89,
+    62.1
+   ],
+   "owner": "novgorod",
+   "confidence": "medel",
+   "note": "Vaga var Novgorods men tvisten med Moskva pågick."
+  },
+  {
+   "id": "pechora",
+   "name": {
+    "sv": "Petjora",
+    "en": "Pechora"
+   },
+   "town": "Ust-Tsilma",
+   "lonLat": [
+    52.15,
+    65.44
+   ],
+   "owner": "novgorod",
+   "confidence": "låg",
+   "note": "Skatteland med pälshandel; fast bosättning var gles."
+  },
+  {
+   "id": "pustozersk",
+   "name": {
+    "sv": "Nedre Petjora",
+    "en": "Lower Pechora"
+   },
+   "town": "Pustozjorsk",
+   "lonLat": [
+    52.92,
+    67.55
+   ],
+   "owner": "novgorod",
+   "confidence": "låg",
+   "note": "Nenetsiskt land med novgorodsk handel; Pustozjorsk grundades 1499 och används som läge."
+  },
+  {
+   "id": "yugra",
+   "name": {
+    "sv": "Jugra",
+    "en": "Yugra"
+   },
+   "town": "Ljapin",
+   "lonLat": [
+    60.0,
+    64.1
+   ],
+   "owner": "novgorod",
+   "confidence": "låg",
+   "note": "Novgorods skattland bortom Ural, mycket löst beroende."
+  },
+  {
+   "id": "vychegda",
+   "name": {
+    "sv": "Vytjegda",
+    "en": "Vychegda"
+   },
+   "town": "Ust-Vym",
+   "lonLat": [
+    50.47,
+    62.23
+   ],
+   "owner": "great-perm",
+   "confidence": "medel",
+   "note": "Lilla Perm med biskopssätet Ust-Vym; under permska furstar och Moskvas överhöghet."
+  },
+  {
+   "id": "great-perm",
+   "name": {
+    "sv": "Stora Perm",
+    "en": "Great Perm"
+   },
+   "town": "Tjerdyn",
+   "lonLat": [
+    56.5,
+    60.4
+   ],
+   "owner": "great-perm",
+   "confidence": "hög"
+  },
+  {
+   "id": "kama",
+   "name": {
+    "sv": "Övre Kama",
+    "en": "Upper Kama"
+   },
+   "town": "Solikamsk",
+   "lonLat": [
+    56.77,
+    59.64
+   ],
+   "owner": "great-perm",
+   "confidence": "låg",
+   "note": "Saltkokerierna vid Kama hörde till Permlandet; Solikamsk grundades 1430."
+  },
+  {
+   "id": "pskov",
+   "name": {
+    "sv": "Pskov",
+    "en": "Pskov"
+   },
+   "town": "Pskov",
+   "lonLat": [
+    28.33,
+    57.82
+   ],
+   "owner": "pskov",
+   "confidence": "hög"
+  },
+  {
+   "id": "pskov-south",
+   "name": {
+    "sv": "Opotjka",
+    "en": "Opochka"
+   },
+   "town": "Opotjka",
+   "lonLat": [
+    28.66,
+    56.71
+   ],
+   "owner": "pskov",
+   "confidence": "hög"
+  },
+  {
+   "id": "gdov",
+   "name": {
+    "sv": "Gdov",
+    "en": "Gdov"
+   },
+   "town": "Gdov",
+   "lonLat": [
+    27.76,
+    58.74
+   ],
+   "owner": "pskov",
+   "confidence": "hög"
+  },
+  {
+   "id": "tver",
+   "name": {
+    "sv": "Tver",
+    "en": "Tver"
+   },
+   "town": "Tver",
+   "lonLat": [
+    35.9,
+    56.86
+   ],
+   "owner": "tver",
+   "confidence": "hög"
+  },
+  {
+   "id": "kashin",
+   "name": {
+    "sv": "Kasjin",
+    "en": "Kashin"
+   },
+   "town": "Kasjin",
+   "lonLat": [
+    37.62,
+    57.36
+   ],
+   "owner": "tver",
+   "confidence": "hög"
+  },
+  {
+   "id": "rzhev",
+   "name": {
+    "sv": "Rzjev",
+    "en": "Rzhev"
+   },
+   "town": "Rzjev",
+   "lonLat": [
+    34.33,
+    56.26
+   ],
+   "owner": "tver",
+   "confidence": "låg",
+   "note": "Rzjev bytte ägare mellan Tver, Moskva och Litauen; vid 1440-talet räknas den här till Tver."
+  },
+  {
+   "id": "moscow",
+   "name": {
+    "sv": "Moskva",
+    "en": "Moscow"
+   },
+   "town": "Moskva",
+   "lonLat": [
+    37.62,
+    55.75
+   ],
+   "owner": "muscovy",
+   "confidence": "hög"
+  },
+  {
+   "id": "dmitrov",
+   "name": {
+    "sv": "Dmitrov",
+    "en": "Dmitrov"
+   },
+   "town": "Dmitrov",
+   "lonLat": [
+    37.52,
+    56.34
+   ],
+   "owner": "muscovy",
+   "confidence": "hög"
+  },
+  {
+   "id": "mozhaysk",
+   "name": {
+    "sv": "Mozjajsk",
+    "en": "Mozhaysk"
+   },
+   "town": "Mozjajsk",
+   "lonLat": [
+    36.03,
+    55.5
+   ],
+   "owner": "muscovy",
+   "confidence": "medel",
+   "note": "Apanage under Ivan Andrejevitj av Mozjajsk inom moskovitiska fursteätten."
+  },
+  {
+   "id": "serpukhov",
+   "name": {
+    "sv": "Serpuchov",
+    "en": "Serpukhov"
+   },
+   "town": "Serpuchov",
+   "lonLat": [
+    37.41,
+    54.92
+   ],
+   "owner": "muscovy",
+   "confidence": "hög"
+  },
+  {
+   "id": "kolomna",
+   "name": {
+    "sv": "Kolomna",
+    "en": "Kolomna"
+   },
+   "town": "Kolomna",
+   "lonLat": [
+    38.78,
+    55.08
+   ],
+   "owner": "muscovy",
+   "confidence": "hög"
+  },
+  {
+   "id": "kaluga",
+   "name": {
+    "sv": "Kaluga",
+    "en": "Kaluga"
+   },
+   "town": "Kaluga",
+   "lonLat": [
+    36.27,
+    54.53
+   ],
+   "owner": "muscovy",
+   "confidence": "medel",
+   "note": "Gränsfäste mot Litauen vid Oka."
+  },
+  {
+   "id": "vladimir",
+   "name": {
+    "sv": "Vladimir",
+    "en": "Vladimir"
+   },
+   "town": "Vladimir",
+   "lonLat": [
+    40.4,
+    56.13
+   ],
+   "owner": "muscovy",
+   "confidence": "hög"
+  },
+  {
+   "id": "pereslavl",
+   "name": {
+    "sv": "Perejaslavl-Zalesskij",
+    "en": "Pereslavl-Zalessky"
+   },
+   "town": "Perejaslavl",
+   "lonLat": [
+    38.84,
+    56.74
+   ],
+   "owner": "muscovy",
+   "confidence": "hög"
+  },
+  {
+   "id": "suzdal",
+   "name": {
+    "sv": "Suzdal",
+    "en": "Suzdal"
+   },
+   "town": "Suzdal",
+   "lonLat": [
+    40.45,
+    56.42
+   ],
+   "owner": "muscovy",
+   "confidence": "medel",
+   "note": "Ligger bara 33 km från Vladimir men var eget centrum; behålls för det tätare kärnlandet."
+  },
+  {
+   "id": "murom",
+   "name": {
+    "sv": "Murom",
+    "en": "Murom"
+   },
+   "town": "Murom",
+   "lonLat": [
+    42.05,
+    55.57
+   ],
+   "owner": "muscovy",
+   "confidence": "hög"
+  },
+  {
+   "id": "nizhny",
+   "name": {
+    "sv": "Nizjnij Novgorod",
+    "en": "Nizhny Novgorod"
+   },
+   "town": "Nizjnij Novgorod",
+   "lonLat": [
+    44.0,
+    56.33
+   ],
+   "owner": "muscovy",
+   "confidence": "medel",
+   "note": "Inlemmat i Moskva 1392 men utsatt för Kazans härjningar; Suzdalfurstarna gjorde ännu anspråk."
+  },
+  {
+   "id": "gorodets",
+   "name": {
+    "sv": "Gorodets",
+    "en": "Gorodets"
+   },
+   "town": "Gorodets",
+   "lonLat": [
+    43.48,
+    56.65
+   ],
+   "owner": "muscovy",
+   "confidence": "medel",
+   "note": "Del av det forna Nizjnij-furstendömet."
+  },
+  {
+   "id": "kostroma",
+   "name": {
+    "sv": "Kostroma",
+    "en": "Kostroma"
+   },
+   "town": "Kostroma",
+   "lonLat": [
+    40.93,
+    57.77
+   ],
+   "owner": "muscovy",
+   "confidence": "hög"
+  },
+  {
+   "id": "galich",
+   "name": {
+    "sv": "Galitj",
+    "en": "Galich"
+   },
+   "town": "Galitj",
+   "lonLat": [
+    42.53,
+    58.38
+   ],
+   "owner": "muscovy",
+   "confidence": "låg",
+   "note": "Dmitrij Sjemjakas ättegods; han var både vasall och rival till storfursten Vasilij II."
+  },
+  {
+   "id": "uglich",
+   "name": {
+    "sv": "Uglitj",
+    "en": "Uglich"
+   },
+   "town": "Uglitj",
+   "lonLat": [
+    38.32,
+    57.53
+   ],
+   "owner": "muscovy",
+   "confidence": "medel",
+   "note": "Apanage under Sjemjaka inom moskovitiska riket."
+  },
+  {
+   "id": "beloozero",
+   "name": {
+    "sv": "Beloozero",
+    "en": "Beloozero"
+   },
+   "town": "Beloozero",
+   "lonLat": [
+    37.82,
+    60.03
+   ],
+   "owner": "muscovy",
+   "confidence": "medel",
+   "note": "Apanage under Michail Andrejevitj av Verejа-Beloozero."
+  },
+  {
+   "id": "vologda",
+   "name": {
+    "sv": "Vologda",
+    "en": "Vologda"
+   },
+   "town": "Vologda",
+   "lonLat": [
+    39.89,
+    59.22
+   ],
+   "owner": "muscovy",
+   "confidence": "medel",
+   "note": "Novgorod hävdade delägarskap men staden styrdes från Moskva."
+  },
+  {
+   "id": "ustyug",
+   "name": {
+    "sv": "Ustjug",
+    "en": "Ustyug"
+   },
+   "town": "Velikij Ustjug",
+   "lonLat": [
+    46.3,
+    60.76
+   ],
+   "owner": "muscovy",
+   "confidence": "hög"
+  },
+  {
+   "id": "totma",
+   "name": {
+    "sv": "Totma",
+    "en": "Totma"
+   },
+   "town": "Totma",
+   "lonLat": [
+    42.76,
+    59.97
+   ],
+   "owner": "muscovy",
+   "confidence": "medel",
+   "note": "Saltkokerier under Moskva mellan Vologda och Ustjug."
+  },
+  {
+   "id": "kubena",
+   "name": {
+    "sv": "Kubena",
+    "en": "Kubena"
+   },
+   "town": "Kirillov",
+   "lonLat": [
+    38.38,
+    59.86
+   ],
+   "owner": "muscovy",
+   "confidence": "låg",
+   "note": "Kirillo-Belozerskijklostret i Beloozeros apanage; tätt intill Beloozero men täcker nordvästra skogen."
+  },
+  {
+   "id": "yaroslavl",
+   "name": {
+    "sv": "Jaroslavl",
+    "en": "Yaroslavl"
+   },
+   "town": "Jaroslavl",
+   "lonLat": [
+    39.87,
+    57.63
+   ],
+   "owner": "yaroslavl",
+   "confidence": "hög"
+  },
+  {
+   "id": "mologa",
+   "name": {
+    "sv": "Mologa",
+    "en": "Mologa"
+   },
+   "town": "Mologa",
+   "lonLat": [
+    38.34,
+    58.13
+   ],
+   "owner": "yaroslavl",
+   "confidence": "medel",
+   "note": "Ett av de jaroslavska småfurstendömena."
+  },
+  {
+   "id": "rostov",
+   "name": {
+    "sv": "Rostov",
+    "en": "Rostov"
+   },
+   "town": "Rostov",
+   "lonLat": [
+    39.41,
+    57.19
+   ],
+   "owner": "rostov",
+   "confidence": "hög"
+  },
+  {
+   "id": "ryazan",
+   "name": {
+    "sv": "Rjazan",
+    "en": "Ryazan"
+   },
+   "town": "Perejaslavl-Rjazanskij",
+   "lonLat": [
+    39.74,
+    54.63
+   ],
+   "owner": "ryazan",
+   "confidence": "hög"
+  },
+  {
+   "id": "pronsk",
+   "name": {
+    "sv": "Pronsk",
+    "en": "Pronsk"
+   },
+   "town": "Pronsk",
+   "lonLat": [
+    39.62,
+    54.12
+   ],
+   "owner": "ryazan",
+   "confidence": "medel",
+   "note": "Furstendömet Pronsk var rjazansk vasall."
+  },
+  {
+   "id": "meshchera",
+   "name": {
+    "sv": "Mesjtjera",
+    "en": "Meshchera"
+   },
+   "town": "Gorodets Mesjtjerskij",
+   "lonLat": [
+    41.5,
+    54.77
+   ],
+   "owner": "ryazan",
+   "confidence": "låg",
+   "note": "Mesjtjera var omstritt mellan Rjazan, Moskva och tatarerna; Kasimovs khanat grundades först 1452."
+  },
+  {
+   "id": "tula",
+   "name": {
+    "sv": "Tula",
+    "en": "Tula"
+   },
+   "town": "Tula",
+   "lonLat": [
+    37.62,
+    54.19
+   ],
+   "owner": "ryazan",
+   "confidence": "låg",
+   "note": "Gränsbygd mellan Rjazan, Moskva och Litauen."
+  },
+  {
+   "id": "yelets",
+   "name": {
+    "sv": "Jelets",
+    "en": "Yelets"
+   },
+   "town": "Jelets",
+   "lonLat": [
+    38.5,
+    52.62
+   ],
+   "owner": "ryazan",
+   "confidence": "låg",
+   "note": "Jeletsfurstendömet var ödelagt av Timur 1395 och räknades under Rjazan."
+  },
+  {
+   "id": "khlynov",
+   "name": {
+    "sv": "Vjatka",
+    "en": "Vyatka"
+   },
+   "town": "Chlynov",
+   "lonLat": [
+    49.66,
+    58.6
+   ],
+   "owner": "vyatka",
+   "confidence": "hög"
+  },
+  {
+   "id": "kotelnich",
+   "name": {
+    "sv": "Kotelnitj",
+    "en": "Kotelnich"
+   },
+   "town": "Kotelnitj",
+   "lonLat": [
+    48.32,
+    58.3
+   ],
+   "owner": "vyatka",
+   "confidence": "medel",
+   "note": "Vjatkalandets andra stad."
+  },
+  {
+   "id": "reval",
+   "name": {
+    "sv": "Harrien",
+    "en": "Harrien"
+   },
+   "town": "Reval",
+   "lonLat": [
+    24.75,
+    59.44
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "wierland",
+   "name": {
+    "sv": "Wierland",
+    "en": "Wierland"
+   },
+   "town": "Wesenberg",
+   "lonLat": [
+    26.35,
+    59.35
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "narva",
+   "name": {
+    "sv": "Narva",
+    "en": "Narva"
+   },
+   "town": "Narva",
+   "lonLat": [
+    28.19,
+    59.38
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "jerwen",
+   "name": {
+    "sv": "Jerwen",
+    "en": "Jerwen"
+   },
+   "town": "Weissenstein",
+   "lonLat": [
+    25.56,
+    58.89
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "fellin",
+   "name": {
+    "sv": "Fellin",
+    "en": "Fellin"
+   },
+   "town": "Fellin",
+   "lonLat": [
+    25.6,
+    58.36
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "pernau",
+   "name": {
+    "sv": "Pernau",
+    "en": "Pernau"
+   },
+   "town": "Pernau",
+   "lonLat": [
+    24.5,
+    58.39
+   ],
+   "owner": "livonian-order",
+   "confidence": "medel",
+   "note": "Staden Pernau delades mellan orden och biskopen av Ösel-Wiek; ordensdelen var störst."
+  },
+  {
+   "id": "wiek",
+   "name": {
+    "sv": "Wiek",
+    "en": "Wiek"
+   },
+   "town": "Hapsal",
+   "lonLat": [
+    23.54,
+    58.94
+   ],
+   "owner": "osel-wiek",
+   "confidence": "hög"
+  },
+  {
+   "id": "osel",
+   "name": {
+    "sv": "Ösel",
+    "en": "Ösel"
+   },
+   "town": "Arensburg",
+   "lonLat": [
+    22.48,
+    58.25
+   ],
+   "owner": "osel-wiek",
+   "confidence": "medel",
+   "note": "Ön delades mellan biskopen och orden (Sonneburg); biskopen hade huvuddelen."
+  },
+  {
+   "id": "dago",
+   "name": {
+    "sv": "Dagö",
+    "en": "Dagö"
+   },
+   "town": "Pühalepa",
+   "lonLat": [
+    22.93,
+    58.86
+   ],
+   "owner": "livonian-order",
+   "confidence": "medel",
+   "note": "Dagö hörde till orden (kommendet Pöide/Hapsal-gränsen var omstridd)."
+  },
+  {
+   "id": "dorpat",
+   "name": {
+    "sv": "Dorpat",
+    "en": "Dorpat"
+   },
+   "town": "Dorpat",
+   "lonLat": [
+    26.72,
+    58.38
+   ],
+   "owner": "dorpat",
+   "confidence": "hög"
+  },
+  {
+   "id": "neuhausen",
+   "name": {
+    "sv": "Neuhausen",
+    "en": "Neuhausen"
+   },
+   "town": "Neuhausen",
+   "lonLat": [
+    27.38,
+    57.68
+   ],
+   "owner": "dorpat",
+   "confidence": "hög"
+  },
+  {
+   "id": "riga",
+   "name": {
+    "sv": "Riga",
+    "en": "Riga"
+   },
+   "town": "Riga",
+   "lonLat": [
+    24.11,
+    56.95
+   ],
+   "owner": "riga",
+   "confidence": "medel",
+   "note": "Staden Riga hade dubbla herrar, ärkebiskopen och orden, enligt Kirchholmfördraget 1452; före det dominerade ärkestiftet."
+  },
+  {
+   "id": "treiden",
+   "name": {
+    "sv": "Treiden",
+    "en": "Treiden"
+   },
+   "town": "Treiden",
+   "lonLat": [
+    24.85,
+    57.17
+   ],
+   "owner": "riga",
+   "confidence": "medel",
+   "note": "Ärkestiftets land norr om Düna kring Turaida."
+  },
+  {
+   "id": "kokenhusen",
+   "name": {
+    "sv": "Kokenhusen",
+    "en": "Kokenhusen"
+   },
+   "town": "Kokenhusen",
+   "lonLat": [
+    25.43,
+    56.64
+   ],
+   "owner": "riga",
+   "confidence": "hög"
+  },
+  {
+   "id": "lemsal",
+   "name": {
+    "sv": "Lemsal",
+    "en": "Lemsal"
+   },
+   "town": "Lemsal",
+   "lonLat": [
+    24.7,
+    57.51
+   ],
+   "owner": "riga",
+   "confidence": "medel",
+   "note": "Ärkebiskopens slott och stad."
+  },
+  {
+   "id": "wenden",
+   "name": {
+    "sv": "Wenden",
+    "en": "Wenden"
+   },
+   "town": "Wenden",
+   "lonLat": [
+    25.27,
+    57.31
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "marienburg-livonia",
+   "name": {
+    "sv": "Marienburg",
+    "en": "Marienburg"
+   },
+   "town": "Marienburg",
+   "lonLat": [
+    27.05,
+    57.4
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "rositten",
+   "name": {
+    "sv": "Rositten",
+    "en": "Rositten"
+   },
+   "town": "Rositten",
+   "lonLat": [
+    27.33,
+    56.51
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "dunaburg",
+   "name": {
+    "sv": "Dünaburg",
+    "en": "Dünaburg"
+   },
+   "town": "Dünaburg",
+   "lonLat": [
+    26.53,
+    55.87
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "semgallen",
+   "name": {
+    "sv": "Semgallen",
+    "en": "Semigallia"
+   },
+   "town": "Mitau",
+   "lonLat": [
+    23.72,
+    56.65
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "selburg",
+   "name": {
+    "sv": "Selonien",
+    "en": "Selonia"
+   },
+   "town": "Selburg",
+   "lonLat": [
+    25.73,
+    56.42
+   ],
+   "owner": "livonian-order",
+   "confidence": "medel",
+   "note": "Ordens- och stiftsgods blandat söder om Düna."
+  },
+  {
+   "id": "kurland",
+   "name": {
+    "sv": "Kurland",
+    "en": "Courland"
+   },
+   "town": "Goldingen",
+   "lonLat": [
+    21.97,
+    56.97
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "windau",
+   "name": {
+    "sv": "Windau",
+    "en": "Windau"
+   },
+   "town": "Windau",
+   "lonLat": [
+    21.56,
+    57.39
+   ],
+   "owner": "livonian-order",
+   "confidence": "medel",
+   "note": "Stiftet Kurland ägde Pilten intill; Windau var ordensstad."
+  },
+  {
+   "id": "tukums",
+   "name": {
+    "sv": "Tuckum",
+    "en": "Tuckum"
+   },
+   "town": "Tuckum",
+   "lonLat": [
+    23.15,
+    56.97
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "grobin",
+   "name": {
+    "sv": "Grobin",
+    "en": "Grobin"
+   },
+   "town": "Grobin",
+   "lonLat": [
+    21.17,
+    56.54
+   ],
+   "owner": "livonian-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "memel",
+   "name": {
+    "sv": "Memel",
+    "en": "Memel"
+   },
+   "town": "Memel",
+   "lonLat": [
+    21.13,
+    55.71
+   ],
+   "owner": "teutonic-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "samland",
+   "name": {
+    "sv": "Samland",
+    "en": "Sambia"
+   },
+   "town": "Königsberg",
+   "lonLat": [
+    20.51,
+    54.71
+   ],
+   "owner": "teutonic-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "tilsit",
+   "name": {
+    "sv": "Tilsit",
+    "en": "Tilsit"
+   },
+   "town": "Tilsit",
+   "lonLat": [
+    21.88,
+    55.08
+   ],
+   "owner": "teutonic-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "insterburg",
+   "name": {
+    "sv": "Insterburg",
+    "en": "Insterburg"
+   },
+   "town": "Insterburg",
+   "lonLat": [
+    21.81,
+    54.63
+   ],
+   "owner": "teutonic-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "natangen",
+   "name": {
+    "sv": "Natangen",
+    "en": "Natangia"
+   },
+   "town": "Bartenstein",
+   "lonLat": [
+    20.8,
+    54.25
+   ],
+   "owner": "teutonic-order",
+   "confidence": "hög"
+  },
+  {
+   "id": "sudauen",
+   "name": {
+    "sv": "Sudauen",
+    "en": "Sudovia"
+   },
+   "town": "Lyck",
+   "lonLat": [
+    22.36,
+    53.82
+   ],
+   "owner": "teutonic-order",
+   "confidence": "medel",
+   "note": "Den glest befolkade Vildmarken i ordensstatens sydost."
+  },
+  {
+   "id": "vilnius",
+   "name": {
+    "sv": "Vilnius",
+    "en": "Vilnius"
+   },
+   "town": "Vilnius",
+   "lonLat": [
+    25.28,
+    54.69
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "kaunas",
+   "name": {
+    "sv": "Kaunas",
+    "en": "Kaunas"
+   },
+   "town": "Kaunas",
+   "lonLat": [
+    23.9,
+    54.9
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "samogitia",
+   "name": {
+    "sv": "Samogitien",
+    "en": "Samogitia"
+   },
+   "town": "Medininkai",
+   "lonLat": [
+    22.29,
+    55.98
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "rasiainiai",
+   "name": {
+    "sv": "Raseiniai",
+    "en": "Raseiniai"
+   },
+   "town": "Raseiniai",
+   "lonLat": [
+    23.11,
+    55.38
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "upyte",
+   "name": {
+    "sv": "Upytė",
+    "en": "Upytė"
+   },
+   "town": "Upytė",
+   "lonLat": [
+    24.27,
+    55.73
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "ukmerge",
+   "name": {
+    "sv": "Ukmergė",
+    "en": "Ukmergė"
+   },
+   "town": "Vilkmergė",
+   "lonLat": [
+    24.76,
+    55.25
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "braslaw",
+   "name": {
+    "sv": "Braslaŭ",
+    "en": "Braslaw"
+   },
+   "town": "Braslaŭ",
+   "lonLat": [
+    27.04,
+    55.64
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "grodno",
+   "name": {
+    "sv": "Grodno",
+    "en": "Grodno"
+   },
+   "town": "Grodno",
+   "lonLat": [
+    23.83,
+    53.68
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "lida",
+   "name": {
+    "sv": "Lida",
+    "en": "Lida"
+   },
+   "town": "Lida",
+   "lonLat": [
+    25.3,
+    53.89
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "navahrudak",
+   "name": {
+    "sv": "Navahrudak",
+    "en": "Navahrudak"
+   },
+   "town": "Navahrudak",
+   "lonLat": [
+    25.82,
+    53.6
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "podlasie",
+   "name": {
+    "sv": "Podlasien",
+    "en": "Podlachia"
+   },
+   "town": "Bielsk",
+   "lonLat": [
+    23.19,
+    52.77
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "brest",
+   "name": {
+    "sv": "Brest",
+    "en": "Brest"
+   },
+   "town": "Brest",
+   "lonLat": [
+    23.69,
+    52.1
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "pinsk",
+   "name": {
+    "sv": "Pinsk",
+    "en": "Pinsk"
+   },
+   "town": "Pinsk",
+   "lonLat": [
+    26.1,
+    52.11
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "slutsk",
+   "name": {
+    "sv": "Slutsk",
+    "en": "Slutsk"
+   },
+   "town": "Slutsk",
+   "lonLat": [
+    27.56,
+    53.02
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "turov",
+   "name": {
+    "sv": "Turaŭ",
+    "en": "Turov"
+   },
+   "town": "Turaŭ",
+   "lonLat": [
+    27.73,
+    52.07
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "minsk",
+   "name": {
+    "sv": "Minsk",
+    "en": "Minsk"
+   },
+   "town": "Minsk",
+   "lonLat": [
+    27.56,
+    53.9
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "polotsk",
+   "name": {
+    "sv": "Polotsk",
+    "en": "Polotsk"
+   },
+   "town": "Polotsk",
+   "lonLat": [
+    28.8,
+    55.49
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "vitebsk",
+   "name": {
+    "sv": "Vitebsk",
+    "en": "Vitebsk"
+   },
+   "town": "Vitebsk",
+   "lonLat": [
+    30.2,
+    55.19
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "orsha",
+   "name": {
+    "sv": "Orsja",
+    "en": "Orsha"
+   },
+   "town": "Orsja",
+   "lonLat": [
+    30.42,
+    54.51
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "mstsislaw",
+   "name": {
+    "sv": "Mstsislaŭ",
+    "en": "Mstsislaw"
+   },
+   "town": "Mstsislaŭ",
+   "lonLat": [
+    31.73,
+    54.02
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "babruysk",
+   "name": {
+    "sv": "Babrujsk",
+    "en": "Babruysk"
+   },
+   "town": "Babrujsk",
+   "lonLat": [
+    29.22,
+    53.14
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "rechytsa",
+   "name": {
+    "sv": "Rechytsa",
+    "en": "Rechytsa"
+   },
+   "town": "Rechytsa",
+   "lonLat": [
+    30.39,
+    52.36
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "smolensk",
+   "name": {
+    "sv": "Smolensk",
+    "en": "Smolensk"
+   },
+   "town": "Smolensk",
+   "lonLat": [
+    32.05,
+    54.78
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "toropets",
+   "name": {
+    "sv": "Toropets",
+    "en": "Toropets"
+   },
+   "town": "Toropets",
+   "lonLat": [
+    31.46,
+    56.5
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "vyazma",
+   "name": {
+    "sv": "Vjazma",
+    "en": "Vyazma"
+   },
+   "town": "Vjazma",
+   "lonLat": [
+    34.3,
+    55.21
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "roslavl",
+   "name": {
+    "sv": "Roslavl",
+    "en": "Roslavl"
+   },
+   "town": "Roslavl",
+   "lonLat": [
+    32.86,
+    53.95
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "bryansk",
+   "name": {
+    "sv": "Brjansk",
+    "en": "Bryansk"
+   },
+   "town": "Brjansk",
+   "lonLat": [
+    34.37,
+    53.25
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "upper-oka",
+   "name": {
+    "sv": "Övre Oka",
+    "en": "Upper Oka"
+   },
+   "town": "Kozelsk",
+   "lonLat": [
+    35.78,
+    54.04
+   ],
+   "owner": "lithuania",
+   "confidence": "medel",
+   "note": "De övre Okafurstendömena (Kozelsk, Odojev, Vorotynsk) var litauiska vasaller."
+  },
+  {
+   "id": "mtsensk",
+   "name": {
+    "sv": "Mtsensk",
+    "en": "Mtsensk"
+   },
+   "town": "Mtsensk",
+   "lonLat": [
+    36.57,
+    53.28
+   ],
+   "owner": "lithuania",
+   "confidence": "medel",
+   "note": "Litauiskt gränsfäste mot stäppen."
+  },
+  {
+   "id": "starodub",
+   "name": {
+    "sv": "Starodub",
+    "en": "Starodub"
+   },
+   "town": "Starodub",
+   "lonLat": [
+    32.85,
+    52.58
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "chernigov",
+   "name": {
+    "sv": "Tjernihiv",
+    "en": "Chernigov"
+   },
+   "town": "Tjernihiv",
+   "lonLat": [
+    31.29,
+    51.49
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "novgorod-seversky",
+   "name": {
+    "sv": "Novhorod-Siverskyj",
+    "en": "Novgorod-Seversky"
+   },
+   "town": "Novhorod-Siverskyj",
+   "lonLat": [
+    33.26,
+    52.0
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "putivl",
+   "name": {
+    "sv": "Putyvl",
+    "en": "Putivl"
+   },
+   "town": "Putyvl",
+   "lonLat": [
+    33.86,
+    51.34
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "kursk",
+   "name": {
+    "sv": "Kursk",
+    "en": "Kursk"
+   },
+   "town": "Kursk",
+   "lonLat": [
+    36.19,
+    51.73
+   ],
+   "owner": "lithuania",
+   "confidence": "låg",
+   "note": "Kursk var ödelagt efter mongolerna och räknades löst till Litauen."
+  },
+  {
+   "id": "kiev",
+   "name": {
+    "sv": "Kiev",
+    "en": "Kiev"
+   },
+   "town": "Kiev",
+   "lonLat": [
+    30.52,
+    50.45
+   ],
+   "owner": "lithuania",
+   "confidence": "medel",
+   "note": "Furstendömet Kiev återupprättades 1440 åt Olelko Vladimirovitj som litauiskt apanage."
+  },
+  {
+   "id": "zhytomyr",
+   "name": {
+    "sv": "Zjytomyr",
+    "en": "Zhytomyr"
+   },
+   "town": "Zjytomyr",
+   "lonLat": [
+    28.66,
+    50.25
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "ovruch",
+   "name": {
+    "sv": "Ovrutj",
+    "en": "Ovruch"
+   },
+   "town": "Ovrutj",
+   "lonLat": [
+    28.8,
+    51.32
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "pereyaslav",
+   "name": {
+    "sv": "Perejaslav",
+    "en": "Pereyaslav"
+   },
+   "town": "Perejaslav",
+   "lonLat": [
+    31.45,
+    50.07
+   ],
+   "owner": "lithuania",
+   "confidence": "medel",
+   "note": "Gränsbygd mot stäppen under Kievfurstendömet."
+  },
+  {
+   "id": "cherkasy",
+   "name": {
+    "sv": "Tjerkasy",
+    "en": "Cherkasy"
+   },
+   "town": "Kaniv",
+   "lonLat": [
+    31.46,
+    49.75
+   ],
+   "owner": "lithuania",
+   "confidence": "medel",
+   "note": "Kaniv var litauiskt gränsfäste vid Dnepr."
+  },
+  {
+   "id": "poltava",
+   "name": {
+    "sv": "Poltava",
+    "en": "Poltava"
+   },
+   "town": "Poltava",
+   "lonLat": [
+    34.55,
+    49.59
+   ],
+   "owner": "lithuania",
+   "confidence": "låg",
+   "note": "Glest stäppland som Vytautas lagt under Litauen; tatarisk närvaro."
+  },
+  {
+   "id": "lutsk",
+   "name": {
+    "sv": "Volynien",
+    "en": "Volhynia"
+   },
+   "town": "Lutsk",
+   "lonLat": [
+    25.34,
+    50.75
+   ],
+   "owner": "lithuania",
+   "confidence": "medel",
+   "note": "Svitrigaila styrde Volynien som litauisk vasall från 1440-talet."
+  },
+  {
+   "id": "volodymyr",
+   "name": {
+    "sv": "Volodymyr",
+    "en": "Volodymyr"
+   },
+   "town": "Volodymyr",
+   "lonLat": [
+    24.32,
+    50.85
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "kremenets",
+   "name": {
+    "sv": "Kremenets",
+    "en": "Kremenets"
+   },
+   "town": "Kremenets",
+   "lonLat": [
+    25.72,
+    50.1
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "bratslav",
+   "name": {
+    "sv": "Bratslav",
+    "en": "Bratslav"
+   },
+   "town": "Bratslav",
+   "lonLat": [
+    28.94,
+    48.82
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "vinnytsia",
+   "name": {
+    "sv": "Vinnytsia",
+    "en": "Vinnytsia"
+   },
+   "town": "Vinnytsia",
+   "lonLat": [
+    28.47,
+    49.23
+   ],
+   "owner": "lithuania",
+   "confidence": "hög"
+  },
+  {
+   "id": "zvenyhorod",
+   "name": {
+    "sv": "Zvenyhorod",
+    "en": "Zvenyhorod"
+   },
+   "town": "Zvenyhorodka",
+   "lonLat": [
+    30.97,
+    49.08
+   ],
+   "owner": "lithuania",
+   "confidence": "låg",
+   "note": "Glest gränsland mellan Kiev och stäppen."
+  },
+  {
+   "id": "dashiv",
+   "name": {
+    "sv": "Dasjiv",
+    "en": "Dashiv"
+   },
+   "town": "Dasjiv",
+   "lonLat": [
+    31.55,
+    46.62
+   ],
+   "owner": "lithuania",
+   "confidence": "låg",
+   "note": "Vytautas byggde fästen vid Dneprmynningen (senare Otjakiv); 1444 var de troligen ännu litauiska men utsatta."
+  },
+  {
+   "id": "lwow",
+   "name": {
+    "sv": "Röda Ruthenien",
+    "en": "Red Ruthenia"
+   },
+   "town": "Lwów",
+   "lonLat": [
+    24.03,
+    49.84
+   ],
+   "owner": "poland",
+   "confidence": "hög"
+  },
+  {
+   "id": "halych",
+   "name": {
+    "sv": "Halicz",
+    "en": "Halych"
+   },
+   "town": "Halicz",
+   "lonLat": [
+    24.72,
+    49.12
+   ],
+   "owner": "poland",
+   "confidence": "hög"
+  },
+  {
+   "id": "pokuttya",
+   "name": {
+    "sv": "Pokutien",
+    "en": "Pokuttya"
+   },
+   "town": "Kołomyja",
+   "lonLat": [
+    25.04,
+    48.53
+   ],
+   "owner": "poland",
+   "confidence": "medel",
+   "note": "Pokutien var omstritt mellan Polen och Moldavien; polskt 1444."
+  },
+  {
+   "id": "kamieniec",
+   "name": {
+    "sv": "Podolien",
+    "en": "Podolia"
+   },
+   "town": "Kamieniec",
+   "lonLat": [
+    26.58,
+    48.68
+   ],
+   "owner": "poland",
+   "confidence": "hög"
+  },
+  {
+   "id": "belz",
+   "name": {
+    "sv": "Bełz",
+    "en": "Bełz"
+   },
+   "town": "Bełz",
+   "lonLat": [
+    24.01,
+    50.38
+   ],
+   "owner": "masovia",
+   "confidence": "låg",
+   "note": "Bełzlandet var förlänat masoviska hertigar fram till 1462."
+  },
+  {
+   "id": "transcarpathia",
+   "name": {
+    "sv": "Karpatorutenien",
+    "en": "Carpathian Ruthenia"
+   },
+   "town": "Ungvár",
+   "lonLat": [
+    22.29,
+    48.62
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "mukachevo",
+   "name": {
+    "sv": "Munkács",
+    "en": "Munkács"
+   },
+   "town": "Munkács",
+   "lonLat": [
+    22.72,
+    48.44
+   ],
+   "owner": "hungary",
+   "confidence": "hög"
+  },
+  {
+   "id": "tetina",
+   "name": {
+    "sv": "Bukovina",
+    "en": "Bukovina"
+   },
+   "town": "Țețina",
+   "lonLat": [
+    25.9,
+    48.28
+   ],
+   "owner": "moldavia",
+   "confidence": "hög",
+   "note": "Norra Moldavien med Chotin och Țețina."
+  },
+  {
+   "id": "akkerman",
+   "name": {
+    "sv": "Akkerman",
+    "en": "Akkerman"
+   },
+   "town": "Cetatea Albă",
+   "lonLat": [
+    30.35,
+    46.2
+   ],
+   "owner": "moldavia",
+   "confidence": "hög"
+  },
+  {
+   "id": "kiliya",
+   "name": {
+    "sv": "Kilia",
+    "en": "Kiliya"
+   },
+   "town": "Kilia",
+   "lonLat": [
+    29.27,
+    45.45
+   ],
+   "owner": "moldavia",
+   "confidence": "medel",
+   "note": "Moldaviskt, men Ungern och Valakiet gjorde anspråk; ungersk garnison från 1448."
+  },
+  {
+   "id": "kaffa",
+   "name": {
+    "sv": "Kaffa",
+    "en": "Caffa"
+   },
+   "town": "Kaffa",
+   "lonLat": [
+    35.38,
+    45.03
+   ],
+   "owner": "genoa",
+   "confidence": "hög"
+  },
+  {
+   "id": "soldaia",
+   "name": {
+    "sv": "Soldaia",
+    "en": "Soldaia"
+   },
+   "town": "Soldaia",
+   "lonLat": [
+    34.95,
+    44.84
+   ],
+   "owner": "genoa",
+   "confidence": "hög"
+  },
+  {
+   "id": "vosporo",
+   "name": {
+    "sv": "Vosporo",
+    "en": "Vosporo"
+   },
+   "town": "Vosporo",
+   "lonLat": [
+    36.47,
+    45.35
+   ],
+   "owner": "genoa",
+   "confidence": "medel",
+   "note": "Genovesisk handelsstation vid Kertjsundet."
+  },
+  {
+   "id": "mangup",
+   "name": {
+    "sv": "Theodoro",
+    "en": "Theodoro"
+   },
+   "town": "Mangup",
+   "lonLat": [
+    33.81,
+    44.59
+   ],
+   "owner": "theodoro",
+   "confidence": "medel",
+   "note": "Theodoro höll bergslandet och kusten; Cembalo (Balaklava) var genovesiskt men ryms inte som egen provins."
+  },
+  {
+   "id": "qirq-yer",
+   "name": {
+    "sv": "Krim",
+    "en": "Crimea"
+   },
+   "town": "Qarasuvbazar",
+   "lonLat": [
+    34.52,
+    45.05
+   ],
+   "owner": "crimea",
+   "confidence": "medel",
+   "note": "Khanatets huvudstad Qırq Yer ligger intill Theodoro; Qarasuvbazar står för stäppkrim."
+  },
+  {
+   "id": "perekop",
+   "name": {
+    "sv": "Perekop",
+    "en": "Perekop"
+   },
+   "town": "Or",
+   "lonLat": [
+    33.69,
+    46.15
+   ],
+   "owner": "crimea",
+   "confidence": "hög"
+  },
+  {
+   "id": "kezlev",
+   "name": {
+    "sv": "Gözleve",
+    "en": "Kezlev"
+   },
+   "town": "Gözleve",
+   "lonLat": [
+    33.37,
+    45.2
+   ],
+   "owner": "crimea",
+   "confidence": "hög"
+  },
+  {
+   "id": "lower-dnieper",
+   "name": {
+    "sv": "Vilda fälten",
+    "en": "Wild Fields"
+   },
+   "town": "Tavan",
+   "lonLat": [
+    33.4,
+    46.8
+   ],
+   "owner": "crimea",
+   "confidence": "låg",
+   "note": "Stäppen norr om Perekop betades av krimtatarer; Tavanvadstället över Dnepr."
+  },
+  {
+   "id": "molochna",
+   "name": {
+    "sv": "Azovstäppen",
+    "en": "Azov Steppe"
+   },
+   "town": "Molotjna",
+   "lonLat": [
+    35.4,
+    46.85
+   ],
+   "owner": "crimea",
+   "confidence": "låg",
+   "note": "Nomadstäpp mellan Dnepr och Don utan fast bosättning."
+  },
+  {
+   "id": "tana",
+   "name": {
+    "sv": "Tana",
+    "en": "Tana"
+   },
+   "town": "Tana",
+   "lonLat": [
+    39.42,
+    47.11
+   ],
+   "owner": "venice",
+   "confidence": "medel",
+   "note": "Venetiansk (och genovesisk) handelskoloni vid Dons mynning, under tatarisk överhöghet."
+  },
+  {
+   "id": "donets",
+   "name": {
+    "sv": "Donetsstäppen",
+    "en": "Donets Steppe"
+   },
+   "town": "Izjum",
+   "lonLat": [
+    37.26,
+    49.21
+   ],
+   "owner": "golden-horde",
+   "confidence": "låg",
+   "note": "Nomadstäpp under Stora horden; ingen fast stad."
+  },
+  {
+   "id": "upper-don",
+   "name": {
+    "sv": "Övre Don",
+    "en": "Upper Don"
+   },
+   "town": "Voronezj",
+   "lonLat": [
+    39.2,
+    51.67
+   ],
+   "owner": "golden-horde",
+   "confidence": "låg",
+   "note": "Avfolkat gränsland mellan Rjazan och horden."
+  },
+  {
+   "id": "middle-don",
+   "name": {
+    "sv": "Mellersta Don",
+    "en": "Middle Don"
+   },
+   "town": "Sarkel",
+   "lonLat": [
+    42.0,
+    48.0
+   ],
+   "owner": "golden-horde",
+   "confidence": "låg",
+   "note": "Nomadstäpp under Stora horden."
+  },
+  {
+   "id": "khoper",
+   "name": {
+    "sv": "Chopjor",
+    "en": "Khopyor"
+   },
+   "town": "Chopjor",
+   "lonLat": [
+    42.1,
+    50.8
+   ],
+   "owner": "golden-horde",
+   "confidence": "låg",
+   "note": "Nomadstäpp under Stora horden."
+  },
+  {
+   "id": "sarai",
+   "name": {
+    "sv": "Sarai",
+    "en": "Sarai"
+   },
+   "town": "Nya Sarai",
+   "lonLat": [
+    45.52,
+    48.67
+   ],
+   "owner": "golden-horde",
+   "confidence": "hög"
+  },
+  {
+   "id": "astrakhan",
+   "name": {
+    "sv": "Astrachan",
+    "en": "Astrakhan"
+   },
+   "town": "Hajji Tarchan",
+   "lonLat": [
+    47.98,
+    46.35
+   ],
+   "owner": "golden-horde",
+   "confidence": "medel",
+   "note": "Astrachans khanat bröt sig ur horden först omkring 1459."
+  },
+  {
+   "id": "uvek",
+   "name": {
+    "sv": "Ukek",
+    "en": "Ukek"
+   },
+   "town": "Ukek",
+   "lonLat": [
+    46.0,
+    51.45
+   ],
+   "owner": "golden-horde",
+   "confidence": "låg",
+   "note": "Den forna Volgastaden Ukek, förstörd av Timur, som läge för den mellersta Volgastäppen."
+  },
+  {
+   "id": "kuban",
+   "name": {
+    "sv": "Kuban",
+    "en": "Kuban"
+   },
+   "town": "Kopa",
+   "lonLat": [
+    38.9,
+    45.3
+   ],
+   "owner": "circassia",
+   "confidence": "låg",
+   "note": "Tjerkessiska furstar vid Kubans nedre lopp."
+  },
+  {
+   "id": "zichia",
+   "name": {
+    "sv": "Zichien",
+    "en": "Zichia"
+   },
+   "town": "Mapa",
+   "lonLat": [
+    37.3,
+    44.9
+   ],
+   "owner": "circassia",
+   "confidence": "medel",
+   "note": "Kusten med genovesiska handelsplatser men under tjerkessiska furstar."
+  },
+  {
+   "id": "kabarda",
+   "name": {
+    "sv": "Kabarda",
+    "en": "Kabarda"
+   },
+   "town": "Kabarda",
+   "lonLat": [
+    43.6,
+    43.5
+   ],
+   "owner": "circassia",
+   "confidence": "låg",
+   "note": "Kabardinska furstar räknas här till Tjerkessien."
+  },
+  {
+   "id": "stavropol",
+   "name": {
+    "sv": "Kaukasusstäppen",
+    "en": "Ciscaucasian Steppe"
+   },
+   "town": "Madzjar",
+   "lonLat": [
+    44.8,
+    44.9
+   ],
+   "owner": "golden-horde",
+   "confidence": "låg",
+   "note": "Den ödelagda staden Madzjar som läge för nomadstäppen."
+  },
+  {
+   "id": "terek",
+   "name": {
+    "sv": "Terek",
+    "en": "Terek"
+   },
+   "town": "Tjumen-Terek",
+   "lonLat": [
+    46.8,
+    44.0
+   ],
+   "owner": "golden-horde",
+   "confidence": "låg",
+   "note": "Nedre Terek med nomader under horden."
+  },
+  {
+   "id": "kazan",
+   "name": {
+    "sv": "Kazan",
+    "en": "Kazan"
+   },
+   "town": "Kazan",
+   "lonLat": [
+    49.11,
+    55.79
+   ],
+   "owner": "kazan",
+   "confidence": "hög"
+  },
+  {
+   "id": "bolghar",
+   "name": {
+    "sv": "Bolgar",
+    "en": "Bolghar"
+   },
+   "town": "Bolgar",
+   "lonLat": [
+    49.06,
+    54.98
+   ],
+   "owner": "kazan",
+   "confidence": "hög"
+  },
+  {
+   "id": "chuvashia",
+   "name": {
+    "sv": "Tjuvasjien",
+    "en": "Chuvashia"
+   },
+   "town": "Tjeboksary",
+   "lonLat": [
+    47.25,
+    56.13
+   ],
+   "owner": "kazan",
+   "confidence": "medel",
+   "note": "Tjuvasjiska bygder under Kazans khanat."
+  },
+  {
+   "id": "mari",
+   "name": {
+    "sv": "Marilandet",
+    "en": "Mari Land"
+   },
+   "town": "Kokšajsk",
+   "lonLat": [
+    47.9,
+    56.65
+   ],
+   "owner": "kazan",
+   "confidence": "medel",
+   "note": "Mariska stammar skattade till Kazan."
+  },
+  {
+   "id": "arsk",
+   "name": {
+    "sv": "Arsk",
+    "en": "Arsk"
+   },
+   "town": "Arsk",
+   "lonLat": [
+    49.88,
+    56.09
+   ],
+   "owner": "kazan",
+   "confidence": "hög"
+  },
+  {
+   "id": "udmurtia",
+   "name": {
+    "sv": "Udmurtien",
+    "en": "Udmurtia"
+   },
+   "town": "Idnakar",
+   "lonLat": [
+    52.66,
+    58.15
+   ],
+   "owner": "kazan",
+   "confidence": "låg",
+   "note": "Södra Udmurtien skattade till Kazan, norra till Vjatka."
+  },
+  {
+   "id": "kama-mouth",
+   "name": {
+    "sv": "Kamamynningen",
+    "en": "Lower Kama"
+   },
+   "town": "Jelabuga",
+   "lonLat": [
+    52.05,
+    55.76
+   ],
+   "owner": "kazan",
+   "confidence": "medel",
+   "note": "Bolgariska bygder vid nedre Kama."
+  },
+  {
+   "id": "mordovia",
+   "name": {
+    "sv": "Mordvinien",
+    "en": "Mordovia"
+   },
+   "town": "Temnikov",
+   "lonLat": [
+    43.15,
+    54.63
+   ],
+   "owner": "kazan",
+   "confidence": "låg",
+   "note": "Mordvinska stammar skattade växelvis till Kazan, horden och Moskva."
+  },
+  {
+   "id": "simbirsk",
+   "name": {
+    "sv": "Sviaga",
+    "en": "Sviyaga"
+   },
+   "town": "Sinbir",
+   "lonLat": [
+    48.4,
+    54.32
+   ],
+   "owner": "kazan",
+   "confidence": "låg",
+   "note": "Glest skogs- och stäppland väster om Volga under Kazan."
+  },
+  {
+   "id": "samara",
+   "name": {
+    "sv": "Samarakröken",
+    "en": "Samara Bend"
+   },
+   "town": "Samar",
+   "lonLat": [
+    50.1,
+    53.2
+   ],
+   "owner": "nogai",
+   "confidence": "låg",
+   "note": "Nomadland på Volgas vänstra strand där nogajerna betade."
+  },
+  {
+   "id": "bashkiria",
+   "name": {
+    "sv": "Basjkirien",
+    "en": "Bashkiria"
+   },
+   "town": "Ufa",
+   "lonLat": [
+    55.97,
+    54.74
+   ],
+   "owner": "nogai",
+   "confidence": "låg",
+   "note": "Basjkiriska stammar under nogajisk överhöghet."
+  },
+  {
+   "id": "north-bashkiria",
+   "name": {
+    "sv": "Norra Basjkirien",
+    "en": "North Bashkiria"
+   },
+   "town": "Birsk",
+   "lonLat": [
+    55.53,
+    55.42
+   ],
+   "owner": "nogai",
+   "confidence": "låg",
+   "note": "Basjkiriska stammar; delvis under Kazan."
+  },
+  {
+   "id": "saraychik",
+   "name": {
+    "sv": "Sarajtjik",
+    "en": "Saraychik"
+   },
+   "town": "Sarajtjik",
+   "lonLat": [
+    51.53,
+    47.51
+   ],
+   "owner": "nogai",
+   "confidence": "hög"
+  },
+  {
+   "id": "yaik",
+   "name": {
+    "sv": "Jaik",
+    "en": "Yaik"
+   },
+   "town": "Jaiktjik",
+   "lonLat": [
+    51.37,
+    51.23
+   ],
+   "owner": "nogai",
+   "confidence": "låg",
+   "note": "Nomadstäpp vid Uralfloden."
+  },
+  {
+   "id": "emba",
+   "name": {
+    "sv": "Emba",
+    "en": "Emba"
+   },
+   "town": "Emba",
+   "lonLat": [
+    56.0,
+    48.8
+   ],
+   "owner": "nogai",
+   "confidence": "låg",
+   "note": "Nomadstäpp mellan Ural och Emba."
+  },
+  {
+   "id": "or-steppe",
+   "name": {
+    "sv": "Orstäppen",
+    "en": "Or Steppe"
+   },
+   "town": "Orsk",
+   "lonLat": [
+    58.6,
+    51.2
+   ],
+   "owner": "nogai",
+   "confidence": "låg",
+   "note": "Sydöstra Uralstäppen; nogajernas betesmarker mot Abulkhairs uzbeker."
+  },
+  {
+   "id": "upper-ural",
+   "name": {
+    "sv": "Övre Ural",
+    "en": "Upper Ural"
+   },
+   "town": "Tok",
+   "lonLat": [
+    55.0,
+    52.4
+   ],
+   "owner": "nogai",
+   "confidence": "låg",
+   "note": "Nomad- och basjkirland vid övre Ural."
+  }
+ ]
+}

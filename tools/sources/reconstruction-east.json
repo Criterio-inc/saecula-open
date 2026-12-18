@@ -1,0 +1,3746 @@
+{
+  "regions": [
+    {
+      "id": "east-poland-greater",
+      "owner": "poland",
+      "name": {
+        "sv": "Storpolens kärna",
+        "en": "Greater Poland core"
+      },
+      "polygon": [
+        [
+          16.2,
+          51.3
+        ],
+        [
+          18.4,
+          51.1
+        ],
+        [
+          20.3,
+          51.7
+        ],
+        [
+          20.2,
+          52.9
+        ],
+        [
+          18,
+          53.2
+        ],
+        [
+          16.2,
+          52.5
+        ],
+        [
+          16.2,
+          51.3
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        17.4,
+        52
+      ],
+      "source": [
+        "re-east-E1"
+      ],
+      "basis": "Egen grov rekonstruktion av den polska kronans västliga kärnland; ingen utbredning in i baltiska ordensländer hävdas.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-poland-lesser",
+      "owner": "poland",
+      "name": {
+        "sv": "Lillpolens kärna",
+        "en": "Lesser Poland core"
+      },
+      "polygon": [
+        [
+          18.8,
+          49.4
+        ],
+        [
+          21.3,
+          49.5
+        ],
+        [
+          23,
+          50.2
+        ],
+        [
+          22.5,
+          51.4
+        ],
+        [
+          20.1,
+          51.6
+        ],
+        [
+          18.8,
+          50.6
+        ],
+        [
+          18.8,
+          49.4
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        19.94,
+        50.06
+      ],
+      "source": [
+        "re-east-E1",
+        "re-east-capital-krakow"
+      ],
+      "basis": "Kraków och Lillpolen representeras genom ett eget förenklat kärnområde. Kraków/Wawel är det historiska kungliga sätet; ingen modern Warszawaposition införs.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Schlesiska och mazoviska övergångar maskeras separat.",
+        "Residensmarkörens lon/lat är en grov ortsposition med låg geografisk säkerhet, inte en uppmätt plats i1444 års palats."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Kraków",
+          "en": "Kraków"
+        },
+        "location": [
+          19.94,
+          50.06
+        ],
+        "source": [
+          "re-east-capital-krakow"
+        ]
+      }
+    },
+    {
+      "id": "east-polish-ruthenia",
+      "owner": "poland",
+      "name": {
+        "sv": "Polska kronans Rus",
+        "en": "Polish Crown Ruthenia"
+      },
+      "polygon": [
+        [
+          22.4,
+          49
+        ],
+        [
+          24.8,
+          48.3
+        ],
+        [
+          26.2,
+          49
+        ],
+        [
+          25.7,
+          50.2
+        ],
+        [
+          23.3,
+          50.5
+        ],
+        [
+          22.4,
+          49
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        24.03,
+        49.84
+      ],
+      "source": [
+        "re-east-ruthenia"
+      ],
+      "basis": "VLE belägger polskt Halych/Galizien från1387 och västlig Podolien från1430; eget förenklat område kring Lviv.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Detta representerar kronans överordnade områden, inte exakta förvaltningsgränser."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-mazovian-status",
+      "owner": null,
+      "name": {
+        "sv": "Mazoviens lokala styre",
+        "en": "Mazovian local authority"
+      },
+      "polygon": [
+        [
+          20.1,
+          51.5
+        ],
+        [
+          22.6,
+          51.5
+        ],
+        [
+          22.7,
+          53.7
+        ],
+        [
+          20.2,
+          53.7
+        ],
+        [
+          20.1,
+          51.5
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        21,
+        52.2
+      ],
+      "source": [
+        "re-east-E1"
+      ],
+      "basis": "Den polska kungatiteln avgör inte de mazoviska furstarnas egna territorier; ingen sammanblandning med direkt kronägande.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-lithuania-core",
+      "owner": "lithuania",
+      "name": {
+        "sv": "Litauiska kärnlandet",
+        "en": "Lithuanian core"
+      },
+      "polygon": [
+        [
+          22.7,
+          53.2
+        ],
+        [
+          27.3,
+          52.8
+        ],
+        [
+          30.8,
+          54
+        ],
+        [
+          29.5,
+          56.2
+        ],
+        [
+          24.8,
+          56.5
+        ],
+        [
+          22.7,
+          55.5
+        ],
+        [
+          22.7,
+          53.2
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        25.28,
+        54.68
+      ],
+      "source": [
+        "re-east-E2",
+        "re-east-capital-vilnius"
+      ],
+      "basis": "Egen grov envelope kring storfurstens litauiska kärnland och inre rusiska områden. Vilnius är storfurstendömets belagda politiska centrum.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Östra, nordliga och volynska övergångar är inte verifierade gränser.",
+        "Residensmarkörens lon/lat är en grov ortsposition med låg geografisk säkerhet, inte en uppmätt plats i1444 års palats."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Vilnius",
+          "en": "Vilnius"
+        },
+        "location": [
+          25.28,
+          54.68
+        ],
+        "source": [
+          "re-east-capital-vilnius"
+        ]
+      }
+    },
+    {
+      "id": "east-samogitia",
+      "owner": "lithuania",
+      "name": {
+        "sv": "Samogitien",
+        "en": "Samogitia"
+      },
+      "polygon": [
+        [
+          21,
+          54.9
+        ],
+        [
+          23.3,
+          54.9
+        ],
+        [
+          24.3,
+          55.8
+        ],
+        [
+          23.2,
+          56.3
+        ],
+        [
+          21,
+          56.2
+        ],
+        [
+          21,
+          54.9
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        22.3,
+        55.6
+      ],
+      "source": [
+        "re-east-E2"
+      ],
+      "basis": "Kazimieras bekräftade regionala privilegier1442 och samogitiska adelsmän erkände styret; egen grov västlig region.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ordensgräns och kustutbredning är förenklade."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-smolensk",
+      "owner": "lithuania",
+      "name": {
+        "sv": "Smolensk",
+        "en": "Smolensk"
+      },
+      "polygon": [
+        [
+          31.249999999999996,
+          54.51
+        ],
+        [
+          31.569999999999997,
+          54.18
+        ],
+        [
+          32.57,
+          54.18
+        ],
+        [
+          32.849999999999994,
+          54.93
+        ],
+        [
+          32.29,
+          55.38
+        ],
+        [
+          31.529999999999998,
+          55.38
+        ],
+        [
+          31.249999999999996,
+          54.51
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        32.05,
+        54.78
+      ],
+      "source": [
+        "re-east-smolensk"
+      ],
+      "basis": "VLE belägger litauiskt styre1404–1514; stadsproxy kring Smolensk.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-lithuanian-kyiv",
+      "owner": "lithuania",
+      "name": {
+        "sv": "Kievs överordnade område",
+        "en": "Kyiv dependency"
+      },
+      "polygon": [
+        [
+          28.2,
+          49.1
+        ],
+        [
+          31.6,
+          49
+        ],
+        [
+          33.4,
+          50.4
+        ],
+        [
+          32.8,
+          52.2
+        ],
+        [
+          29,
+          52.7
+        ],
+        [
+          28,
+          51.1
+        ],
+        [
+          28.2,
+          49.1
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        30.52,
+        50.45
+      ],
+      "source": [
+        "re-east-kyiv",
+        "re-east-ruthenia"
+      ],
+      "basis": "VLE belägger Kiev inom storfurstendömet från1362; en grov region visar litauisk överhöghet, inte att lokala furstar saknade egna rättigheter.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Lokalt furstestyre är en dokumenterad förenkling; detaljer längs Dnepr/Severien är olösta."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-volhynia-authority",
+      "owner": null,
+      "name": {
+        "sv": "Volyniens kontroll",
+        "en": "Volhynian authority"
+      },
+      "polygon": [
+        [
+          23.1,
+          50.1
+        ],
+        [
+          27.8,
+          49.8
+        ],
+        [
+          28.6,
+          51.8
+        ],
+        [
+          25.5,
+          52.6
+        ],
+        [
+          23,
+          51.9
+        ],
+        [
+          23.1,
+          50.1
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        25.3,
+        50.7
+      ],
+      "source": [
+        "re-east-E2",
+        "re-east-ruthenia"
+      ],
+      "basis": "Kazimieras och andra tronpretendenter hade olika lokala maktbaser; hela Volynien ges inte automatiskt samma direktägare.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-lithuanian-eastern-frontier",
+      "owner": null,
+      "name": {
+        "sv": "Litauisk-ryska gränslandet",
+        "en": "Lithuanian-Rus frontier"
+      },
+      "polygon": [
+        [
+          34.5,
+          51.1
+        ],
+        [
+          37,
+          51.8
+        ],
+        [
+          36.8,
+          56.4
+        ],
+        [
+          34.6,
+          56.2
+        ],
+        [
+          34.5,
+          51.1
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        35.6,
+        53.5
+      ],
+      "source": [
+        "re-east-smolensk",
+        "re-east-E2"
+      ],
+      "basis": "Separat osäkerhetsband kring den östliga övergången; ingen exakt1444-statgräns är verifierad.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-muscovy-core",
+      "owner": "muscovy",
+      "name": {
+        "sv": "Moskvas kärnland",
+        "en": "Muscovite core"
+      },
+      "polygon": [
+        [
+          36.2,
+          54.7
+        ],
+        [
+          39.9,
+          54.8
+        ],
+        [
+          41,
+          56.3
+        ],
+        [
+          39.6,
+          58
+        ],
+        [
+          36.4,
+          57.6
+        ],
+        [
+          36.2,
+          54.7
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        37.62,
+        55.75
+      ],
+      "source": [
+        "re-east-E3",
+        "re-east-capital-moscow"
+      ],
+      "basis": "Eget förenklat område kring Moskva under Vasilij II; separata furstecentra får högre prioritet. Moskvas Kreml är belagt som furstligt residens; samtidiga perifera kontrolltvister kvarstår.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Inbördeskrigets faktiska kontroll är ofullständigt belagd; detta är ingen högsäkerhetsgräns.",
+        "Residensmarkörens lon/lat är en grov ortsposition med låg geografisk säkerhet, inte en uppmätt plats i1444 års palats."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Moskva",
+          "en": "Moscow"
+        },
+        "location": [
+          37.62,
+          55.75
+        ],
+        "source": [
+          "re-east-capital-moscow"
+        ]
+      }
+    },
+    {
+      "id": "east-novgorod-core",
+      "owner": "novgorod",
+      "name": {
+        "sv": "Novgorods kärnområde",
+        "en": "Novgorodian core"
+      },
+      "polygon": [
+        [
+          29,
+          57.8
+        ],
+        [
+          32.5,
+          57.5
+        ],
+        [
+          36.1,
+          58.8
+        ],
+        [
+          36,
+          61
+        ],
+        [
+          31.1,
+          61.3
+        ],
+        [
+          28.7,
+          59.6
+        ],
+        [
+          29,
+          57.8
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        31.28,
+        58.52
+      ],
+      "source": [
+        "re-east-E2",
+        "re-east-E4",
+        "re-east-capital-novgorod"
+      ],
+      "basis": "Republikens separata maktstruktur beläggs; egen grov region runt Novgorod och dess närmaste land. Novgorod anges som stadsrepublikens säte, utan att republikens fursteroll utelämnas.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen full nordlig utbredning eller vitahavskontroll hävdas.",
+        "Residensmarkörens lon/lat är en grov ortsposition med låg geografisk säkerhet, inte en uppmätt plats i1444 års palats."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Novgorod",
+          "en": "Novgorod"
+        },
+        "location": [
+          31.28,
+          58.52
+        ],
+        "source": [
+          "re-east-capital-novgorod"
+        ]
+      }
+    },
+    {
+      "id": "east-tver",
+      "owner": "tver",
+      "name": {
+        "sv": "Tvers stadsland",
+        "en": "Tver locality"
+      },
+      "polygon": [
+        [
+          35.18,
+          56.635
+        ],
+        [
+          35.467999999999996,
+          56.36
+        ],
+        [
+          36.367999999999995,
+          56.36
+        ],
+        [
+          36.62,
+          56.985
+        ],
+        [
+          36.116,
+          57.36
+        ],
+        [
+          35.432,
+          57.36
+        ],
+        [
+          35.18,
+          56.635
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        35.9,
+        56.86
+      ],
+      "source": [
+        "re-east-tver"
+      ],
+      "basis": "Separat furstecentrum före1485.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-pskov",
+      "owner": "pskov",
+      "name": {
+        "sv": "Pskovs stadsland",
+        "en": "Pskov locality"
+      },
+      "polygon": [
+        [
+          27.63,
+          57.595
+        ],
+        [
+          27.909999999999997,
+          57.32
+        ],
+        [
+          28.784999999999997,
+          57.32
+        ],
+        [
+          29.029999999999998,
+          57.945
+        ],
+        [
+          28.54,
+          58.32
+        ],
+        [
+          27.875,
+          58.32
+        ],
+        [
+          27.63,
+          57.595
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        28.33,
+        57.82
+      ],
+      "source": [
+        "re-east-pskov"
+      ],
+      "basis": "Separat medeltida maktcentrum före1510.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-ryazan",
+      "owner": "ryazan",
+      "name": {
+        "sv": "Perejaslavl-Rjazanskij",
+        "en": "Pereyaslavl-Ryazansky"
+      },
+      "polygon": [
+        [
+          39.02,
+          54.403999999999996
+        ],
+        [
+          39.308,
+          54.14
+        ],
+        [
+          40.208,
+          54.14
+        ],
+        [
+          40.46,
+          54.739999999999995
+        ],
+        [
+          39.956,
+          55.099999999999994
+        ],
+        [
+          39.272000000000006,
+          55.099999999999994
+        ],
+        [
+          39.02,
+          54.403999999999996
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        39.74,
+        54.62
+      ],
+      "source": [
+        "re-east-ryazan"
+      ],
+      "basis": "Furstendömets historiska huvudort representeras med en liten stadsregion.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Perejaslavl-Rjazanskij",
+          "en": "Perejaslavl-Rjazanskij"
+        },
+        "location": [
+          39.74,
+          54.62
+        ],
+        "source": [
+          "re-east-ryazan"
+        ]
+      }
+    },
+    {
+      "id": "east-yaroslavl",
+      "owner": "yaroslavl",
+      "name": {
+        "sv": "Jaroslavls stadsland",
+        "en": "Yaroslavl locality"
+      },
+      "polygon": [
+        [
+          39.44,
+          57.472500000000004
+        ],
+        [
+          39.62,
+          57.28
+        ],
+        [
+          40.1825,
+          57.28
+        ],
+        [
+          40.34,
+          57.7175
+        ],
+        [
+          40.025,
+          57.980000000000004
+        ],
+        [
+          39.597500000000004,
+          57.980000000000004
+        ],
+        [
+          39.44,
+          57.472500000000004
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        39.89,
+        57.63
+      ],
+      "source": [
+        "re-east-ivan"
+      ],
+      "basis": "Egen stadsproxy för furstendömet före1463.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-rostov",
+      "owner": "rostov",
+      "name": {
+        "sv": "Rostovs stadsland",
+        "en": "Rostov locality"
+      },
+      "polygon": [
+        [
+          39.07,
+          57.091
+        ],
+        [
+          39.21,
+          56.97
+        ],
+        [
+          39.6475,
+          56.97
+        ],
+        [
+          39.77,
+          57.245
+        ],
+        [
+          39.525,
+          57.41
+        ],
+        [
+          39.1925,
+          57.41
+        ],
+        [
+          39.07,
+          57.091
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        39.42,
+        57.19
+      ],
+      "source": [
+        "re-east-ivan"
+      ],
+      "basis": "Stadsproxy för det senare annekterade furstendömet.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet.",
+        "Tidigare delade äganderättigheter kan inte representeras som verifierad full självständighet."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-northern-rus-claims",
+      "owner": null,
+      "name": {
+        "sv": "Norra Rus – anspråk",
+        "en": "Northern Rus claims"
+      },
+      "polygon": [
+        [
+          34,
+          61.4
+        ],
+        [
+          52,
+          59.5
+        ],
+        [
+          58,
+          66
+        ],
+        [
+          50,
+          70
+        ],
+        [
+          35,
+          68
+        ],
+        [
+          34,
+          61.4
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        43,
+        64
+      ],
+      "source": [
+        "re-east-E4",
+        "re-east-ivan"
+      ],
+      "basis": "Nordlig skatteuppbörd, kolonisation och anspråk saknar en verifierad sammanhängande1444-gräns.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-kazan-formation",
+      "owner": null,
+      "name": {
+        "sv": "Kazans grundningsområde",
+        "en": "Kazan formation zone"
+      },
+      "polygon": [
+        [
+          45.5,
+          53.1
+        ],
+        [
+          52.8,
+          52.6
+        ],
+        [
+          55.4,
+          57.9
+        ],
+        [
+          47,
+          59
+        ],
+        [
+          45.5,
+          53.1
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        49.12,
+        55.79
+      ],
+      "source": [
+        "re-east-kazan"
+      ],
+      "basis": "TDV redovisar grundning1437 respektive1445; januari1444-kontroll fördelas inte genom senare gränser.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-crimea-contested",
+      "owner": null,
+      "name": {
+        "sv": "Krims omstridda makt",
+        "en": "Contested Crimean authority"
+      },
+      "polygon": [
+        [
+          32.3,
+          44.4
+        ],
+        [
+          36.6,
+          44.4
+        ],
+        [
+          36.6,
+          46.3
+        ],
+        [
+          33.5,
+          46.5
+        ],
+        [
+          32.3,
+          44.4
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        34,
+        45.3
+      ],
+      "source": [
+        "re-east-crimea"
+      ],
+      "basis": "Hacı Girays mynt1441–1442 styrker politisk identitet men avgör inte halvöns fulla kontroll; genuesiska och andra kustområden kräver egna belägg.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-lower-volga-steppe",
+      "owner": null,
+      "name": {
+        "sv": "Nedre Volga och steppen",
+        "en": "Lower Volga and steppe"
+      },
+      "polygon": [
+        [
+          38,
+          46.1
+        ],
+        [
+          50,
+          45.1
+        ],
+        [
+          55.1,
+          51.5
+        ],
+        [
+          46,
+          53.3
+        ],
+        [
+          38,
+          51.5
+        ],
+        [
+          38,
+          46.1
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        46,
+        48
+      ],
+      "source": [
+        "re-east-crimea",
+        "re-east-anatolia"
+      ],
+      "basis": "Gyllene hordens efterföljare och rivaliserande maktcentra saknar en samtidigt belagd full gräns.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-hungary-core",
+      "owner": "hungary",
+      "name": {
+        "sv": "Ungerska kronans kärna",
+        "en": "Hungarian Crown core"
+      },
+      "polygon": [
+        [
+          17.2,
+          45.8
+        ],
+        [
+          20.3,
+          45.7
+        ],
+        [
+          22.8,
+          47
+        ],
+        [
+          22.6,
+          48.6
+        ],
+        [
+          19.8,
+          49.2
+        ],
+        [
+          17.4,
+          48.5
+        ],
+        [
+          17.2,
+          45.8
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        19.04,
+        47.5
+      ],
+      "source": [
+        "re-east-E1",
+        "re-east-capital-buda"
+      ],
+      "basis": "Egen grov region över Buda och den centrala kronans land. Buda anges som kunglig residensort; gränsen är ingen koordinatbestämd kontrollkarta.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Kungens titel avgör inte varje partis faktiska kontroll; norra omstridda gränslandet maskeras.",
+        "Residensmarkörens lon/lat är en grov ortsposition med låg geografisk säkerhet, inte en uppmätt plats i1444 års palats."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Buda",
+          "en": "Buda"
+        },
+        "location": [
+          19.04,
+          47.5
+        ],
+        "source": [
+          "re-east-capital-buda"
+        ]
+      }
+    },
+    {
+      "id": "east-hungary-transylvania",
+      "owner": "hungary",
+      "name": {
+        "sv": "Transsylvansk kronregion",
+        "en": "Transylvanian crown region"
+      },
+      "polygon": [
+        [
+          22.5,
+          45.1
+        ],
+        [
+          25.8,
+          44.9
+        ],
+        [
+          26.5,
+          46.9
+        ],
+        [
+          24.2,
+          47.7
+        ],
+        [
+          22.5,
+          47
+        ],
+        [
+          22.5,
+          45.1
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        24.4,
+        46
+      ],
+      "source": [
+        "re-east-E1"
+      ],
+      "basis": "Egen östlig kronregion som historisk förenkling av kungarikets transsylvanska område.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Enskilda privilegier och lokal makt modelleras inte; detta är inte dagens rumänska gräns."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-belgrade",
+      "owner": "hungary",
+      "name": {
+        "sv": "Belgrad",
+        "en": "Belgrade"
+      },
+      "polygon": [
+        [
+          20.23,
+          44.7615
+        ],
+        [
+          20.322,
+          44.69
+        ],
+        [
+          20.6095,
+          44.69
+        ],
+        [
+          20.69,
+          44.8525
+        ],
+        [
+          20.529,
+          44.95
+        ],
+        [
+          20.3105,
+          44.95
+        ],
+        [
+          20.23,
+          44.7615
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        20.46,
+        44.82
+      ],
+      "source": [
+        "re-east-serbia"
+      ],
+      "basis": "TDV belägger ungerskt Belgrad och de osmanska belägringarnas misslyckande.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-upper-hungary-control",
+      "owner": null,
+      "name": {
+        "sv": "Norra Ungerns maktstrid",
+        "en": "Upper Hungarian authority"
+      },
+      "polygon": [
+        [
+          18.2,
+          48.6
+        ],
+        [
+          22.8,
+          48.4
+        ],
+        [
+          23.2,
+          49.8
+        ],
+        [
+          18.2,
+          50
+        ],
+        [
+          18.2,
+          48.6
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        20.4,
+        49
+      ],
+      "source": [
+        "re-east-E1"
+      ],
+      "basis": "Delad faktisk kontroll och Ladislaus anhängare saknar regionalt verifierad startfördelning.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-bohemia-core",
+      "owner": "bohemia",
+      "name": {
+        "sv": "Böhmiska kronans kärna",
+        "en": "Bohemian Crown core"
+      },
+      "polygon": [
+        [
+          12.3,
+          49.4
+        ],
+        [
+          14.4,
+          48.6
+        ],
+        [
+          16.6,
+          49.1
+        ],
+        [
+          16.6,
+          50.5
+        ],
+        [
+          14.7,
+          51.2
+        ],
+        [
+          12.4,
+          50.4
+        ],
+        [
+          12.3,
+          49.4
+        ]
+      ],
+      "priority": 18,
+      "anchor": [
+        14.42,
+        50.08
+      ],
+      "source": [
+        "re-east-E5",
+        "re-east-capital-prague"
+      ],
+      "basis": "Egen grov region för Böhmens historiska politiska identitet under delat lokalt styre. Prag anges som kronans historiska säte, inte som belägg för en enhetlig regerande kung i januari1444.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen enhetlig härskare eller senare Jiří-kungamakt införs; lokala landfredsförbund förenklas.",
+        "Residensmarkörens lon/lat är en grov ortsposition med låg geografisk säkerhet, inte en uppmätt plats i1444 års palats."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Prag",
+          "en": "Prague"
+        },
+        "location": [
+          14.42,
+          50.08
+        ],
+        "source": [
+          "re-east-capital-prague"
+        ]
+      }
+    },
+    {
+      "id": "east-silesia-moravia-control",
+      "owner": null,
+      "name": {
+        "sv": "Böhmiska kronans östra rättigheter",
+        "en": "Eastern Bohemian Crown rights"
+      },
+      "polygon": [
+        [
+          16.5,
+          48.7
+        ],
+        [
+          18.5,
+          48.8
+        ],
+        [
+          18.8,
+          50.1
+        ],
+        [
+          19.1,
+          51.2
+        ],
+        [
+          18,
+          51.7
+        ],
+        [
+          16.4,
+          51.3
+        ],
+        [
+          16.5,
+          48.7
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        17.2,
+        50.5
+      ],
+      "source": [
+        "re-east-E5"
+      ],
+      "basis": "Mähren och Schlesiens lokala furstar och rättigheter saknar separata gränser i denna rekonstruktion.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-wallachia-core",
+      "owner": "wallachia",
+      "name": {
+        "sv": "Valakiets kärnland",
+        "en": "Wallachian core"
+      },
+      "polygon": [
+        [
+          23.1,
+          43.9
+        ],
+        [
+          26.2,
+          44
+        ],
+        [
+          27.7,
+          44.7
+        ],
+        [
+          26.8,
+          45.4
+        ],
+        [
+          24,
+          45.5
+        ],
+        [
+          22.8,
+          44.7
+        ],
+        [
+          23.1,
+          43.9
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        25.46,
+        44.93
+      ],
+      "source": [
+        "re-east-wallachia",
+        "re-east-E6"
+      ],
+      "basis": "Egen grov region kring vojvodskapets lågland; separat identitet och överhöghet hålls åtskilda.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Januari1444-rätten till gränsfästningar är inte verifierad."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-bosnian-crown",
+      "owner": "bosnia",
+      "name": {
+        "sv": "Bosniskt kronland",
+        "en": "Bosnian Crown locality"
+      },
+      "polygon": [
+        [
+          17.43,
+          43.7525
+        ],
+        [
+          17.73,
+          43.45
+        ],
+        [
+          18.6675,
+          43.45
+        ],
+        [
+          18.93,
+          44.1375
+        ],
+        [
+          18.405,
+          44.55
+        ],
+        [
+          17.6925,
+          44.55
+        ],
+        [
+          17.43,
+          43.7525
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        18.18,
+        44
+      ],
+      "source": [
+        "re-east-bosnia"
+      ],
+      "basis": "Stjepan Tomašs krona1443–1461 representeras med ett begränsat centralt område.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet.",
+        "Stormän och garnisonsområden ingår inte som verifierade ägare."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-serbian-january-control",
+      "owner": null,
+      "name": {
+        "sv": "Serbiens januarikontroll",
+        "en": "Serbian January control"
+      },
+      "polygon": [
+        [
+          19.6,
+          42.3
+        ],
+        [
+          23,
+          42.2
+        ],
+        [
+          23,
+          44.65
+        ],
+        [
+          20,
+          44.65
+        ],
+        [
+          19.6,
+          42.3
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        21.2,
+        43.8
+      ],
+      "source": [
+        "re-east-E6"
+      ],
+      "basis": "Junifreden1444 återlämnade despotens område. Vinterfälttågets faktiska kontroll vid1januari är inte belagd som en återställd despotatgräns.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-balkan-winter-campaign",
+      "owner": null,
+      "name": {
+        "sv": "Balkans vinterfälttåg",
+        "en": "Balkan winter campaign"
+      },
+      "polygon": [
+        [
+          22.6,
+          42.5
+        ],
+        [
+          26.8,
+          42.9
+        ],
+        [
+          27.8,
+          44
+        ],
+        [
+          23,
+          44.2
+        ],
+        [
+          22.6,
+          42.5
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        24.1,
+        43.1
+      ],
+      "source": [
+        "re-east-E6"
+      ],
+      "basis": "Långfälttåget1443–1444 gör kontroll i nordliga övergångar osäker; årskartan efter Varna används inte.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-ottoman-thrace",
+      "owner": "ottomans",
+      "name": {
+        "sv": "Osmansk thrakisk kärna",
+        "en": "Ottoman Thracian core"
+      },
+      "polygon": [
+        [
+          24.3,
+          40.3
+        ],
+        [
+          28.6,
+          40.1
+        ],
+        [
+          29.1,
+          41.7
+        ],
+        [
+          27.4,
+          42.5
+        ],
+        [
+          24.4,
+          42.2
+        ],
+        [
+          24.3,
+          40.3
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        26.55,
+        41.68
+      ],
+      "source": [
+        "re-east-E6",
+        "re-east-capital-edirne"
+      ],
+      "basis": "Murad II:s rike och Edirnes maktcentrum före abdikationen; egen grov thrakisk region. Edirne var Murad II:s residens och politiska centrum; Konstantinopel införs inte som osmansk huvudstad före1453.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Konstantinopel undantas genom egen stadsregion.",
+        "Residensmarkörens lon/lat är en grov ortsposition med låg geografisk säkerhet, inte en uppmätt plats i1444 års palats."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Edirne",
+          "en": "Edirne"
+        },
+        "location": [
+          26.55,
+          41.68
+        ],
+        "source": [
+          "re-east-capital-edirne"
+        ]
+      }
+    },
+    {
+      "id": "east-ottoman-salonica",
+      "owner": "ottomans",
+      "name": {
+        "sv": "Thessalonikis region",
+        "en": "Salonica region"
+      },
+      "polygon": [
+        [
+          21,
+          39.6
+        ],
+        [
+          24.2,
+          39.7
+        ],
+        [
+          25,
+          41.4
+        ],
+        [
+          22,
+          42
+        ],
+        [
+          20.9,
+          41.1
+        ],
+        [
+          21,
+          39.6
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        22.94,
+        40.64
+      ],
+      "source": [
+        "re-east-E6"
+      ],
+      "basis": "Murad II:s erövring av Thessaloniki1430 ger tidsbelägg; eget grovt område kring staden.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Makten vid Albanien/Epiros och enskilda gränsberg är inte verifierad."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-ottoman-anatolia",
+      "owner": "ottomans",
+      "name": {
+        "sv": "Osmanska västra Anatolien",
+        "en": "Ottoman western Anatolia"
+      },
+      "polygon": [
+        [
+          26.2,
+          36.9
+        ],
+        [
+          29.8,
+          36.9
+        ],
+        [
+          31.8,
+          38.2
+        ],
+        [
+          33.3,
+          39.8
+        ],
+        [
+          32,
+          41.3
+        ],
+        [
+          27.3,
+          41.2
+        ],
+        [
+          26.2,
+          36.9
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        29.06,
+        40.19
+      ],
+      "source": [
+        "re-east-E6",
+        "re-east-E7"
+      ],
+      "basis": "Egen grov region för Osmanernas västanatoliska kärna kring Bursa före1444 års förändringar.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Candar, Karaman och Korikos skiljs genom högre prioriterade regioner/masker; inte dagens Turkiet."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-karaman-core",
+      "owner": "karaman",
+      "name": {
+        "sv": "Karamans kärnland",
+        "en": "Karaman core"
+      },
+      "polygon": [
+        [
+          31.8,
+          36.2
+        ],
+        [
+          34.7,
+          36
+        ],
+        [
+          35.2,
+          37.5
+        ],
+        [
+          34.1,
+          39
+        ],
+        [
+          32,
+          38.7
+        ],
+        [
+          31.8,
+          36.2
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        33.22,
+        37.18
+      ],
+      "source": [
+        "re-east-E7"
+      ],
+      "basis": "Egen grov region för Karaman före augustifredens osmanska underordning.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Konya får ingen påstådd huvudstadsstatus från1448; Kayseri och omstridda nordvästliga områden maskeras."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-candar-core",
+      "owner": "candar",
+      "name": {
+        "sv": "Sinop–Kastamonus maktcentrum",
+        "en": "Sinop–Kastamonu centre"
+      },
+      "polygon": [
+        [
+          32.6,
+          41
+        ],
+        [
+          34.7,
+          40.8
+        ],
+        [
+          35.5,
+          41.4
+        ],
+        [
+          35.6,
+          42.2
+        ],
+        [
+          33.8,
+          42.3
+        ],
+        [
+          32.6,
+          41.8
+        ],
+        [
+          32.6,
+          41
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        33.78,
+        41.38
+      ],
+      "source": [
+        "re-east-candar"
+      ],
+      "basis": "Kastamonu och Sinop är dynastins belagda centra; İsmâil regerade från1443.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-dulkadir-core",
+      "owner": "dulkadir",
+      "name": {
+        "sv": "Elbistans maktcentrum",
+        "en": "Elbistan centre"
+      },
+      "polygon": [
+        [
+          36.050000000000004,
+          37.907500000000006
+        ],
+        [
+          36.510000000000005,
+          37.550000000000004
+        ],
+        [
+          37.947500000000005,
+          37.550000000000004
+        ],
+        [
+          38.35,
+          38.362500000000004
+        ],
+        [
+          37.545,
+          38.85
+        ],
+        [
+          36.4525,
+          38.85
+        ],
+        [
+          36.050000000000004,
+          37.907500000000006
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        37.2,
+        38.2
+      ],
+      "source": [
+        "re-east-dulkadir"
+      ],
+      "basis": "Süleymans styre från1442 och Elbistans roll stöder ett litet eget område.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Elbistan",
+          "en": "Elbistan"
+        },
+        "location": [
+          37.2,
+          38.2
+        ],
+        "source": [
+          "re-east-dulkadir"
+        ]
+      }
+    },
+    {
+      "id": "east-ramazan-succession",
+      "owner": null,
+      "name": {
+        "sv": "Adana–Misis kontroll",
+        "en": "Adana–Misis authority"
+      },
+      "polygon": [
+        [
+          34.8,
+          36.5
+        ],
+        [
+          36.4,
+          36.5
+        ],
+        [
+          36.7,
+          37.6
+        ],
+        [
+          34.8,
+          37.7
+        ],
+        [
+          34.8,
+          36.5
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        35.32,
+        37
+      ],
+      "source": [
+        "re-east-ramazan"
+      ],
+      "basis": "TDV beskriver Eylüks död1439–1440 och brist på senare samtida succession; inget påhittat januaristyre tilldelas.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-trebizond-core",
+      "owner": "trebizond",
+      "name": {
+        "sv": "Trapezunts kustland",
+        "en": "Trebizond coast"
+      },
+      "polygon": [
+        [
+          38.4,
+          40.4
+        ],
+        [
+          41.4,
+          40.4
+        ],
+        [
+          42,
+          41.4
+        ],
+        [
+          38.4,
+          41.4
+        ],
+        [
+          38.4,
+          40.4
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        39.72,
+        41
+      ],
+      "source": [
+        "re-east-anatolia"
+      ],
+      "basis": "Det självständiga Komnenoi-riket fortlevde till1461; egen smal kustregion, klippt av fysisk landmask.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Exakta kustfort och inland mot georgiska/småturkmenska områden är förenklade."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Trapezunt",
+          "en": "Trebizond"
+        },
+        "location": [
+          39.72,
+          41
+        ],
+        "source": [
+          "re-east-anatolia"
+        ]
+      }
+    },
+    {
+      "id": "east-constantinople",
+      "owner": "byzantium",
+      "name": {
+        "sv": "Konstantinopel",
+        "en": "Constantinople"
+      },
+      "polygon": [
+        [
+          28.82,
+          40.985
+        ],
+        [
+          28.985,
+          40.985
+        ],
+        [
+          28.988,
+          41.032
+        ],
+        [
+          28.94,
+          41.047
+        ],
+        [
+          28.83,
+          41.04
+        ],
+        [
+          28.82,
+          40.985
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        28.95,
+        41.01
+      ],
+      "source": [
+        "re-east-istanbul"
+      ],
+      "basis": "TDV belägger bysantinskt stadsstyre till1453; stadsnära polygon ligger på den europeiska stranden.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Konstantinopel",
+          "en": "Konstantinopel"
+        },
+        "location": [
+          28.95,
+          41.01
+        ],
+        "source": [
+          "re-east-istanbul"
+        ]
+      }
+    },
+    {
+      "id": "east-morea-mystras",
+      "owner": "morea",
+      "name": {
+        "sv": "Mystras och Morea",
+        "en": "Mystras and Morea"
+      },
+      "polygon": [
+        [
+          21.52,
+          36.7775
+        ],
+        [
+          21.86,
+          36.42
+        ],
+        [
+          22.9225,
+          36.42
+        ],
+        [
+          23.220000000000002,
+          37.2325
+        ],
+        [
+          22.625,
+          37.72
+        ],
+        [
+          21.817500000000003,
+          37.72
+        ],
+        [
+          21.52,
+          36.7775
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        22.37,
+        37.07
+      ],
+      "source": [
+        "re-east-morea"
+      ],
+      "basis": "UNESCO belägger Mystras som despotatets säte1348–1460; begränsad sydlig Moreaproxy.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Mystras",
+          "en": "Mystras"
+        },
+        "location": [
+          22.37,
+          37.07
+        ],
+        "source": [
+          "re-east-morea"
+        ]
+      }
+    },
+    {
+      "id": "east-rhodes-island",
+      "owner": "rhodes",
+      "name": {
+        "sv": "Rhodos",
+        "en": "Rhodes"
+      },
+      "polygon": [
+        [
+          27.68,
+          35.86
+        ],
+        [
+          28.02,
+          35.86
+        ],
+        [
+          28.34,
+          36.45
+        ],
+        [
+          28.17,
+          36.49
+        ],
+        [
+          27.68,
+          36.22
+        ],
+        [
+          27.68,
+          35.86
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        28.23,
+        36.44
+      ],
+      "source": [
+        "re-east-rhodes"
+      ],
+      "basis": "Johanniterorden på Rhodos1309–1523; ön klipps mot fysisk landmask.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet.",
+        "Bara Rhodos visas; ordens andra öar är inte automatiskt tilldelade."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Rhodos",
+          "en": "Rhodos"
+        },
+        "location": [
+          28.23,
+          36.44
+        ],
+        "source": [
+          "re-east-rhodes"
+        ]
+      }
+    },
+    {
+      "id": "east-cyprus-kingdom",
+      "owner": "cyprus",
+      "name": {
+        "sv": "Cypriotiskt kungaland",
+        "en": "Cypriot royal land"
+      },
+      "polygon": [
+        [
+          32,
+          34.4
+        ],
+        [
+          33.4,
+          34.4
+        ],
+        [
+          34.65,
+          35.8
+        ],
+        [
+          32.6,
+          35.8
+        ],
+        [
+          32,
+          34.4
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        33.36,
+        35.18
+      ],
+      "source": [
+        "re-east-cyprus",
+        "re-east-famagusta"
+      ],
+      "basis": "Lusignanriket under John II representeras runt Nicosia; genuesiska Famagusta överlagras separat.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Mamluksk tribut är inte direktägande; exakt jordrätt nära Famagusta förenklas."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-famagusta",
+      "owner": "genoa",
+      "name": {
+        "sv": "Famagusta",
+        "en": "Famagusta"
+      },
+      "polygon": [
+        [
+          33.8,
+          35.079499999999996
+        ],
+        [
+          33.855999999999995,
+          35.029999999999994
+        ],
+        [
+          34.031,
+          35.029999999999994
+        ],
+        [
+          34.08,
+          35.1425
+        ],
+        [
+          33.982,
+          35.21
+        ],
+        [
+          33.849,
+          35.21
+        ],
+        [
+          33.8,
+          35.079499999999996
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        33.94,
+        35.12
+      ],
+      "source": [
+        "re-east-famagusta"
+      ],
+      "basis": "Balards forskning på genuesiska arkiv belägger staden och närmaste rättighetsområde på1400-talet.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet.",
+        "Teknisk stadsring är inte en uppmätt två-lieues-gräns."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-georgia-core",
+      "owner": "georgia",
+      "name": {
+        "sv": "Georgiskt kärnland",
+        "en": "Georgian core"
+      },
+      "polygon": [
+        [
+          43.349999999999994,
+          41.36
+        ],
+        [
+          43.93,
+          40.92
+        ],
+        [
+          45.7425,
+          40.92
+        ],
+        [
+          46.25,
+          41.92
+        ],
+        [
+          45.235,
+          42.519999999999996
+        ],
+        [
+          43.857499999999995,
+          42.519999999999996
+        ],
+        [
+          43.349999999999994,
+          41.36
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        44.8,
+        41.72
+      ],
+      "source": [
+        "re-east-anatolia"
+      ],
+      "basis": "Museets kronologi stödjer förenat georgiskt kungarike till1491; egen liten central region.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet.",
+        "Imeretien, Samtskhe och andra lokala rättigheter ingår inte som verifierad direktmakt."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-aq-amid",
+      "owner": "aq-qoyunlu",
+      "name": {
+        "sv": "Amid",
+        "en": "Amid"
+      },
+      "polygon": [
+        [
+          39.33,
+          37.65
+        ],
+        [
+          39.69,
+          37.32
+        ],
+        [
+          40.815,
+          37.32
+        ],
+        [
+          41.129999999999995,
+          38.07
+        ],
+        [
+          40.5,
+          38.52
+        ],
+        [
+          39.644999999999996,
+          38.52
+        ],
+        [
+          39.33,
+          37.65
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        40.23,
+        37.92
+      ],
+      "source": [
+        "re-east-E9"
+      ],
+      "basis": "Iranica belägger Amid som konfederationens säte före1452; gemensam dynastisk identitet visas utan att välja sida i intern tronföljd.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Amid",
+          "en": "Amid"
+        },
+        "location": [
+          40.23,
+          37.92
+        ],
+        "source": [
+          "re-east-E9"
+        ]
+      }
+    },
+    {
+      "id": "east-hasankeyf",
+      "owner": "hasankeyf",
+      "name": {
+        "sv": "Hisn Kayfa",
+        "en": "Hisn Kayfa"
+      },
+      "polygon": [
+        [
+          41.14,
+          37.629
+        ],
+        [
+          41.252,
+          37.53
+        ],
+        [
+          41.602000000000004,
+          37.53
+        ],
+        [
+          41.7,
+          37.755
+        ],
+        [
+          41.504000000000005,
+          37.89
+        ],
+        [
+          41.238,
+          37.89
+        ],
+        [
+          41.14,
+          37.629
+        ]
+      ],
+      "priority": 100,
+      "anchor": [
+        41.42,
+        37.71
+      ],
+      "source": [
+        "re-east-E9"
+      ],
+      "basis": "Det ayyubidiska furstendömets erövring dateras först1462; liten egen stadsproxy.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Avsiktligt liten spelbar stadsregion; ringens radie är en teknisk visningsförenkling och inget mått på hela historiska territoriet."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-qara-tabriz",
+      "owner": "qara-qoyunlu",
+      "name": {
+        "sv": "Tabriz och Azerbajdzjan",
+        "en": "Tabriz and Azerbaijan"
+      },
+      "polygon": [
+        [
+          44.6,
+          36.7
+        ],
+        [
+          48,
+          36.4
+        ],
+        [
+          49.6,
+          38.6
+        ],
+        [
+          47.4,
+          40.1
+        ],
+        [
+          44.2,
+          39.4
+        ],
+        [
+          44.6,
+          36.7
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        46.3,
+        38.08
+      ],
+      "source": [
+        "re-east-E10"
+      ],
+      "basis": "Museet belägger Tabriz som Qara Qoyunlus säte och expansion söderut först efter1447; egen nordvästlig kärnregion.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen modern Azerbajdzjan-/Iranstatgräns används; Aran/Armenien och lokala dynastier är förenklade."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-timurid-khorasan",
+      "owner": "timurids",
+      "name": {
+        "sv": "Timuridiskt Khorasan",
+        "en": "Timurid Khorasan"
+      },
+      "polygon": [
+        [
+          57,
+          32
+        ],
+        [
+          65,
+          32
+        ],
+        [
+          65,
+          38
+        ],
+        [
+          59.8,
+          39
+        ],
+        [
+          56.5,
+          36
+        ],
+        [
+          57,
+          32
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        62.2,
+        34.35
+      ],
+      "source": [
+        "re-east-herat",
+        "re-east-E10"
+      ],
+      "basis": "Shah Rukh och Herat beläggs1405–1447; eget östligt kärnområde i det avgränsade kartområdet.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Detta är inte alla timuridiska besittningar; furstars områden och västlig kontroll kräver mer granskning."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Herat",
+          "en": "Herat"
+        },
+        "location": [
+          62.2,
+          34.35
+        ],
+        "source": [
+          "re-east-herat",
+          "re-east-E10"
+        ]
+      }
+    },
+    {
+      "id": "east-mamluk-nile",
+      "owner": "mamluks",
+      "name": {
+        "sv": "Mamlukernas Nilland",
+        "en": "Mamluk Nile region"
+      },
+      "polygon": [
+        [
+          29.4,
+          24
+        ],
+        [
+          33,
+          24
+        ],
+        [
+          33.8,
+          28
+        ],
+        [
+          32.8,
+          31.7
+        ],
+        [
+          29.4,
+          31.7
+        ],
+        [
+          29,
+          28.3
+        ],
+        [
+          29.4,
+          24
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        31.24,
+        30.04
+      ],
+      "source": [
+        "re-east-E8",
+        "re-east-mamluk-region"
+      ],
+      "basis": "Egyptens mamluksultanat under Çakmak1438–1453; egen grov Nilregion.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Öknens räckvidd och Nubiengränsen är inte verifierade; inga moderna Egyptengränser."
+      ],
+      "confidence": "låg",
+      "status": "estimated",
+      "capital": {
+        "name": {
+          "sv": "Kairo",
+          "en": "Cairo"
+        },
+        "location": [
+          31.24,
+          30.04
+        ],
+        "source": [
+          "re-east-mamluk-region"
+        ]
+      }
+    },
+    {
+      "id": "east-mamluk-levant",
+      "owner": "mamluks",
+      "name": {
+        "sv": "Mamlukernas Levant",
+        "en": "Mamluk Levant"
+      },
+      "polygon": [
+        [
+          34,
+          30
+        ],
+        [
+          37.2,
+          29.9
+        ],
+        [
+          40.1,
+          34.8
+        ],
+        [
+          38.3,
+          36.7
+        ],
+        [
+          35.4,
+          36.6
+        ],
+        [
+          34,
+          33.2
+        ],
+        [
+          34,
+          30
+        ]
+      ],
+      "priority": 20,
+      "anchor": [
+        36.29,
+        33.51
+      ],
+      "source": [
+        "re-east-E8",
+        "re-east-mamluk-region"
+      ],
+      "basis": "Egen region kring det mamlukska Syrien och Palestina under samma dynasti.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Östlig öken, norra beyliker och lokala styren förenklas eller maskeras."
+      ],
+      "confidence": "låg",
+      "status": "estimated"
+    },
+    {
+      "id": "east-anatolian-frontier",
+      "owner": null,
+      "name": {
+        "sv": "Anatoliska gränsfurstars områden",
+        "en": "Anatolian frontier principalities"
+      },
+      "polygon": [
+        [
+          35.1,
+          38.9
+        ],
+        [
+          38.4,
+          38.2
+        ],
+        [
+          42.9,
+          39.2
+        ],
+        [
+          42.5,
+          40.3
+        ],
+        [
+          36.1,
+          40.7
+        ],
+        [
+          35.1,
+          38.9
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        38.7,
+        39.8
+      ],
+      "source": [
+        "re-east-E7",
+        "re-east-dulkadir",
+        "re-east-E9"
+      ],
+      "basis": "Kayseri, östanatoliska dynastier och rörliga gränsrättigheter har inte en enhetligt belagd startägare.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-iraq-persian-transition",
+      "owner": null,
+      "name": {
+        "sv": "Irak–Persien, olöst övergång",
+        "en": "Iraq–Persia unresolved transition"
+      },
+      "polygon": [
+        [
+          40,
+          30.3
+        ],
+        [
+          55.6,
+          27.7
+        ],
+        [
+          57,
+          36.2
+        ],
+        [
+          50.3,
+          36.2
+        ],
+        [
+          44.1,
+          34.9
+        ],
+        [
+          40,
+          30.3
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        48,
+        33.5
+      ],
+      "source": [
+        "re-east-E9",
+        "re-east-E10"
+      ],
+      "basis": "Dynastiernas senare maxima och expansion efter1447 får inte ersätta januari1444; övergången lämnas utan ägare.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-arabian-overlordship",
+      "owner": null,
+      "name": {
+        "sv": "Arabiska halvöns överhögheter",
+        "en": "Arabian Peninsula overlordships"
+      },
+      "polygon": [
+        [
+          34,
+          15
+        ],
+        [
+          59,
+          15
+        ],
+        [
+          60,
+          28
+        ],
+        [
+          52,
+          30
+        ],
+        [
+          38,
+          29
+        ],
+        [
+          34,
+          15
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        44,
+        23
+      ],
+      "source": [
+        "re-east-mamluk-region"
+      ],
+      "basis": "Mamluksk överhöghet i Hedjaz betyder inte direkt kontroll över hela halvön; lokala dynastiers startterritorier är inte verifierade.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    },
+    {
+      "id": "east-sinai-desert-authority",
+      "owner": null,
+      "name": {
+        "sv": "Sinai och ökenrättigheter",
+        "en": "Sinai and desert authority"
+      },
+      "polygon": [
+        [
+          33.4,
+          25.3
+        ],
+        [
+          35.7,
+          26.3
+        ],
+        [
+          35.1,
+          30
+        ],
+        [
+          33.9,
+          30
+        ],
+        [
+          33.4,
+          25.3
+        ]
+      ],
+      "priority": 120,
+      "anchor": [
+        34.4,
+        28.5
+      ],
+      "source": [
+        "re-east-mamluk-region"
+      ],
+      "basis": "Förenklad olöst övergång mellan direkt styrda centra, färdleder och ökenområden.",
+      "limitations": [
+        "Egen grov polygon i lon/lat, inte importerad historisk eller modern politisk gräns.",
+        "Geometrin är uppskattad med låg säkerhet; fysiska kust-/landlager klipper visningsområdet.",
+        "Ingen ägare tilldelas; tillgängliga belägg avgör inte hela den ritade ytan vid startdatumet."
+      ],
+      "confidence": "låg",
+      "status": "unresolved"
+    }
+  ],
+  "countries": [
+    {
+      "id": "poland",
+      "name": {
+        "sv": "Polen",
+        "en": "Poland"
+      },
+      "source": [
+        "re-east-E1"
+      ],
+      "confidence": "hög",
+      "basis": "Władysław/Ulászló held the Polish and Hungarian crowns before his death at Varna on 10 November 1444. Start date precedes Varna. Poland and Hungary are separate realms under the same monarch; Lithuania has another ruler."
+    },
+    {
+      "id": "hungary",
+      "name": {
+        "sv": "Ungern",
+        "en": "Hungary"
+      },
+      "source": [
+        "re-east-E1"
+      ],
+      "confidence": "hög",
+      "basis": "Ulászló was Hungarian king in 1440–1444 and also king of Poland. Do not initialize post-Varna interregnum or later Hunyadi regency on 1 January."
+    },
+    {
+      "id": "lithuania",
+      "name": {
+        "sv": "Litauen",
+        "en": "Lithuania"
+      },
+      "source": [
+        "re-east-E2"
+      ],
+      "confidence": "hög",
+      "basis": "Kazimieras was Grand Duke from 1440 to 1492 and became Polish king in 1447; VLE describes the Polish-Lithuanian union as broken in 1440. A shared Polish-Lithuanian monarch cannot be initialized for January 1444 from the 1447 union."
+    },
+    {
+      "id": "muscovy",
+      "name": {
+        "sv": "Moskvariket",
+        "en": "Muscovy"
+      },
+      "source": [
+        "re-east-E3"
+      ],
+      "confidence": "medel",
+      "basis": "The Kremlin museum records Vasily II succeeding Vasily I after the latter's death in 1425. This supports identity, not uninterrupted control of every province during the succession conflict."
+    },
+    {
+      "id": "novgorod",
+      "name": {
+        "sv": "Novgorod",
+        "en": "Novgorod"
+      },
+      "source": [
+        "re-east-E2",
+        "re-east-E4"
+      ],
+      "confidence": "hög",
+      "basis": "VLE records Kazimieras making an agreement with Novgorod's nobles in 1442; the national encyclopedia dates the republic's end to 1478. Separate political identity is supported. Republican institutions coexisted with a prince; do not infer a modern sovereign republic model."
+    },
+    {
+      "id": "bohemia",
+      "name": {
+        "sv": "Böhmen",
+        "en": "Bohemia"
+      },
+      "source": [
+        "re-east-E5"
+      ],
+      "confidence": "medel",
+      "basis": "CNB dates Jiří's leadership after Hynce Ptáček's death in 1444, and the governorship to 1452. Jiří must not be made king or national governor on 1 January 1444."
+    },
+    {
+      "id": "ottomans",
+      "name": {
+        "sv": "Osmanska riket",
+        "en": "Ottoman realm"
+      },
+      "source": [
+        "re-east-E6"
+      ],
+      "confidence": "hög",
+      "basis": "Murad II abdicated in favor of Mehmed II in August 1444. January 1444 has Murad II. The June treaty and subsequent territorial restitutions postdate the start."
+    },
+    {
+      "id": "serbia",
+      "name": {
+        "sv": "Serbiska despotatet",
+        "en": "Serbian Despotate"
+      },
+      "source": [
+        "re-east-E6"
+      ],
+      "confidence": "hög",
+      "basis": "The June 1444 treaty stipulated restitution of the Serbian despot's territory. A restored late-1444 despotate polygon is not valid for 1 January. This record is a polity/chronology reference, not an independent active start-owner approval."
+    },
+    {
+      "id": "karaman",
+      "name": {
+        "sv": "Karaman",
+        "en": "Karaman"
+      },
+      "source": [
+        "re-east-E7"
+      ],
+      "confidence": "hög",
+      "basis": "Karaman's August 1444 peace obligations established Ottoman dependence according to TDV. Do not apply the August dependence or the 1448 acquisition of Korikos at the January start."
+    },
+    {
+      "id": "mamluks",
+      "name": {
+        "sv": "Mamluksultanatet",
+        "en": "Mamluk Sultanate"
+      },
+      "source": [
+        "re-east-E8"
+      ],
+      "confidence": "hög",
+      "basis": "Çakmak ruled as Mamluk sultan in 1438–1453. Dynastic evidence is not a boundary or proof of direct control over every dependent region."
+    },
+    {
+      "id": "aq-qoyunlu",
+      "name": {
+        "sv": "Aq Qoyunlu",
+        "en": "Aq Qoyunlu"
+      },
+      "source": [
+        "re-east-E9"
+      ],
+      "confidence": "medel",
+      "basis": "Iranica documents the confederation and succession conflicts around 1438–1439 and 1452. Do not initialize its later territorial maximum or Uzun Hasan's later conquest."
+    },
+    {
+      "id": "qara-qoyunlu",
+      "name": {
+        "sv": "Qara Qoyunlu",
+        "en": "Qara Qoyunlu"
+      },
+      "source": [
+        "re-east-E10"
+      ],
+      "confidence": "hög",
+      "basis": "The Met records the Qara Qoyunlu under Jahanshah and expansion into Fars and Kirman after Shah Rukh's death in 1447. Fars, Shiraz and Kirman are not automatically Qara Qoyunlu territory in January 1444."
+    },
+    {
+      "id": "tver",
+      "name": {
+        "sv": "Tver",
+        "en": "Tver"
+      },
+      "source": [
+        "re-east-tver"
+      ],
+      "confidence": "hög",
+      "basis": "Tvers furstendöme beläggs före Moskvas annektering 1485; en liten stadsnära proxy används."
+    },
+    {
+      "id": "pskov",
+      "name": {
+        "sv": "Pskov",
+        "en": "Pskov"
+      },
+      "source": [
+        "re-east-pskov"
+      ],
+      "confidence": "medel",
+      "basis": "Pskovs separata medeltida styre beläggs före annekteringen 1510."
+    },
+    {
+      "id": "ryazan",
+      "name": {
+        "sv": "Rjazan",
+        "en": "Ryazan"
+      },
+      "source": [
+        "re-east-ryazan"
+      ],
+      "confidence": "hög",
+      "basis": "Perejaslavl-Rjazanskij var furstendömets huvudort under 1300-talet–1521."
+    },
+    {
+      "id": "yaroslavl",
+      "name": {
+        "sv": "Jaroslavl",
+        "en": "Yaroslavl"
+      },
+      "source": [
+        "re-east-ivan"
+      ],
+      "confidence": "medel",
+      "basis": "Furstendömet annekterades av Ivan III 1463; en stadsnära rest representerar identiteten, inte full självständighet."
+    },
+    {
+      "id": "rostov",
+      "name": {
+        "sv": "Rostov",
+        "en": "Rostov"
+      },
+      "source": [
+        "re-east-ivan"
+      ],
+      "confidence": "medel",
+      "basis": "Furstendömet annekterades enligt VLE 1474; tidigare delade rättigheter förenklas och full furstendömesgräns hävdas inte."
+    },
+    {
+      "id": "candar",
+      "name": {
+        "sv": "Candar",
+        "en": "Candar"
+      },
+      "source": [
+        "re-east-candar"
+      ],
+      "confidence": "hög",
+      "basis": "İsmâil efterträdde sin far 1443; Sinop och Kastamonu är belagda centra."
+    },
+    {
+      "id": "dulkadir",
+      "name": {
+        "sv": "Dulkadir",
+        "en": "Dulkadir"
+      },
+      "source": [
+        "re-east-dulkadir"
+      ],
+      "confidence": "hög",
+      "basis": "Süleyman efterträdde Mehmed 1442. Elbistan är det tidiga maktcentrumet; mamluksk överhöghet betyder inte osmanskt direktägande."
+    },
+    {
+      "id": "ramazan",
+      "name": {
+        "sv": "Ramazan",
+        "en": "Ramazan"
+      },
+      "source": [
+        "re-east-ramazan"
+      ],
+      "confidence": "medel",
+      "basis": "Ramazandynastin är belagd i Adana/Misis under 1439–1440; efter Eylüks död är exakt kontroll och succession otillräckligt utredda."
+    },
+    {
+      "id": "trebizond",
+      "name": {
+        "sv": "Trapezunt",
+        "en": "Trebizond"
+      },
+      "source": [
+        "re-east-anatolia"
+      ],
+      "confidence": "hög",
+      "basis": "Grand Komnenoi-riket dateras 1204–1461; en smal kustregion förenklas, inte senare osmansk provins."
+    },
+    {
+      "id": "byzantium",
+      "name": {
+        "sv": "Bysantinska riket",
+        "en": "Byzantine Empire"
+      },
+      "source": [
+        "re-east-istanbul",
+        "re-east-anatolia"
+      ],
+      "confidence": "hög",
+      "basis": "Konstantinopel kvarstår under bysantinskt styre före 29 maj 1453."
+    },
+    {
+      "id": "morea",
+      "name": {
+        "sv": "Morea",
+        "en": "Morea"
+      },
+      "source": [
+        "re-east-morea"
+      ],
+      "confidence": "hög",
+      "basis": "Mystras var säte för Moreas despotat från 1348 till den osmanska erövringen 1460; separat områdespost utan påstående om full suveränitet."
+    },
+    {
+      "id": "rhodes",
+      "name": {
+        "sv": "Johanniterorden",
+        "en": "Knights Hospitaller"
+      },
+      "source": [
+        "re-east-rhodes"
+      ],
+      "confidence": "hög",
+      "basis": "Johanniterorden innehade Rhodos från 1309 och försvarade staden under 1444; endast Rhodos åskådliggörs."
+    },
+    {
+      "id": "cyprus",
+      "name": {
+        "sv": "Cypern",
+        "en": "Cyprus"
+      },
+      "source": [
+        "re-east-cyprus",
+        "re-east-famagusta"
+      ],
+      "confidence": "medel",
+      "basis": "John II efterträdde Janus 1432; Famagusta stod under genuesiskt styre och skiljs därför från rikets övriga ö."
+    },
+    {
+      "id": "georgia",
+      "name": {
+        "sv": "Georgien",
+        "en": "Georgia"
+      },
+      "source": [
+        "re-east-anatolia"
+      ],
+      "confidence": "medel",
+      "basis": "Museets kronologi daterar det förenade kungariket1330–1491; lokala rättigheter och faktiska kontrollzoner är inte en enda modern statsgräns."
+    },
+    {
+      "id": "timurids",
+      "name": {
+        "sv": "Timuridernas rike",
+        "en": "Timurid realm"
+      },
+      "source": [
+        "re-east-herat",
+        "re-east-E10"
+      ],
+      "confidence": "hög",
+      "basis": "Shah Rukh var överordnad timuridisk härskare till1447, med Herat som säte; prinsars områden förenklas men senare sönderfall föregrips inte."
+    },
+    {
+      "id": "bosnia",
+      "name": {
+        "sv": "Bosnien",
+        "en": "Bosnia"
+      },
+      "source": [
+        "re-east-bosnia"
+      ],
+      "confidence": "medel",
+      "basis": "Stjepan Tomaš regerade1443–1461. Kronland, stormän och osmanska garnisoner får inte sammanfalla med dagens Bosnien-Hercegovina."
+    },
+    {
+      "id": "wallachia",
+      "name": {
+        "sv": "Valakiet",
+        "en": "Wallachia"
+      },
+      "source": [
+        "re-east-wallachia",
+        "re-east-E6"
+      ],
+      "confidence": "medel",
+      "basis": "Eflak/Valakiet kvarstod som separat vojvodskap med växlande beroenden; juni1444-fredens villkor tillämpas inte som januaridata."
+    },
+    {
+      "id": "crimea",
+      "name": {
+        "sv": "Krim",
+        "en": "Crimea"
+      },
+      "source": [
+        "re-east-crimea"
+      ],
+      "confidence": "medel",
+      "basis": "Hacı Giray är belagd genom mynt1441–1442; den fulla territoriella maktbilden1444 är omstridd och lämnas olöst."
+    },
+    {
+      "id": "kazan",
+      "name": {
+        "sv": "Kazan",
+        "en": "Kazan"
+      },
+      "source": [
+        "re-east-kazan"
+      ],
+      "confidence": "medel",
+      "basis": "TDV redovisar grundning1437 respektive1445 som olika uppfattningar; regionägarskap och januarioberoende lämnas olösta."
+    },
+    {
+      "id": "golden-horde",
+      "name": {
+        "sv": "Gyllene horden",
+        "en": "Golden Horde"
+      },
+      "source": [
+        "re-east-anatolia",
+        "re-east-crimea"
+      ],
+      "confidence": "medel",
+      "basis": "Gyllene horden kvarstod som historisk politisk identitet; rivaliserande khaner och framväxande efterföljare lämnar de stora steppgränserna olösta."
+    },
+    {
+      "id": "hasankeyf",
+      "name": {
+        "sv": "Hasankeyf",
+        "en": "Hasankeyf"
+      },
+      "source": [
+        "re-east-E9"
+      ],
+      "confidence": "medel",
+      "basis": "Iranica belägger Aq Qoyunlus erövring av det sista ayyubidiska furstendömet Hisn Kayfa först1462; liten stadsproxy används."
+    }
+  ],
+  "sources": [
+    {
+      "id": "re-east-E1",
+      "title": "Magyar Nemzeti Levéltár: Varna, 10 November 1444",
+      "publisher": "Magyar Nemzeti Levéltár",
+      "url": "https://mnl.gov.hu/a_het_dokumentuma/1444_november_10en_tortent_a_varnai_csata.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-E2",
+      "title": "VLE: Kazimieras Jogailaitis",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/kazimieras-jogailaitis/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-E3",
+      "title": "Moscow Kremlin Museums: Rulers of Russia",
+      "publisher": "Moscow Kremlin Museums",
+      "url": "https://kreml.ru/ru/education/educators/facts/praviteli-rossii",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-E4",
+      "title": "Great Russian Encyclopedia: Novgorod Republic",
+      "publisher": "Great Russian Encyclopedia",
+      "url": "https://bigenc.ru/c/novgorodskaia-respublika-b2e780",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-E5",
+      "title": "Czech National Bank: Jiří z Poděbrad",
+      "publisher": "Česká národní banka",
+      "url": "https://www.cnb.cz/cs/bankovky-a-mince/numizmatika/plan-emise-pametnich-minci-v-letech-20012005/psm-jiri-z-podebrad-soutez/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-E6",
+      "title": "Halil İnalcık, TDV: Murad II",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/murad-ii",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-E7",
+      "title": "Faruk Sümer, TDV: Karamanoğulları",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/karamanogullari",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-E8",
+      "title": "Asri Çubukcu, TDV: Çakmak",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/cakmak-el-melikuz-zahir",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-E9",
+      "title": "Rosemarie Quiring-Zoche, Iranica: Aq Qoyunlu",
+      "publisher": "Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/aq-qoyunlu-confederation/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-E10",
+      "title": "Metropolitan Museum of Art: Iran 1400–1600",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/ht/08/wai",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-smolensk",
+      "title": "Smolensko istorija",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/smolensko-istorija/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-kyiv",
+      "title": "Kijevo istorija",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/kijevo-istorija/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-ruthenia",
+      "title": "Ukrainos santykiai su Lietuva",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/ukrainos-santykiai-su-lietuva/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-tver",
+      "title": "Tverė",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/tvere/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-pskov",
+      "title": "Pskovo istorija",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/pskovo-istorija/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-ryazan",
+      "title": "Riazanė",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/riazane/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-ivan",
+      "title": "Ivanas III: annexation chronology",
+      "publisher": "Visuotinė lietuvių enciklopedija",
+      "url": "https://www.vle.lt/straipsnis/ivanas-iii/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-candar",
+      "title": "Yaşar Yücel: Candaroğulları",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/candarogullari",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-dulkadir",
+      "title": "Refet Yinanç: Dulkadıroğulları",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/dulkadirogullari",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-ramazan",
+      "title": "Faruk Sümer: Ramazanoğulları",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/ramazanogullari",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-anatolia",
+      "title": "Anatolia and the Caucasus, 1400–1600",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/ht/08/waa",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-istanbul",
+      "title": "İstanbul: Byzantine and Ottoman periods",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/istanbul",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-morea",
+      "title": "Archaeological Site of Mystras",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/511",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-rhodes",
+      "title": "Medieval City of Rhodes",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/493",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-famagusta",
+      "title": "Michel Balard: Les mercenaires de Famagouste sous domination génoise au XVe siècle (2015)",
+      "publisher": "Académie des Inscriptions et Belles-Lettres / Persée",
+      "url": "https://www.persee.fr/doc/crai_0065-0536_2015_num_159_3_94859",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-cyprus",
+      "title": "The Exchange of Gifts between Christians and Muslims on Lusignan and Venetian Cyprus 1192–1517 (2023)",
+      "publisher": "Religions, peer-reviewed original research",
+      "url": "https://www.mdpi.com/2077-1444/14/9/1163",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-crimea",
+      "title": "Halil İnalcık: Kırım",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/kirim",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-kazan",
+      "title": "İsmail Türkoğlu: Kazan Hanlığı",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/kazan-hanligi",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-herat",
+      "title": "HERAT iii. History, medieval period",
+      "publisher": "Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/herat-iii/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-bosnia",
+      "title": "Branislav Djurdjev: Bosna-Hersek, historical section",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/bosna-hersek",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-wallachia",
+      "title": "Eflak, medieval chronology",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/eflak",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-serbia",
+      "title": "Sırbistan, medieval history including Hungarian Belgrade",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/sirbistan",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-mamluk-region",
+      "title": "Memlükler (1250–1517): Egypt, Syria and Hejaz",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/memlukler",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-capital-krakow",
+      "title": "Historic Centre of Kraków",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/29/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-capital-buda",
+      "title": "Buda Castle Quarter: medieval royal palace",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/400/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-capital-prague",
+      "title": "History of Prague Castle",
+      "publisher": "Office of the President of the Czech Republic",
+      "url": "https://www.hrad.cz/en/prague-castle-for-visitors/other/history-of-prague-castle-10340",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-capital-vilnius",
+      "title": "Vilnius Historic Centre: political centre of the Grand Duchy",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/541/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-capital-moscow",
+      "title": "Kremlin and Red Square, Moscow: princely residence",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/545/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-capital-novgorod",
+      "title": "Novgorod: historic city republic",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/604/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "re-east-capital-edirne",
+      "title": "Edirne: Murad II period",
+      "publisher": "TDV İslâm Araştırmaları Merkezi",
+      "url": "https://islamansiklopedisi.org.tr/edirne",
+      "reuse": "facts-only-reference"
+    }
+  ]
+}

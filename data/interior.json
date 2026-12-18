@@ -1,0 +1,493 @@
+{
+  "version": 1,
+  "source": "approved-original-phase6-model",
+  "confidence": "låg",
+  "groups": [
+    "nobility",
+    "clergy",
+    "burghers",
+    "rural",
+    "guilds",
+    "administrators"
+  ],
+  "initialInfluence": {
+    "nobility": 24,
+    "clergy": 18,
+    "burghers": 18,
+    "rural": 18,
+    "guilds": 12,
+    "administrators": 10
+  },
+  "initialLoyalty": 50,
+  "privilegeInfluence": 12,
+  "privilegeLoyalty": 15,
+  "centralizationMaximum": 5,
+  "centralizationPower": 120,
+  "centralizationCoins": 2500,
+  "reformCooldownDays": 1826,
+  "placatePower": 20,
+  "placateCoins": 1000,
+  "placatePerDevelopment": 30,
+  "tolerancePower": 50,
+  "faithPower": 100,
+  "faithStability": 1,
+  "acceptCulturePower": 100,
+  "maximumAcceptedCultures": 3,
+  "missionCoins": 2500,
+  "missionPower": 75,
+  "missionMonths": 24,
+  "autonomyPower": 30,
+  "unrestDecay": 0.01,
+  "unrestStability": 0.04,
+  "unrestExhaustion": 0.015,
+  "unrestReligion": 0.05,
+  "unrestCulture": 0.04,
+  "unrestCrisis": 0.12,
+  "unrestCentralization": 0.015,
+  "rebellionThreshold": 40,
+  "rebellionMonthlyChance": 0.08,
+  "rebellionPopulationShare": 0.01,
+  "rebellionMaximumStrength": 6000,
+  "rebellionMinimumStrength": 500,
+  "rebellionVictoryDays": 180,
+  "rebellionCooldownDays": 3650,
+  "rebellionMaximumActive": 12,
+  "loyaltyRecovery": 0.35,
+  "crisisInfluence": 25,
+  "crisisLoyalty": 25,
+  "techBasePower": 90,
+  "techPowerPerLevel": 4,
+  "techBaseCoins": 1000,
+  "techCoinsPerLevel": 250,
+  "techYearsPerLevel": 12,
+  "techAheadFactor": 0.025,
+  "techStabilityFactor": 0.03,
+  "techWealthDiscount": 0.12,
+  "techContactDiscount": 0.02,
+  "techContactMaximum": 5,
+  "traditionPower": 110,
+  "traditionPowerStep": 10,
+  "traditionCoins": 1800,
+  "maximumTraditionGroups": 3,
+  "nationalPower": 120,
+  "nationalCoins": 2000,
+  "privilegePower": 50,
+  "privilegeRevokeLoyalty": 25,
+  "placateLoyalty": 12,
+  "loyaltyEquilibrium": 50,
+  "privilegedEquilibriumBonus": 10,
+  "centralizationLoyaltyFactor": 3,
+  "autonomyStep": 10,
+  "autonomyCalm": 20,
+  "autonomyMaximum": 90,
+  "concessionAutonomy": 20,
+  "concessionCalm": 40,
+  "defeatCalm": 25,
+  "toleranceClergyLoyalty": 5,
+  "faithClergyLoyalty": 15,
+  "missionCalm": 5,
+  "centralizationEffects": {
+    "tax": 0.025,
+    "administration": 0.03
+  },
+  "reformLoyalty": {
+    "nobility": -15,
+    "clergy": -5,
+    "burghers": 5,
+    "rural": -5,
+    "guilds": 5,
+    "administrators": 12
+  },
+  "privilegeEffects": {
+    "nobility": {
+      "manpower": 0.1,
+      "tax": -0.04
+    },
+    "clergy": {
+      "conversion": 0.2,
+      "research": -0.05
+    },
+    "burghers": {
+      "production": 0.12,
+      "tax": -0.03
+    },
+    "rural": {
+      "unrest": 0.025,
+      "tax": -0.03
+    },
+    "guilds": {
+      "production": 0.08,
+      "development": -0.03
+    },
+    "administrators": {
+      "administration": 0.08,
+      "manpower": -0.04
+    }
+  },
+  "governmentEffects": {
+    "feudal-monarchy": {
+      "manpower": 0.05,
+      "tax": -0.02
+    },
+    "merchant-republic": {
+      "production": 0.08,
+      "acceptance": 2
+    },
+    "noble-republic": {
+      "manpower": 0.04,
+      "administration": -0.03
+    },
+    "theocracy": {
+      "conversion": 0.12,
+      "tax": 0.02
+    },
+    "tribal": {
+      "supply": 0.1,
+      "administration": -0.08
+    },
+    "administrative-monarchy": {
+      "administration": 0.12,
+      "tax": 0.04,
+      "manpower": -0.06
+    },
+    "council-republic": {
+      "acceptance": 4,
+      "production": 0.06,
+      "unrest": 0.015,
+      "administration": -0.06
+    }
+  },
+  "politics": {
+    "version": 1,
+    "source": "approved-original-phase10d-model",
+    "cooldownMonths": 24,
+    "centralizeMonths": 6,
+    "privilegeMonths": 3,
+    "backlashFactor": 0.12,
+    "backlashUnrest": 8,
+    "backlashLoyalty": 5,
+    "influenceFactors": {
+      "agriculture": 18,
+      "craft": 18,
+      "trade": 15,
+      "administration": 2.5
+    },
+    "reforms": [
+      {
+        "id": "registers",
+        "axis": "administration",
+        "nameKey": "reform_registers",
+        "descriptionKey": "reform_registers_desc",
+        "coins": 6000,
+        "power": 75,
+        "months": 6,
+        "effects": {
+          "tax": 0.05,
+          "administration": 0.05
+        },
+        "loyalty": {
+          "nobility": -10,
+          "clergy": 0,
+          "burghers": 0,
+          "rural": -5,
+          "guilds": 0,
+          "administrators": 12
+        },
+        "governments": []
+      },
+      {
+        "id": "local-rights",
+        "axis": "administration",
+        "nameKey": "reform_local-rights",
+        "descriptionKey": "reform_local-rights_desc",
+        "coins": 6000,
+        "power": 75,
+        "months": 6,
+        "effects": {
+          "unrest": 0.025,
+          "administration": -0.04
+        },
+        "loyalty": {
+          "nobility": 10,
+          "clergy": 0,
+          "burghers": 0,
+          "rural": 10,
+          "guilds": 0,
+          "administrators": -12
+        },
+        "governments": []
+      },
+      {
+        "id": "estate-council",
+        "axis": "representation",
+        "nameKey": "reform_estate-council",
+        "descriptionKey": "reform_estate-council_desc",
+        "coins": 8000,
+        "power": 85,
+        "months": 9,
+        "effects": {
+          "acceptance": 3,
+          "tax": -0.03
+        },
+        "loyalty": {
+          "nobility": 8,
+          "clergy": 8,
+          "burghers": 0,
+          "rural": 6,
+          "guilds": 0,
+          "administrators": -10
+        },
+        "governments": []
+      },
+      {
+        "id": "civil-offices",
+        "axis": "representation",
+        "nameKey": "reform_civil-offices",
+        "descriptionKey": "reform_civil-offices_desc",
+        "coins": 8000,
+        "power": 85,
+        "months": 9,
+        "effects": {
+          "administration": 0.08,
+          "manpower": -0.03
+        },
+        "loyalty": {
+          "nobility": -12,
+          "clergy": 0,
+          "burghers": 0,
+          "rural": 0,
+          "guilds": 5,
+          "administrators": 15
+        },
+        "governments": []
+      },
+      {
+        "id": "trade-charters",
+        "axis": "economy",
+        "nameKey": "reform_trade-charters",
+        "descriptionKey": "reform_trade-charters_desc",
+        "coins": 8000,
+        "power": 85,
+        "months": 9,
+        "effects": {
+          "trade": 0.12,
+          "production": 0.025
+        },
+        "loyalty": {
+          "nobility": -5,
+          "clergy": 0,
+          "burghers": 14,
+          "rural": 0,
+          "guilds": -8,
+          "administrators": 0
+        },
+        "governments": []
+      },
+      {
+        "id": "guild-statutes",
+        "axis": "economy",
+        "nameKey": "reform_guild-statutes",
+        "descriptionKey": "reform_guild-statutes_desc",
+        "coins": 8000,
+        "power": 85,
+        "months": 9,
+        "effects": {
+          "production": 0.08,
+          "trade": -0.06
+        },
+        "loyalty": {
+          "nobility": 0,
+          "clergy": 0,
+          "burghers": -10,
+          "rural": -4,
+          "guilds": 14,
+          "administrators": 0
+        },
+        "governments": []
+      },
+      {
+        "id": "granaries",
+        "axis": "provision",
+        "nameKey": "reform_granaries",
+        "descriptionKey": "reform_granaries_desc",
+        "coins": 6000,
+        "power": 75,
+        "months": 6,
+        "effects": {
+          "production": 0.03,
+          "unrest": 0.025,
+          "tax": -0.02
+        },
+        "loyalty": {
+          "nobility": 0,
+          "clergy": 5,
+          "burghers": -8,
+          "rural": 12,
+          "guilds": 0,
+          "administrators": 0
+        },
+        "governments": []
+      },
+      {
+        "id": "open-markets",
+        "axis": "provision",
+        "nameKey": "reform_open-markets",
+        "descriptionKey": "reform_open-markets_desc",
+        "coins": 6000,
+        "power": 75,
+        "months": 6,
+        "effects": {
+          "trade": 0.08,
+          "development": 0.05,
+          "unrest": -0.015
+        },
+        "loyalty": {
+          "nobility": 0,
+          "clergy": 0,
+          "burghers": 10,
+          "rural": -10,
+          "guilds": 5,
+          "administrators": 0
+        },
+        "governments": []
+      },
+      {
+        "id": "service-duty",
+        "axis": "recruitment",
+        "nameKey": "reform_service-duty",
+        "descriptionKey": "reform_service-duty_desc",
+        "coins": 10000,
+        "power": 100,
+        "months": 12,
+        "effects": {
+          "manpower": 0.1,
+          "supply": -0.04
+        },
+        "loyalty": {
+          "nobility": 10,
+          "clergy": 0,
+          "burghers": 0,
+          "rural": -12,
+          "guilds": 0,
+          "administrators": 5
+        },
+        "governments": []
+      },
+      {
+        "id": "local-levies",
+        "axis": "recruitment",
+        "nameKey": "reform_local-levies",
+        "descriptionKey": "reform_local-levies_desc",
+        "coins": 10000,
+        "power": 100,
+        "months": 12,
+        "effects": {
+          "supply": 0.1,
+          "combat": -0.025
+        },
+        "loyalty": {
+          "nobility": -10,
+          "clergy": 0,
+          "burghers": 0,
+          "rural": 10,
+          "guilds": 0,
+          "administrators": -5
+        },
+        "governments": []
+      },
+      {
+        "id": "church-council",
+        "axis": "institutions",
+        "nameKey": "reform_church-council",
+        "descriptionKey": "reform_church-council_desc",
+        "coins": 8000,
+        "power": 85,
+        "months": 9,
+        "effects": {
+          "conversion": 0.12,
+          "research": -0.04
+        },
+        "loyalty": {
+          "nobility": 0,
+          "clergy": 14,
+          "burghers": 0,
+          "rural": 0,
+          "guilds": 0,
+          "administrators": -10
+        },
+        "governments": []
+      },
+      {
+        "id": "civil-oversight",
+        "axis": "institutions",
+        "nameKey": "reform_civil-oversight",
+        "descriptionKey": "reform_civil-oversight_desc",
+        "coins": 8000,
+        "power": 85,
+        "months": 9,
+        "effects": {
+          "research": 0.05,
+          "conversion": -0.08
+        },
+        "loyalty": {
+          "nobility": 0,
+          "clergy": -14,
+          "burghers": 0,
+          "rural": 0,
+          "guilds": 5,
+          "administrators": 12
+        },
+        "governments": []
+      }
+    ],
+    "forms": [
+      {
+        "id": "administrative-monarchy",
+        "nameKey": "administrative-monarchy",
+        "descriptionKey": "government_administrative_desc",
+        "coins": 20000,
+        "power": 150,
+        "months": 18,
+        "from": [
+          "feudal-monarchy",
+          "tribal"
+        ],
+        "centralization": 2,
+        "representation": false,
+        "loyalty": {
+          "nobility": -15,
+          "clergy": -5,
+          "burghers": 0,
+          "rural": 0,
+          "guilds": 5,
+          "administrators": 20
+        }
+      },
+      {
+        "id": "council-republic",
+        "nameKey": "council-republic",
+        "descriptionKey": "government_council_desc",
+        "coins": 20000,
+        "power": 150,
+        "months": 18,
+        "from": [
+          "merchant-republic",
+          "noble-republic",
+          "feudal-monarchy",
+          "theocracy",
+          "tribal"
+        ],
+        "centralization": 0,
+        "representation": true,
+        "loyalty": {
+          "nobility": -15,
+          "clergy": -10,
+          "burghers": 12,
+          "rural": 8,
+          "guilds": 12,
+          "administrators": -5
+        }
+      }
+    ]
+  }
+}

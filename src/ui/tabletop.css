@@ -1,0 +1,187 @@
+/* Fas 3: kartbordet. Kartan fyller ytan under menyraden; riket/provinsen och översikten ligger i lådor ovanpå.
+   Läggs efter styles.css och skriver bara över skärmens upplägg. Under 741 px gäller den staplade mobilvyn. */
+@media (min-width: 741px) {
+  .atlas-main {
+    position: relative; display: block; flex: 1; min-height: 0; overflow: hidden; padding: 0;
+    --drawer-left: 384px; --drawer-right: 430px; --drawer-gap: 12px;
+  }
+  .atlas-main > .atlas-stage {
+    position: absolute; inset: 0; margin: 0; min-height: 0; height: auto; border: 0; border-radius: 0;
+    background: #2b2116; box-shadow: none;
+  }
+  .atlas-main > .atlas-stage .map-canvas { position: absolute; inset: 0; height: auto; border: 0; }
+
+  .atlas-sidebar, .atlas-workspace {
+    position: absolute; top: var(--drawer-gap); bottom: var(--drawer-gap); z-index: 20;
+    overflow-y: auto; overscroll-behavior: contain;
+    background: linear-gradient(180deg, #14242fee, #102029f2); backdrop-filter: blur(3px);
+    border: 1px solid #a68f5570; box-shadow: 0 18px 50px #0007, inset 0 0 0 1px #00000040;
+    transition: transform 0.28s cubic-bezier(.2, .7, .2, 1), opacity 0.2s;
+  }
+  .atlas-sidebar { left: var(--drawer-gap); width: var(--drawer-left); padding: 18px 20px; }
+  .atlas-workspace { right: var(--drawer-gap); width: var(--drawer-right); padding: 16px 18px; min-height: 0; }
+  .atlas-main.left-closed .atlas-sidebar { transform: translateX(calc(-100% - 2 * var(--drawer-gap))); opacity: 0; pointer-events: none; }
+  .atlas-main.right-closed .atlas-workspace { transform: translateX(calc(100% + 2 * var(--drawer-gap))); opacity: 0; pointer-events: none; }
+
+  /* Lådornas knappar sitter på kartans kant och flyttar med lådan. */
+  .drawer-toggle {
+    position: absolute; top: calc(var(--drawer-gap) + 4px); z-index: 25; min-height: 34px; padding: 6px 12px;
+    background: #102029f0; color: #e3cf9f; border: 1px solid #a68f5580; font: 12px system-ui, sans-serif; cursor: pointer;
+    transition: left 0.28s cubic-bezier(.2, .7, .2, 1), right 0.28s cubic-bezier(.2, .7, .2, 1);
+  }
+  .drawer-toggle:hover { color: #ffe4ad; border-color: #e3bc72; }
+  .drawer-left { left: var(--drawer-gap); }
+  .left-open .drawer-left { left: calc(var(--drawer-left) + 2 * var(--drawer-gap) + 2px); }
+  .drawer-right { right: var(--drawer-gap); }
+  .right-open .drawer-right { right: calc(var(--drawer-right) + 2 * var(--drawer-gap) + 2px); }
+
+  /* Kartans egna verktyg flyttar in mellan lådorna. */
+  .atlas-stage .map-tools { left: var(--drawer-gap); top: calc(var(--drawer-gap) + 46px); bottom: auto; }
+  .left-open .atlas-stage .map-tools { left: calc(var(--drawer-left) + 2 * var(--drawer-gap) + 2px); }
+  .atlas-stage .map-mode-bar { left: 50%; transform: translateX(-50%); max-width: calc(100% - var(--drawer-left) - var(--drawer-right) - 60px); overflow-x: auto; }
+  .left-closed.right-closed .atlas-stage .map-mode-bar { max-width: calc(100% - 300px); }
+  .atlas-stage .map-mode-bar button { padding: 7px 10px; font-size: 12px; }
+  .atlas-stage .place-search { top: calc(var(--drawer-gap) + 46px); right: var(--drawer-gap); }
+  .right-open .atlas-stage .place-search { right: calc(var(--drawer-right) + 2 * var(--drawer-gap) + 2px); }
+  .atlas-stage .atlas-legend { left: auto; bottom: auto; right: var(--drawer-gap); top: calc(var(--drawer-gap) + 100px); }
+  .right-open .atlas-stage .atlas-legend { right: calc(var(--drawer-right) + 2 * var(--drawer-gap) + 2px); }
+  .atlas-stage .map-mode-bar { bottom: 18px; }
+  .atlas-stage .map-hover { top: auto; bottom: 78px; left: 50%; transform: translateX(-50%); }
+  .left-closed .atlas-stage .map-hover, .right-closed .atlas-stage .map-hover { max-width: 40vw; }
+  .atlas-stage .map-context { display: none; }
+  .atlas-stage .trade-route-close { position: absolute; top: calc(var(--drawer-gap) + 4px); bottom: auto; left: 50%; right: auto; transform: translateX(-50%); z-index: 6; }
+  .atlas-stage .atlas-compass { display: none; }
+  .atlas-workspace .atlas-sheet-heading { display: none; }
+
+  /* Översiktens kort får plats i en smal låda. */
+  .atlas-workspace .desk-decisions, .atlas-workspace .realm-secondary-actions { grid-template-columns: 1fr; gap: 8px; }
+  .atlas-workspace .situation-cards { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  .atlas-workspace .realm-desk { padding: 0; border: 0; background: none; }
+
+  /* Menyraderna ligger över lådorna, så att deras utfällda menyer (spara, övning) går att nå. */
+  .atlas-topbar { position: relative; z-index: 60; }
+  .game-hud { position: relative; z-index: 50; }
+  .demo-help-bar { position: relative; z-index: 40; }
+
+  /* Kompakt menyrad: mer av skärmen åt kartan. */
+  .atlas-topbar { min-height: 0; padding: 7px 20px; }
+  .atlas-brand > svg { width: 34px; height: 34px; }
+  .atlas-brand .brand-name { font-size: 28px; }
+  .atlas-brand .brand-tagline { display: none; }
+  .atlas-top-metrics .atlas-date { font-size: 21px; }
+  .topbar-actions button, .topbar-actions select { min-height: 34px; padding: 6px 12px; }
+  .game-hud { padding: 6px 20px; }
+  .demo-help-bar { padding: 3px 20px; min-height: 0; font-size: 11px; }
+  .demo-help-bar button { min-height: 26px; padding: 2px 8px; }
+}
+
+/* Smala fönster: lådorna blir staplade avsnitt under en hög karta. */
+@media (min-width: 741px) and (max-width: 1100px) {
+  .atlas-main { --drawer-left: 320px; --drawer-right: 340px; }
+}
+@media (max-width: 740px) {
+  .drawer-toggle { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-sidebar, .atlas-workspace, .drawer-toggle { transition: none; }
+}
+
+/* Fas 4: rikets mål överst i översikten. */
+.realm-goals { margin: 0 0 16px; padding: 14px 16px 12px; border: 1px solid #c0a36566; background: linear-gradient(160deg, #233c45, #172e3a); }
+.realm-goals header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; color: #cdb98b; font: 11px system-ui, sans-serif; }
+.realm-goals ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.realm-goals li { padding: 10px 0 0; border-top: 1px solid #a68f5530; }
+.realm-goals li:first-child { border-top: 0; padding-top: 2px; }
+.realm-goals .goal-text strong { display: block; font: 17px/1.25 Georgia, serif; font-weight: 400; color: #f0dfba; }
+.realm-goals .goal-text p { margin: 3px 0 7px; font: 12px/1.45 system-ui, sans-serif; color: #c9c1aa; }
+.realm-goals .goal-progress { height: 5px; background: #0d1d26; border: 1px solid #a68f5544; }
+.realm-goals .goal-progress i { display: block; height: 100%; background: linear-gradient(90deg, #a77b3c, #e3bc72); transition: width .4s; }
+.realm-goals .goal-footer { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 6px; font: 11px system-ui, sans-serif; color: #b9ad8d; }
+.realm-goals .goal-reward { color: #e3c682; }
+.realm-goals .goal-footer button { margin-left: auto; min-height: 28px; padding: 3px 10px; font-size: 11px; }
+.realm-goals .goal-more { margin-top: 8px; min-height: 28px; padding: 2px 10px; font-size: 12px; }
+.realm-goals .goal-done { margin-top: 10px; font: 12px system-ui, sans-serif; color: #b9ad8d; }
+.realm-goals .goal-done ul { margin: 6px 0 0; padding-left: 4px; list-style: none; }
+
+/* Fas 4: notiser på kartans kant, mellan lådorna längst ned till vänster. */
+.map-notices { display: flex; flex-direction: column; gap: 8px; width: min(360px, calc(100% - 24px)); margin: 10px 12px; }
+@media (min-width: 741px) {
+  .map-notices { position: absolute; z-index: 30; top: calc(var(--drawer-gap) + 122px); left: var(--drawer-gap); margin: 0; transition: left 0.28s cubic-bezier(.2, .7, .2, 1); }
+  .left-open .map-notices { left: calc(var(--drawer-left) + 2 * var(--drawer-gap) + 2px); }
+}
+.map-notice { display: flex; align-items: stretch; background: linear-gradient(110deg, #1d3640f5, #122631f5); border: 1px solid #a68f5577; border-left: 3px solid #b99a5e; box-shadow: 0 8px 26px #0008; animation: notice-in 0.32s cubic-bezier(.2, .7, .2, 1); }
+.map-notice.is-important { border-left-color: #cf6b4c; background: linear-gradient(110deg, #46282af5, #1d2630f5); }
+.notice-goal { border-left-color: #e2bf6e; }
+.notice-battleWon, .notice-siegeWon, .notice-provinceGained, .notice-peace { border-left-color: #8fb17e; }
+.notice-battleLost, .notice-siegeLost, .notice-provinceLost { border-left-color: #c9845c; }
+.map-notice-main { flex: 1; display: flex; gap: 11px; align-items: center; text-align: left; padding: 9px 12px; background: none; border: 0; color: #ead8ae; cursor: pointer; min-height: 44px; }
+.map-notice-main:disabled { cursor: default; }
+.map-notice-main:hover:not(:disabled) strong { color: #ffe6b0; }
+.map-notice-mark { font: 21px Georgia, serif; color: #dcb873; width: 24px; text-align: center; }
+.is-important .map-notice-mark { color: #f08d68; }
+.map-notice-main small { display: block; font: 9px/1.5 system-ui, sans-serif; letter-spacing: .6px; color: #a9b8b2; text-transform: uppercase; }
+.map-notice-main strong { display: block; font: 15px/1.35 Georgia, serif; font-weight: 400; }
+.map-notice-main em { display: block; font: 10px/1.5 system-ui, sans-serif; font-style: normal; color: #cfb27a; }
+.map-notice-close { background: none; border: 0; color: #b9a983; font-size: 20px; width: 40px; cursor: pointer; }
+.map-notice-close:hover { color: #ffe1a5; }
+.map-notice-more { align-self: flex-start; background: #102029e8; border: 1px solid #a68f5566; color: #d8c495; font: 11px system-ui, sans-serif; padding: 6px 10px; cursor: pointer; }
+.map-notices :focus-visible { outline: 2px solid #e0bf76; outline-offset: 2px; }
+@keyframes notice-in { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .map-notice { animation: none; } }
+
+/* Fas 4: rikets flikar med det viktigaste först. */
+.country-tabs .tab-more { color: #d6bd84; border: 1px dashed #b5945655; }
+.country-tabs .tab-more[aria-expanded="true"] { border-style: solid; }
+.country-tabs .tab-attention { color: #ffe0a0; border-color: #e0b56a99; box-shadow: 0 0 0 1px #e0b56a44, 0 0 12px #e0b56a33; }
+.country-tabs:not(.is-expanded) { display: flex; }
+.country-tabs:not(.is-expanded) button { flex: 1 1 0; padding-left: 2px; padding-right: 2px; }
+.country-tabs:not(.is-expanded) .tab-more { flex: 0 0 auto; padding: 9px 10px; }
+
+/* Fas 6: ljus över kartbordet. Varmt ljus uppifrån vänster och en mjuk mörk kant, som ett gammalt kartblad under en lampa. */
+.atlas-stage .map-canvas::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 120% 95% at 38% 32%, #fff3d612 0%, transparent 45%, #2b180826 78%, #1e10055c 100%),
+    linear-gradient(180deg, #1a0e0418 0%, transparent 14%);
+  box-shadow: inset 0 0 70px #1b0e0545;
+}
+
+/* Fas 6: riksvapen. Vapen utan egen bakgrund (Sverige, Venedig) får sitt fält i en sköld. */
+.realm-arms { display: inline-grid; place-items: center; width: 30px; height: 34px; flex-shrink: 0; filter: drop-shadow(0 2px 2px #0006); }
+.realm-arms.is-large { width: 46px; height: 52px; }
+.realm-arms img { width: 100%; height: 100%; object-fit: contain; }
+.realm-arms.has-field { background: var(--arms-field); clip-path: path('M0 0 H46 V26 Q46 44 23 52 Q0 44 0 26 Z'); }
+.realm-arms.has-field:not(.is-large) { clip-path: path('M0 0 H30 V17 Q30 29 15 34 Q0 29 0 17 Z'); }
+.realm-arms.has-field img { width: 76%; height: 76%; margin-top: -8%; }
+
+/* Fas 6: startmenyn. Rymmer sig på en vanlig skärm, riksvapen under mottot och en bild som andas långsamt. */
+@media (min-width: 741px) {
+  .campaign-menu .menu-content { padding-top: clamp(28px, 5vh, 65px); padding-bottom: clamp(20px, 3vh, 40px); }
+  .campaign-menu .menu-seal { margin: clamp(12px, 2.5vh, 35px) 0 2px; font-size: 40px; }
+  .campaign-menu .menu-content h1 { font-size: clamp(58px, min(7vw, 11vh), 112px); margin-bottom: 8px; }
+  .campaign-menu .menu-motto { margin: 0; }
+  .campaign-menu .menu-rule { margin: clamp(12px, 2vh, 24px) 0; }
+  .campaign-menu .menu-content nav { gap: 2px; }
+  .campaign-menu .menu-content nav > button { padding: clamp(7px, 1.2vh, 13px) 16px; min-height: 40px; }
+  .campaign-menu .menu-content nav > button.menu-primary { padding: clamp(11px, 1.8vh, 17px) 20px; margin-bottom: 6px; }
+  .campaign-menu .menu-demo-edition { margin-top: 12px; }
+}
+.menu-arms { display: flex; gap: 9px; margin: 16px 0 0; opacity: .92; }
+.menu-arms .realm-arms, .menu-arms .own-flag { width: 24px; height: 28px; }
+.menu-arms .realm-arms.has-field { clip-path: path('M0 0 H24 V14 Q24 23 12 28 Q0 23 0 14 Z'); }
+.menu-content nav > button.menu-continue { display: flex; align-items: center; gap: 14px; }
+.menu-content nav > button.menu-continue .realm-arms { width: 34px; height: 39px; }
+.menu-content nav > button.menu-continue .realm-arms.has-field { clip-path: path('M0 0 H34 V20 Q34 33 17 39 Q0 33 0 20 Z'); }
+.menu-content nav > button.menu-continue .menu-continue-text { display: block; margin: 0; font: inherit; color: inherit; letter-spacing: 0; }
+.menu-content nav > button.menu-continue .menu-continue-text > span { display: block; }
+.menu-art { animation: menu-breathe 48s ease-in-out infinite alternate; transform-origin: 70% 45%; }
+@keyframes menu-breathe { from { transform: scale(1); } to { transform: scale(1.06) translateX(-1%); } }
+@media (prefers-reduced-motion: reduce) { .menu-art { animation: none; } }
+.menu-credits h3 { font: 19px Georgia, serif; color: #d7c49a; margin: 22px 0 6px; font-weight: 400; }
+.menu-credits ul { margin: 0; padding-left: 18px; font: 12px/1.75 system-ui, sans-serif; color: #b4c3bf; }
+.menu-credits a { color: #dcc18b; }
+.menu-credits-arms { max-height: 34vh; overflow: auto; }
+.menu-content nav > .menu-links { display: flex; flex-wrap: nowrap; gap: 4px 16px; white-space: nowrap; margin-top: 10px; padding-left: 16px; }
+.menu-content nav > .menu-links > button { background: none; border: 0; border-bottom: 1px solid transparent; padding: 6px 0; min-height: 32px; font: 12px system-ui, sans-serif; color: #b8aa87; cursor: pointer; }
+.menu-content nav > .menu-links > button:hover:enabled { color: #ffe1a5; border-bottom-color: #b8aa8766; }
+.menu-content nav > .menu-links > button span { display: inline; margin-left: 8px; color: inherit; }

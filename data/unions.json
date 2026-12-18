@@ -1,0 +1,20 @@
+[
+  {
+    "id": "kalmar-union",
+    "name": {
+      "sv": "Kalmarunionen",
+      "en": "Kalmar Union"
+    },
+    "members": [
+      "denmark",
+      "sweden",
+      "norway"
+    ],
+    "source": [
+      "central:lex-kalmar",
+      "central:lex-christopher"
+    ],
+    "confidence": "hög",
+    "asOf": "1444-01-01"
+  }
+]

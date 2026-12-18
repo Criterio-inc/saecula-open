@@ -1,0 +1,1223 @@
+{
+  "rulers": [
+    {
+      "id": "christopher-bavaria",
+      "name": {
+        "sv": "Kristofer av Bayern",
+        "en": "Christopher of Bavaria"
+      },
+      "birthDate": null,
+      "birthYear": 1416,
+      "dynasty": "Wittelsbach",
+      "source": [
+        "rulers-central-kristoffer",
+        "rulers-central-kristoffer-dob"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kung i Danmark från 1440, Sverige från 1441 och Norge från 1442; samma person skall användas i alla tre landposter.",
+        "Dansk Biografisk Leksikon anger födelsedagen 26 februari med frågetecken. Endast födelseåret registreras säkert; exakt datum är null.",
+        "Källan beskriver Wittelsbach/Pfalz-Neumarkt-bakgrunden. Inget härskarbetyg eller framtida dödsdatum ingår."
+      ]
+    },
+    {
+      "id": "ladislaus-posthumous",
+      "name": {
+        "sv": "Ladislaus Postumus",
+        "en": "Ladislaus the Posthumous"
+      },
+      "birthDate": "1440-02-22",
+      "birthYear": 1440,
+      "dynasty": "Habsburg",
+      "source": [
+        "rulers-central-ladislaus",
+        "rulers-central-guardian"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Nominell hertig av Österrike från födelsen; personligen styrande först 1452.",
+        "Minderårig vid starten och under Friedrichs förmyndarskap. Ungerska och böhmiska krontitlar innebär inte verifierad kontroll över båda rikena den 1 januari 1444."
+      ]
+    },
+    {
+      "id": "frederick-habsburg",
+      "name": {
+        "sv": "Friedrich av Habsburg",
+        "en": "Frederick of Habsburg"
+      },
+      "birthDate": "1415-09-21",
+      "birthYear": 1415,
+      "dynasty": "Habsburg",
+      "source": [
+        "rulers-central-frederick",
+        "rulers-central-habsburg-lands",
+        "rulers-central-guardian"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertig i Steiermark som Friedrich V och romersk-tysk kung vid startdatumet. Kejsarkröningen sker först 1452; visningsnamnet undviker en förtidig kejsartitel.",
+        "Förmyndare för Ladislaus och den minderårige Sigismund av Tyrolen; själv härskare över inre habsburgska arvländer.",
+        "Olika ordningstal hör till olika titlar. Person-ID är därför neutralt i förhållande till III/IV/V."
+      ]
+    },
+    {
+      "id": "francesco-foscari",
+      "name": {
+        "sv": "Francesco Foscari",
+        "en": "Francesco Foscari"
+      },
+      "birthDate": "1373-06-19",
+      "birthYear": 1373,
+      "dynasty": null,
+      "source": [
+        "rulers-central-foscari"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Född 19 juni 1373 i Venedig enligt den biografiska artikeln; vald till doge 15 april 1423.",
+        "Doge vid startdatumet. Foscari är en släkt, men det valda dogeämbetet är inte en ärftlig monarkisk dynasti; dynasty lämnas null."
+      ]
+    },
+    {
+      "id": "raffaele-adorno",
+      "name": {
+        "sv": "Raffaele Adorno",
+        "en": "Raffaele Adorno"
+      },
+      "birthDate": null,
+      "birthYear": 1375,
+      "dynasty": null,
+      "source": [
+        "rulers-central-adorno"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Född 1375 enligt Treccani; ingen månad eller dag beläggs i den lästa artikeln.",
+        "Vald till doge 28 januari 1443 och kvarstår genom startdatumet.",
+        "Adorno betecknar familjen; dogeämbetet är inte ärftlig monarki. Ingen framtida ämbetstid eller dödsdag tvingas in i simuleringen."
+      ]
+    },
+    {
+      "id": "frederick-ii-brandenburg",
+      "name": {
+        "sv": "Friedrich II av Brandenburg",
+        "en": "Frederick II of Brandenburg"
+      },
+      "birthDate": "1413-11-19",
+      "birthYear": 1413,
+      "dynasty": "Hohenzollern",
+      "source": [
+        "rulers-central-brandenburg"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kurfurste sedan 1440 efter faderns död; född 19 november 1413 enligt NDB.",
+        "Källan beskriver inledningsvis gemensam regering med den yngre brodern Friedrich. Denna samregering är inte ett minderårighetsförmyndarskap.",
+        "1447 års delning, 1445 års lokala förvärv och 1455 års Neumarkförvärv tidigareläggs inte."
+      ]
+    },
+    {
+      "id": "filippo-maria-visconti",
+      "name": {
+        "sv": "Filippo Maria Visconti",
+        "en": "Filippo Maria Visconti"
+      },
+      "birthDate": null,
+      "birthYear": 1392,
+      "dynasty": "Visconti",
+      "source": [
+        "rulers-central-milan-archive",
+        "rulers-central-milan-biography"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Hertig av Milano sedan 1412.",
+        "Källorna är oense om födelsedagen: arkivregistret anger 23 september, Treccani 3 september. Födelseåret 1392 bevaras; exakt datum är null."
+      ]
+    },
+    {
+      "id": "leonello-este",
+      "name": {
+        "sv": "Leonello d’Este",
+        "en": "Leonello d’Este"
+      },
+      "birthDate": "1407-09-21",
+      "birthYear": 1407,
+      "dynasty": "Este",
+      "source": [
+        "rulers-central-ferrara"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Acclamerad som herre över Ferrara, Modena och Reggio 28 december 1441."
+      ]
+    },
+    {
+      "id": "gianfrancesco-gonzaga",
+      "name": {
+        "sv": "Gianfrancesco I Gonzaga",
+        "en": "Gianfrancesco I Gonzaga"
+      },
+      "birthDate": null,
+      "birthYear": 1395,
+      "dynasty": "Gonzaga",
+      "source": [
+        "rulers-central-mantua"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Född i juni 1395; ingen säker dag anges.",
+        "Härskare sedan 1407, markgreve sedan 1433. Ludovico efterträder först senare under 1444."
+      ]
+    },
+    {
+      "id": "louis-savoy",
+      "name": {
+        "sv": "Ludovico av Savojen",
+        "en": "Louis of Savoy"
+      },
+      "birthDate": null,
+      "birthYear": 1413,
+      "dynasty": "Savoy",
+      "source": [
+        "rulers-central-savoy"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Ducal titel och regering övertagna 6 januari 1440 efter Amedeo VIII:s abdikation.",
+        "Källan belägger födelseåret 1413, ingen bestämd födelsedag."
+      ]
+    },
+    {
+      "id": "oddantonio-montefeltro",
+      "name": {
+        "sv": "Oddantonio da Montefeltro",
+        "en": "Oddantonio da Montefeltro"
+      },
+      "birthDate": "1427-01-18",
+      "birthYear": 1427,
+      "dynasty": "Montefeltro",
+      "source": [
+        "rulers-central-urbino"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Publikationens tryckta sida 83 anger födelsen 18 januari 1427; notapparaten förklarar omräkning av senesisk årsstil.",
+        "Tillträder under 1443 och är januaristartens unge hertig, före Federico."
+      ]
+    },
+    {
+      "id": "eugene-iv",
+      "name": {
+        "sv": "Eugenius IV",
+        "en": "Eugene IV"
+      },
+      "birthDate": null,
+      "birthYear": 1383,
+      "dynasty": null,
+      "source": [
+        "rulers-central-papal-states"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Gabriele Condulmer, vald till påve 3 mars 1431; födelseåret 1383 enligt DBI.",
+        "Påveämbetet är inte en ärftlig Condulmerdynasti."
+      ]
+    },
+    {
+      "id": "albrecht-iii-bavaria",
+      "name": {
+        "sv": "Albrecht III av Bayern-München",
+        "en": "Albert III of Bavaria-Munich"
+      },
+      "birthDate": "1401-03-27",
+      "birthYear": 1401,
+      "dynasty": "Wittelsbach",
+      "source": [
+        "rulers-central-munich"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertig av Bayern-München sedan 1438."
+      ]
+    },
+    {
+      "id": "heinrich-xvi-bavaria",
+      "name": {
+        "sv": "Heinrich XVI av Bayern-Landshut",
+        "en": "Henry XVI of Bavaria-Landshut"
+      },
+      "birthDate": null,
+      "birthYear": 1386,
+      "dynasty": "Wittelsbach",
+      "source": [
+        "rulers-central-landshut"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Hertig sedan 1393, självständig regering sedan 1404; endast födelseåret beläggs.",
+        "Ingolstads arv 1447 räknas inte som startterritorium."
+      ]
+    },
+    {
+      "id": "frederick-ii-saxony",
+      "name": {
+        "sv": "Friedrich II av Sachsen",
+        "en": "Frederick II of Saxony"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": "Wettin",
+      "source": [
+        "rulers-central-saxony"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kurfurste sedan 1428.",
+        "NDB anger 22 augusti 1412; äldre ADB på samma sida anger 1411. Både datum och år lämnas null enligt godkänt beslut att historiska motsägelser förblir olösta."
+      ]
+    },
+    {
+      "id": "ludwig-iv-palatinate",
+      "name": {
+        "sv": "Ludwig IV av Pfalz",
+        "en": "Louis IV of the Palatinate"
+      },
+      "birthDate": "1424-01-01",
+      "birthYear": 1424,
+      "dynasty": "Wittelsbach",
+      "source": [
+        "rulers-central-palatinate"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Födelsedagen 1 januari 1424 finns uttryckligen i ADB, inte som utfyllnad av okänt datum.",
+        "Egen kurfurstlig regering från början av 1442. Otto av Mosbachs tidigare förmyndarskap har upphört."
+      ]
+    },
+    {
+      "id": "ludwig-i-hesse",
+      "name": {
+        "sv": "Ludwig I av Hessen",
+        "en": "Louis I of Hesse"
+      },
+      "birthDate": "1402-02-06",
+      "birthYear": 1402,
+      "dynasty": "Brabant (Hessen)",
+      "source": [
+        "rulers-central-hesse"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Landgreve sedan 1413; vuxen vid starten."
+      ]
+    },
+    {
+      "id": "jakob-i-baden",
+      "name": {
+        "sv": "Jakob I av Baden",
+        "en": "James I of Baden"
+      },
+      "birthDate": "1407-03-15",
+      "birthYear": 1407,
+      "dynasty": "Baden",
+      "source": [
+        "rulers-central-baden"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Markgreve efter faderns död 1431."
+      ]
+    },
+    {
+      "id": "ulrich-v-wurttemberg",
+      "name": {
+        "sv": "Ulrich V av Württemberg",
+        "en": "Ulrich V of Württemberg"
+      },
+      "birthDate": null,
+      "birthYear": 1413,
+      "dynasty": "Württemberg",
+      "source": [
+        "rulers-central-wurttemberg"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Graf i Stuttgarterdelen efter den slutliga delningen 1442.",
+        "Födelseåret anges men ingen bestämd dag. Moderns förmyndarskap från 1419 fortsätter inte som regentpost 1444."
+      ]
+    },
+    {
+      "id": "ludwig-i-wurttemberg",
+      "name": {
+        "sv": "Ludwig I av Württemberg",
+        "en": "Louis I of Württemberg"
+      },
+      "birthDate": null,
+      "birthYear": 1412,
+      "dynasty": "Württemberg",
+      "source": [
+        "rulers-central-wurttemberg"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Ludwig, Ulrichs äldre bror, har Urachdelen efter delningen 1442. NDB:s genealogiska avsnitt belägger födelseåret 1412."
+      ]
+    },
+    {
+      "id": "albrecht-achilles",
+      "name": {
+        "sv": "Albrecht Achilles",
+        "en": "Albert Achilles"
+      },
+      "birthDate": "1414-11-09",
+      "birthYear": 1414,
+      "dynasty": "Hohenzollern",
+      "source": [
+        "rulers-central-ansbach",
+        "rulers-central-franconian-zollern"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Regerar i Ansbachs fränkiska Unterland sedan faderns fördelning 1437 och regeringstillträdet 1440."
+      ]
+    },
+    {
+      "id": "johann-alchemist",
+      "name": {
+        "sv": "Johann alkemisten",
+        "en": "John the Alchemist"
+      },
+      "birthDate": null,
+      "birthYear": 1406,
+      "dynasty": "Hohenzollern",
+      "source": [
+        "rulers-central-franconian-zollern"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Markgreve av Kulmbach-Bayreuth från 1437. Tabellen belägger födelseåret 1406, ingen dag."
+      ]
+    },
+    {
+      "id": "dietrich-erbach",
+      "name": {
+        "sv": "Dietrich Schenk von Erbach",
+        "en": "Dietrich Schenk von Erbach"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "rulers-central-mainz"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kurfurste-ärkebiskop sedan 1434. Födelsen anges omkring 1395; exakt födelseår lämnas null.",
+        "Schenk von Erbach betecknar släktbakgrund; kyrkoämbetet registreras inte som ärftlig dynasti."
+      ]
+    },
+    {
+      "id": "jakob-sierck",
+      "name": {
+        "sv": "Jakob I von Sierck",
+        "en": "James I of Sierck"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "rulers-central-trier"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Kurfurste-ärkebiskop av Trier sedan 1439. NDB anger inget födelsedatum eller födelseår."
+      ]
+    },
+    {
+      "id": "dietrich-moers",
+      "name": {
+        "sv": "Dietrich II von Moers",
+        "en": "Dietrich II of Moers"
+      },
+      "birthDate": null,
+      "birthYear": null,
+      "dynasty": null,
+      "source": [
+        "rulers-central-cologne"
+      ],
+      "confidence": "hög",
+      "notes": [
+        "Ärkebiskop sedan 1414. Den lästa biografin ger inget säkert födelseår; ADB anger uttryckligen att födelseåret är okänt."
+      ]
+    }
+  ],
+  "governments": [
+    {
+      "countryId": "sweden",
+      "rulerId": "christopher-bavaria",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-kristoffer",
+        "rulers-central-kristoffer-dob"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Samma unionskung men separat rike och rikets eget råd.",
+        "feudal-monarchy är en grov spelkategori för medeltida kungamakt; den belägger inte identiska läns-, val- eller rådssystem i de tre rikena.",
+        "Inget separat förmyndarskap är belagt vid startdatumet."
+      ]
+    },
+    {
+      "countryId": "denmark",
+      "rulerId": "christopher-bavaria",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-kristoffer",
+        "rulers-central-kristoffer-dob"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Samma unionskung men separat rike och rikets eget råd.",
+        "feudal-monarchy är en grov spelkategori för medeltida kungamakt; den belägger inte identiska läns-, val- eller rådssystem i de tre rikena.",
+        "Inget separat förmyndarskap är belagt vid startdatumet."
+      ]
+    },
+    {
+      "countryId": "norway",
+      "rulerId": "christopher-bavaria",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-kristoffer",
+        "rulers-central-kristoffer-dob"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Samma unionskung men separat rike och rikets eget råd.",
+        "feudal-monarchy är en grov spelkategori för medeltida kungamakt; den belägger inte identiska läns-, val- eller rådssystem i de tre rikena.",
+        "Inget separat förmyndarskap är belagt vid startdatumet."
+      ]
+    },
+    {
+      "countryId": "austria",
+      "rulerId": "ladislaus-posthumous",
+      "regentId": "frederick-habsburg",
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-ladislaus",
+        "rulers-central-habsburg-lands",
+        "rulers-central-guardian"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Ladislaus och Friedrich avser den nominella hertigen och förmyndaren i Österrike vid 1444-starten.",
+        "Kartägaren austria är redan en dokumenterad komposit: Ladislaus egna Donauland, Friedrichs inre arvländer och Sigismunds Tyrolen har skilda titel- och arvsförhållanden.",
+        "Ett enda rulerId kan inte fullt uttrycka hela kronlandskomplexet; kompositen behåller därför medelhög modelsäkerhet och denna begränsning.",
+        "Friedrich får ingen kejsartitel vid starten; 1452 ligger efter startdatumet."
+      ]
+    },
+    {
+      "countryId": "venice",
+      "rulerId": "francesco-foscari",
+      "regentId": null,
+      "government": "noble-republic",
+      "source": [
+        "rulers-central-foscari"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Treccanis biografiska artikel beskriver regimen vid valet 1423 som aristokratisk, med 41 slutliga elektorer och institutionaliserade råd.",
+        "noble-republic är här en tolkning av politiskt patricierstyre. Venedigs handelskaraktär kvarstår men är inte samma fråga som vem som hade tillträde till makten.",
+        "Dogen är ett valt statsöverhuvud och kan inte representeras som en ensam absolut monark."
+      ]
+    },
+    {
+      "countryId": "genoa",
+      "rulerId": "raffaele-adorno",
+      "regentId": null,
+      "government": "merchant-republic",
+      "source": [
+        "rulers-central-adorno",
+        "rulers-central-genoa-government"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Genua har Raffaele Adorno som doge vid starten; föregående fransk/milanesisk signoria innebär inte att januari 1444 skall ha en utländsk monark.",
+        "merchant-republic är en förenklad tolkning av maritim republik med den äldre, nominellt livslånga dogeinstitutionen och köpstarka råd/familjer.",
+        "Den uttryckligen aristokratiska ordningens tvåårsdoger efter 1528 tidigareläggs inte.",
+        "Avtalet med Alfonso som Adornos biografi daterar endast till år 1444 kan inte säkert läggas före 1 januari; ingen sådan startrelation införs."
+      ]
+    },
+    {
+      "countryId": "brandenburg",
+      "rulerId": "frederick-ii-brandenburg",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-brandenburg"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kurfurstlig dynastisk regering med ständer och län; feudal-monarchy är spelkategorins förenkling.",
+        "Den yngre brodern Friedrichs samregering finns i källan men det enkla schemat har inget coRuler-fält. regentId lämnas null, eftersom han inte är en belagd minderårighetsförmyndare."
+      ]
+    },
+    {
+      "countryId": "milan",
+      "rulerId": "filippo-maria-visconti",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-milan-archive",
+        "rulers-central-milan-biography"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Hertigdömets dynastiska styre förenklas till feudal-monarchy. Den ambrosianska republiken 1447 hör inte till januaristarten."
+      ]
+    },
+    {
+      "countryId": "ferrara",
+      "rulerId": "leonello-este",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-ferrara"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk signoria med markgrevlig titel; senare hertigtitlar tidigareläggs inte.",
+        "Borso och en krets rådsherrar deltar i regeringen. Schemat saknar samregeringsfält; Borso är inte en belagd minderårighetsregent."
+      ]
+    },
+    {
+      "countryId": "mantua",
+      "rulerId": "gianfrancesco-gonzaga",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-mantua"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk signoria och markgrevskap vid starten; ingen senare efterträdare används som januariregent."
+      ]
+    },
+    {
+      "countryId": "savoy",
+      "rulerId": "louis-savoy",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-savoy"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Amedeo VIII, nu Felix V, har fortsatt politiskt inflytande men ersätter inte den belagda hertigen Ludovico."
+      ]
+    },
+    {
+      "countryId": "urbino",
+      "rulerId": "oddantonio-montefeltro",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-urbino"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Federicos övertagande efter Oddantonios död i juli 1444 tidigareläggs inte.",
+        "Ingen formellt belagd förmyndare vid 1 januari har identifierats här; regentId är null och skall inte fyllas med en gissning."
+      ]
+    },
+    {
+      "countryId": "florence",
+      "rulerId": null,
+      "regentId": null,
+      "government": "merchant-republic",
+      "source": [
+        "rulers-central-florence"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Signoria och kollektiva magistraturer bevaras som institution, med Cosimo de’ Medicis dokumenterade politiska dominans sedan återkomsten 1434.",
+        "Källan anger att Cosimo endast är gonfaloniere under vissa tvåmånadersperioder 1435, 1439 och 1445, inte som ständig ämbetsinnehavare i januari 1444.",
+        "merchant-republic är en grov institutionell spelklass. Ingen tillfällig gonfaloniere eller ensam ärftlig härskare hittas på."
+      ]
+    },
+    {
+      "countryId": "papal-states",
+      "rulerId": "eugene-iv",
+      "regentId": null,
+      "government": "theocracy",
+      "source": [
+        "rulers-central-papal-states"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Eugenio IV anges som påvligt överhuvud; motpåven Felix V och det kvarstående konciliära schismat dokumenteras utan att undanröjas.",
+        "Titeln belägger inte likformig faktisk kontroll över alla påvliga anspråk eller lokala signorier."
+      ]
+    },
+    {
+      "countryId": "bavaria-munich",
+      "rulerId": "albrecht-iii-bavaria",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-munich"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin."
+      ]
+    },
+    {
+      "countryId": "bavaria-landshut",
+      "rulerId": "heinrich-xvi-bavaria",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-landshut"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin."
+      ]
+    },
+    {
+      "countryId": "saxony",
+      "rulerId": "frederick-ii-saxony",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-saxony"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin.",
+        "Wilhelm III deltar i regering utanför kurterritoriet. Schemat saknar samregering; han görs inte till minderårighetsregent. Delningen 1445 tidigareläggs inte."
+      ]
+    },
+    {
+      "countryId": "palatinate",
+      "rulerId": "ludwig-iv-palatinate",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-palatinate"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin.",
+        "Brodern Friedrichs dokumenterade inflytande från 1443 är inte ett belagt kvarstående förmyndarskap."
+      ]
+    },
+    {
+      "countryId": "hesse",
+      "rulerId": "ludwig-i-hesse",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-hesse"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin."
+      ]
+    },
+    {
+      "countryId": "baden",
+      "rulerId": "jakob-i-baden",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-baden"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin."
+      ]
+    },
+    {
+      "countryId": "wurttemberg-stuttgart",
+      "rulerId": "ulrich-v-wurttemberg",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-wurttemberg"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Dynastisk fursteregering förenklas till feudal-monarchy; ständer och lokala rättigheter ryms inte fullt i kategorin."
+      ]
+    },
+    {
+      "countryId": "wurttemberg-urach",
+      "rulerId": "ludwig-i-wurttemberg",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-wurttemberg"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Urach och Stuttgart är skilda grevliga regeringar vid starten. Hertigtitlar från senare tid används inte."
+      ]
+    },
+    {
+      "countryId": "ansbach",
+      "rulerId": "albrecht-achilles",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-ansbach",
+        "rulers-central-franconian-zollern"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Senare innehav av Kulmbach 1464 och Brandenburg 1470 tidigareläggs inte."
+      ]
+    },
+    {
+      "countryId": "kulmbach",
+      "rulerId": "johann-alchemist",
+      "regentId": null,
+      "government": "feudal-monarchy",
+      "source": [
+        "rulers-central-franconian-zollern"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Kulmbach hålls skilt från brodern Albrechts Ansbach och Friedrichs Brandenburg."
+      ]
+    },
+    {
+      "countryId": "mainz",
+      "rulerId": "dietrich-erbach",
+      "regentId": null,
+      "government": "theocracy",
+      "source": [
+        "rulers-central-mainz"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Avser det världsliga ärkestiftet. Staden Mainz har eget råd och skråmajoritet från 1428, vilket det enkla landfältet inte fullt återger."
+      ]
+    },
+    {
+      "countryId": "trier",
+      "rulerId": "jakob-sierck",
+      "regentId": null,
+      "government": "theocracy",
+      "source": [
+        "rulers-central-trier"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Det andliga kurfurstendömet har kapitel och egna ständer; teokratikategorin förenklar institutionskomplexet.",
+        "Eugenius beslut 1445 om avsättning läggs inte före januaristarten."
+      ]
+    },
+    {
+      "countryId": "cologne",
+      "rulerId": "dietrich-moers",
+      "regentId": null,
+      "government": "theocracy",
+      "source": [
+        "rulers-central-cologne"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Avser kurfurstendömet och ärkestiftets världsliga land, inte att den separata staden Köln saknar självstyre.",
+        "Senare påvlig avsättning 1445 förläggs inte till starten."
+      ]
+    },
+    {
+      "countryId": "nuremberg",
+      "rulerId": null,
+      "regentId": null,
+      "government": "merchant-republic",
+      "source": [
+        "rulers-central-nuremberg"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Stadsråd och borgerskap styr riksstaden; det gamla rådet återställdes efter upproret 1348–1349.",
+        "merchant-republic är en grov republikklass för handelsstaden, inte ett påstående om demokratiskt deltagande eller den senare slutna adelskorporationen. Ingen borgmästare konstrueras."
+      ]
+    },
+    {
+      "countryId": "augsburg",
+      "rulerId": null,
+      "regentId": null,
+      "government": "merchant-republic",
+      "source": [
+        "rulers-central-augsburg"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Blandförfattningen från andra skråbrevet 16 december 1368 delar rådssäten mellan patricier och skrån och består till 1548.",
+        "merchant-republic är en förenkling av kollektivt stadsstyre; ingen enskild borgmästare på startdagen är belagd här."
+      ]
+    },
+    {
+      "countryId": "zurich",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell.",
+        "Zürichs skråförfattning dateras 1336. Det gamla Zürichkrigets splittring gör inte förbundet till en enhetlig centralregering."
+      ]
+    },
+    {
+      "countryId": "bern",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "schwyz",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "uri",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "glarus",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "zug",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "lucerne",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell."
+      ]
+    },
+    {
+      "countryId": "unterwalden",
+      "rulerId": null,
+      "regentId": null,
+      "government": null,
+      "source": [
+        "rulers-central-swiss-institutions"
+      ],
+      "confidence": "medel",
+      "notes": [
+        "Belagd äldre ort i det kommunala förbundet före starten; orternas kollektiva styren och skilda författningar beskrivs av HLS.",
+        "Ingen individuell magistrat på 1 januari har identifierats. rulerId och regentId är null.",
+        "De tillgängliga republikklasserna uttrycker inte källans kombination av stadsråd, skrå och landsförsamlingar; government lämnas null i väntan på en uttryckligen godkänd passande modell.",
+        "Kartposten är redan en komposit för Obwalden och Nidwalden; ett enda personfält skulle dölja parallella institutioner."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rulers-central-kristoffer",
+      "title": "Christoffer 3. af Bayern, 1416–1448",
+      "publisher": "Anders Bøgh / Danmarkshistorien, Lex",
+      "url": "https://danmarkshistorien.lex.dk/Christoffer_3._af_Bayern%2C_1416-1448",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-kristoffer-dob",
+      "title": "Christoffer 3. af Bayern",
+      "publisher": "Thelma Jexlev och Henry Bruun / Dansk Biografisk Leksikon, Lex",
+      "url": "https://biografiskleksikon.lex.dk/Christoffer_3._af_Bayern/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-ladislaus",
+      "title": "Ladislaus Postumus",
+      "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+      "url": "https://www.habsburger.net/en/persons/habsburg/ladislaus-postumus",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-frederick",
+      "title": "Frederick III",
+      "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+      "url": "https://www.habsburger.net/en/persons/habsburg-emperor/frederick-iii",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-habsburg-lands",
+      "title": "Frederick V: from Duke of Styria to head of the dynasty",
+      "publisher": "Martin Mutschlechner / Die Welt der Habsburger",
+      "url": "https://www.habsburger.net/en/chapter/frederick-v-duke-styria-head-dynasty",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-guardian",
+      "title": "The posthumous prince and his guardian",
+      "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+      "url": "https://www.habsburger.net/en/chapter/posthumous-prince-and-his-guardian",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-foscari",
+      "title": "FOSCARI, Francesco",
+      "publisher": "Giuseppe Gullino / Dizionario Biografico degli Italiani, Treccani, vol.49 (1997)",
+      "url": "https://www.treccani.it/enciclopedia/francesco-foscari_%28Dizionario-Biografico%29/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-adorno",
+      "title": "ADORNO, Raffaele",
+      "publisher": "Giuseppe Oreste / Dizionario Biografico degli Italiani, Treccani, vol.1 (1960)",
+      "url": "https://www.treccani.it/enciclopedia/raffaele-adorno_%28Dizionario-Biografico%29/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-genoa-government",
+      "title": "Genova",
+      "publisher": "Istituto della Enciclopedia Italiana / Treccani",
+      "url": "https://www.treccani.it/enciclopedia/genova/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-brandenburg",
+      "title": "Friedrich II. der Eiserne",
+      "publisher": "Johannes Schultze / Neue Deutsche Biographie 5 (1961), pp.494–495",
+      "url": "https://www.deutsche-biographie.de/sfz52986.html#ndbcontent",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-milan-archive",
+      "title": "Visconti Filippo Maria",
+      "publisher": "Carmela Santoro / Archivio di Stato di Milano, Lombardia Beni Culturali (2011)",
+      "url": "https://www.lombardiabeniculturali.it/archivi/soggetti-produttori/persona/MIDC000AA2/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-milan-biography",
+      "title": "Visconti, Filippo Maria",
+      "publisher": "Isabella Lazzarini / Treccani, Enciclopedia machiavelliana (2014)",
+      "url": "https://www.treccani.it/enciclopedia/filippo-maria-visconti_%28Enciclopedia-machiavelliana%29/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-ferrara",
+      "title": "ESTE, Leonello d'",
+      "publisher": "Giampiero Brunelli / Dizionario Biografico degli Italiani 43, Treccani (1993)",
+      "url": "https://www.treccani.it/enciclopedia/leonello-d-este_%28Dizionario-Biografico%29/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-mantua",
+      "title": "GONZAGA, Gianfrancesco I, marchese di Mantova",
+      "publisher": "Isabella Lazzarini / Dizionario Biografico degli Italiani 54, Treccani (2000)",
+      "url": "https://www.treccani.it/enciclopedia/gianfrancesco-i-gonzaga-marchese-di-mantova_%28Dizionario-Biografico%29/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-savoy",
+      "title": "LUDOVICO duca di Savoia",
+      "publisher": "Francesco Cognasso / Enciclopedia Italiana, Treccani (1934)",
+      "url": "https://www.treccani.it/enciclopedia/ludovico-duca-di-savoia_%28Enciclopedia-Italiana%29/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-urbino",
+      "title": "Notizie su Oddantonio da Montefeltro primo Duca d’Urbino",
+      "publisher": "Gino Franceschini / Deputazione di Storia Patria per le Marche, Atti e Memorie VII/1 (1946), pp.83–108",
+      "url": "https://www.deputazionemarche.it/ita/img/atti/1946-1948/1946_serieVII_vol_I.pdf",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-florence",
+      "title": "MEDICI, Cosimo de’, detto il Vecchio",
+      "publisher": "Giovanni Battista Picotti / Enciclopedia Italiana, Treccani (1934)",
+      "url": "https://www.treccani.it/enciclopedia/medici-cosimo-de-detto-il-vecchio_%28Enciclopedia-Italiana%29/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-papal-states",
+      "title": "EUGENIO IV, papa",
+      "publisher": "Denys Hay / Dizionario Biografico degli Italiani 43, Treccani (1993)",
+      "url": "https://www.treccani.it/enciclopedia/papa-eugenio-iv_%28Dizionario-Biografico%29/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-munich",
+      "title": "Albrecht III., der Gütige",
+      "publisher": "Hans Rall / Neue Deutsche Biographie 1 (1953), pp.156–157",
+      "url": "https://www.deutsche-biographie.de/sfz35132.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-landshut",
+      "title": "Heinrich XVI. der Reiche",
+      "publisher": "Kurt Reindel / Neue Deutsche Biographie 8 (1969), p.346",
+      "url": "https://www.deutsche-biographie.de/sfz70058.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-saxony",
+      "title": "Friedrich II. der Sanftmütige",
+      "publisher": "Gottfried Opitz / Neue Deutsche Biographie 5 (1961), p.568",
+      "url": "https://www.deutsche-biographie.de/gnd100127509.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-palatinate",
+      "title": "Ludwig IV.",
+      "publisher": "Carl August Lückerath / Neue Deutsche Biographie 15 (1987), pp.411–412; ADB",
+      "url": "https://www.deutsche-biographie.de/sfz57502.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-hesse",
+      "title": "Ludwig I. der Friedsame",
+      "publisher": "Hans Philippi / Neue Deutsche Biographie 15 (1987), pp.388–389",
+      "url": "https://www.deutsche-biographie.de/sfz54744.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-baden",
+      "title": "Jakob I.",
+      "publisher": "Konrad Krimm / Neue Deutsche Biographie 10 (1974), p.311",
+      "url": "https://www.deutsche-biographie.de/gnd137069170.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-wurttemberg",
+      "title": "Ulrich V. („der Vielgeliebte“)",
+      "publisher": "Thomas Fritz / Neue Deutsche Biographie 26 (2016), pp.598–600",
+      "url": "https://www.deutsche-biographie.de/gnd121765482.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-ansbach",
+      "title": "Albrecht Achilles",
+      "publisher": "Erich Freiherr von Guttenberg / Neue Deutsche Biographie 1 (1953), pp.161–163",
+      "url": "https://www.deutsche-biographie.de/downloadPDF?url=sfz56547.pdf",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-franconian-zollern",
+      "title": "Nürnberg, Burggrafschaft",
+      "publisher": "Historisches Lexikon Bayerns / Bayerische Staatsbibliothek och Historische Kommission",
+      "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/N%C3%BCrnberg%2C_Burggrafschaft",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-mainz",
+      "title": "Dietrich (Theoderich) Schenk von Erbach",
+      "publisher": "Institut für Mainzer Kirchengeschichte / Bistum Mainz",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/kirchengeschichte/bischofsviten/viten-mainzer-erz-bischoefe/mainzer-kurfuerst-erzbischoefe-1381-bis-1514/67-14341459-dietrich-schenk-von-erbach/",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-trier",
+      "title": "Jakob I. von Si(e)rck",
+      "publisher": "Hartmut Boockmann / Neue Deutsche Biographie 10 (1974), pp.315–316",
+      "url": "https://www.deutsche-biographie.de/sfz36892.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-cologne",
+      "title": "Dietrich II. Graf von Mörs",
+      "publisher": "Erich Wisplinghoff och Hugo Altmann / Neue Deutsche Biographie 3 (1957), pp.677–678; ADB",
+      "url": "https://www.deutsche-biographie.de/sfz60901.html",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-nuremberg",
+      "title": "Nürnberg, Reichsstadt: Politische und soziale Entwicklung",
+      "publisher": "Michael Diefenbacher / Historisches Lexikon Bayerns",
+      "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/N%C3%BCrnberg%2C_Reichsstadt%3A_Politische_und_soziale_Entwicklung",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-augsburg",
+      "title": "Augsburg, Reichsstadt: Politische und soziale Entwicklung",
+      "publisher": "Historisches Lexikon Bayerns / Bayerische Staatsbibliothek och Historische Kommission",
+      "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Artikel_45414",
+      "reuse": "facts-only-reference"
+    },
+    {
+      "id": "rulers-central-swiss-institutions",
+      "title": "Eidgenossenschaft",
+      "publisher": "Andreas Würgler / Historisches Lexikon der Schweiz (2012)",
+      "url": "https://hls-dhs-dss.ch/de/articles/026413/2012-02-08/",
+      "reuse": "facts-only-reference"
+    }
+  ]
+}

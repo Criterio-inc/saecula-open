@@ -1,0 +1,1836 @@
+{
+  "tracks": [
+    {
+      "id": "administration",
+      "levels": [
+        {
+          "level": 1,
+          "nameKey": "tech_administration_1",
+          "year": 1444,
+          "effect": "tax",
+          "amount": 0.015
+        },
+        {
+          "level": 2,
+          "nameKey": "tech_administration_2",
+          "year": 1456,
+          "effect": "administration",
+          "amount": 0.012
+        },
+        {
+          "level": 3,
+          "nameKey": "tech_administration_3",
+          "year": 1468,
+          "effect": "research",
+          "amount": 0.008
+        },
+        {
+          "level": 4,
+          "nameKey": "tech_administration_4",
+          "year": 1480,
+          "effect": "development",
+          "amount": 0.012
+        },
+        {
+          "level": 5,
+          "nameKey": "tech_administration_5",
+          "year": 1492,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 6,
+          "nameKey": "tech_administration_6",
+          "year": 1504,
+          "effect": "tax",
+          "amount": 0.015
+        },
+        {
+          "level": 7,
+          "nameKey": "tech_administration_7",
+          "year": 1516,
+          "effect": "administration",
+          "amount": 0.012
+        },
+        {
+          "level": 8,
+          "nameKey": "tech_administration_8",
+          "year": 1528,
+          "effect": "research",
+          "amount": 0.008
+        },
+        {
+          "level": 9,
+          "nameKey": "tech_administration_9",
+          "year": 1540,
+          "effect": "development",
+          "amount": 0.012
+        },
+        {
+          "level": 10,
+          "nameKey": "tech_administration_10",
+          "year": 1552,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 11,
+          "nameKey": "tech_administration_11",
+          "year": 1564,
+          "effect": "tax",
+          "amount": 0.015
+        },
+        {
+          "level": 12,
+          "nameKey": "tech_administration_12",
+          "year": 1576,
+          "effect": "administration",
+          "amount": 0.012
+        },
+        {
+          "level": 13,
+          "nameKey": "tech_administration_13",
+          "year": 1588,
+          "effect": "research",
+          "amount": 0.008
+        },
+        {
+          "level": 14,
+          "nameKey": "tech_administration_14",
+          "year": 1600,
+          "effect": "development",
+          "amount": 0.012
+        },
+        {
+          "level": 15,
+          "nameKey": "tech_administration_15",
+          "year": 1612,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 16,
+          "nameKey": "tech_administration_16",
+          "year": 1624,
+          "effect": "tax",
+          "amount": 0.015
+        },
+        {
+          "level": 17,
+          "nameKey": "tech_administration_17",
+          "year": 1636,
+          "effect": "administration",
+          "amount": 0.012
+        },
+        {
+          "level": 18,
+          "nameKey": "tech_administration_18",
+          "year": 1648,
+          "effect": "research",
+          "amount": 0.008
+        },
+        {
+          "level": 19,
+          "nameKey": "tech_administration_19",
+          "year": 1660,
+          "effect": "development",
+          "amount": 0.012
+        },
+        {
+          "level": 20,
+          "nameKey": "tech_administration_20",
+          "year": 1672,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 21,
+          "nameKey": "tech_administration_21",
+          "year": 1684,
+          "effect": "tax",
+          "amount": 0.015
+        },
+        {
+          "level": 22,
+          "nameKey": "tech_administration_22",
+          "year": 1696,
+          "effect": "administration",
+          "amount": 0.012
+        },
+        {
+          "level": 23,
+          "nameKey": "tech_administration_23",
+          "year": 1708,
+          "effect": "research",
+          "amount": 0.008
+        },
+        {
+          "level": 24,
+          "nameKey": "tech_administration_24",
+          "year": 1720,
+          "effect": "development",
+          "amount": 0.012
+        },
+        {
+          "level": 25,
+          "nameKey": "tech_administration_25",
+          "year": 1732,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 26,
+          "nameKey": "tech_administration_26",
+          "year": 1744,
+          "effect": "tax",
+          "amount": 0.015
+        },
+        {
+          "level": 27,
+          "nameKey": "tech_administration_27",
+          "year": 1756,
+          "effect": "administration",
+          "amount": 0.012
+        },
+        {
+          "level": 28,
+          "nameKey": "tech_administration_28",
+          "year": 1768,
+          "effect": "research",
+          "amount": 0.008
+        },
+        {
+          "level": 29,
+          "nameKey": "tech_administration_29",
+          "year": 1780,
+          "effect": "development",
+          "amount": 0.012
+        },
+        {
+          "level": 30,
+          "nameKey": "tech_administration_30",
+          "year": 1792,
+          "effect": "supply",
+          "amount": 0.02
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "levels": [
+        {
+          "level": 1,
+          "nameKey": "tech_diplomacy_1",
+          "year": 1444,
+          "effect": "production",
+          "amount": 0.015
+        },
+        {
+          "level": 2,
+          "nameKey": "tech_diplomacy_2",
+          "year": 1456,
+          "effect": "acceptance",
+          "amount": 1
+        },
+        {
+          "level": 3,
+          "nameKey": "tech_diplomacy_3",
+          "year": 1468,
+          "effect": "naval",
+          "amount": 0.015
+        },
+        {
+          "level": 4,
+          "nameKey": "tech_diplomacy_4",
+          "year": 1480,
+          "effect": "conversion",
+          "amount": 0.02
+        },
+        {
+          "level": 5,
+          "nameKey": "tech_diplomacy_5",
+          "year": 1492,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 6,
+          "nameKey": "tech_diplomacy_6",
+          "year": 1504,
+          "effect": "production",
+          "amount": 0.015
+        },
+        {
+          "level": 7,
+          "nameKey": "tech_diplomacy_7",
+          "year": 1516,
+          "effect": "acceptance",
+          "amount": 1
+        },
+        {
+          "level": 8,
+          "nameKey": "tech_diplomacy_8",
+          "year": 1528,
+          "effect": "naval",
+          "amount": 0.015
+        },
+        {
+          "level": 9,
+          "nameKey": "tech_diplomacy_9",
+          "year": 1540,
+          "effect": "conversion",
+          "amount": 0.02
+        },
+        {
+          "level": 10,
+          "nameKey": "tech_diplomacy_10",
+          "year": 1552,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 11,
+          "nameKey": "tech_diplomacy_11",
+          "year": 1564,
+          "effect": "production",
+          "amount": 0.015
+        },
+        {
+          "level": 12,
+          "nameKey": "tech_diplomacy_12",
+          "year": 1576,
+          "effect": "acceptance",
+          "amount": 1
+        },
+        {
+          "level": 13,
+          "nameKey": "tech_diplomacy_13",
+          "year": 1588,
+          "effect": "naval",
+          "amount": 0.015
+        },
+        {
+          "level": 14,
+          "nameKey": "tech_diplomacy_14",
+          "year": 1600,
+          "effect": "conversion",
+          "amount": 0.02
+        },
+        {
+          "level": 15,
+          "nameKey": "tech_diplomacy_15",
+          "year": 1612,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 16,
+          "nameKey": "tech_diplomacy_16",
+          "year": 1624,
+          "effect": "production",
+          "amount": 0.015
+        },
+        {
+          "level": 17,
+          "nameKey": "tech_diplomacy_17",
+          "year": 1636,
+          "effect": "acceptance",
+          "amount": 1
+        },
+        {
+          "level": 18,
+          "nameKey": "tech_diplomacy_18",
+          "year": 1648,
+          "effect": "naval",
+          "amount": 0.015
+        },
+        {
+          "level": 19,
+          "nameKey": "tech_diplomacy_19",
+          "year": 1660,
+          "effect": "conversion",
+          "amount": 0.02
+        },
+        {
+          "level": 20,
+          "nameKey": "tech_diplomacy_20",
+          "year": 1672,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 21,
+          "nameKey": "tech_diplomacy_21",
+          "year": 1684,
+          "effect": "production",
+          "amount": 0.015
+        },
+        {
+          "level": 22,
+          "nameKey": "tech_diplomacy_22",
+          "year": 1696,
+          "effect": "acceptance",
+          "amount": 1
+        },
+        {
+          "level": 23,
+          "nameKey": "tech_diplomacy_23",
+          "year": 1708,
+          "effect": "naval",
+          "amount": 0.015
+        },
+        {
+          "level": 24,
+          "nameKey": "tech_diplomacy_24",
+          "year": 1720,
+          "effect": "conversion",
+          "amount": 0.02
+        },
+        {
+          "level": 25,
+          "nameKey": "tech_diplomacy_25",
+          "year": 1732,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 26,
+          "nameKey": "tech_diplomacy_26",
+          "year": 1744,
+          "effect": "production",
+          "amount": 0.015
+        },
+        {
+          "level": 27,
+          "nameKey": "tech_diplomacy_27",
+          "year": 1756,
+          "effect": "acceptance",
+          "amount": 1
+        },
+        {
+          "level": 28,
+          "nameKey": "tech_diplomacy_28",
+          "year": 1768,
+          "effect": "naval",
+          "amount": 0.015
+        },
+        {
+          "level": 29,
+          "nameKey": "tech_diplomacy_29",
+          "year": 1780,
+          "effect": "conversion",
+          "amount": 0.02
+        },
+        {
+          "level": 30,
+          "nameKey": "tech_diplomacy_30",
+          "year": 1792,
+          "effect": "movement",
+          "amount": 0.015
+        }
+      ]
+    },
+    {
+      "id": "military",
+      "levels": [
+        {
+          "level": 1,
+          "nameKey": "tech_military_1",
+          "year": 1444,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 2,
+          "nameKey": "tech_military_2",
+          "year": 1456,
+          "effect": "manpower",
+          "amount": 0.02
+        },
+        {
+          "level": 3,
+          "nameKey": "tech_military_3",
+          "year": 1468,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 4,
+          "nameKey": "tech_military_4",
+          "year": 1480,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 5,
+          "nameKey": "tech_military_5",
+          "year": 1492,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 6,
+          "nameKey": "tech_military_6",
+          "year": 1504,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 7,
+          "nameKey": "tech_military_7",
+          "year": 1516,
+          "effect": "manpower",
+          "amount": 0.02
+        },
+        {
+          "level": 8,
+          "nameKey": "tech_military_8",
+          "year": 1528,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 9,
+          "nameKey": "tech_military_9",
+          "year": 1540,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 10,
+          "nameKey": "tech_military_10",
+          "year": 1552,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 11,
+          "nameKey": "tech_military_11",
+          "year": 1564,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 12,
+          "nameKey": "tech_military_12",
+          "year": 1576,
+          "effect": "manpower",
+          "amount": 0.02
+        },
+        {
+          "level": 13,
+          "nameKey": "tech_military_13",
+          "year": 1588,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 14,
+          "nameKey": "tech_military_14",
+          "year": 1600,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 15,
+          "nameKey": "tech_military_15",
+          "year": 1612,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 16,
+          "nameKey": "tech_military_16",
+          "year": 1624,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 17,
+          "nameKey": "tech_military_17",
+          "year": 1636,
+          "effect": "manpower",
+          "amount": 0.02
+        },
+        {
+          "level": 18,
+          "nameKey": "tech_military_18",
+          "year": 1648,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 19,
+          "nameKey": "tech_military_19",
+          "year": 1660,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 20,
+          "nameKey": "tech_military_20",
+          "year": 1672,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 21,
+          "nameKey": "tech_military_21",
+          "year": 1684,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 22,
+          "nameKey": "tech_military_22",
+          "year": 1696,
+          "effect": "manpower",
+          "amount": 0.02
+        },
+        {
+          "level": 23,
+          "nameKey": "tech_military_23",
+          "year": 1708,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 24,
+          "nameKey": "tech_military_24",
+          "year": 1720,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 25,
+          "nameKey": "tech_military_25",
+          "year": 1732,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 26,
+          "nameKey": "tech_military_26",
+          "year": 1744,
+          "effect": "combat",
+          "amount": 0.012
+        },
+        {
+          "level": 27,
+          "nameKey": "tech_military_27",
+          "year": 1756,
+          "effect": "manpower",
+          "amount": 0.02
+        },
+        {
+          "level": 28,
+          "nameKey": "tech_military_28",
+          "year": 1768,
+          "effect": "supply",
+          "amount": 0.02
+        },
+        {
+          "level": 29,
+          "nameKey": "tech_military_29",
+          "year": 1780,
+          "effect": "movement",
+          "amount": 0.015
+        },
+        {
+          "level": 30,
+          "nameKey": "tech_military_30",
+          "year": 1792,
+          "effect": "combat",
+          "amount": 0.012
+        }
+      ]
+    }
+  ],
+  "traditions": [
+    {
+      "id": "stewardship",
+      "power": "administration",
+      "nameKey": "tradition_stewardship",
+      "steps": [
+        {
+          "level": 1,
+          "nameKey": "tradition_stewardship_1",
+          "effect": "tax",
+          "amount": 0.03
+        },
+        {
+          "level": 2,
+          "nameKey": "tradition_stewardship_2",
+          "effect": "administration",
+          "amount": 0.024
+        },
+        {
+          "level": 3,
+          "nameKey": "tradition_stewardship_3",
+          "effect": "development",
+          "amount": 0.024
+        },
+        {
+          "level": 4,
+          "nameKey": "tradition_stewardship_4",
+          "effect": "research",
+          "amount": 0.016
+        },
+        {
+          "level": 5,
+          "nameKey": "tradition_stewardship_5",
+          "effect": "tax",
+          "amount": 0.03
+        },
+        {
+          "level": 6,
+          "nameKey": "tradition_stewardship_6",
+          "effect": "administration",
+          "amount": 0.024
+        },
+        {
+          "level": 7,
+          "nameKey": "tradition_stewardship_7",
+          "effect": "supply",
+          "amount": 0.04
+        }
+      ]
+    },
+    {
+      "id": "exchange",
+      "power": "diplomacy",
+      "nameKey": "tradition_exchange",
+      "steps": [
+        {
+          "level": 1,
+          "nameKey": "tradition_exchange_1",
+          "effect": "production",
+          "amount": 0.03
+        },
+        {
+          "level": 2,
+          "nameKey": "tradition_exchange_2",
+          "effect": "acceptance",
+          "amount": 2
+        },
+        {
+          "level": 3,
+          "nameKey": "tradition_exchange_3",
+          "effect": "production",
+          "amount": 0.03
+        },
+        {
+          "level": 4,
+          "nameKey": "tradition_exchange_4",
+          "effect": "movement",
+          "amount": 0.03
+        },
+        {
+          "level": 5,
+          "nameKey": "tradition_exchange_5",
+          "effect": "research",
+          "amount": 0.016
+        },
+        {
+          "level": 6,
+          "nameKey": "tradition_exchange_6",
+          "effect": "acceptance",
+          "amount": 2
+        },
+        {
+          "level": 7,
+          "nameKey": "tradition_exchange_7",
+          "effect": "production",
+          "amount": 0.03
+        }
+      ]
+    },
+    {
+      "id": "bastions",
+      "power": "military",
+      "nameKey": "tradition_bastions",
+      "steps": [
+        {
+          "level": 1,
+          "nameKey": "tradition_bastions_1",
+          "effect": "combat",
+          "amount": 0.024
+        },
+        {
+          "level": 2,
+          "nameKey": "tradition_bastions_2",
+          "effect": "supply",
+          "amount": 0.04
+        },
+        {
+          "level": 3,
+          "nameKey": "tradition_bastions_3",
+          "effect": "manpower",
+          "amount": 0.04
+        },
+        {
+          "level": 4,
+          "nameKey": "tradition_bastions_4",
+          "effect": "combat",
+          "amount": 0.024
+        },
+        {
+          "level": 5,
+          "nameKey": "tradition_bastions_5",
+          "effect": "supply",
+          "amount": 0.04
+        },
+        {
+          "level": 6,
+          "nameKey": "tradition_bastions_6",
+          "effect": "movement",
+          "amount": 0.03
+        },
+        {
+          "level": 7,
+          "nameKey": "tradition_bastions_7",
+          "effect": "combat",
+          "amount": 0.024
+        }
+      ]
+    },
+    {
+      "id": "seamanship",
+      "power": "diplomacy",
+      "nameKey": "tradition_seamanship",
+      "steps": [
+        {
+          "level": 1,
+          "nameKey": "tradition_seamanship_1",
+          "effect": "naval",
+          "amount": 0.03
+        },
+        {
+          "level": 2,
+          "nameKey": "tradition_seamanship_2",
+          "effect": "movement",
+          "amount": 0.03
+        },
+        {
+          "level": 3,
+          "nameKey": "tradition_seamanship_3",
+          "effect": "production",
+          "amount": 0.03
+        },
+        {
+          "level": 4,
+          "nameKey": "tradition_seamanship_4",
+          "effect": "naval",
+          "amount": 0.03
+        },
+        {
+          "level": 5,
+          "nameKey": "tradition_seamanship_5",
+          "effect": "supply",
+          "amount": 0.04
+        },
+        {
+          "level": 6,
+          "nameKey": "tradition_seamanship_6",
+          "effect": "movement",
+          "amount": 0.03
+        },
+        {
+          "level": 7,
+          "nameKey": "tradition_seamanship_7",
+          "effect": "naval",
+          "amount": 0.03
+        }
+      ]
+    },
+    {
+      "id": "concord",
+      "power": "diplomacy",
+      "nameKey": "tradition_concord",
+      "steps": [
+        {
+          "level": 1,
+          "nameKey": "tradition_concord_1",
+          "effect": "unrest",
+          "amount": 0.03
+        },
+        {
+          "level": 2,
+          "nameKey": "tradition_concord_2",
+          "effect": "acceptance",
+          "amount": 2
+        },
+        {
+          "level": 3,
+          "nameKey": "tradition_concord_3",
+          "effect": "administration",
+          "amount": 0.024
+        },
+        {
+          "level": 4,
+          "nameKey": "tradition_concord_4",
+          "effect": "unrest",
+          "amount": 0.03
+        },
+        {
+          "level": 5,
+          "nameKey": "tradition_concord_5",
+          "effect": "acceptance",
+          "amount": 2
+        },
+        {
+          "level": 6,
+          "nameKey": "tradition_concord_6",
+          "effect": "research",
+          "amount": 0.016
+        },
+        {
+          "level": 7,
+          "nameKey": "tradition_concord_7",
+          "effect": "unrest",
+          "amount": 0.03
+        }
+      ]
+    },
+    {
+      "id": "devotion",
+      "power": "administration",
+      "nameKey": "tradition_devotion",
+      "steps": [
+        {
+          "level": 1,
+          "nameKey": "tradition_devotion_1",
+          "effect": "conversion",
+          "amount": 0.04
+        },
+        {
+          "level": 2,
+          "nameKey": "tradition_devotion_2",
+          "effect": "unrest",
+          "amount": 0.03
+        },
+        {
+          "level": 3,
+          "nameKey": "tradition_devotion_3",
+          "effect": "conversion",
+          "amount": 0.04
+        },
+        {
+          "level": 4,
+          "nameKey": "tradition_devotion_4",
+          "effect": "research",
+          "amount": 0.016
+        },
+        {
+          "level": 5,
+          "nameKey": "tradition_devotion_5",
+          "effect": "unrest",
+          "amount": 0.03
+        },
+        {
+          "level": 6,
+          "nameKey": "tradition_devotion_6",
+          "effect": "acceptance",
+          "amount": 2
+        },
+        {
+          "level": 7,
+          "nameKey": "tradition_devotion_7",
+          "effect": "conversion",
+          "amount": 0.04
+        }
+      ]
+    },
+    {
+      "id": "statecraft",
+      "power": "administration",
+      "nameKey": "tradition_statecraft",
+      "steps": [
+        {
+          "level": 1,
+          "nameKey": "tradition_statecraft_1",
+          "effect": "research",
+          "amount": 0.016
+        },
+        {
+          "level": 2,
+          "nameKey": "tradition_statecraft_2",
+          "effect": "development",
+          "amount": 0.024
+        },
+        {
+          "level": 3,
+          "nameKey": "tradition_statecraft_3",
+          "effect": "administration",
+          "amount": 0.024
+        },
+        {
+          "level": 4,
+          "nameKey": "tradition_statecraft_4",
+          "effect": "research",
+          "amount": 0.016
+        },
+        {
+          "level": 5,
+          "nameKey": "tradition_statecraft_5",
+          "effect": "tax",
+          "amount": 0.03
+        },
+        {
+          "level": 6,
+          "nameKey": "tradition_statecraft_6",
+          "effect": "development",
+          "amount": 0.024
+        },
+        {
+          "level": 7,
+          "nameKey": "tradition_statecraft_7",
+          "effect": "research",
+          "amount": 0.016
+        }
+      ]
+    }
+  ],
+  "national": [
+    {
+      "countryId": "sweden",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "tax",
+          "amount": 0.0225
+        },
+        {
+          "level": 2,
+          "effect": "development",
+          "amount": 0.018
+        },
+        {
+          "level": 3,
+          "effect": "acceptance",
+          "amount": 1.5
+        },
+        {
+          "level": 4,
+          "effect": "movement",
+          "amount": 0.0225
+        },
+        {
+          "level": 5,
+          "effect": "unrest",
+          "amount": 0.0225
+        },
+        {
+          "level": 6,
+          "effect": "research",
+          "amount": 0.012
+        },
+        {
+          "level": 7,
+          "effect": "production",
+          "amount": 0.0225
+        }
+      ]
+    },
+    {
+      "countryId": "denmark",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "administration",
+          "amount": 0.01836
+        },
+        {
+          "level": 2,
+          "effect": "supply",
+          "amount": 0.0306
+        },
+        {
+          "level": 3,
+          "effect": "naval",
+          "amount": 0.02295
+        },
+        {
+          "level": 4,
+          "effect": "combat",
+          "amount": 0.01836
+        },
+        {
+          "level": 5,
+          "effect": "tax",
+          "amount": 0.02295
+        },
+        {
+          "level": 6,
+          "effect": "development",
+          "amount": 0.01836
+        },
+        {
+          "level": 7,
+          "effect": "acceptance",
+          "amount": 1.53
+        }
+      ]
+    },
+    {
+      "countryId": "norway",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "research",
+          "amount": 0.01248
+        },
+        {
+          "level": 2,
+          "effect": "production",
+          "amount": 0.0234
+        },
+        {
+          "level": 3,
+          "effect": "conversion",
+          "amount": 0.0312
+        },
+        {
+          "level": 4,
+          "effect": "manpower",
+          "amount": 0.0312
+        },
+        {
+          "level": 5,
+          "effect": "administration",
+          "amount": 0.01872
+        },
+        {
+          "level": 6,
+          "effect": "supply",
+          "amount": 0.0312
+        },
+        {
+          "level": 7,
+          "effect": "naval",
+          "amount": 0.0234
+        }
+      ]
+    },
+    {
+      "countryId": "england",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "development",
+          "amount": 0.01908
+        },
+        {
+          "level": 2,
+          "effect": "acceptance",
+          "amount": 1.59
+        },
+        {
+          "level": 3,
+          "effect": "movement",
+          "amount": 0.02385
+        },
+        {
+          "level": 4,
+          "effect": "unrest",
+          "amount": 0.02385
+        },
+        {
+          "level": 5,
+          "effect": "research",
+          "amount": 0.01272
+        },
+        {
+          "level": 6,
+          "effect": "production",
+          "amount": 0.02385
+        },
+        {
+          "level": 7,
+          "effect": "conversion",
+          "amount": 0.0318
+        }
+      ]
+    },
+    {
+      "countryId": "france",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "supply",
+          "amount": 0.0324
+        },
+        {
+          "level": 2,
+          "effect": "naval",
+          "amount": 0.0243
+        },
+        {
+          "level": 3,
+          "effect": "combat",
+          "amount": 0.01944
+        },
+        {
+          "level": 4,
+          "effect": "tax",
+          "amount": 0.0243
+        },
+        {
+          "level": 5,
+          "effect": "development",
+          "amount": 0.01944
+        },
+        {
+          "level": 6,
+          "effect": "acceptance",
+          "amount": 1.62
+        },
+        {
+          "level": 7,
+          "effect": "movement",
+          "amount": 0.0243
+        }
+      ]
+    },
+    {
+      "countryId": "castile",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "production",
+          "amount": 0.02475
+        },
+        {
+          "level": 2,
+          "effect": "conversion",
+          "amount": 0.033
+        },
+        {
+          "level": 3,
+          "effect": "manpower",
+          "amount": 0.033
+        },
+        {
+          "level": 4,
+          "effect": "administration",
+          "amount": 0.0198
+        },
+        {
+          "level": 5,
+          "effect": "supply",
+          "amount": 0.033
+        },
+        {
+          "level": 6,
+          "effect": "naval",
+          "amount": 0.02475
+        },
+        {
+          "level": 7,
+          "effect": "combat",
+          "amount": 0.0198
+        }
+      ]
+    },
+    {
+      "countryId": "aragon",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "acceptance",
+          "amount": 1.68
+        },
+        {
+          "level": 2,
+          "effect": "movement",
+          "amount": 0.0252
+        },
+        {
+          "level": 3,
+          "effect": "unrest",
+          "amount": 0.0252
+        },
+        {
+          "level": 4,
+          "effect": "research",
+          "amount": 0.01344
+        },
+        {
+          "level": 5,
+          "effect": "production",
+          "amount": 0.0252
+        },
+        {
+          "level": 6,
+          "effect": "conversion",
+          "amount": 0.0336
+        },
+        {
+          "level": 7,
+          "effect": "manpower",
+          "amount": 0.0336
+        }
+      ]
+    },
+    {
+      "countryId": "portugal",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "naval",
+          "amount": 0.02565
+        },
+        {
+          "level": 2,
+          "effect": "combat",
+          "amount": 0.02052
+        },
+        {
+          "level": 3,
+          "effect": "tax",
+          "amount": 0.02565
+        },
+        {
+          "level": 4,
+          "effect": "development",
+          "amount": 0.02052
+        },
+        {
+          "level": 5,
+          "effect": "acceptance",
+          "amount": 1.71
+        },
+        {
+          "level": 6,
+          "effect": "movement",
+          "amount": 0.02565
+        },
+        {
+          "level": 7,
+          "effect": "unrest",
+          "amount": 0.02565
+        }
+      ]
+    },
+    {
+      "countryId": "austria",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "conversion",
+          "amount": 0.0348
+        },
+        {
+          "level": 2,
+          "effect": "manpower",
+          "amount": 0.0348
+        },
+        {
+          "level": 3,
+          "effect": "administration",
+          "amount": 0.02088
+        },
+        {
+          "level": 4,
+          "effect": "supply",
+          "amount": 0.0348
+        },
+        {
+          "level": 5,
+          "effect": "naval",
+          "amount": 0.0261
+        },
+        {
+          "level": 6,
+          "effect": "combat",
+          "amount": 0.02088
+        },
+        {
+          "level": 7,
+          "effect": "tax",
+          "amount": 0.0261
+        }
+      ]
+    },
+    {
+      "countryId": "poland",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "movement",
+          "amount": 0.02655
+        },
+        {
+          "level": 2,
+          "effect": "unrest",
+          "amount": 0.02655
+        },
+        {
+          "level": 3,
+          "effect": "research",
+          "amount": 0.01416
+        },
+        {
+          "level": 4,
+          "effect": "production",
+          "amount": 0.02655
+        },
+        {
+          "level": 5,
+          "effect": "conversion",
+          "amount": 0.0354
+        },
+        {
+          "level": 6,
+          "effect": "manpower",
+          "amount": 0.0354
+        },
+        {
+          "level": 7,
+          "effect": "administration",
+          "amount": 0.02124
+        }
+      ]
+    },
+    {
+      "countryId": "lithuania",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "combat",
+          "amount": 0.0216
+        },
+        {
+          "level": 2,
+          "effect": "tax",
+          "amount": 0.027
+        },
+        {
+          "level": 3,
+          "effect": "development",
+          "amount": 0.0216
+        },
+        {
+          "level": 4,
+          "effect": "acceptance",
+          "amount": 1.8
+        },
+        {
+          "level": 5,
+          "effect": "movement",
+          "amount": 0.027
+        },
+        {
+          "level": 6,
+          "effect": "unrest",
+          "amount": 0.027
+        },
+        {
+          "level": 7,
+          "effect": "research",
+          "amount": 0.0144
+        }
+      ]
+    },
+    {
+      "countryId": "muscovy",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "manpower",
+          "amount": 0.0366
+        },
+        {
+          "level": 2,
+          "effect": "administration",
+          "amount": 0.02196
+        },
+        {
+          "level": 3,
+          "effect": "supply",
+          "amount": 0.0366
+        },
+        {
+          "level": 4,
+          "effect": "naval",
+          "amount": 0.02745
+        },
+        {
+          "level": 5,
+          "effect": "combat",
+          "amount": 0.02196
+        },
+        {
+          "level": 6,
+          "effect": "tax",
+          "amount": 0.02745
+        },
+        {
+          "level": 7,
+          "effect": "development",
+          "amount": 0.02196
+        }
+      ]
+    },
+    {
+      "countryId": "novgorod",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "unrest",
+          "amount": 0.0279
+        },
+        {
+          "level": 2,
+          "effect": "research",
+          "amount": 0.01488
+        },
+        {
+          "level": 3,
+          "effect": "production",
+          "amount": 0.0279
+        },
+        {
+          "level": 4,
+          "effect": "conversion",
+          "amount": 0.0372
+        },
+        {
+          "level": 5,
+          "effect": "manpower",
+          "amount": 0.0372
+        },
+        {
+          "level": 6,
+          "effect": "administration",
+          "amount": 0.02232
+        },
+        {
+          "level": 7,
+          "effect": "supply",
+          "amount": 0.0372
+        }
+      ]
+    },
+    {
+      "countryId": "ottomans",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "tax",
+          "amount": 0.02835
+        },
+        {
+          "level": 2,
+          "effect": "development",
+          "amount": 0.02268
+        },
+        {
+          "level": 3,
+          "effect": "acceptance",
+          "amount": 1.89
+        },
+        {
+          "level": 4,
+          "effect": "movement",
+          "amount": 0.02835
+        },
+        {
+          "level": 5,
+          "effect": "unrest",
+          "amount": 0.02835
+        },
+        {
+          "level": 6,
+          "effect": "research",
+          "amount": 0.01512
+        },
+        {
+          "level": 7,
+          "effect": "production",
+          "amount": 0.02835
+        }
+      ]
+    },
+    {
+      "countryId": "venice",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "administration",
+          "amount": 0.02304
+        },
+        {
+          "level": 2,
+          "effect": "supply",
+          "amount": 0.0384
+        },
+        {
+          "level": 3,
+          "effect": "naval",
+          "amount": 0.0288
+        },
+        {
+          "level": 4,
+          "effect": "combat",
+          "amount": 0.02304
+        },
+        {
+          "level": 5,
+          "effect": "tax",
+          "amount": 0.0288
+        },
+        {
+          "level": 6,
+          "effect": "development",
+          "amount": 0.02304
+        },
+        {
+          "level": 7,
+          "effect": "acceptance",
+          "amount": 1.92
+        }
+      ]
+    },
+    {
+      "countryId": "genoa",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "research",
+          "amount": 0.0156
+        },
+        {
+          "level": 2,
+          "effect": "production",
+          "amount": 0.02925
+        },
+        {
+          "level": 3,
+          "effect": "conversion",
+          "amount": 0.039
+        },
+        {
+          "level": 4,
+          "effect": "manpower",
+          "amount": 0.039
+        },
+        {
+          "level": 5,
+          "effect": "administration",
+          "amount": 0.0234
+        },
+        {
+          "level": 6,
+          "effect": "supply",
+          "amount": 0.039
+        },
+        {
+          "level": 7,
+          "effect": "naval",
+          "amount": 0.02925
+        }
+      ]
+    },
+    {
+      "countryId": "brandenburg",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "development",
+          "amount": 0.02376
+        },
+        {
+          "level": 2,
+          "effect": "acceptance",
+          "amount": 1.98
+        },
+        {
+          "level": 3,
+          "effect": "movement",
+          "amount": 0.0297
+        },
+        {
+          "level": 4,
+          "effect": "unrest",
+          "amount": 0.0297
+        },
+        {
+          "level": 5,
+          "effect": "research",
+          "amount": 0.01584
+        },
+        {
+          "level": 6,
+          "effect": "production",
+          "amount": 0.0297
+        },
+        {
+          "level": 7,
+          "effect": "conversion",
+          "amount": 0.0396
+        }
+      ]
+    },
+    {
+      "countryId": "burgundy",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "supply",
+          "amount": 0.0402
+        },
+        {
+          "level": 2,
+          "effect": "naval",
+          "amount": 0.03015
+        },
+        {
+          "level": 3,
+          "effect": "combat",
+          "amount": 0.02412
+        },
+        {
+          "level": 4,
+          "effect": "tax",
+          "amount": 0.03015
+        },
+        {
+          "level": 5,
+          "effect": "development",
+          "amount": 0.02412
+        },
+        {
+          "level": 6,
+          "effect": "acceptance",
+          "amount": 2.01
+        },
+        {
+          "level": 7,
+          "effect": "movement",
+          "amount": 0.03015
+        }
+      ]
+    },
+    {
+      "countryId": "scotland",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "production",
+          "amount": 0.0306
+        },
+        {
+          "level": 2,
+          "effect": "conversion",
+          "amount": 0.0408
+        },
+        {
+          "level": 3,
+          "effect": "manpower",
+          "amount": 0.0408
+        },
+        {
+          "level": 4,
+          "effect": "administration",
+          "amount": 0.02448
+        },
+        {
+          "level": 5,
+          "effect": "supply",
+          "amount": 0.0408
+        },
+        {
+          "level": 6,
+          "effect": "naval",
+          "amount": 0.0306
+        },
+        {
+          "level": 7,
+          "effect": "combat",
+          "amount": 0.02448
+        }
+      ]
+    },
+    {
+      "countryId": "hungary",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "acceptance",
+          "amount": 2.07
+        },
+        {
+          "level": 2,
+          "effect": "movement",
+          "amount": 0.03105
+        },
+        {
+          "level": 3,
+          "effect": "unrest",
+          "amount": 0.03105
+        },
+        {
+          "level": 4,
+          "effect": "research",
+          "amount": 0.01656
+        },
+        {
+          "level": 5,
+          "effect": "production",
+          "amount": 0.03105
+        },
+        {
+          "level": 6,
+          "effect": "conversion",
+          "amount": 0.0414
+        },
+        {
+          "level": 7,
+          "effect": "manpower",
+          "amount": 0.0414
+        }
+      ]
+    },
+    {
+      "countryId": "bohemia",
+      "steps": [
+        {
+          "level": 1,
+          "effect": "naval",
+          "amount": 0.0315
+        },
+        {
+          "level": 2,
+          "effect": "combat",
+          "amount": 0.0252
+        },
+        {
+          "level": 3,
+          "effect": "tax",
+          "amount": 0.0315
+        },
+        {
+          "level": 4,
+          "effect": "development",
+          "amount": 0.0252
+        },
+        {
+          "level": 5,
+          "effect": "acceptance",
+          "amount": 2.1
+        },
+        {
+          "level": 6,
+          "effect": "movement",
+          "amount": 0.0315
+        },
+        {
+          "level": 7,
+          "effect": "unrest",
+          "amount": 0.0315
+        }
+      ]
+    }
+  ]
+}

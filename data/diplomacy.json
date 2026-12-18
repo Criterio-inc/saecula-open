@@ -1,0 +1,15 @@
+{
+  "version": 1, "source": "approved-original-phase4-diplomacy-model", "confidence": "låg",
+  "diplomats": 2, "missionDays": 30, "actionPower": 10, "improveOpinion": 20, "insultOpinion": 30,
+  "noCauseStability": 2, "noCausePrestige": 25, "noCauseReputation": 20,
+  "truceDays": 1826, "threatPerDevelopment": 2, "threatRadiusKm": 1200,
+  "threatDecayMonthly": 1, "coalitionThreshold": 40, "coalitionMinimum": 2,
+  "exhaustionMonthly": 0.15, "exhaustionPeaceRecovery": 0.5, "exhaustionMaximum": 20,
+  "tributeRate": 0.1, "tributeMonths": 120, "peaceBase": -20, "peaceMonthFactor": 1,
+  "betrayalTrust": 15, "provinceCostBase": 3, "provinceCostDevelopment": 2,
+  "provinceCostMaximum": 40, "reparationCoinsPerPoint": 1000,
+  "subjectCost": 60, "releaseCost": 15, "concessionCost": 10,
+  "acceptance": {"base": 5, "alliance": -10, "marriage": -5, "access": 0,
+    "vassal": -60, "tribute": -45, "threaten": -50, "relationFactor": 0.5,
+    "trustFactor": 0.3, "strengthFactor": 15, "commonEnemy": 25, "reputationFactor": 0.5}
+}

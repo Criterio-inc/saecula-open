@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "p6-swedish-church",
+      "url": "https://www.svenskakyrkan.se/historik",
+      "publisher": "Svenska kyrkan",
+      "title": "Svenska kyrkans historia",
+      "license": "facts-only-reference",
+      "notes": "Medieval institutional affiliation; no population assignment."
+    },
+    {
+      "id": "p6-papacy",
+      "url": "https://www.vatican.va/content/eugenius-iv/en.html",
+      "publisher": "Heliga stolen",
+      "title": "Eugene IV",
+      "license": "facts-only-reference",
+      "notes": "Pontificate 1431–1447; institutional affiliation only."
+    },
+    {
+      "id": "p6-venice",
+      "url": "https://www.basilicasanmarco.it/storia/la-basilica-funzione-politica-e-religiosa/",
+      "publisher": "Procuratoria di San Marco",
+      "title": "Funzione Politica e Religiosa",
+      "license": "facts-only-reference",
+      "notes": "Ducal/state religious institution; no population assignment."
+    },
+    {
+      "id": "p6-venice-chronology",
+      "url": "https://www.patriarcatovenezia.it/descrizione/storia-del-patriarcato/",
+      "publisher": "Patriarcato di Venezia",
+      "title": "Storia del Patriarcato",
+      "license": "facts-only-reference",
+      "notes": "Castello and Grado before creation of Venetian patriarchate in 1451."
+    }
+  ],
+  "religions": [
+    {
+      "id": "catholic",
+      "group": "christian",
+      "availableYear": 1444
+    },
+    {
+      "id": "orthodox",
+      "group": "christian",
+      "availableYear": 1444
+    },
+    {
+      "id": "protestant",
+      "group": "christian",
+      "availableYear": 1517
+    },
+    {
+      "id": "sunni",
+      "group": "muslim",
+      "availableYear": 1444
+    },
+    {
+      "id": "shia",
+      "group": "muslim",
+      "availableYear": 1444
+    },
+    {
+      "id": "jewish",
+      "group": "jewish",
+      "availableYear": 1444
+    }
+  ],
+  "cultures": [
+    {
+      "id": "swedish",
+      "group": "nordic"
+    },
+    {
+      "id": "danish",
+      "group": "nordic"
+    },
+    {
+      "id": "norwegian",
+      "group": "nordic"
+    },
+    {
+      "id": "venetian",
+      "group": "italian"
+    },
+    {
+      "id": "tuscan",
+      "group": "italian"
+    },
+    {
+      "id": "roman",
+      "group": "italian"
+    },
+    {
+      "id": "french",
+      "group": "romance"
+    },
+    {
+      "id": "english",
+      "group": "english"
+    },
+    {
+      "id": "greek",
+      "group": "greek"
+    },
+    {
+      "id": "turkish",
+      "group": "turkic"
+    }
+  ],
+  "countries": [
+    {
+      "countryId": "sweden",
+      "religion": "catholic",
+      "culture": null,
+      "source": [
+        "p6-swedish-church"
+      ],
+      "confidence": "medel",
+      "notes": "Institutional affinity, not a population census or a modern established church."
+    },
+    {
+      "countryId": "papal-states",
+      "religion": "catholic",
+      "culture": null,
+      "source": [
+        "p6-papacy"
+      ],
+      "confidence": "hög",
+      "notes": "Institutional affinity, not a population census or a modern established church."
+    },
+    {
+      "countryId": "venice",
+      "religion": "catholic",
+      "culture": null,
+      "source": [
+        "p6-venice",
+        "p6-venice-chronology"
+      ],
+      "confidence": "medel",
+      "notes": "Institutional affinity, not a population census or a modern established church."
+    }
+  ],
+  "provinces": []
+}

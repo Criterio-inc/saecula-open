@@ -1,0 +1,49 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Saecula",
+  "version": "0.4.2",
+  "identifier": "se.criteroconsulting.saecula",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5195",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Saecula",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 1024,
+        "minHeight": 640,
+        "resizable": true,
+        "fullscreen": true,
+        "center": true,
+        "backgroundColor": "#101e29"
+      }
+    ],
+    "security": {
+      "csp": null
+    },
+    "withGlobalTauri": true
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app", "dmg"],
+    "category": "public.app-category.strategy-games",
+    "copyright": "© 2026 Pär Levander",
+    "shortDescription": "Historiskt strategispel från 1444",
+    "macOS": {
+      "hardenedRuntime": true,
+      "minimumSystemVersion": "26.0"
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

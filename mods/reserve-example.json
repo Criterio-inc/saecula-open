@@ -1,0 +1,9 @@
+{
+  "format": "saecula-mod",
+  "version": 1,
+  "id": "patient-treasuries",
+  "name": "Patient treasuries",
+  "overlays": {
+    "ai.json": {"reserveMonths": 6}
+  }
+}

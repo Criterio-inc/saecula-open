@@ -1,0 +1,872 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-10-13",
+  "asOf": "1444-01-01",
+  "status": "factual-catalog-only; no verified historical polygons",
+  "licensePolicy": "Original short factual records with source references. No external expression, images, maps, or GIS polygons copied. Source licences are not relicensed by this catalog.",
+  "geometryPolicy": "All geometry is null. Do not infer territorial ownership from country names, modern states, nearest capitals, or generated provinces. Physical-island candidates require separately verified geometry and ownership semantics.",
+  "sources": [
+    {
+      "id": "lex-christopher",
+      "title": "Christoffer 3. af Bayern, 1416–1448",
+      "url": "https://danmarkshistorien.lex.dk/Christoffer_3._af_Bayern%2C_1416-1448",
+      "publisher": "Danmarkshistorien / Lex",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported."
+    },
+    {
+      "id": "lex-kalmar",
+      "title": "Kalmarunionen, 1397–1523",
+      "url": "https://danmarkshistorien.lex.dk/Kalmarunionen%2C_1397-1523",
+      "publisher": "Danmarkshistorien / Lex",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported."
+    },
+    {
+      "id": "lex-erik-gotland",
+      "title": "Erik af Pommern",
+      "url": "https://lex.dk/Erik_af_Pommern",
+      "publisher": "Lex",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported."
+    },
+    {
+      "id": "habsburg-ladislaus",
+      "title": "Ladislaus Postumus",
+      "url": "https://www.habsburger.net/en/persons/habsburg/ladislaus-postumus",
+      "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported."
+    },
+    {
+      "id": "habsburg-guardian",
+      "title": "The posthumous prince and his guardian",
+      "url": "https://www.habsburger.net/en/chapter/posthumous-prince-and-his-guardian",
+      "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported."
+    },
+    {
+      "id": "habsburg-frederick",
+      "title": "Frederick III",
+      "url": "https://www.habsburger.net/en/persons/habsburg-emperor/frederick-iii",
+      "publisher": "Die Welt der Habsburger / Schloss Schönbrunn",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported."
+    },
+    {
+      "id": "ndb-brandenburg",
+      "title": "Friedrich II. der Eiserne",
+      "url": "https://www.deutsche-biographie.de/sfz52986.html#ndbcontent",
+      "publisher": "Deutsche Biographie / Historische Kommission bei der Bayerischen Akademie der Wissenschaften",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "author": "Johannes Schultze",
+      "locator": "NDB 5 (1961), pp.494–495; succession 1440 and joint government until 1447"
+    },
+    {
+      "id": "treccani-venice",
+      "title": "Foscari, Francesco",
+      "url": "https://www.treccani.it/enciclopedia/francesco-foscari_%28Dizionario-di-Storia%29/",
+      "publisher": "Istituto della Enciclopedia Italiana",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported."
+    },
+    {
+      "id": "treccani-genoa",
+      "title": "ADORNO, Raffaele",
+      "url": "https://www.treccani.it/enciclopedia/raffaele-adorno_%28Dizionario-Biografico%29/",
+      "publisher": "Istituto della Enciclopedia Italiana",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Election 28 January 1443; resignation 4 January 1447"
+    },
+    {
+      "id": "asv-crete",
+      "title": "Guida generale degli Archivi di Stato: Venezia, Duca di Candia",
+      "url": "https://www.archiviodistatovenezia.it/images/file-pdf/Venezia_Guida_Generale.pdf",
+      "publisher": "Archivio di Stato di Venezia / Italian Ministry of Culture",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Printed p.1008; PDF page 152 (zero-based 151), Duca di Candia; also printed 1069/PDF 213, Notai di Candia"
+    },
+    {
+      "id": "treccani-terraferma",
+      "title": "La conquista della terraferma",
+      "url": "https://www.treccani.it/enciclopedia/la-conquista-della-terraferma_%28Storia-di-Venezia%29/",
+      "publisher": "Istituto della Enciclopedia Italiana",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Peace of Cavriana 1441; Ravenna annexation 1441; Cremona to Sforza"
+    },
+    {
+      "id": "treccani-overseas",
+      "title": "Colonie d’oltremare",
+      "url": "https://www.treccani.it/enciclopedia/colonie-d-oltremare_%28Storia-di-Venezia%29/",
+      "publisher": "Istituto della Enciclopedia Italiana",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Corfu 1386; Cyprus becomes protectorate 1473 and annexed 1489"
+    },
+    {
+      "id": "lombardy-milan",
+      "title": "Visconti Filippo Maria",
+      "url": "https://www.lombardiabeniculturali.it/archivi/soggetti-produttori/persona/MIDC000AA2/",
+      "publisher": "Lombardia Beni Culturali / Regione Lombardia",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Duke 1412–1447"
+    },
+    {
+      "id": "treccani-ferrara",
+      "title": "ESTE, Leonello d’",
+      "url": "https://www.treccani.it/enciclopedia/leonello-d-este_%28Dizionario-Biografico%29/",
+      "publisher": "Istituto della Enciclopedia Italiana",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Acclamation 28 December 1441: Ferrara, Modena, Reggio; Polesine to Borso"
+    },
+    {
+      "id": "treccani-mantua",
+      "title": "GIANFRANCESCO I Gonzaga, marchese di Mantova",
+      "url": "https://www.treccani.it/enciclopedia/gianfrancesco-i-gonzaga-marchese-di-mantova_%28Dizionario-Biografico%29/",
+      "publisher": "Istituto della Enciclopedia Italiana",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Death 23 or 24 September 1444; do not start with Ludovico"
+    },
+    {
+      "id": "treccani-savoy",
+      "title": "AMEDEO VIII, duca di Savoia",
+      "url": "https://www.treccani.it/enciclopedia/amedeo-viii-duca-di-savoia_%28Enciclopedia-Italiana%29/",
+      "publisher": "Istituto della Enciclopedia Italiana",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Ludovico receives government and ducal dignity 6 January 1440"
+    },
+    {
+      "id": "treccani-urbino",
+      "title": "FEDERICO da Montefeltro, duca di Urbino",
+      "url": "https://www.treccani.it/enciclopedia/federico-da-montefeltro-duca-di-urbino_%28Dizionario-Biografico%29/",
+      "publisher": "Istituto della Enciclopedia Italiana",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Oddantonio killed 22 July 1444; Federico enters 23 July 1444; Fossombrone acquisitionDecember 1444–January 1445"
+    },
+    {
+      "id": "treccani-florence",
+      "title": "MEDICI, Cosimo de’, detto il Vecchio",
+      "url": "https://www.treccani.it/enciclopedia/medici-cosimo-de-detto-il-vecchio_%28Enciclopedia-Italiana%29/",
+      "publisher": "Istituto della Enciclopedia Italiana",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Medici control of selection of Signoria 1434–1444; no hereditary ducal title"
+    },
+    {
+      "id": "treccani-pope",
+      "title": "Eugenio IV",
+      "url": "https://www.treccani.it/enciclopedia/eugenio-iv_%28Dizionario-di-Storia%29/",
+      "publisher": "Istituto della Enciclopedia Italiana",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Succession 1431; rival FelixV"
+    },
+    {
+      "id": "ndb-munich",
+      "title": "Albrecht III. der Gütige",
+      "url": "https://www.deutsche-biographie.de/sfz35132.html#ndbcontent",
+      "publisher": "Deutsche Biographie",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Duke of Bayern-München since 1438; death 29 February 1460"
+    },
+    {
+      "id": "ndb-landshut",
+      "title": "Heinrich XVI. der Reiche",
+      "url": "https://www.deutsche-biographie.de/sfz70058.html#ndbcontent",
+      "publisher": "Deutsche Biographie",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "author": "Kurt Reindel",
+      "locator": "NDB 8 (1969), p.346; inheritance 1393, independent government 1404, death 1450"
+    },
+    {
+      "id": "ndb-saxony",
+      "title": "Friedrich II. der Sanftmütige",
+      "url": "https://www.deutsche-biographie.de/gnd100127509.html#ndbcontent",
+      "publisher": "Deutsche Biographie",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "author": "Gottfried Opitz",
+      "locator": "NDB 5 (1961), p.568; common rule with Wilhelm; partitionAltenburg 1445"
+    },
+    {
+      "id": "ndb-palatinate",
+      "title": "Ludwig IV.",
+      "url": "https://www.deutsche-biographie.de/sfz57502.html#ndbcontent",
+      "publisher": "Deutsche Biographie",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "reference-only; no copied text, images, or geometry",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Minority 1436–1442; acquisitionLöwenstein 1441; death 13 August 1449"
+    },
+    {
+      "id": "hls-confederation",
+      "title": "Eidgenossenschaft",
+      "url": "https://hls-dhs-dss.ch/de/articles/026413/2012-02-08/",
+      "publisher": "Historisches Lexikon der Schweiz",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "CC BY-SA; exact version must be checked before copying expression or figures",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "author": "Andreas Würgler",
+      "locator": "Version 2001, amended 8 February 2012; eight Orte and six overlapping alliances 1353"
+    },
+    {
+      "id": "hls-zurich-war",
+      "title": "Alter Zürichkrieg",
+      "url": "https://hls-dhs-dss.ch/de/articles/008877/2015-05-04/",
+      "publisher": "Historisches Lexikon der Schweiz",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "CC BY-SA; exact version must be checked before copying expression or figures",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "author": "Martin Illi",
+      "locator": "Version 1997, amended 4 May 2015; Zurich-Habsburg treaty 17 June 1442 and truceAugust 1443–April 1444"
+    },
+    {
+      "id": "hls-appenzell",
+      "title": "Appenzell (Kanton)",
+      "url": "https://hls-dhs-dss.ch/articles/007389/2019-10-25/",
+      "publisher": "Historisches Lexikon der Schweiz",
+      "accessedAt": "2026-10-13",
+      "contentLicense": "CC BY-SA; exact version must be checked before copying expression or figures",
+      "use": "Fact checking for original factual records; no source polygons or artwork imported.",
+      "locator": "Neutrality under 1411 alliance; rejection of Friedrich late 1442; entryinto warMarch 1444"
+    }
+  ],
+  "countries": [
+    {
+      "id": "sweden",
+      "name": {
+        "sv": "Sverige",
+        "en": "Sweden"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "kingdom",
+      "source": "lex-christopher",
+      "sources": [
+        "lex-christopher",
+        "lex-kalmar"
+      ],
+      "confidence": "high",
+      "basis": "Kristofer av Bayern är gemensam kung. Rikena har egna råd och skall representeras separat.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Kungens dokumenterade regering omfattar startdatumet. Unionen belägger inte exakta yttergränser; Gotland och nordliga tributområden måste kontrolleras separat."
+    },
+    {
+      "id": "denmark",
+      "name": {
+        "sv": "Danmark",
+        "en": "Denmark"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "kingdom",
+      "source": "lex-christopher",
+      "sources": [
+        "lex-christopher",
+        "lex-kalmar"
+      ],
+      "confidence": "high",
+      "basis": "Kristofer av Bayern är gemensam kung. Rikena har egna råd och skall representeras separat.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Kungens dokumenterade regering omfattar startdatumet. Unionen belägger inte exakta yttergränser; Gotland och nordliga tributområden måste kontrolleras separat."
+    },
+    {
+      "id": "norway",
+      "name": {
+        "sv": "Norge",
+        "en": "Norway"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "kingdom",
+      "source": "lex-christopher",
+      "sources": [
+        "lex-christopher",
+        "lex-kalmar"
+      ],
+      "confidence": "high",
+      "basis": "Kristofer av Bayern är gemensam kung. Rikena har egna råd och skall representeras separat.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Kungens dokumenterade regering omfattar startdatumet. Unionen belägger inte exakta yttergränser; Gotland och nordliga tributområden måste kontrolleras separat."
+    },
+    {
+      "id": "austria",
+      "name": {
+        "sv": "Österrike",
+        "en": "Austria"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "duchy",
+      "source": "habsburg-ladislaus",
+      "sources": [
+        "habsburg-ladislaus",
+        "habsburg-guardian",
+        "habsburg-frederick"
+      ],
+      "confidence": "high",
+      "basis": "Ladislaus Postumus är nominell hertig från 1440 under Friedrichs förmyndarskap. Friedrichs innerösterrikiska land är separata dynastiska besittningar.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Ett samlat Österrike är ännu inte ett belagt områdeskontrakt. Friedrich är romersk-tysk kung, inte ännu krönt kejsare; kejsarkröningen sker 1452."
+    },
+    {
+      "id": "venice",
+      "name": {
+        "sv": "Venedig",
+        "en": "Venice"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "republic",
+      "source": "treccani-venice",
+      "sources": [
+        "treccani-venice",
+        "treccani-terraferma",
+        "asv-crete"
+      ],
+      "confidence": "high",
+      "basis": "Francesco Foscari är doge 1423–1457. Fastlandsbesittningar och koloniala besittningar måste registreras separat.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Treccanis korta dogeartikel har ett uppenbart felaktigt Lodi-årtal 1425; det används inte. Fulla territoriella gränser kräver annan evidens."
+    },
+    {
+      "id": "genoa",
+      "name": {
+        "sv": "Genua",
+        "en": "Genoa"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "republic",
+      "source": "treccani-genoa",
+      "sources": [
+        "treccani-genoa"
+      ],
+      "confidence": "high",
+      "basis": "Raffaele Adorno är doge från 28 januari 1443 till 4 januari 1447.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Det guldfatshyllningsavtal som källan placerar i 1444 är inte säkert daterat före 1 januari och får inte föras in i startrelationerna. Kolonier och Maona får inte klumpas ihop."
+    },
+    {
+      "id": "brandenburg",
+      "name": {
+        "sv": "Brandenburg",
+        "en": "Brandenburg"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "electorate",
+      "source": "ndb-brandenburg",
+      "sources": [
+        "ndb-brandenburg"
+      ],
+      "confidence": "high",
+      "basis": "Friedrich II är kurfurste sedan 1440; inledningsvis gemensam regering med den yngre Friedrich.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "1447 års delning och biskopsunderordning får inte tillämpas 1444. Cottbus, Peitz och Teupitz köps först 1445; Neumark återvinns 1455. Dessa senare förvärv får inte ingå automatiskt vid startdatumet."
+    },
+    {
+      "id": "milan",
+      "name": {
+        "sv": "Milano",
+        "en": "Milan"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "duchy",
+      "source": "lombardy-milan",
+      "sources": [
+        "lombardy-milan",
+        "treccani-terraferma"
+      ],
+      "confidence": "high",
+      "basis": "Filippo Maria Visconti är hertig 1412–1447. Cremona har 1441 förlänats Francesco Sforza.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Ingen schablon för hela Lombardiet: Venedig och andra herrar har egna områden; förläning och faktisk kontroll skiljs åt."
+    },
+    {
+      "id": "ferrara",
+      "name": {
+        "sv": "Ferrara",
+        "en": "Ferrara"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "lordship",
+      "source": "treccani-ferrara",
+      "sources": [
+        "treccani-ferrara"
+      ],
+      "confidence": "high",
+      "basis": "Leonello d’Este är herre över Ferrara, Modena och Reggio från 28 december 1441.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Polesine har intern fördelning till Borso. Använd inte Borso eller 1452 års hertigtitlar som 1444-startstatus."
+    },
+    {
+      "id": "mantua",
+      "name": {
+        "sv": "Mantua",
+        "en": "Mantua"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "marquisate",
+      "source": "treccani-mantua",
+      "sources": [
+        "treccani-mantua"
+      ],
+      "confidence": "high",
+      "basis": "Gianfrancesco I Gonzaga regerar vid startdatumet och dör 23 eller 24 september 1444.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Ludovico tillträder senare under 1444. År 1444 är otillräckligt som ägar-/härskarfilter."
+    },
+    {
+      "id": "savoy",
+      "name": {
+        "sv": "Savojen",
+        "en": "Savoy"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "duchy",
+      "source": "treccani-savoy",
+      "sources": [
+        "treccani-savoy"
+      ],
+      "confidence": "high",
+      "basis": "Ludovico får regering och hertigvärdighet 6 januari 1440; Amedeo VIII är motpåven Felix V.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Amedeos fortsatta inflytande är inte samma sak som att han fortfarande ensam är regerande hertig."
+    },
+    {
+      "id": "urbino",
+      "name": {
+        "sv": "Urbino",
+        "en": "Urbino"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "duchy",
+      "source": "treccani-urbino",
+      "sources": [
+        "treccani-urbino"
+      ],
+      "confidence": "medium",
+      "basis": "Oddantonio regerar vid årets början. Han dödas 22 juli 1444; Federico övertar därefter.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Starta inte med Federico. Fossombrones senare förvärv december 1444–januari 1445 får inte flyttas till 1 januari 1444."
+    },
+    {
+      "id": "florence",
+      "name": {
+        "sv": "Florens",
+        "en": "Florence"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "republic",
+      "source": "treccani-florence",
+      "sources": [
+        "treccani-florence"
+      ],
+      "confidence": "medium",
+      "basis": "Florens är en republik med Signoria; Cosimo de’ Medici har dominerande informellt politiskt inflytande sedan 1434.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Cosimo är inte en 1444-hertig eller ärftlig monark. Exakta ägogränser kvarstår."
+    },
+    {
+      "id": "papal-states",
+      "name": {
+        "sv": "Kyrkostaten",
+        "en": "Papal States"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "papal-polity",
+      "source": "treccani-pope",
+      "sources": [
+        "treccani-pope",
+        "treccani-terraferma"
+      ],
+      "confidence": "medium",
+      "basis": "Eugenius IV är påve sedan 1431, med konkurrerande Felix V.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Påvlig överhöghet innebär inte enhetlig direktkontroll. Ravenna har övergått till Venedig 1441; andra vikariat måste granskas separat."
+    },
+    {
+      "id": "bavaria-munich",
+      "name": {
+        "sv": "Bayern-München",
+        "en": "Bavaria-Munich"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "duchy",
+      "source": "ndb-munich",
+      "sources": [
+        "ndb-munich"
+      ],
+      "confidence": "high",
+      "basis": "Albrecht III är hertig över Bayern-München sedan 1438.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Source supports existence/status, not a territorial polygon; no province may be assigned from the country record alone."
+    },
+    {
+      "id": "bavaria-landshut",
+      "name": {
+        "sv": "Bayern-Landshut",
+        "en": "Bavaria-Landshut"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "duchy",
+      "source": "ndb-landshut",
+      "sources": [
+        "ndb-landshut"
+      ],
+      "confidence": "high",
+      "basis": "Heinrich XVI regerar Bayern-Landshut; hans självständiga regering börjar 1404 och han dör 1450.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Ingolstädts senare övergång 1447 får inte läggas till Landshut 1444. Infångandet av LudwigVII 1443 innebär inte att hela hans territorium övertagits."
+    },
+    {
+      "id": "saxony",
+      "name": {
+        "sv": "Sachsen",
+        "en": "Saxony"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "electorate",
+      "source": "ndb-saxony",
+      "sources": [
+        "ndb-saxony"
+      ],
+      "confidence": "high",
+      "basis": "Friedrich II är kurfurste sedan 1428. Utanför det egentliga kurterritoriet regerar han gemensamt med Wilhelm III.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Använd inte 1455/1485 eller dagens Sachsen. Altenburgdelningen 1445 har ännu inte skett."
+    },
+    {
+      "id": "palatinate",
+      "name": {
+        "sv": "Kurpfalz",
+        "en": "Electoral Palatinate"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "electorate",
+      "source": "ndb-palatinate",
+      "sources": [
+        "ndb-palatinate"
+      ],
+      "confidence": "high",
+      "basis": "Ludwig IV är kurfurste och myndig sedan 1442.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Blanda inte ihop separata Wittelsbachgrenar. Löwensteinförvärvet 1441 är belagt men ingen geometrisk avgränsning har hämtats."
+    },
+    {
+      "id": "zurich",
+      "name": {
+        "sv": "Zürich",
+        "en": "Zurich"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "confederate-ort",
+      "source": "hls-confederation",
+      "sources": [
+        "hls-confederation",
+        "hls-zurich-war"
+      ],
+      "confidence": "high",
+      "basis": "Belagt förbundsort i det äldre åttaortsförbundet.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Orternas relationer är flera förbund. Ingen modern kantongräns eller enhetlig suverän Schweizpolygon stöds av denna post."
+    },
+    {
+      "id": "bern",
+      "name": {
+        "sv": "Bern",
+        "en": "Bern"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "confederate-ort",
+      "source": "hls-confederation",
+      "sources": [
+        "hls-confederation"
+      ],
+      "confidence": "high",
+      "basis": "Belagt förbundsort i det äldre åttaortsförbundet.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Orternas relationer är flera förbund. Ingen modern kantongräns eller enhetlig suverän Schweizpolygon stöds av denna post."
+    },
+    {
+      "id": "schwyz",
+      "name": {
+        "sv": "Schwyz",
+        "en": "Schwyz"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "confederate-ort",
+      "source": "hls-confederation",
+      "sources": [
+        "hls-confederation"
+      ],
+      "confidence": "high",
+      "basis": "Belagt förbundsort i det äldre åttaortsförbundet.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Orternas relationer är flera förbund. Ingen modern kantongräns eller enhetlig suverän Schweizpolygon stöds av denna post."
+    },
+    {
+      "id": "uri",
+      "name": {
+        "sv": "Uri",
+        "en": "Uri"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "confederate-ort",
+      "source": "hls-confederation",
+      "sources": [
+        "hls-confederation"
+      ],
+      "confidence": "high",
+      "basis": "Belagt förbundsort i det äldre åttaortsförbundet.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Orternas relationer är flera förbund. Ingen modern kantongräns eller enhetlig suverän Schweizpolygon stöds av denna post."
+    },
+    {
+      "id": "glarus",
+      "name": {
+        "sv": "Glarus",
+        "en": "Glarus"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "confederate-ort",
+      "source": "hls-confederation",
+      "sources": [
+        "hls-confederation"
+      ],
+      "confidence": "high",
+      "basis": "Belagt förbundsort i det äldre åttaortsförbundet.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Orternas relationer är flera förbund. Ingen modern kantongräns eller enhetlig suverän Schweizpolygon stöds av denna post."
+    },
+    {
+      "id": "zug",
+      "name": {
+        "sv": "Zug",
+        "en": "Zug"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "confederate-ort",
+      "source": "hls-confederation",
+      "sources": [
+        "hls-confederation"
+      ],
+      "confidence": "high",
+      "basis": "Belagt förbundsort i det äldre åttaortsförbundet.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Orternas relationer är flera förbund. Ingen modern kantongräns eller enhetlig suverän Schweizpolygon stöds av denna post."
+    },
+    {
+      "id": "lucerne",
+      "name": {
+        "sv": "Luzern",
+        "en": "Lucerne"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "confederate-ort",
+      "source": "hls-confederation",
+      "sources": [
+        "hls-confederation"
+      ],
+      "confidence": "high",
+      "basis": "Belagt förbundsort i det äldre åttaortsförbundet.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Orternas relationer är flera förbund. Ingen modern kantongräns eller enhetlig suverän Schweizpolygon stöds av denna post."
+    },
+    {
+      "id": "unterwalden",
+      "name": {
+        "sv": "Unterwalden",
+        "en": "Unterwalden"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "confederate-ort",
+      "source": "hls-confederation",
+      "sources": [
+        "hls-confederation"
+      ],
+      "confidence": "high",
+      "basis": "Belagt förbundsort i det äldre åttaortsförbundet.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Orternas relationer är flera förbund. Ingen modern kantongräns eller enhetlig suverän Schweizpolygon stöds av denna post."
+    },
+    {
+      "id": "appenzell",
+      "name": {
+        "sv": "Appenzell",
+        "en": "Appenzell"
+      },
+      "asOf": "1444-01-01",
+      "polityType": "allied-land",
+      "source": "hls-appenzell",
+      "sources": [
+        "hls-appenzell"
+      ],
+      "confidence": "high",
+      "basis": "Appenzell står vid startdatumet utanför de åtta fullvärdiga orterna och är neutralt enligt 1411 års förbund.",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "geometryBasis": "No free historical polygon covering the exact start date was verified in this bounded review.",
+      "limitations": "Krigsdeltagandet frånmars 1444 får inte läggas in som startrelation. Ingen modern kantonindelning används."
+    }
+  ],
+  "unions": [
+    {
+      "id": "kalmar-union",
+      "name": {
+        "sv": "Kalmarunionen",
+        "en": "Kalmar Union"
+      },
+      "asOf": "1444-01-01",
+      "members": [
+        "denmark",
+        "sweden",
+        "norway"
+      ],
+      "source": "lex-kalmar",
+      "sources": [
+        "lex-kalmar",
+        "lex-christopher"
+      ],
+      "confidence": "high",
+      "basis": "Gemensam kung Kristofer av Bayern; tre separata riken och råd.",
+      "limitations": "Ingen unionsmekanik införs här; statusförhållanden skall inte fylla luckor i geometri."
+    }
+  ],
+  "namedRegionEvidence": [
+    {
+      "id": "crete-venetian",
+      "name": {
+        "sv": "Kreta",
+        "en": "Crete"
+      },
+      "asOf": "1444-01-01",
+      "owner": "venice",
+      "source": "asv-crete",
+      "confidence": "high",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "basis": "Statens arkivguide belägger venetianskt köp 1204 och venetianska öförvaltningar fram till 1669.",
+      "limitations": "Hela ön kan prövas mot en separat licensgranskad fysisk landmask. Ingen kustpolygon är importerad här; närliggande öar och ändrad kust får inte följa med automatiskt.",
+      "physicalIslandMaskCandidate": true
+    },
+    {
+      "id": "gotland-erik",
+      "name": {
+        "sv": "Gotland",
+        "en": "Gotland"
+      },
+      "asOf": "1444-01-01",
+      "owner": null,
+      "controllerName": "Erik av Pommern",
+      "source": "lex-erik-gotland",
+      "confidence": "high",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "basis": "Erik kvarstannar på Gotland efter avsättningarna 1439–1441 och överlåter ön till danskarna 1449.",
+      "limitations": "Tilldela inte Sverige eller Danmarks unionskung automatiskt. Spelets rättsliga ägarmodell behöver skilja kontroll från anspråk; någon Gotlandpolity eller fysisk mask har inte skapats.",
+      "physicalIslandMaskCandidate": true
+    },
+    {
+      "id": "ravenna-venetian",
+      "name": {
+        "sv": "Ravenna",
+        "en": "Ravenna"
+      },
+      "asOf": "1444-01-01",
+      "owner": "venice",
+      "source": "treccani-terraferma",
+      "confidence": "high",
+      "geometry": null,
+      "geometryConfidence": "unresolved",
+      "basis": "Venetianskt övertagande 1441.",
+      "limitations": "Staden och territorialområdet är inte samma geometri. Ingen radius, buffer eller Voronoicell är en belagd gräns."
+    }
+  ],
+  "reviewWarnings": [
+    "The approximate target of150countries remains unverified. This file proves neither territorial coverage nor a playable country count.",
+    "Switzerland must not silently replace distinct contemporary Orte and disputed Zurich relations.",
+    "1444 contains changes after the1January start. Mantua, Urbino, Genoese treaties, and Swiss war participation require date-specific filtering.",
+    "No defensible regional coordinate geometry was verified in this bounded review."
+  ]
+}

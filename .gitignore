@@ -1,0 +1,21 @@
+node_modules/
+dist/
+coverage/
+.credits-backups/
+.source-backups/
+test-results/
+playwright-report/
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+
+# Stora geodatakällor, hämtas med node tools/styleprov/fetch-sources.mjs
+tools/sources/terrain/
+tools/sources/natural-earth/ne_10m_admin_1_states_provinces.geojson
+docs/map2/preview.png
+
+# Tauri
+/src-tauri/target
+/src-tauri/gen

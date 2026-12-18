@@ -1,0 +1,27 @@
+{
+  "source": "own-estimated-physical-links",
+  "confidence": "låg",
+  "basis": "Original approximate geographic endpoints, checked against the public-domain Natural Earth land mask. Links identify water crossings; they grant no military movement or cost rule before the military phase.",
+  "straits": [
+    {"name":{"sv":"Öresund","en":"Øresund"},"from":[12.6,56.03],"to":[12.72,56.05]},
+    {"name":{"sv":"Stora Bält","en":"Great Belt"},"from":[10.8,55.3],"to":[11.15,55.35]},
+    {"name":{"sv":"Lilla Bält","en":"Little Belt"},"from":[9.7,55.52],"to":[9.75,55.49]},
+    {"name":{"sv":"Bosporen","en":"Bosphorus"},"from":[29.01,41.04],"to":[29.07,41.02]},
+    {"name":{"sv":"Dardanellerna","en":"Dardanelles"},"from":[26.37,40.2],"to":[26.43,40.15]},
+    {"name":{"sv":"Messinasundet","en":"Strait of Messina"},"from":[15.6,38.2],"to":[15.66,38.2]},
+    {"name":{"sv":"Gibraltarsundet","en":"Strait of Gibraltar"},"from":[-5.6,36.05],"to":[-5.6,35.85]}
+  ],
+  "ports": [
+    {"name":{"sv":"London","en":"London"},"location":[0.02,51.49]},
+    {"name":{"sv":"Lissabon","en":"Lisbon"},"location":[-9.13,38.71]},
+    {"name":{"sv":"Bergen","en":"Bergen"},"location":[5.32,60.39]},
+    {"name":{"sv":"Köpenhamn","en":"Copenhagen"},"location":[12.56,55.68]},
+    {"name":{"sv":"Stockholm","en":"Stockholm"},"location":[18.07,59.33]},
+    {"name":{"sv":"Venedig","en":"Venice"},"location":[12.33,45.44]},
+    {"name":{"sv":"Genua","en":"Genoa"},"location":[8.93,44.41]},
+    {"name":{"sv":"Konstantinopel","en":"Constantinople"},"location":[28.98,41.01]},
+    {"name":{"sv":"Alexandria","en":"Alexandria"},"location":[29.9,31.2]},
+    {"name":{"sv":"Tunis","en":"Tunis"},"location":[10.3,36.82]}
+  ],
+  "limitations": ["Approximate playable landing sites, not surveyed medieval harbour polygons or documented shipping capacities.","Endpoints may move a few kilometres to the nearest physical land cell. Named crossing links are only added between distinct land provinces.","Unmarked coasts do not imply that historical harbours were absent."]
+}

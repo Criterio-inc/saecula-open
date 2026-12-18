@@ -1,0 +1,14 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {performance} from 'node:perf_hooks';
+import {campaignRulesSchema} from '../src/data/mods';
+import {worldSchema} from '../src/data/worldSchema';
+import {mapSchema} from '../src/data/mapSchema';
+import {createWorld} from '../src/sim/world';
+import {WorldSession} from '../src/sim/session';
+import {validMarket} from '../src/sim/systems/market/validate';
+import {topologyFor} from '../src/sim/systems/military/topology';
+const [input,output]=process.argv.slice(2);if(!input||!output)throw new Error('Expected checkpoint and report paths');
+const checkpoint=JSON.parse(readFileSync(input,'utf8')),rules=campaignRulesSchema.parse(checkpoint.rules),world=worldSchema.parse(checkpoint.world),map=mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json',import.meta.url),'utf8'))),game=new WorldSession(createWorld(rules.config,map,rules.scenario),rules.scenario,map);
+if(game.handle({id:1,type:'restore',world}))throw new Error('Invalid checkpoint');const start=world.date,started=performance.now();for(let i=0;i<365;i++)game.advance(1);if(!validMarket(game.world,rules.scenario,topologyFor(map)))throw new Error('Market invariant failed');
+const report={start,end:game.world.date,days:365,elapsedMs:performance.now()-started,sha256:createHash('sha256').update(JSON.stringify(game.world)).digest('hex')};writeFileSync(output,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

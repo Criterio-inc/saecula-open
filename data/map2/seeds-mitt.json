@@ -1,0 +1,3916 @@
+{
+  "region": "mitt",
+  "countries": [
+    {
+      "id": "naples",
+      "name": {
+        "sv": "Neapel",
+        "en": "Naples"
+      },
+      "color": "#c08a4a",
+      "note": "Kungariket Neapel; Alfonso V av Aragonien erövrade Neapel 1442 och styrde det som eget rike."
+    },
+    {
+      "id": "masovia",
+      "name": {
+        "sv": "Masovien",
+        "en": "Masovia"
+      },
+      "color": "#8f9a5c",
+      "note": "Hertigdömet Masovien under piastiska hertigar (Boleslaw IV i Warszawa, Wladyslaw I i Plock), polsk vasall men eget furstendöme."
+    },
+    {
+      "id": "ragusa",
+      "name": {
+        "sv": "Ragusa",
+        "en": "Ragusa"
+      },
+      "color": "#b07a8e",
+      "note": "Republiken Ragusa (Dubrovnik), självstyrande handelsrepublik under ungersk överhöghet sedan 1358."
+    },
+    {
+      "id": "cleves",
+      "name": {
+        "sv": "Kleve",
+        "en": "Cleves"
+      },
+      "color": "#a0624f",
+      "note": "Hertigdömet Kleve under Adolf I, förenat med grevskapet Mark."
+    },
+    {
+      "id": "julich-berg",
+      "name": {
+        "sv": "Jülich-Berg",
+        "en": "Jülich-Berg"
+      },
+      "color": "#6f8f7a",
+      "note": "Hertigdömena Jülich och Berg samt grevskapet Ravensberg under hertig Gerhard."
+    },
+    {
+      "id": "brunswick-luneburg",
+      "name": {
+        "sv": "Braunschweig-Lüneburg",
+        "en": "Brunswick-Lüneburg"
+      },
+      "color": "#c39b5a",
+      "note": "Furstendömet Lüneburg (residens Celle) under welfiske hertigen Fredrik II."
+    },
+    {
+      "id": "brunswick-wolfenbuttel",
+      "name": {
+        "sv": "Braunschweig-Wolfenbüttel",
+        "en": "Brunswick-Wolfenbüttel"
+      },
+      "color": "#9d7346",
+      "note": "Furstendömet Wolfenbüttel under welfiske hertigen Henrik den fredsamme."
+    },
+    {
+      "id": "brunswick-calenberg",
+      "name": {
+        "sv": "Calenberg",
+        "en": "Calenberg"
+      },
+      "color": "#b9805e",
+      "note": "Welfiska furstendömet Calenberg med Göttingen under hertig Vilhelm den segerrike."
+    },
+    {
+      "id": "oldenburg",
+      "name": {
+        "sv": "Oldenburg",
+        "en": "Oldenburg"
+      },
+      "color": "#a5584c",
+      "note": "Grevskapet Oldenburg under greve Kristian (senare Kristian I av Danmark) och hans bröder."
+    },
+    {
+      "id": "east-frisia",
+      "name": {
+        "sv": "Ostfriesland",
+        "en": "East Frisia"
+      },
+      "color": "#7d9a8a",
+      "note": "Ostfriesiska hövdingdömen under Cirksena-ätten (Ulrich, greve från 1464)."
+    },
+    {
+      "id": "magdeburg",
+      "name": {
+        "sv": "Magdeburgs ärkestift",
+        "en": "Archbishopric of Magdeburg"
+      },
+      "color": "#8b7aa6",
+      "note": "Ärkebiskopsdömet Magdeburg med Halle och Jüterbog."
+    },
+    {
+      "id": "munster",
+      "name": {
+        "sv": "Münsters högstift",
+        "en": "Prince-Bishopric of Münster"
+      },
+      "color": "#9a8650",
+      "note": "Furstbiskopsdömet Münster i Westfalen med Niederstift (Emsland)."
+    },
+    {
+      "id": "osnabruck",
+      "name": {
+        "sv": "Osnabrücks högstift",
+        "en": "Prince-Bishopric of Osnabrück"
+      },
+      "color": "#7c8fb0",
+      "note": "Furstbiskopsdömet Osnabrück."
+    },
+    {
+      "id": "paderborn",
+      "name": {
+        "sv": "Paderborns högstift",
+        "en": "Prince-Bishopric of Paderborn"
+      },
+      "color": "#b5866e",
+      "note": "Furstbiskopsdömet Paderborn."
+    },
+    {
+      "id": "hildesheim",
+      "name": {
+        "sv": "Hildesheims högstift",
+        "en": "Prince-Bishopric of Hildesheim"
+      },
+      "color": "#8e9e6a",
+      "note": "Furstbiskopsdömet Hildesheim."
+    },
+    {
+      "id": "anhalt",
+      "name": {
+        "sv": "Anhalt",
+        "en": "Anhalt"
+      },
+      "color": "#6c8a9e",
+      "note": "Askaniska furstendömet Anhalt, delat mellan flera linjer (Dessau, Köthen, Bernburg, Zerbst)."
+    },
+    {
+      "id": "fulda",
+      "name": {
+        "sv": "Fulda",
+        "en": "Fulda"
+      },
+      "color": "#9b6d5f",
+      "note": "Furstabbotsdömet Fulda."
+    },
+    {
+      "id": "nassau",
+      "name": {
+        "sv": "Nassau",
+        "en": "Nassau"
+      },
+      "color": "#7f9e74",
+      "note": "Grevarna av Nassau (Dillenburg-, Weilburg- och Saarbrückenlinjerna), sammanförda till ett rike i spelet."
+    },
+    {
+      "id": "frankfurt",
+      "name": {
+        "sv": "Frankfurt",
+        "en": "Frankfurt"
+      },
+      "color": "#7b8fa8",
+      "note": "Fria riksstaden Frankfurt am Main, platsen för kungavalen."
+    },
+    {
+      "id": "aachen",
+      "name": {
+        "sv": "Aachen",
+        "en": "Aachen"
+      },
+      "color": "#a3895c",
+      "note": "Fria riksstaden Aachen, kröningsstaden."
+    },
+    {
+      "id": "dortmund",
+      "name": {
+        "sv": "Dortmund",
+        "en": "Dortmund"
+      },
+      "color": "#8a6f93",
+      "note": "Fria riksstaden Dortmund, ledande hansestad i Westfalen."
+    },
+    {
+      "id": "basel",
+      "name": {
+        "sv": "Basel",
+        "en": "Basel"
+      },
+      "color": "#6e8d99",
+      "note": "Staden Basel, självstyrande riks- och biskopsstad; kyrkomötet i Basel pågick 1444."
+    },
+    {
+      "id": "grisons",
+      "name": {
+        "sv": "Graubünden",
+        "en": "Grisons"
+      },
+      "color": "#8f9c6a",
+      "note": "De tre förbunden i Rätien (Gotteshausbund, Grauer Bund, Zehngerichtenbund), ännu inte del av edsförbundet."
+    },
+    {
+      "id": "trent",
+      "name": {
+        "sv": "Trients högstift",
+        "en": "Prince-Bishopric of Trent"
+      },
+      "color": "#a5807a",
+      "note": "Furstbiskopsdömet Trient under tyrolskt inflytande."
+    },
+    {
+      "id": "gorizia",
+      "name": {
+        "sv": "Görz",
+        "en": "Gorizia"
+      },
+      "color": "#9a8a5a",
+      "note": "Grevskapet Görz med Lienz och Pustertal, under grevarna av Görz till 1500."
+    },
+    {
+      "id": "cilli",
+      "name": {
+        "sv": "Cilli",
+        "en": "Celje"
+      },
+      "color": "#b05f6a",
+      "note": "Grevarna av Cilli, riksfurstar sedan 1436, med stora gods i Steiermark, Krain och Slavonien."
+    },
+    {
+      "id": "bavaria-ingolstadt",
+      "name": {
+        "sv": "Bayern-Ingolstadt",
+        "en": "Bavaria-Ingolstadt"
+      },
+      "color": "#6f87a8",
+      "note": "Hertigdömet Bayern-Ingolstadt; Ludvig VIII höll sin far Ludvig VII fängslad från 1443. Linjen dog ut 1447."
+    },
+    {
+      "id": "palatinate-neumarkt",
+      "name": {
+        "sv": "Pfalz-Neumarkt",
+        "en": "Palatinate-Neumarkt"
+      },
+      "color": "#8c7fa0",
+      "note": "Pfalz-Neumarkt i Övre Pfalz, personlig besittning för Kristofer av Bayern, kung i Danmark, Sverige och Norge."
+    },
+    {
+      "id": "palatinate-zweibrucken",
+      "name": {
+        "sv": "Pfalz-Zweibrücken",
+        "en": "Palatinate-Zweibrücken"
+      },
+      "color": "#a9947a",
+      "note": "Pfalz-Simmern-Zweibrücken under pfalzgreve Stefan."
+    },
+    {
+      "id": "passau",
+      "name": {
+        "sv": "Passaus högstift",
+        "en": "Prince-Bishopric of Passau"
+      },
+      "color": "#9b8a6b",
+      "note": "Furstbiskopsdömet Passau."
+    },
+    {
+      "id": "mecklenburg-stargard",
+      "name": {
+        "sv": "Mecklenburg-Stargard",
+        "en": "Mecklenburg-Stargard"
+      },
+      "color": "#7a9a80",
+      "note": "Hertigdömet Mecklenburg-Stargard, egen linje till 1471."
+    },
+    {
+      "id": "pomerania-stolp",
+      "name": {
+        "sv": "Pommern-Stolp",
+        "en": "Pomerania-Stolp"
+      },
+      "color": "#a08bb0",
+      "note": "Hertigdömet Pommern-Stolp under Bogislaw IX (död 1446)."
+    }
+  ],
+  "provinces": [
+    {
+      "id": "piedmont",
+      "name": {
+        "sv": "Piemonte",
+        "en": "Piedmont"
+      },
+      "town": "Turin",
+      "lonLat": [
+        7.686,
+        45.07
+      ],
+      "owner": "savoy",
+      "confidence": "hög"
+    },
+    {
+      "id": "aosta",
+      "name": {
+        "sv": "Aostadalen",
+        "en": "Aosta Valley"
+      },
+      "town": "Aosta",
+      "lonLat": [
+        7.32,
+        45.737
+      ],
+      "owner": "savoy",
+      "confidence": "hög"
+    },
+    {
+      "id": "saluzzo",
+      "name": {
+        "sv": "Saluzzo",
+        "en": "Saluzzo"
+      },
+      "town": "Saluzzo",
+      "lonLat": [
+        7.491,
+        44.645
+      ],
+      "owner": "saluzzo",
+      "confidence": "hög"
+    },
+    {
+      "id": "montferrat",
+      "name": {
+        "sv": "Monferrato",
+        "en": "Montferrat"
+      },
+      "town": "Casale",
+      "lonLat": [
+        8.452,
+        45.133
+      ],
+      "owner": "montferrat",
+      "confidence": "medel",
+      "note": "Casale var markgrevarnas residens. Vercelli (savojiskt sedan 1427) ligger 21 km bort och får ingen egen ort."
+    },
+    {
+      "id": "asti",
+      "name": {
+        "sv": "Asti",
+        "en": "Asti"
+      },
+      "town": "Asti",
+      "lonLat": [
+        8.207,
+        44.9
+      ],
+      "owner": "orleans",
+      "confidence": "medel",
+      "note": "Asti var hertigarna av Orléans besittning sedan 1387 (Valentina Viscontis hemgift)."
+    },
+    {
+      "id": "alessandria",
+      "name": {
+        "sv": "Alessandria",
+        "en": "Alessandria"
+      },
+      "town": "Alessandria",
+      "lonLat": [
+        8.615,
+        44.913
+      ],
+      "owner": "milan",
+      "confidence": "medel",
+      "note": "Viscontis stad; Tortona ligger 20 km bort och ingår här."
+    },
+    {
+      "id": "genoa",
+      "name": {
+        "sv": "Genua",
+        "en": "Genoa"
+      },
+      "town": "Genua",
+      "lonLat": [
+        8.934,
+        44.407
+      ],
+      "owner": "genoa",
+      "confidence": "hög"
+    },
+    {
+      "id": "ventimiglia",
+      "name": {
+        "sv": "Ventimiglia",
+        "en": "Ventimiglia"
+      },
+      "town": "Ventimiglia",
+      "lonLat": [
+        7.608,
+        43.79
+      ],
+      "owner": "genoa",
+      "confidence": "medel",
+      "note": "Västra rivieran under Genua; gränsen mot savojiska Nizza var flytande."
+    },
+    {
+      "id": "la-spezia",
+      "name": {
+        "sv": "Levante",
+        "en": "Riviera di Levante"
+      },
+      "town": "La Spezia",
+      "lonLat": [
+        9.824,
+        44.103
+      ],
+      "owner": "genoa",
+      "confidence": "medel",
+      "note": "Östra rivieran; Sarzana hölls 1444 av släkten Campofregoso och ingår här."
+    },
+    {
+      "id": "milan",
+      "name": {
+        "sv": "Milano",
+        "en": "Milan"
+      },
+      "town": "Milano",
+      "lonLat": [
+        9.19,
+        45.464
+      ],
+      "owner": "milan",
+      "confidence": "hög"
+    },
+    {
+      "id": "novara",
+      "name": {
+        "sv": "Novara",
+        "en": "Novara"
+      },
+      "town": "Novara",
+      "lonLat": [
+        8.622,
+        45.446
+      ],
+      "owner": "milan",
+      "confidence": "hög"
+    },
+    {
+      "id": "como",
+      "name": {
+        "sv": "Como",
+        "en": "Como"
+      },
+      "town": "Como",
+      "lonLat": [
+        9.085,
+        45.81
+      ],
+      "owner": "milan",
+      "confidence": "hög"
+    },
+    {
+      "id": "valtellina",
+      "name": {
+        "sv": "Valtellina",
+        "en": "Valtellina"
+      },
+      "town": "Sondrio",
+      "lonLat": [
+        9.872,
+        46.17
+      ],
+      "owner": "milan",
+      "confidence": "hög"
+    },
+    {
+      "id": "bellinzona",
+      "name": {
+        "sv": "Bellinzona",
+        "en": "Bellinzona"
+      },
+      "town": "Bellinzona",
+      "lonLat": [
+        9.023,
+        46.192
+      ],
+      "owner": "milan",
+      "confidence": "hög"
+    },
+    {
+      "id": "cremona",
+      "name": {
+        "sv": "Cremona",
+        "en": "Cremona"
+      },
+      "town": "Cremona",
+      "lonLat": [
+        10.023,
+        45.133
+      ],
+      "owner": "milan",
+      "confidence": "medel",
+      "note": "Cremona gavs 1441 som hemgift åt Francesco Sforza men räknas till hertigdömet Milano."
+    },
+    {
+      "id": "piacenza",
+      "name": {
+        "sv": "Piacenza",
+        "en": "Piacenza"
+      },
+      "town": "Piacenza",
+      "lonLat": [
+        9.693,
+        45.052
+      ],
+      "owner": "milan",
+      "confidence": "hög"
+    },
+    {
+      "id": "parma",
+      "name": {
+        "sv": "Parma",
+        "en": "Parma"
+      },
+      "town": "Parma",
+      "lonLat": [
+        10.328,
+        44.801
+      ],
+      "owner": "milan",
+      "confidence": "hög"
+    },
+    {
+      "id": "mantua",
+      "name": {
+        "sv": "Mantua",
+        "en": "Mantua"
+      },
+      "town": "Mantua",
+      "lonLat": [
+        10.791,
+        45.156
+      ],
+      "owner": "mantua",
+      "confidence": "hög"
+    },
+    {
+      "id": "venice",
+      "name": {
+        "sv": "Venedig",
+        "en": "Venice"
+      },
+      "town": "Venedig",
+      "lonLat": [
+        12.336,
+        45.437
+      ],
+      "owner": "venice",
+      "confidence": "hög"
+    },
+    {
+      "id": "padua",
+      "name": {
+        "sv": "Padua",
+        "en": "Padua"
+      },
+      "town": "Padua",
+      "lonLat": [
+        11.877,
+        45.407
+      ],
+      "owner": "venice",
+      "confidence": "hög"
+    },
+    {
+      "id": "verona",
+      "name": {
+        "sv": "Verona",
+        "en": "Verona"
+      },
+      "town": "Verona",
+      "lonLat": [
+        10.992,
+        45.438
+      ],
+      "owner": "venice",
+      "confidence": "hög"
+    },
+    {
+      "id": "friuli",
+      "name": {
+        "sv": "Friuli",
+        "en": "Friuli"
+      },
+      "town": "Udine",
+      "lonLat": [
+        13.235,
+        46.063
+      ],
+      "owner": "venice",
+      "confidence": "hög"
+    },
+    {
+      "id": "brescia",
+      "name": {
+        "sv": "Brescia",
+        "en": "Brescia"
+      },
+      "town": "Brescia",
+      "lonLat": [
+        10.212,
+        45.539
+      ],
+      "owner": "venice",
+      "confidence": "hög"
+    },
+    {
+      "id": "bergamo",
+      "name": {
+        "sv": "Bergamo",
+        "en": "Bergamo"
+      },
+      "town": "Bergamo",
+      "lonLat": [
+        9.67,
+        45.698
+      ],
+      "owner": "venice",
+      "confidence": "hög"
+    },
+    {
+      "id": "istria",
+      "name": {
+        "sv": "Istrien",
+        "en": "Istria"
+      },
+      "town": "Pola",
+      "lonLat": [
+        13.85,
+        44.87
+      ],
+      "owner": "venice",
+      "confidence": "hög"
+    },
+    {
+      "id": "ferrara",
+      "name": {
+        "sv": "Ferrara",
+        "en": "Ferrara"
+      },
+      "town": "Ferrara",
+      "lonLat": [
+        11.62,
+        44.836
+      ],
+      "owner": "ferrara",
+      "confidence": "hög"
+    },
+    {
+      "id": "modena",
+      "name": {
+        "sv": "Modena",
+        "en": "Modena"
+      },
+      "town": "Modena",
+      "lonLat": [
+        10.926,
+        44.647
+      ],
+      "owner": "ferrara",
+      "confidence": "medel",
+      "note": "Reggio (också Este) ligger 24 km bort och ingår här."
+    },
+    {
+      "id": "bologna",
+      "name": {
+        "sv": "Bologna",
+        "en": "Bologna"
+      },
+      "town": "Bologna",
+      "lonLat": [
+        11.343,
+        44.494
+      ],
+      "owner": "papal-states",
+      "confidence": "medel",
+      "note": "Bologna lydde formellt under påven men styrdes av Annibale Bentivoglio efter 1443."
+    },
+    {
+      "id": "rimini",
+      "name": {
+        "sv": "Rimini",
+        "en": "Rimini"
+      },
+      "town": "Rimini",
+      "lonLat": [
+        12.568,
+        44.06
+      ],
+      "owner": "rimini",
+      "confidence": "hög"
+    },
+    {
+      "id": "pesaro",
+      "name": {
+        "sv": "Pesaro",
+        "en": "Pesaro"
+      },
+      "town": "Pesaro",
+      "lonLat": [
+        12.913,
+        43.91
+      ],
+      "owner": "pesaro",
+      "confidence": "hög"
+    },
+    {
+      "id": "urbino",
+      "name": {
+        "sv": "Urbino",
+        "en": "Urbino"
+      },
+      "town": "Urbino",
+      "lonLat": [
+        12.637,
+        43.726
+      ],
+      "owner": "urbino",
+      "confidence": "hög"
+    },
+    {
+      "id": "florence",
+      "name": {
+        "sv": "Florens",
+        "en": "Florence"
+      },
+      "town": "Florens",
+      "lonLat": [
+        11.256,
+        43.77
+      ],
+      "owner": "florence",
+      "confidence": "hög"
+    },
+    {
+      "id": "lucca",
+      "name": {
+        "sv": "Lucca",
+        "en": "Lucca"
+      },
+      "town": "Lucca",
+      "lonLat": [
+        10.505,
+        43.843
+      ],
+      "owner": "lucca",
+      "confidence": "hög"
+    },
+    {
+      "id": "livorno",
+      "name": {
+        "sv": "Pisano",
+        "en": "Pisa and Livorno"
+      },
+      "town": "Livorno",
+      "lonLat": [
+        10.31,
+        43.548
+      ],
+      "owner": "florence",
+      "confidence": "medel",
+      "note": "Pisa (florentinskt sedan 1406) ligger bara 15 km från Lucca; Livorno, köpt 1421, får därför bära Florens kust."
+    },
+    {
+      "id": "arezzo",
+      "name": {
+        "sv": "Arezzo",
+        "en": "Arezzo"
+      },
+      "town": "Arezzo",
+      "lonLat": [
+        11.88,
+        43.463
+      ],
+      "owner": "florence",
+      "confidence": "hög"
+    },
+    {
+      "id": "siena",
+      "name": {
+        "sv": "Siena",
+        "en": "Siena"
+      },
+      "town": "Siena",
+      "lonLat": [
+        11.331,
+        43.318
+      ],
+      "owner": "siena",
+      "confidence": "hög"
+    },
+    {
+      "id": "maremma",
+      "name": {
+        "sv": "Maremma",
+        "en": "Maremma"
+      },
+      "town": "Grosseto",
+      "lonLat": [
+        11.114,
+        42.762
+      ],
+      "owner": "siena",
+      "confidence": "hög"
+    },
+    {
+      "id": "piombino",
+      "name": {
+        "sv": "Piombino",
+        "en": "Piombino"
+      },
+      "town": "Piombino",
+      "lonLat": [
+        10.526,
+        42.926
+      ],
+      "owner": "piombino",
+      "confidence": "hög"
+    },
+    {
+      "id": "ancona",
+      "name": {
+        "sv": "Ancona",
+        "en": "Ancona"
+      },
+      "town": "Ancona",
+      "lonLat": [
+        13.518,
+        43.616
+      ],
+      "owner": "papal-states",
+      "confidence": "medel",
+      "note": "Marken var 1434–1447 till stor del i Francesco Sforzas händer som påvlig vikarie; 1444 pågick strid om området."
+    },
+    {
+      "id": "fermo",
+      "name": {
+        "sv": "Fermo",
+        "en": "Fermo"
+      },
+      "town": "Fermo",
+      "lonLat": [
+        13.718,
+        43.16
+      ],
+      "owner": "papal-states",
+      "confidence": "medel",
+      "note": "Fermo var Sforzas huvudfäste i Marken till 1446."
+    },
+    {
+      "id": "perugia",
+      "name": {
+        "sv": "Perugia",
+        "en": "Perugia"
+      },
+      "town": "Perugia",
+      "lonLat": [
+        12.389,
+        43.112
+      ],
+      "owner": "papal-states",
+      "confidence": "hög"
+    },
+    {
+      "id": "spoleto",
+      "name": {
+        "sv": "Spoleto",
+        "en": "Spoleto"
+      },
+      "town": "Spoleto",
+      "lonLat": [
+        12.738,
+        42.734
+      ],
+      "owner": "papal-states",
+      "confidence": "hög"
+    },
+    {
+      "id": "viterbo",
+      "name": {
+        "sv": "Patrimonium",
+        "en": "Patrimony of St Peter"
+      },
+      "town": "Viterbo",
+      "lonLat": [
+        12.107,
+        42.417
+      ],
+      "owner": "papal-states",
+      "confidence": "hög"
+    },
+    {
+      "id": "rome",
+      "name": {
+        "sv": "Rom",
+        "en": "Rome"
+      },
+      "town": "Rom",
+      "lonLat": [
+        12.482,
+        41.893
+      ],
+      "owner": "papal-states",
+      "confidence": "hög"
+    },
+    {
+      "id": "campagna",
+      "name": {
+        "sv": "Campagna",
+        "en": "Campagna"
+      },
+      "town": "Anagni",
+      "lonLat": [
+        13.156,
+        41.744
+      ],
+      "owner": "papal-states",
+      "confidence": "hög"
+    },
+    {
+      "id": "terra-di-lavoro",
+      "name": {
+        "sv": "Terra di Lavoro",
+        "en": "Terra di Lavoro"
+      },
+      "town": "Capua",
+      "lonLat": [
+        14.213,
+        41.107
+      ],
+      "owner": "naples",
+      "confidence": "hög"
+    },
+    {
+      "id": "naples",
+      "name": {
+        "sv": "Neapel",
+        "en": "Naples"
+      },
+      "town": "Neapel",
+      "lonLat": [
+        14.25,
+        40.852
+      ],
+      "owner": "naples",
+      "confidence": "hög"
+    },
+    {
+      "id": "salerno",
+      "name": {
+        "sv": "Salerno",
+        "en": "Salerno"
+      },
+      "town": "Salerno",
+      "lonLat": [
+        14.77,
+        40.681
+      ],
+      "owner": "naples",
+      "confidence": "hög"
+    },
+    {
+      "id": "abruzzo-ultra",
+      "name": {
+        "sv": "Abruzzo Ultra",
+        "en": "Abruzzo Ultra"
+      },
+      "town": "L’Aquila",
+      "lonLat": [
+        13.399,
+        42.35
+      ],
+      "owner": "naples",
+      "confidence": "hög"
+    },
+    {
+      "id": "molise",
+      "name": {
+        "sv": "Molise",
+        "en": "Molise"
+      },
+      "town": "Campobasso",
+      "lonLat": [
+        14.656,
+        41.561
+      ],
+      "owner": "naples",
+      "confidence": "hög"
+    },
+    {
+      "id": "capitanata",
+      "name": {
+        "sv": "Capitanata",
+        "en": "Capitanata"
+      },
+      "town": "Lucera",
+      "lonLat": [
+        15.335,
+        41.507
+      ],
+      "owner": "naples",
+      "confidence": "hög"
+    },
+    {
+      "id": "bari",
+      "name": {
+        "sv": "Bari",
+        "en": "Bari"
+      },
+      "town": "Bari",
+      "lonLat": [
+        16.872,
+        41.117
+      ],
+      "owner": "naples",
+      "confidence": "medel",
+      "note": "Bari hölls som län av Giovanni Antonio Orsini del Balzo, furste av Taranto."
+    },
+    {
+      "id": "taranto",
+      "name": {
+        "sv": "Taranto",
+        "en": "Taranto"
+      },
+      "town": "Taranto",
+      "lonLat": [
+        17.24,
+        40.464
+      ],
+      "owner": "naples",
+      "confidence": "medel",
+      "note": "Furstendömet Taranto under Orsini del Balzo var Neapels mäktigaste län, nästan självständigt."
+    },
+    {
+      "id": "lecce",
+      "name": {
+        "sv": "Terra d’Otranto",
+        "en": "Terra d’Otranto"
+      },
+      "town": "Lecce",
+      "lonLat": [
+        18.172,
+        40.352
+      ],
+      "owner": "naples",
+      "confidence": "medel",
+      "note": "Grevskapet Lecce hörde till furstendömet Taranto under Orsini del Balzo."
+    },
+    {
+      "id": "basilicata",
+      "name": {
+        "sv": "Basilicata",
+        "en": "Basilicata"
+      },
+      "town": "Potenza",
+      "lonLat": [
+        15.8,
+        40.64
+      ],
+      "owner": "naples",
+      "confidence": "hög"
+    },
+    {
+      "id": "cosenza",
+      "name": {
+        "sv": "Calabria Citra",
+        "en": "Calabria Citra"
+      },
+      "town": "Cosenza",
+      "lonLat": [
+        16.251,
+        39.298
+      ],
+      "owner": "naples",
+      "confidence": "hög"
+    },
+    {
+      "id": "catanzaro",
+      "name": {
+        "sv": "Catanzaro",
+        "en": "Catanzaro"
+      },
+      "town": "Catanzaro",
+      "lonLat": [
+        16.588,
+        38.906
+      ],
+      "owner": "naples",
+      "confidence": "hög"
+    },
+    {
+      "id": "palermo",
+      "name": {
+        "sv": "Val di Mazara",
+        "en": "Val di Mazara"
+      },
+      "town": "Palermo",
+      "lonLat": [
+        13.361,
+        38.116
+      ],
+      "owner": "aragon",
+      "confidence": "hög"
+    },
+    {
+      "id": "agrigento",
+      "name": {
+        "sv": "Agrigento",
+        "en": "Agrigento"
+      },
+      "town": "Girgenti",
+      "lonLat": [
+        13.577,
+        37.311
+      ],
+      "owner": "aragon",
+      "confidence": "hög"
+    },
+    {
+      "id": "messina",
+      "name": {
+        "sv": "Val Demone",
+        "en": "Val Demone"
+      },
+      "town": "Messina",
+      "lonLat": [
+        15.554,
+        38.193
+      ],
+      "owner": "aragon",
+      "confidence": "hög"
+    },
+    {
+      "id": "catania",
+      "name": {
+        "sv": "Catania",
+        "en": "Catania"
+      },
+      "town": "Catania",
+      "lonLat": [
+        15.087,
+        37.502
+      ],
+      "owner": "aragon",
+      "confidence": "hög"
+    },
+    {
+      "id": "syracuse",
+      "name": {
+        "sv": "Val di Noto",
+        "en": "Val di Noto"
+      },
+      "town": "Syrakusa",
+      "lonLat": [
+        15.286,
+        37.076
+      ],
+      "owner": "aragon",
+      "confidence": "hög"
+    },
+    {
+      "id": "malta",
+      "name": {
+        "sv": "Malta",
+        "en": "Malta"
+      },
+      "town": "Mdina",
+      "lonLat": [
+        14.403,
+        35.886
+      ],
+      "owner": "aragon",
+      "confidence": "hög"
+    },
+    {
+      "id": "cagliari",
+      "name": {
+        "sv": "Cagliari",
+        "en": "Cagliari"
+      },
+      "town": "Cagliari",
+      "lonLat": [
+        9.11,
+        39.217
+      ],
+      "owner": "aragon",
+      "confidence": "hög"
+    },
+    {
+      "id": "arborea",
+      "name": {
+        "sv": "Arborea",
+        "en": "Arborea"
+      },
+      "town": "Oristano",
+      "lonLat": [
+        8.592,
+        39.904
+      ],
+      "owner": "aragon",
+      "confidence": "medel",
+      "note": "Markisatet Oristano under Leonardo Cubello var aragonskt län efter Arboreas fall 1420."
+    },
+    {
+      "id": "sassari",
+      "name": {
+        "sv": "Logudoro",
+        "en": "Logudoro"
+      },
+      "town": "Sassari",
+      "lonLat": [
+        8.556,
+        40.727
+      ],
+      "owner": "aragon",
+      "confidence": "hög"
+    },
+    {
+      "id": "gallura",
+      "name": {
+        "sv": "Gallura",
+        "en": "Gallura"
+      },
+      "town": "Terranova",
+      "lonLat": [
+        9.498,
+        40.923
+      ],
+      "owner": "aragon",
+      "confidence": "medel",
+      "note": "Gallura var aragonskt men glest befolkat efter 1300-talets krig."
+    },
+    {
+      "id": "bastia",
+      "name": {
+        "sv": "Cismonte",
+        "en": "Cismonte"
+      },
+      "town": "Bastia",
+      "lonLat": [
+        9.451,
+        42.697
+      ],
+      "owner": "genoa",
+      "confidence": "medel",
+      "note": "Korsika var genuesiskt men inlandet styrdes av lokala signori, och Aragonien gjorde anspråk på ön."
+    },
+    {
+      "id": "bonifacio",
+      "name": {
+        "sv": "Pumonte",
+        "en": "Pumonte"
+      },
+      "town": "Bonifacio",
+      "lonLat": [
+        9.159,
+        41.387
+      ],
+      "owner": "genoa",
+      "confidence": "medel",
+      "note": "Bonifacio var genuesiskt fäste; södra Korsika i övrigt under lokala signori."
+    },
+    {
+      "id": "zurich",
+      "name": {
+        "sv": "Zürich",
+        "en": "Zürich"
+      },
+      "town": "Zürich",
+      "lonLat": [
+        8.541,
+        47.377
+      ],
+      "owner": "zurich",
+      "confidence": "medel",
+      "note": "Zug ligger 22 km bort och får ingen egen ort. Zürich låg 1444 i krig med övriga edsförbundet (gamla Zürichkriget)."
+    },
+    {
+      "id": "lucerne",
+      "name": {
+        "sv": "Luzern",
+        "en": "Lucerne"
+      },
+      "town": "Luzern",
+      "lonLat": [
+        8.309,
+        47.05
+      ],
+      "owner": "lucerne",
+      "confidence": "medel",
+      "note": "Unterwalden (Stans 11 km, Sarnen 17 km) och Zug ligger för nära och får inga egna orter."
+    },
+    {
+      "id": "schwyz",
+      "name": {
+        "sv": "Schwyz",
+        "en": "Schwyz"
+      },
+      "town": "Schwyz",
+      "lonLat": [
+        8.654,
+        47.021
+      ],
+      "owner": "schwyz",
+      "confidence": "medel",
+      "note": "Uris huvudort Altdorf ligger 15 km bort; Uri representeras i stället av Urseren."
+    },
+    {
+      "id": "uri",
+      "name": {
+        "sv": "Uri",
+        "en": "Uri"
+      },
+      "town": "Andermatt",
+      "lonLat": [
+        8.594,
+        46.635
+      ],
+      "owner": "uri",
+      "confidence": "låg",
+      "note": "Altdorf ligger för nära Schwyz; orten läggs i Urseren (Uri sedan 1410) så att Uri och Leventina (Uri sedan 1440) får en egen provins."
+    },
+    {
+      "id": "glarus",
+      "name": {
+        "sv": "Glarus",
+        "en": "Glarus"
+      },
+      "town": "Glarus",
+      "lonLat": [
+        9.068,
+        47.04
+      ],
+      "owner": "glarus",
+      "confidence": "hög"
+    },
+    {
+      "id": "appenzell",
+      "name": {
+        "sv": "Appenzell",
+        "en": "Appenzell"
+      },
+      "town": "Appenzell",
+      "lonLat": [
+        9.409,
+        47.331
+      ],
+      "owner": "appenzell",
+      "confidence": "medel",
+      "note": "Staden och stiftet Sankt Gallen ligger 10 km bort och Wil 24 km från Konstanz; de får inga egna orter."
+    },
+    {
+      "id": "bern",
+      "name": {
+        "sv": "Bern",
+        "en": "Bern"
+      },
+      "town": "Bern",
+      "lonLat": [
+        7.447,
+        46.948
+      ],
+      "owner": "bern",
+      "confidence": "hög"
+    },
+    {
+      "id": "aargau",
+      "name": {
+        "sv": "Aargau",
+        "en": "Aargau"
+      },
+      "town": "Aarau",
+      "lonLat": [
+        8.044,
+        47.392
+      ],
+      "owner": "bern",
+      "confidence": "medel",
+      "note": "Aargau erövrades 1415; västra delen var berner, Baden och Freie Ämter gemensamma underlydande län."
+    },
+    {
+      "id": "solothurn",
+      "name": {
+        "sv": "Solothurn",
+        "en": "Solothurn"
+      },
+      "town": "Solothurn",
+      "lonLat": [
+        7.537,
+        47.208
+      ],
+      "owner": "solothurn",
+      "confidence": "hög"
+    },
+    {
+      "id": "basel",
+      "name": {
+        "sv": "Basel",
+        "en": "Basel"
+      },
+      "town": "Basel",
+      "lonLat": [
+        7.588,
+        47.559
+      ],
+      "owner": "basel",
+      "confidence": "medel",
+      "note": "Staden styrde sig själv; biskopen av Basels land i Jura saknar egen ort."
+    },
+    {
+      "id": "schaffhausen",
+      "name": {
+        "sv": "Schaffhausen",
+        "en": "Schaffhausen"
+      },
+      "town": "Schaffhausen",
+      "lonLat": [
+        8.635,
+        47.697
+      ],
+      "owner": "schaffhausen",
+      "confidence": "hög"
+    },
+    {
+      "id": "fribourg",
+      "name": {
+        "sv": "Freiburg im Üechtland",
+        "en": "Fribourg"
+      },
+      "town": "Freiburg",
+      "lonLat": [
+        7.161,
+        46.806
+      ],
+      "owner": "austria",
+      "confidence": "medel",
+      "note": "Freiburg var habsburgskt till 1452 men starkt självstyrande."
+    },
+    {
+      "id": "vaud",
+      "name": {
+        "sv": "Vaud",
+        "en": "Vaud"
+      },
+      "town": "Lausanne",
+      "lonLat": [
+        6.633,
+        46.52
+      ],
+      "owner": "savoy",
+      "confidence": "medel",
+      "note": "Vaud var savojiskt; staden Lausanne lydde sin biskop."
+    },
+    {
+      "id": "geneva",
+      "name": {
+        "sv": "Genève",
+        "en": "Geneva"
+      },
+      "town": "Genève",
+      "lonLat": [
+        6.143,
+        46.204
+      ],
+      "owner": "savoy",
+      "confidence": "medel",
+      "note": "Biskopsstaden Genève styrdes från 1444 av motpåven Felix V (Amadeus VIII av Savojen) som administrator."
+    },
+    {
+      "id": "valais",
+      "name": {
+        "sv": "Valais",
+        "en": "Valais"
+      },
+      "town": "Sitten",
+      "lonLat": [
+        7.36,
+        46.233
+      ],
+      "owner": "valais",
+      "confidence": "hög"
+    },
+    {
+      "id": "grisons",
+      "name": {
+        "sv": "Graubünden",
+        "en": "Grisons"
+      },
+      "town": "Chur",
+      "lonLat": [
+        9.532,
+        46.85
+      ],
+      "owner": "grisons",
+      "confidence": "medel",
+      "note": "Chur lydde sin biskop inom Gotteshausbund; de tre förbunden var lösa och ännu inte förenade med edsförbundet."
+    },
+    {
+      "id": "konstanz",
+      "name": {
+        "sv": "Konstanz",
+        "en": "Konstanz"
+      },
+      "town": "Konstanz",
+      "lonLat": [
+        9.175,
+        47.663
+      ],
+      "owner": "konstanz",
+      "confidence": "medel",
+      "note": "Överlingen ligger 14 km bort och får ingen egen ort; Thurgau (habsburgskt) saknar ort av samma skäl."
+    },
+    {
+      "id": "lindau",
+      "name": {
+        "sv": "Lindau",
+        "en": "Lindau"
+      },
+      "town": "Lindau",
+      "lonLat": [
+        9.684,
+        47.546
+      ],
+      "owner": "lindau",
+      "confidence": "medel",
+      "note": "Wangen och Isny ligger under 25 km från Lindau, Ravensburg eller Kempten och får inga egna orter."
+    },
+    {
+      "id": "ravensburg",
+      "name": {
+        "sv": "Ravensburg",
+        "en": "Ravensburg"
+      },
+      "town": "Ravensburg",
+      "lonLat": [
+        9.612,
+        47.782
+      ],
+      "owner": "ravensburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "biberach",
+      "name": {
+        "sv": "Biberach",
+        "en": "Biberach"
+      },
+      "town": "Biberach",
+      "lonLat": [
+        9.788,
+        48.098
+      ],
+      "owner": "biberach",
+      "confidence": "hög"
+    },
+    {
+      "id": "ulm",
+      "name": {
+        "sv": "Ulm",
+        "en": "Ulm"
+      },
+      "town": "Ulm",
+      "lonLat": [
+        9.993,
+        48.398
+      ],
+      "owner": "ulm",
+      "confidence": "hög"
+    },
+    {
+      "id": "memmingen",
+      "name": {
+        "sv": "Memmingen",
+        "en": "Memmingen"
+      },
+      "town": "Memmingen",
+      "lonLat": [
+        10.181,
+        47.988
+      ],
+      "owner": "memmingen",
+      "confidence": "hög"
+    },
+    {
+      "id": "kempten",
+      "name": {
+        "sv": "Kempten",
+        "en": "Kempten"
+      },
+      "town": "Kempten",
+      "lonLat": [
+        10.315,
+        47.727
+      ],
+      "owner": "kempten-abbey",
+      "confidence": "medel",
+      "note": "Riksstaden och furstklostret delade Kempten; stiftet ägde nästan all omgivande mark, så orten ges klostret."
+    },
+    {
+      "id": "kaufbeuren",
+      "name": {
+        "sv": "Kaufbeuren",
+        "en": "Kaufbeuren"
+      },
+      "town": "Kaufbeuren",
+      "lonLat": [
+        10.622,
+        47.88
+      ],
+      "owner": "kaufbeuren",
+      "confidence": "hög"
+    },
+    {
+      "id": "augsburg",
+      "name": {
+        "sv": "Augsburg",
+        "en": "Augsburg"
+      },
+      "town": "Augsburg",
+      "lonLat": [
+        10.898,
+        48.371
+      ],
+      "owner": "augsburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "nordlingen",
+      "name": {
+        "sv": "Nördlingen",
+        "en": "Nördlingen"
+      },
+      "town": "Nördlingen",
+      "lonLat": [
+        10.488,
+        48.851
+      ],
+      "owner": "nordlingen",
+      "confidence": "hög"
+    },
+    {
+      "id": "dinkelsbuhl",
+      "name": {
+        "sv": "Dinkelsbühl",
+        "en": "Dinkelsbühl"
+      },
+      "town": "Dinkelsbühl",
+      "lonLat": [
+        10.32,
+        49.069
+      ],
+      "owner": "dinkelsbuhl",
+      "confidence": "hög"
+    },
+    {
+      "id": "rothenburg",
+      "name": {
+        "sv": "Rothenburg",
+        "en": "Rothenburg"
+      },
+      "town": "Rothenburg",
+      "lonLat": [
+        10.18,
+        49.377
+      ],
+      "owner": "rothenburg",
+      "confidence": "medel",
+      "note": "Windsheim ligger 21 km bort och får ingen egen ort."
+    },
+    {
+      "id": "schwabisch-hall",
+      "name": {
+        "sv": "Hall",
+        "en": "Schwäbisch Hall"
+      },
+      "town": "Hall",
+      "lonLat": [
+        9.737,
+        49.112
+      ],
+      "owner": "schwabisch-hall",
+      "confidence": "hög"
+    },
+    {
+      "id": "heilbronn",
+      "name": {
+        "sv": "Heilbronn",
+        "en": "Heilbronn"
+      },
+      "town": "Heilbronn",
+      "lonLat": [
+        9.219,
+        49.142
+      ],
+      "owner": "heilbronn",
+      "confidence": "hög"
+    },
+    {
+      "id": "stuttgart",
+      "name": {
+        "sv": "Württemberg",
+        "en": "Württemberg"
+      },
+      "town": "Stuttgart",
+      "lonLat": [
+        9.18,
+        48.776
+      ],
+      "owner": "wurttemberg-stuttgart",
+      "confidence": "medel",
+      "note": "Esslingen (riksstad) ligger 11 km bort och får ingen egen ort."
+    },
+    {
+      "id": "urach",
+      "name": {
+        "sv": "Urach",
+        "en": "Urach"
+      },
+      "town": "Urach",
+      "lonLat": [
+        9.398,
+        48.493
+      ],
+      "owner": "wurttemberg-urach",
+      "confidence": "medel",
+      "note": "Nürtingendelningen 1442; Reutlingen (riksstad) ligger 14 km bort och får ingen egen ort."
+    },
+    {
+      "id": "rottweil",
+      "name": {
+        "sv": "Rottweil",
+        "en": "Rottweil"
+      },
+      "town": "Rottweil",
+      "lonLat": [
+        8.625,
+        48.168
+      ],
+      "owner": "rottweil",
+      "confidence": "hög"
+    },
+    {
+      "id": "breisgau",
+      "name": {
+        "sv": "Breisgau",
+        "en": "Breisgau"
+      },
+      "town": "Freiburg",
+      "lonLat": [
+        7.852,
+        47.995
+      ],
+      "owner": "austria",
+      "confidence": "hög"
+    },
+    {
+      "id": "baden",
+      "name": {
+        "sv": "Baden",
+        "en": "Baden"
+      },
+      "town": "Baden",
+      "lonLat": [
+        8.24,
+        48.761
+      ],
+      "owner": "baden",
+      "confidence": "hög"
+    },
+    {
+      "id": "heidelberg",
+      "name": {
+        "sv": "Kurpfalz",
+        "en": "Electoral Palatinate"
+      },
+      "town": "Heidelberg",
+      "lonLat": [
+        8.694,
+        49.41
+      ],
+      "owner": "palatinate",
+      "confidence": "medel",
+      "note": "Speyer (riksstad) ligger 22 km bort och får ingen egen ort."
+    },
+    {
+      "id": "zweibrucken",
+      "name": {
+        "sv": "Zweibrücken",
+        "en": "Zweibrücken"
+      },
+      "town": "Zweibrücken",
+      "lonLat": [
+        7.362,
+        49.249
+      ],
+      "owner": "palatinate-zweibrucken",
+      "confidence": "hög"
+    },
+    {
+      "id": "saarbrucken",
+      "name": {
+        "sv": "Saarbrücken",
+        "en": "Saarbrücken"
+      },
+      "town": "Saarbrücken",
+      "lonLat": [
+        6.997,
+        49.234
+      ],
+      "owner": "nassau",
+      "confidence": "medel",
+      "note": "Nassau-Saarbrücken styrdes 1444 för omyndiga söner under Elisabet av Lothringens förmynderskap."
+    },
+    {
+      "id": "mainz",
+      "name": {
+        "sv": "Mainz",
+        "en": "Mainz"
+      },
+      "town": "Mainz",
+      "lonLat": [
+        8.271,
+        50
+      ],
+      "owner": "mainz",
+      "confidence": "hög"
+    },
+    {
+      "id": "frankfurt",
+      "name": {
+        "sv": "Frankfurt",
+        "en": "Frankfurt"
+      },
+      "town": "Frankfurt",
+      "lonLat": [
+        8.682,
+        50.111
+      ],
+      "owner": "frankfurt",
+      "confidence": "hög"
+    },
+    {
+      "id": "trier",
+      "name": {
+        "sv": "Trier",
+        "en": "Trier"
+      },
+      "town": "Trier",
+      "lonLat": [
+        6.641,
+        49.75
+      ],
+      "owner": "trier",
+      "confidence": "hög"
+    },
+    {
+      "id": "koblenz",
+      "name": {
+        "sv": "Koblenz",
+        "en": "Koblenz"
+      },
+      "town": "Koblenz",
+      "lonLat": [
+        7.589,
+        50.356
+      ],
+      "owner": "trier",
+      "confidence": "hög"
+    },
+    {
+      "id": "nassau",
+      "name": {
+        "sv": "Nassau",
+        "en": "Nassau"
+      },
+      "town": "Dillenburg",
+      "lonLat": [
+        8.283,
+        50.74
+      ],
+      "owner": "nassau",
+      "confidence": "hög"
+    },
+    {
+      "id": "bonn",
+      "name": {
+        "sv": "Kurköln",
+        "en": "Electorate of Cologne"
+      },
+      "town": "Bonn",
+      "lonLat": [
+        7.099,
+        50.734
+      ],
+      "owner": "cologne",
+      "confidence": "medel",
+      "note": "Ärkebiskopen residerade i Bonn och Brühl. Staden Köln var i praktiken självstyrande men ligger 25 km bort och ingår här."
+    },
+    {
+      "id": "aachen",
+      "name": {
+        "sv": "Aachen",
+        "en": "Aachen"
+      },
+      "town": "Aachen",
+      "lonLat": [
+        6.084,
+        50.776
+      ],
+      "owner": "aachen",
+      "confidence": "hög"
+    },
+    {
+      "id": "julich",
+      "name": {
+        "sv": "Jülich",
+        "en": "Jülich"
+      },
+      "town": "Jülich",
+      "lonLat": [
+        6.361,
+        50.922
+      ],
+      "owner": "julich-berg",
+      "confidence": "hög"
+    },
+    {
+      "id": "berg",
+      "name": {
+        "sv": "Berg",
+        "en": "Berg"
+      },
+      "town": "Düsseldorf",
+      "lonLat": [
+        6.776,
+        51.226
+      ],
+      "owner": "julich-berg",
+      "confidence": "hög"
+    },
+    {
+      "id": "cleves",
+      "name": {
+        "sv": "Kleve",
+        "en": "Cleves"
+      },
+      "town": "Wesel",
+      "lonLat": [
+        6.618,
+        51.659
+      ],
+      "owner": "cleves",
+      "confidence": "medel",
+      "note": "Residensstaden Kleve ligger 20 km från Nijmegen i Geldern; orten läggs därför i Wesel, hertigdömets största stad."
+    },
+    {
+      "id": "mark",
+      "name": {
+        "sv": "Mark",
+        "en": "Mark"
+      },
+      "town": "Hamm",
+      "lonLat": [
+        7.818,
+        51.681
+      ],
+      "owner": "cleves",
+      "confidence": "medel",
+      "note": "Grevskapet Mark var förenat med Kleve, men Gerhard av Kleve höll Mark för egen räkning till 1461."
+    },
+    {
+      "id": "dortmund",
+      "name": {
+        "sv": "Dortmund",
+        "en": "Dortmund"
+      },
+      "town": "Dortmund",
+      "lonLat": [
+        7.466,
+        51.514
+      ],
+      "owner": "dortmund",
+      "confidence": "hög"
+    },
+    {
+      "id": "westphalia",
+      "name": {
+        "sv": "Westfalen",
+        "en": "Westphalia"
+      },
+      "town": "Arnsberg",
+      "lonLat": [
+        8.062,
+        51.398
+      ],
+      "owner": "cologne",
+      "confidence": "medel",
+      "note": "Hertigdömet Westfalen hörde till Köln; Soest bröt sig loss i Soestfejden, som inleddes senare under 1444."
+    },
+    {
+      "id": "munster",
+      "name": {
+        "sv": "Münster",
+        "en": "Münster"
+      },
+      "town": "Münster",
+      "lonLat": [
+        7.626,
+        51.962
+      ],
+      "owner": "munster",
+      "confidence": "hög"
+    },
+    {
+      "id": "osnabruck",
+      "name": {
+        "sv": "Osnabrück",
+        "en": "Osnabrück"
+      },
+      "town": "Osnabrück",
+      "lonLat": [
+        8.047,
+        52.279
+      ],
+      "owner": "osnabruck",
+      "confidence": "hög"
+    },
+    {
+      "id": "paderborn",
+      "name": {
+        "sv": "Paderborn",
+        "en": "Paderborn"
+      },
+      "town": "Paderborn",
+      "lonLat": [
+        8.754,
+        51.719
+      ],
+      "owner": "paderborn",
+      "confidence": "hög"
+    },
+    {
+      "id": "hesse",
+      "name": {
+        "sv": "Niederhessen",
+        "en": "Lower Hesse"
+      },
+      "town": "Kassel",
+      "lonLat": [
+        9.497,
+        51.313
+      ],
+      "owner": "hesse",
+      "confidence": "hög"
+    },
+    {
+      "id": "fulda",
+      "name": {
+        "sv": "Fulda",
+        "en": "Fulda"
+      },
+      "town": "Fulda",
+      "lonLat": [
+        9.68,
+        50.551
+      ],
+      "owner": "fulda",
+      "confidence": "hög"
+    },
+    {
+      "id": "eisenach",
+      "name": {
+        "sv": "Thüringen",
+        "en": "Thuringia"
+      },
+      "town": "Eisenach",
+      "lonLat": [
+        10.322,
+        50.975
+      ],
+      "owner": "saxony",
+      "confidence": "medel",
+      "note": "Lantgrevskapet Thüringen ärvdes 1440 av wettinerna; Altenburgdelningen 1445 gav det åt Vilhelm III."
+    },
+    {
+      "id": "erfurt",
+      "name": {
+        "sv": "Erfurt",
+        "en": "Erfurt"
+      },
+      "town": "Erfurt",
+      "lonLat": [
+        11.029,
+        50.978
+      ],
+      "owner": "mainz",
+      "confidence": "medel",
+      "note": "Erfurt lydde formellt ärkebiskopen av Mainz men var i praktiken en självstyrande stad."
+    },
+    {
+      "id": "leipzig",
+      "name": {
+        "sv": "Leipzig",
+        "en": "Leipzig"
+      },
+      "town": "Leipzig",
+      "lonLat": [
+        12.374,
+        51.34
+      ],
+      "owner": "saxony",
+      "confidence": "hög"
+    },
+    {
+      "id": "meissen",
+      "name": {
+        "sv": "Meissen",
+        "en": "Meissen"
+      },
+      "town": "Dresden",
+      "lonLat": [
+        13.738,
+        51.05
+      ],
+      "owner": "saxony",
+      "confidence": "medel",
+      "note": "Meissen ligger 22 km från Dresden; Dresden var residensstaden."
+    },
+    {
+      "id": "wittenberg",
+      "name": {
+        "sv": "Kurkretsen",
+        "en": "Saxe-Wittenberg"
+      },
+      "town": "Wittenberg",
+      "lonLat": [
+        12.646,
+        51.866
+      ],
+      "owner": "saxony",
+      "confidence": "hög"
+    },
+    {
+      "id": "anhalt",
+      "name": {
+        "sv": "Anhalt",
+        "en": "Anhalt"
+      },
+      "town": "Dessau",
+      "lonLat": [
+        12.243,
+        51.835
+      ],
+      "owner": "anhalt",
+      "confidence": "hög"
+    },
+    {
+      "id": "magdeburg",
+      "name": {
+        "sv": "Magdeburg",
+        "en": "Magdeburg"
+      },
+      "town": "Magdeburg",
+      "lonLat": [
+        11.629,
+        52.13
+      ],
+      "owner": "magdeburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "hildesheim",
+      "name": {
+        "sv": "Hildesheim",
+        "en": "Hildesheim"
+      },
+      "town": "Hildesheim",
+      "lonLat": [
+        9.951,
+        52.15
+      ],
+      "owner": "hildesheim",
+      "confidence": "hög"
+    },
+    {
+      "id": "wolfenbuttel",
+      "name": {
+        "sv": "Braunschweig",
+        "en": "Brunswick"
+      },
+      "town": "Braunschweig",
+      "lonLat": [
+        10.524,
+        52.264
+      ],
+      "owner": "brunswick-wolfenbuttel",
+      "confidence": "medel",
+      "note": "Staden Braunschweig var en nästan självstyrande hansestad; hertigens residens Wolfenbüttel ligger 12 km bort."
+    },
+    {
+      "id": "calenberg",
+      "name": {
+        "sv": "Calenberg",
+        "en": "Calenberg"
+      },
+      "town": "Hannover",
+      "lonLat": [
+        9.735,
+        52.374
+      ],
+      "owner": "brunswick-calenberg",
+      "confidence": "hög"
+    },
+    {
+      "id": "celle",
+      "name": {
+        "sv": "Lüneburg",
+        "en": "Lüneburg"
+      },
+      "town": "Celle",
+      "lonLat": [
+        10.08,
+        52.624
+      ],
+      "owner": "brunswick-luneburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "hamburg",
+      "name": {
+        "sv": "Hamburg",
+        "en": "Hamburg"
+      },
+      "town": "Hamburg",
+      "lonLat": [
+        9.993,
+        53.551
+      ],
+      "owner": "hamburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "stade",
+      "name": {
+        "sv": "Stade",
+        "en": "Stade"
+      },
+      "town": "Stade",
+      "lonLat": [
+        9.476,
+        53.6
+      ],
+      "owner": "bremen",
+      "confidence": "medel",
+      "note": "Antaget att bremen i countries.json avser ärkestiftet, vars land låg kring Stade och Bremervörde."
+    },
+    {
+      "id": "bremen",
+      "name": {
+        "sv": "Bremen",
+        "en": "Bremen"
+      },
+      "town": "Bremen",
+      "lonLat": [
+        8.807,
+        53.075
+      ],
+      "owner": "bremen",
+      "confidence": "hög"
+    },
+    {
+      "id": "oldenburg",
+      "name": {
+        "sv": "Oldenburg",
+        "en": "Oldenburg"
+      },
+      "town": "Oldenburg",
+      "lonLat": [
+        8.214,
+        53.143
+      ],
+      "owner": "oldenburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "east-frisia",
+      "name": {
+        "sv": "Ostfriesland",
+        "en": "East Frisia"
+      },
+      "town": "Norden",
+      "lonLat": [
+        7.206,
+        53.596
+      ],
+      "owner": "east-frisia",
+      "confidence": "medel",
+      "note": "Ostfriesland var splittrat mellan hövdingar; Hamburg höll Emden 1433–1453."
+    },
+    {
+      "id": "schwerin",
+      "name": {
+        "sv": "Schwerin",
+        "en": "Schwerin"
+      },
+      "town": "Schwerin",
+      "lonLat": [
+        11.413,
+        53.629
+      ],
+      "owner": "mecklenburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "rostock",
+      "name": {
+        "sv": "Rostock",
+        "en": "Rostock"
+      },
+      "town": "Rostock",
+      "lonLat": [
+        12.14,
+        54.088
+      ],
+      "owner": "mecklenburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "stargard-mecklenburg",
+      "name": {
+        "sv": "Stargard",
+        "en": "Stargard"
+      },
+      "town": "Neubrandenburg",
+      "lonLat": [
+        13.261,
+        53.557
+      ],
+      "owner": "mecklenburg-stargard",
+      "confidence": "hög"
+    },
+    {
+      "id": "stralsund",
+      "name": {
+        "sv": "Stralsund",
+        "en": "Stralsund"
+      },
+      "town": "Stralsund",
+      "lonLat": [
+        13.09,
+        54.309
+      ],
+      "owner": "pomerania-wolgast",
+      "confidence": "medel",
+      "note": "Stralsund var en självstyrande hansestad under hertigarna av Pommern-Barth/Wolgast; Rügen ingår här."
+    },
+    {
+      "id": "wolgast",
+      "name": {
+        "sv": "Wolgast",
+        "en": "Wolgast"
+      },
+      "town": "Wolgast",
+      "lonLat": [
+        13.768,
+        54.054
+      ],
+      "owner": "pomerania-wolgast",
+      "confidence": "hög"
+    },
+    {
+      "id": "stettin",
+      "name": {
+        "sv": "Stettin",
+        "en": "Stettin"
+      },
+      "town": "Stettin",
+      "lonLat": [
+        14.553,
+        53.428
+      ],
+      "owner": "pomerania-stettin",
+      "confidence": "hög"
+    },
+    {
+      "id": "stolp",
+      "name": {
+        "sv": "Stolp",
+        "en": "Stolp"
+      },
+      "town": "Stolp",
+      "lonLat": [
+        17.028,
+        54.464
+      ],
+      "owner": "pomerania-stolp",
+      "confidence": "hög"
+    },
+    {
+      "id": "lauenburg-pomerania",
+      "name": {
+        "sv": "Lauenburg",
+        "en": "Lauenburg"
+      },
+      "town": "Lauenburg",
+      "lonLat": [
+        17.75,
+        54.54
+      ],
+      "owner": "teutonic-order",
+      "confidence": "medel",
+      "note": "Länderna Lauenburg och Bütow hölls av Tyska orden till 1455/1466."
+    },
+    {
+      "id": "altmark",
+      "name": {
+        "sv": "Altmark",
+        "en": "Altmark"
+      },
+      "town": "Stendal",
+      "lonLat": [
+        11.858,
+        52.605
+      ],
+      "owner": "brandenburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "prignitz",
+      "name": {
+        "sv": "Prignitz",
+        "en": "Prignitz"
+      },
+      "town": "Perleberg",
+      "lonLat": [
+        11.861,
+        53.075
+      ],
+      "owner": "brandenburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "uckermark",
+      "name": {
+        "sv": "Uckermark",
+        "en": "Uckermark"
+      },
+      "town": "Prenzlau",
+      "lonLat": [
+        13.862,
+        53.316
+      ],
+      "owner": "brandenburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "mittelmark",
+      "name": {
+        "sv": "Mittelmark",
+        "en": "Middle March"
+      },
+      "town": "Berlin",
+      "lonLat": [
+        13.405,
+        52.52
+      ],
+      "owner": "brandenburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "lebus",
+      "name": {
+        "sv": "Lebus",
+        "en": "Lebus"
+      },
+      "town": "Frankfurt an der Oder",
+      "lonLat": [
+        14.551,
+        52.347
+      ],
+      "owner": "brandenburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "neumark",
+      "name": {
+        "sv": "Neumark",
+        "en": "Neumark"
+      },
+      "town": "Königsberg in der Neumark",
+      "lonLat": [
+        14.43,
+        52.957
+      ],
+      "owner": "teutonic-order",
+      "confidence": "hög"
+    },
+    {
+      "id": "wurzburg",
+      "name": {
+        "sv": "Würzburg",
+        "en": "Würzburg"
+      },
+      "town": "Würzburg",
+      "lonLat": [
+        9.929,
+        49.792
+      ],
+      "owner": "wurzburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "schweinfurt",
+      "name": {
+        "sv": "Schweinfurt",
+        "en": "Schweinfurt"
+      },
+      "town": "Schweinfurt",
+      "lonLat": [
+        10.233,
+        50.049
+      ],
+      "owner": "schweinfurt",
+      "confidence": "hög"
+    },
+    {
+      "id": "bamberg",
+      "name": {
+        "sv": "Bamberg",
+        "en": "Bamberg"
+      },
+      "town": "Bamberg",
+      "lonLat": [
+        10.886,
+        49.891
+      ],
+      "owner": "bamberg",
+      "confidence": "hög"
+    },
+    {
+      "id": "kulmbach",
+      "name": {
+        "sv": "Kulmbach",
+        "en": "Kulmbach"
+      },
+      "town": "Kulmbach",
+      "lonLat": [
+        11.448,
+        50.101
+      ],
+      "owner": "kulmbach",
+      "confidence": "medel",
+      "note": "Bayreuth ligger 20 km bort och ingår här."
+    },
+    {
+      "id": "ansbach",
+      "name": {
+        "sv": "Ansbach",
+        "en": "Ansbach"
+      },
+      "town": "Ansbach",
+      "lonLat": [
+        10.572,
+        49.301
+      ],
+      "owner": "ansbach",
+      "confidence": "hög"
+    },
+    {
+      "id": "nuremberg",
+      "name": {
+        "sv": "Nürnberg",
+        "en": "Nuremberg"
+      },
+      "town": "Nürnberg",
+      "lonLat": [
+        11.077,
+        49.452
+      ],
+      "owner": "nuremberg",
+      "confidence": "hög"
+    },
+    {
+      "id": "weissenburg",
+      "name": {
+        "sv": "Weissenburg",
+        "en": "Weissenburg"
+      },
+      "town": "Weissenburg",
+      "lonLat": [
+        10.972,
+        49.031
+      ],
+      "owner": "weissenburg",
+      "confidence": "medel",
+      "note": "Biskopsstaden Eichstätt ligger 22 km bort och lika nära Ingolstadt; Eichstätts högstift får därför ingen egen ort."
+    },
+    {
+      "id": "neumarkt",
+      "name": {
+        "sv": "Neumarkt",
+        "en": "Neumarkt"
+      },
+      "town": "Neumarkt",
+      "lonLat": [
+        11.459,
+        49.28
+      ],
+      "owner": "palatinate-neumarkt",
+      "confidence": "hög"
+    },
+    {
+      "id": "amberg",
+      "name": {
+        "sv": "Övre Pfalz",
+        "en": "Upper Palatinate"
+      },
+      "town": "Amberg",
+      "lonLat": [
+        11.863,
+        49.444
+      ],
+      "owner": "palatinate",
+      "confidence": "hög"
+    },
+    {
+      "id": "regensburg",
+      "name": {
+        "sv": "Regensburg",
+        "en": "Regensburg"
+      },
+      "town": "Regensburg",
+      "lonLat": [
+        12.102,
+        49.015
+      ],
+      "owner": "regensburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "straubing",
+      "name": {
+        "sv": "Straubing",
+        "en": "Straubing"
+      },
+      "town": "Straubing",
+      "lonLat": [
+        12.573,
+        48.881
+      ],
+      "owner": "bavaria-munich",
+      "confidence": "medel",
+      "note": "Bayern-Straubing delades 1429; Straubing gick till Münchenlinjen."
+    },
+    {
+      "id": "ingolstadt",
+      "name": {
+        "sv": "Ingolstadt",
+        "en": "Ingolstadt"
+      },
+      "town": "Ingolstadt",
+      "lonLat": [
+        11.425,
+        48.763
+      ],
+      "owner": "bavaria-ingolstadt",
+      "confidence": "medel",
+      "note": "Ludvig VIII hade 1443 tagit makten från sin far; Bayern-Ingolstadt föll 1447 till Landshut."
+    },
+    {
+      "id": "munich",
+      "name": {
+        "sv": "Oberbayern",
+        "en": "Upper Bavaria"
+      },
+      "town": "München",
+      "lonLat": [
+        11.576,
+        48.137
+      ],
+      "owner": "bavaria-munich",
+      "confidence": "hög"
+    },
+    {
+      "id": "freising",
+      "name": {
+        "sv": "Freising",
+        "en": "Freising"
+      },
+      "town": "Freising",
+      "lonLat": [
+        11.749,
+        48.403
+      ],
+      "owner": "freising",
+      "confidence": "hög"
+    },
+    {
+      "id": "landshut",
+      "name": {
+        "sv": "Niederbayern",
+        "en": "Lower Bavaria"
+      },
+      "town": "Landshut",
+      "lonLat": [
+        12.152,
+        48.537
+      ],
+      "owner": "bavaria-landshut",
+      "confidence": "hög"
+    },
+    {
+      "id": "passau",
+      "name": {
+        "sv": "Passau",
+        "en": "Passau"
+      },
+      "town": "Passau",
+      "lonLat": [
+        13.461,
+        48.574
+      ],
+      "owner": "passau",
+      "confidence": "hög"
+    },
+    {
+      "id": "salzburg",
+      "name": {
+        "sv": "Salzburg",
+        "en": "Salzburg"
+      },
+      "town": "Salzburg",
+      "lonLat": [
+        13.044,
+        47.8
+      ],
+      "owner": "salzburg",
+      "confidence": "hög"
+    },
+    {
+      "id": "vienna",
+      "name": {
+        "sv": "Wien",
+        "en": "Vienna"
+      },
+      "town": "Wien",
+      "lonLat": [
+        16.373,
+        48.208
+      ],
+      "owner": "austria",
+      "confidence": "hög"
+    },
+    {
+      "id": "st-polten",
+      "name": {
+        "sv": "Mostviertel",
+        "en": "Mostviertel"
+      },
+      "town": "Sankt Pölten",
+      "lonLat": [
+        15.626,
+        48.204
+      ],
+      "owner": "austria",
+      "confidence": "hög"
+    },
+    {
+      "id": "linz",
+      "name": {
+        "sv": "Österrike ovanför Enns",
+        "en": "Upper Austria"
+      },
+      "town": "Linz",
+      "lonLat": [
+        14.286,
+        48.306
+      ],
+      "owner": "austria",
+      "confidence": "hög"
+    },
+    {
+      "id": "graz",
+      "name": {
+        "sv": "Steiermark",
+        "en": "Styria"
+      },
+      "town": "Graz",
+      "lonLat": [
+        15.439,
+        47.071
+      ],
+      "owner": "austria",
+      "confidence": "hög"
+    },
+    {
+      "id": "maribor",
+      "name": {
+        "sv": "Nedre Steiermark",
+        "en": "Lower Styria"
+      },
+      "town": "Marburg",
+      "lonLat": [
+        15.646,
+        46.557
+      ],
+      "owner": "austria",
+      "confidence": "hög"
+    },
+    {
+      "id": "celje",
+      "name": {
+        "sv": "Cilli",
+        "en": "Celje"
+      },
+      "town": "Cilli",
+      "lonLat": [
+        15.261,
+        46.231
+      ],
+      "owner": "cilli",
+      "confidence": "hög"
+    },
+    {
+      "id": "carinthia",
+      "name": {
+        "sv": "Kärnten",
+        "en": "Carinthia"
+      },
+      "town": "Sankt Veit",
+      "lonLat": [
+        14.36,
+        46.768
+      ],
+      "owner": "austria",
+      "confidence": "hög"
+    },
+    {
+      "id": "carniola",
+      "name": {
+        "sv": "Krain",
+        "en": "Carniola"
+      },
+      "town": "Laibach",
+      "lonLat": [
+        14.506,
+        46.051
+      ],
+      "owner": "austria",
+      "confidence": "hög"
+    },
+    {
+      "id": "gorizia",
+      "name": {
+        "sv": "Görz",
+        "en": "Gorizia"
+      },
+      "town": "Görz",
+      "lonLat": [
+        13.622,
+        45.941
+      ],
+      "owner": "gorizia",
+      "confidence": "hög"
+    },
+    {
+      "id": "lienz",
+      "name": {
+        "sv": "Pustertal",
+        "en": "Puster Valley"
+      },
+      "town": "Lienz",
+      "lonLat": [
+        12.77,
+        46.83
+      ],
+      "owner": "gorizia",
+      "confidence": "hög"
+    },
+    {
+      "id": "trieste",
+      "name": {
+        "sv": "Triest",
+        "en": "Trieste"
+      },
+      "town": "Triest",
+      "lonLat": [
+        13.777,
+        45.65
+      ],
+      "owner": "austria",
+      "confidence": "hög"
+    },
+    {
+      "id": "fiume",
+      "name": {
+        "sv": "Kvarner",
+        "en": "Kvarner"
+      },
+      "town": "Sankt Veit am Flaum",
+      "lonLat": [
+        14.442,
+        45.327
+      ],
+      "owner": "austria",
+      "confidence": "medel",
+      "note": "Fiume hölls av herrarna av Walsee som habsburgska länsmän fram till 1465."
+    },
+    {
+      "id": "tyrol",
+      "name": {
+        "sv": "Tyrolen",
+        "en": "Tyrol"
+      },
+      "town": "Innsbruck",
+      "lonLat": [
+        11.394,
+        47.269
+      ],
+      "owner": "austria",
+      "confidence": "medel",
+      "note": "Tyrolen styrdes av Fredrik III som förmyndare för Sigismund (myndig 1446)."
+    },
+    {
+      "id": "south-tyrol",
+      "name": {
+        "sv": "Etschland",
+        "en": "Adige"
+      },
+      "town": "Bozen",
+      "lonLat": [
+        11.354,
+        46.498
+      ],
+      "owner": "austria",
+      "confidence": "medel",
+      "note": "Meran, Tyrolens gamla huvudort, ligger 23 km bort och ingår här; biskopen av Brixen saknar egen ort."
+    },
+    {
+      "id": "trent",
+      "name": {
+        "sv": "Trient",
+        "en": "Trent"
+      },
+      "town": "Trient",
+      "lonLat": [
+        11.121,
+        46.067
+      ],
+      "owner": "trent",
+      "confidence": "hög"
+    },
+    {
+      "id": "vorarlberg",
+      "name": {
+        "sv": "Vorarlberg",
+        "en": "Vorarlberg"
+      },
+      "town": "Bludenz",
+      "lonLat": [
+        9.823,
+        47.155
+      ],
+      "owner": "austria",
+      "confidence": "låg",
+      "note": "Huvudorten Feldkirch ligger 17 km från Appenzell; orten läggs i stället i habsburgska Bludenz."
+    },
+    {
+      "id": "prague",
+      "name": {
+        "sv": "Prag",
+        "en": "Prague"
+      },
+      "town": "Prag",
+      "lonLat": [
+        14.421,
+        50.088
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "kutna-hora",
+      "name": {
+        "sv": "Kutná Hora",
+        "en": "Kutná Hora"
+      },
+      "town": "Kuttenberg",
+      "lonLat": [
+        15.268,
+        49.948
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "hradec",
+      "name": {
+        "sv": "Hradec",
+        "en": "Hradec"
+      },
+      "town": "Königgrätz",
+      "lonLat": [
+        15.833,
+        50.209
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "litomerice",
+      "name": {
+        "sv": "Litoměřice",
+        "en": "Litoměřice"
+      },
+      "town": "Leitmeritz",
+      "lonLat": [
+        14.131,
+        50.534
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "cheb",
+      "name": {
+        "sv": "Eger",
+        "en": "Cheb"
+      },
+      "town": "Eger",
+      "lonLat": [
+        12.371,
+        50.08
+      ],
+      "owner": "bohemia",
+      "confidence": "medel",
+      "note": "Egerland var pantsatt riksland under böhmiska kronan."
+    },
+    {
+      "id": "plzen",
+      "name": {
+        "sv": "Plzeň",
+        "en": "Plzeň"
+      },
+      "town": "Pilsen",
+      "lonLat": [
+        13.378,
+        49.747
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "tabor",
+      "name": {
+        "sv": "Tábor",
+        "en": "Tábor"
+      },
+      "town": "Tábor",
+      "lonLat": [
+        14.658,
+        49.414
+      ],
+      "owner": "bohemia",
+      "confidence": "medel",
+      "note": "Husitiska Tábor erkände Georg av Poděbrad först 1452; under interregnum styrde landsfredsförbunden."
+    },
+    {
+      "id": "budejovice",
+      "name": {
+        "sv": "Budějovice",
+        "en": "Budějovice"
+      },
+      "town": "Budweis",
+      "lonLat": [
+        14.474,
+        48.975
+      ],
+      "owner": "bohemia",
+      "confidence": "medel",
+      "note": "Herrarna av Rosenberg dominerade södra Böhmen; Krumau ligger 21 km bort."
+    },
+    {
+      "id": "brno",
+      "name": {
+        "sv": "Brno",
+        "en": "Brno"
+      },
+      "town": "Brünn",
+      "lonLat": [
+        16.608,
+        49.195
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "olomouc",
+      "name": {
+        "sv": "Olomouc",
+        "en": "Olomouc"
+      },
+      "town": "Olmütz",
+      "lonLat": [
+        17.251,
+        49.594
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "hradiste",
+      "name": {
+        "sv": "Slovácko",
+        "en": "Moravian Slovakia"
+      },
+      "town": "Hradisch",
+      "lonLat": [
+        17.46,
+        49.069
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "glatz",
+      "name": {
+        "sv": "Glatz",
+        "en": "Kłodzko"
+      },
+      "town": "Glatz",
+      "lonLat": [
+        16.654,
+        50.435
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "troppau",
+      "name": {
+        "sv": "Troppau",
+        "en": "Opava"
+      },
+      "town": "Troppau",
+      "lonLat": [
+        17.904,
+        49.938
+      ],
+      "owner": "bohemia",
+      "confidence": "medel",
+      "note": "Hertigdömet Troppau under přemyslidiska hertigar som böhmiska vasaller."
+    },
+    {
+      "id": "teschen",
+      "name": {
+        "sv": "Teschen",
+        "en": "Cieszyn"
+      },
+      "town": "Teschen",
+      "lonLat": [
+        18.632,
+        49.749
+      ],
+      "owner": "bohemia",
+      "confidence": "medel",
+      "note": "Hertigdömet Teschen under piastiska hertigar som böhmiska vasaller."
+    },
+    {
+      "id": "oswiecim",
+      "name": {
+        "sv": "Oświęcim",
+        "en": "Oświęcim"
+      },
+      "town": "Auschwitz",
+      "lonLat": [
+        19.21,
+        50.036
+      ],
+      "owner": "bohemia",
+      "confidence": "låg",
+      "note": "Hertigdömet Auschwitz låg ännu under böhmiska kronan; det gick till Polen 1457 och delades 1445 med Zator."
+    },
+    {
+      "id": "oppeln",
+      "name": {
+        "sv": "Oppeln",
+        "en": "Opole"
+      },
+      "town": "Oppeln",
+      "lonLat": [
+        17.925,
+        50.672
+      ],
+      "owner": "bohemia",
+      "confidence": "medel",
+      "note": "Hertigdömet Oppeln under piastiska hertigar som böhmiska vasaller."
+    },
+    {
+      "id": "breslau",
+      "name": {
+        "sv": "Breslau",
+        "en": "Wrocław"
+      },
+      "town": "Breslau",
+      "lonLat": [
+        17.038,
+        51.108
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "schweidnitz",
+      "name": {
+        "sv": "Schweidnitz",
+        "en": "Świdnica"
+      },
+      "town": "Schweidnitz",
+      "lonLat": [
+        16.488,
+        50.844
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "liegnitz",
+      "name": {
+        "sv": "Liegnitz",
+        "en": "Legnica"
+      },
+      "town": "Liegnitz",
+      "lonLat": [
+        16.161,
+        51.208
+      ],
+      "owner": "bohemia",
+      "confidence": "medel",
+      "note": "Hertigdömet Liegnitz, piastiskt och böhmiskt län."
+    },
+    {
+      "id": "glogau",
+      "name": {
+        "sv": "Glogau",
+        "en": "Głogów"
+      },
+      "town": "Glogau",
+      "lonLat": [
+        16.09,
+        51.663
+      ],
+      "owner": "bohemia",
+      "confidence": "medel",
+      "note": "Hertigdömet Glogau, delat mellan piastiska linjer under böhmiska kronan."
+    },
+    {
+      "id": "bautzen",
+      "name": {
+        "sv": "Övre Lausitz",
+        "en": "Upper Lusatia"
+      },
+      "town": "Bautzen",
+      "lonLat": [
+        14.425,
+        51.181
+      ],
+      "owner": "bohemia",
+      "confidence": "hög"
+    },
+    {
+      "id": "lower-lusatia",
+      "name": {
+        "sv": "Nedre Lausitz",
+        "en": "Lower Lusatia"
+      },
+      "town": "Lübben",
+      "lonLat": [
+        13.896,
+        51.939
+      ],
+      "owner": "bohemia",
+      "confidence": "medel",
+      "note": "Nedre Lausitz låg under böhmiska kronan men pantsattes och såldes stegvis till Brandenburg från 1445."
+    },
+    {
+      "id": "krakow",
+      "name": {
+        "sv": "Lillpolen",
+        "en": "Lesser Poland"
+      },
+      "town": "Kraków",
+      "lonLat": [
+        19.937,
+        50.062
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "nowy-sacz",
+      "name": {
+        "sv": "Sącz",
+        "en": "Sącz"
+      },
+      "town": "Nowy Sącz",
+      "lonLat": [
+        20.69,
+        49.625
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "sandomierz",
+      "name": {
+        "sv": "Sandomierz",
+        "en": "Sandomierz"
+      },
+      "town": "Sandomierz",
+      "lonLat": [
+        21.749,
+        50.682
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "lublin",
+      "name": {
+        "sv": "Lublin",
+        "en": "Lublin"
+      },
+      "town": "Lublin",
+      "lonLat": [
+        22.568,
+        51.247
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "przemysl",
+      "name": {
+        "sv": "Przemyśl",
+        "en": "Przemyśl"
+      },
+      "town": "Przemyśl",
+      "lonLat": [
+        22.768,
+        49.784
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "leczyca",
+      "name": {
+        "sv": "Łęczyca",
+        "en": "Łęczyca"
+      },
+      "town": "Łęczyca",
+      "lonLat": [
+        19.211,
+        52.06
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "sieradz",
+      "name": {
+        "sv": "Sieradz",
+        "en": "Sieradz"
+      },
+      "town": "Sieradz",
+      "lonLat": [
+        18.731,
+        51.596
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "kalisz",
+      "name": {
+        "sv": "Kalisz",
+        "en": "Kalisz"
+      },
+      "town": "Kalisz",
+      "lonLat": [
+        18.091,
+        51.762
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "poznan",
+      "name": {
+        "sv": "Storpolen",
+        "en": "Greater Poland"
+      },
+      "town": "Poznań",
+      "lonLat": [
+        16.925,
+        52.406
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "kuyavia",
+      "name": {
+        "sv": "Kujawien",
+        "en": "Kuyavia"
+      },
+      "town": "Inowrocław",
+      "lonLat": [
+        18.257,
+        52.798
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "bydgoszcz",
+      "name": {
+        "sv": "Bydgoszcz",
+        "en": "Bydgoszcz"
+      },
+      "town": "Bydgoszcz",
+      "lonLat": [
+        18.008,
+        53.123
+      ],
+      "owner": "poland",
+      "confidence": "hög"
+    },
+    {
+      "id": "plock",
+      "name": {
+        "sv": "Płock",
+        "en": "Płock"
+      },
+      "town": "Płock",
+      "lonLat": [
+        19.706,
+        52.547
+      ],
+      "owner": "masovia",
+      "confidence": "hög"
+    },
+    {
+      "id": "rawa",
+      "name": {
+        "sv": "Rawa",
+        "en": "Rawa"
+      },
+      "town": "Rawa",
+      "lonLat": [
+        20.171,
+        51.763
+      ],
+      "owner": "masovia",
+      "confidence": "hög"
+    },
+    {
+      "id": "warsaw",
+      "name": {
+        "sv": "Warszawa",
+        "en": "Warsaw"
+      },
+      "town": "Warszawa",
+      "lonLat": [
+        21.012,
+        52.23
+      ],
+      "owner": "masovia",
+      "confidence": "hög"
+    },
+    {
+      "id": "drohiczyn",
+      "name": {
+        "sv": "Podlasien",
+        "en": "Podlachia"
+      },
+      "town": "Drohiczyn",
+      "lonLat": [
+        22.662,
+        52.397
+      ],
+      "owner": "lithuania",
+      "confidence": "medel",
+      "note": "Podlasien hörde till Litauen till 1569; masoviska hertigar gjorde anspråk på det på 1440-talet."
+    },
+    {
+      "id": "danzig",
+      "name": {
+        "sv": "Pommerellen",
+        "en": "Pomerelia"
+      },
+      "town": "Danzig",
+      "lonLat": [
+        18.646,
+        54.352
+      ],
+      "owner": "teutonic-order",
+      "confidence": "hög"
+    },
+    {
+      "id": "kulm",
+      "name": {
+        "sv": "Kulmerland",
+        "en": "Chełmno Land"
+      },
+      "town": "Kulm",
+      "lonLat": [
+        18.474,
+        53.349
+      ],
+      "owner": "teutonic-order",
+      "confidence": "hög"
+    },
+    {
+      "id": "thorn",
+      "name": {
+        "sv": "Thorn",
+        "en": "Toruń"
+      },
+      "town": "Thorn",
+      "lonLat": [
+        18.598,
+        53.013
+      ],
+      "owner": "teutonic-order",
+      "confidence": "hög"
+    },
+    {
+      "id": "buda",
+      "name": {
+        "sv": "Buda",
+        "en": "Buda"
+      },
+      "town": "Buda",
+      "lonLat": [
+        19.04,
+        47.498
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "szekesfehervar",
+      "name": {
+        "sv": "Fejér",
+        "en": "Fejér"
+      },
+      "town": "Székesfehérvár",
+      "lonLat": [
+        18.41,
+        47.19
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "gyor",
+      "name": {
+        "sv": "Győr",
+        "en": "Győr"
+      },
+      "town": "Raab",
+      "lonLat": [
+        17.635,
+        47.687
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "sopron",
+      "name": {
+        "sv": "Sopron",
+        "en": "Sopron"
+      },
+      "town": "Ödenburg",
+      "lonLat": [
+        16.585,
+        47.685
+      ],
+      "owner": "austria",
+      "confidence": "medel",
+      "note": "Sopron pantsattes 1441 till Fredrik III av änkedrottning Elisabet och återlöstes 1463."
+    },
+    {
+      "id": "pecs",
+      "name": {
+        "sv": "Baranya",
+        "en": "Baranya"
+      },
+      "town": "Pécs",
+      "lonLat": [
+        18.233,
+        46.072
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "szeged",
+      "name": {
+        "sv": "Csongrád",
+        "en": "Csongrád"
+      },
+      "town": "Szeged",
+      "lonLat": [
+        20.148,
+        46.253
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "eger",
+      "name": {
+        "sv": "Heves",
+        "en": "Heves"
+      },
+      "town": "Eger",
+      "lonLat": [
+        20.377,
+        47.903
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "miskolc",
+      "name": {
+        "sv": "Borsod",
+        "en": "Borsod"
+      },
+      "town": "Miskolc",
+      "lonLat": [
+        20.785,
+        48.104
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "debrecen",
+      "name": {
+        "sv": "Hajdú",
+        "en": "Hajdú"
+      },
+      "town": "Debrecen",
+      "lonLat": [
+        21.627,
+        47.531
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "kosice",
+      "name": {
+        "sv": "Abaúj",
+        "en": "Abaúj"
+      },
+      "town": "Kassa",
+      "lonLat": [
+        21.258,
+        48.716
+      ],
+      "owner": "hungary",
+      "confidence": "medel",
+      "note": "Jan Jiskra höll Kassa och stora delar av Övre Ungern för den unge Ladislaus mot Vladislav."
+    },
+    {
+      "id": "levoca",
+      "name": {
+        "sv": "Szepes",
+        "en": "Spiš"
+      },
+      "town": "Lőcse",
+      "lonLat": [
+        20.589,
+        49.022
+      ],
+      "owner": "hungary",
+      "confidence": "medel",
+      "note": "Under Jan Jiskras kontroll; tretton av Spišs städer var pantsatta till Polen."
+    },
+    {
+      "id": "lubovna",
+      "name": {
+        "sv": "Spišpanten",
+        "en": "Spiš pledge"
+      },
+      "town": "Lubló",
+      "lonLat": [
+        20.687,
+        49.3
+      ],
+      "owner": "poland",
+      "confidence": "medel",
+      "note": "Lubló och tretton Spišstäder pantsattes till Polen 1412 och förblev polska till 1772."
+    },
+    {
+      "id": "zilina",
+      "name": {
+        "sv": "Trencsén",
+        "en": "Trenčín"
+      },
+      "town": "Zsolna",
+      "lonLat": [
+        18.74,
+        49.223
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "banska-bystrica",
+      "name": {
+        "sv": "Zólyom",
+        "en": "Zvolen"
+      },
+      "town": "Besztercebánya",
+      "lonLat": [
+        19.146,
+        48.736
+      ],
+      "owner": "hungary",
+      "confidence": "medel",
+      "note": "Gruvstäderna i Zólyom och Kremnica hölls av Jan Jiskra för Ladislaus."
+    },
+    {
+      "id": "nitra",
+      "name": {
+        "sv": "Nyitra",
+        "en": "Nitra"
+      },
+      "town": "Nyitra",
+      "lonLat": [
+        18.087,
+        48.307
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "pressburg",
+      "name": {
+        "sv": "Pozsony",
+        "en": "Pressburg"
+      },
+      "town": "Pressburg",
+      "lonLat": [
+        17.107,
+        48.144
+      ],
+      "owner": "hungary",
+      "confidence": "medel",
+      "note": "Pressburg var omstritt mellan Vladislavs och Ladislaus anhängare 1440–1444."
+    },
+    {
+      "id": "zagreb",
+      "name": {
+        "sv": "Zagreb",
+        "en": "Zagreb"
+      },
+      "town": "Zagreb",
+      "lonLat": [
+        15.978,
+        45.813
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "varazdin",
+      "name": {
+        "sv": "Varaždin",
+        "en": "Varaždin"
+      },
+      "town": "Varaždin",
+      "lonLat": [
+        16.337,
+        46.305
+      ],
+      "owner": "cilli",
+      "confidence": "medel",
+      "note": "Varaždin hölls av grevarna av Cilli från 1397."
+    },
+    {
+      "id": "osijek",
+      "name": {
+        "sv": "Osijek",
+        "en": "Osijek"
+      },
+      "town": "Osijek",
+      "lonLat": [
+        18.693,
+        45.554
+      ],
+      "owner": "hungary",
+      "confidence": "hög"
+    },
+    {
+      "id": "senj",
+      "name": {
+        "sv": "Senj",
+        "en": "Senj"
+      },
+      "town": "Senj",
+      "lonLat": [
+        14.905,
+        44.99
+      ],
+      "owner": "hungary",
+      "confidence": "medel",
+      "note": "Senj och Vinodol hölls av Frankopanerna under ungerska kronan."
+    },
+    {
+      "id": "knin",
+      "name": {
+        "sv": "Knin",
+        "en": "Knin"
+      },
+      "town": "Knin",
+      "lonLat": [
+        16.198,
+        44.041
+      ],
+      "owner": "hungary",
+      "confidence": "medel",
+      "note": "Knin var den kroatiske banens fäste; styrdes 1444 av bröderna Talovac."
+    },
+    {
+      "id": "zadar",
+      "name": {
+        "sv": "Zara",
+        "en": "Zadar"
+      },
+      "town": "Zara",
+      "lonLat": [
+        15.231,
+        44.119
+      ],
+      "owner": "venice",
+      "confidence": "hög"
+    },
+    {
+      "id": "split",
+      "name": {
+        "sv": "Spalato",
+        "en": "Split"
+      },
+      "town": "Spalato",
+      "lonLat": [
+        16.44,
+        43.508
+      ],
+      "owner": "venice",
+      "confidence": "medel",
+      "note": "Traù (venetianskt) ligger 15 km bort och ingår här; Omiš övergick till Venedig först under 1444."
+    },
+    {
+      "id": "makarska",
+      "name": {
+        "sv": "Krajina",
+        "en": "Makarska Riviera"
+      },
+      "town": "Makarska",
+      "lonLat": [
+        17.018,
+        43.297
+      ],
+      "owner": "hum",
+      "confidence": "låg",
+      "note": "Kuststräckan Krajina antas ha hållits av Stjepan Vukčić Kosača (Hum, definierad i sydost); Venedig och kroatiska stormän gjorde anspråk."
+    },
+    {
+      "id": "ragusa",
+      "name": {
+        "sv": "Ragusa",
+        "en": "Ragusa"
+      },
+      "town": "Ragusa",
+      "lonLat": [
+        18.093,
+        42.641
+      ],
+      "owner": "ragusa",
+      "confidence": "hög"
+    }
+  ]
+}
