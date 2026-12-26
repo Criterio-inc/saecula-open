@@ -1,3 +1,4 @@
+import {quietStart} from './quietStart';
 import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
 import {mapSchema} from '../src/data/mapSchema';
@@ -14,7 +15,7 @@ import {validMilitary} from '../src/sim/systems/military/validate';
 import {worldSchema} from '../src/data/worldSchema';
 import {captor} from '../src/sim/systems/military/tick';
 const map=mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json',import.meta.url),'utf8')));
-const scenario={...validateScenarioData(),countries:loadCountryCatalog().countries,fingerprint:'test-phase3'};
+const scenario=quietStart({...validateScenarioData(),countries:loadCountryCatalog().countries,fingerprint:'test-phase3'});
 const topology=topologyFor(map);
 function session(){const game=new WorldSession(createWorld(loadGameConfig(),map,scenario),scenario,map);game.world.ai.enabled=false;return game;}
 function exercise(){const game=session();expect(game.handle({id:1,type:'beginExercise'})).toBeNull();return game;}

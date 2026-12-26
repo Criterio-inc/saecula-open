@@ -1,3 +1,4 @@
+import {quietStart} from './quietStart';
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { mapSchema } from '../src/data/mapSchema';
@@ -10,7 +11,7 @@ import { diffNotices } from '../src/ui/noticeDiff';
 import type { World } from '../src/data/worldSchema';
 
 const map = mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json', import.meta.url), 'utf8')));
-const scenario = { ...validateScenarioData(), countries: loadCountryCatalog().countries, fingerprint: 'test-notices' };
+const scenario = quietStart({ ...validateScenarioData(), countries: loadCountryCatalog().countries, fingerprint: 'test-notices' });
 function game() { const g = new WorldSession(createWorld(loadGameConfig(), map, scenario), scenario, map); g.world.ai.enabled = false; g.handle({ id: 1, type: 'chooseCountry', countryId: 'sweden' }); return g; }
 const copy = (w: World) => structuredClone(w);
 
@@ -36,6 +37,26 @@ describe('Map notices', () => {
     after.goals.sweden!.completed.push({ id: 'common-grow', date: after.date });
     const kinds = diffNotices(before, after).map((n) => n.kind).sort();
     expect(kinds).toEqual(['goal', 'provinceLost', 'rebellion']);
+  });
+
+  it('reports peace offers, peace wishes and proposals to the player once, and only to the player', () => {
+    const g = game(), before = copy(g.world), after = copy(g.world);
+    after.ai.peaceOffers.push({ id: 'o-1', from: 'denmark', to: 'sweden' } as never, { id: 'o-2', from: 'denmark', to: 'england' } as never);
+    after.diplomacy.peaceOffers.push({ warId: 'w-1', from: 'denmark', to: 'sweden' } as never);
+    after.ai.diplomaticOffers.push({ id: 'd-1', from: 'norway', to: 'sweden' } as never, { id: 'd-2', from: 'sweden', to: 'norway' } as never);
+    const notices = diffNotices(before, after);
+    expect(notices.map((n) => [n.kind, n.key, n.subject])).toEqual([['peaceOffer', 'offer:o-1', 'denmark'], ['peaceWish', 'wish:w-1', 'denmark'], ['diplomaticOffer', 'talk:d-1', 'norway']]);
+    expect(notices.every((n) => n.important)).toBe(true);
+    expect(diffNotices(after, copy(after))).toEqual([]);
+  });
+
+  it('reports peace on the day the war ends, not when the record is cleared away', () => {
+    const g = game(), before = copy(g.world);
+    before.diplomacy.wars['w-test'] = { id: 'w-test', attacker: 'denmark', defender: 'sweden', attackers: ['denmark'], defenders: ['sweden'], target: 'gotland', ended: null } as never;
+    const ended = copy(before); ended.diplomacy.wars['w-test']!.ended = ended.date;
+    expect(diffNotices(before, ended)).toEqual([expect.objectContaining({ kind: 'peace', subject: 'denmark' })]);
+    const cleared = copy(ended); delete cleared.diplomacy.wars['w-test'];
+    expect(diffNotices(ended, cleared)).toEqual([]);
   });
 
   it('stays quiet after a load or a change of realm', () => {

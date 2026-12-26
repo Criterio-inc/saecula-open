@@ -4,6 +4,7 @@ import { loadGameConfig } from './data/load';
 import { translate, validateTranslations } from './ui/i18n';
 import './ui/styles.css';
 import './ui/tabletop.css';
+import './ui/frame.css';
 
 const host = document.getElementById('root');
 if (!host) throw new Error('ROOT_MISSING');
@@ -21,3 +22,6 @@ void (async()=>{try {
 } catch {
   root.render(<main className="startup-error" role="alert"><h1>{translate('sv', 'errorHeading')}</h1><p>{translate('sv', 'errorConfig')}</p></main>);
 }})();
+
+// Krokar för skärmbilder och felsökning, bara i utvecklingsläge.
+if (import.meta.env.DEV) void Promise.all([import('./ui/store'), import('./ui/gameBridge')]).then(([{ useUIStore }, { sendGame }]) => Object.assign(window, { saecula: { store: useUIStore, send: sendGame } }));

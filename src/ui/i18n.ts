@@ -16,3 +16,6 @@ const dictionaries: Record<Locale, Record<TextKey, string>> = { sv, en };
 export function translate(locale: Locale, key: TextKey): string {
   return dictionaries[locale][key];
 }
+
+/** Decimaltal med ett fast antal decimaler, med komma på svenska och punkt på engelska. */
+export const dec=(value:number,locale:Locale,digits:number)=>value.toLocaleString(locale,{minimumFractionDigits:digits,maximumFractionDigits:digits});

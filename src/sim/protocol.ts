@@ -49,11 +49,14 @@ export const commandSchema = z.discriminatedUnion('type', [
   z.strictObject({id:requestId,type:z.literal('setTaxRate'),rate:z.enum(['low','normal','high'])}),
   z.strictObject({id:requestId,type:z.literal('advisor'),kind:z.enum(['administration','diplomacy','military']),hire:z.boolean()}),
   z.strictObject({id:requestId,type:z.literal('raiseStability')}),
+  z.strictObject({id:requestId,type:z.literal('leaveUnion')}),
+  z.strictObject({id:requestId,type:z.literal('enactDecree'),decreeId:z.string().max(40)}),
   z.strictObject({id:requestId,type:z.literal('loan'),action:z.enum(['take','repay'])}),
   z.strictObject({id:requestId,type:z.literal('restore'),world:worldSchema}),
   z.strictObject({id:requestId,type:z.literal('recruit'),provinceId:z.string(),unitType:unitKindSchema}),
   z.strictObject({id:requestId,type:z.literal('moveFormation'),formationId:z.string(),targetId:z.string()}),
   z.strictObject({id:requestId,type:z.literal('mergeFormations'),formationId:z.string(),otherId:z.string()}),
+  z.strictObject({id:requestId,type:z.literal('splitFormation'),formationId:z.string()}),
   z.strictObject({id:requestId,type:z.literal('appointLeader'),formationId:z.string()}),
   z.strictObject({id:requestId,type:z.literal('buildFort'),provinceId:z.string()}),
   z.strictObject({id:requestId,type:z.literal('embark'),armyId:z.string(),fleetId:z.string()}),
@@ -85,7 +88,7 @@ export const snapshotSchema = z.strictObject({
 
 export const responseSchema = z.discriminatedUnion('type', [
   z.strictObject({ id: z.number().int().nonnegative(), type: z.literal('snapshot'), snapshot: snapshotSchema }),
-  z.strictObject({ id: z.number().int().nonnegative(), type: z.literal('error'), code: z.enum(['MARKET_CONTROL','MARKET_NO_SUPPLY','TECHNOLOGY_REQUIRED','INVALID_COMMAND', 'NOT_INITIALIZED', 'INVALID_PROVINCE', 'INVALID_OWNER','NO_PLAYER','NOT_OWNED','INSUFFICIENT_FUNDS','INSUFFICIENT_POWER','LIMIT_REACHED','INVALID_SAVE','INVALID_FORMATION','INSUFFICIENT_MANPOWER','NO_ROUTE','MILITARY_ACCESS','FORMATION_BUSY','TRANSPORT_CAPACITY','INVALID_COAST','INVALID_DIPLOMACY','DIPLOMAT_BUSY','TRUCE','NO_CASUS','INVALID_PEACE','PEACE_REJECTED','INVALID_EVENT','EVENT_PENDING','OPTION_UNAVAILABLE']) }),
+  z.strictObject({ id: z.number().int().nonnegative(), type: z.literal('error'), code: z.enum(['MARKET_CONTROL','MARKET_NO_SUPPLY','TECHNOLOGY_REQUIRED','INVALID_COMMAND', 'NOT_INITIALIZED', 'INVALID_PROVINCE', 'INVALID_OWNER','NO_PLAYER','NOT_OWNED','INSUFFICIENT_FUNDS','INSUFFICIENT_POWER','LIMIT_REACHED','INVALID_SAVE','INVALID_FORMATION','INSUFFICIENT_MANPOWER','NO_ROUTE','MILITARY_ACCESS','FORMATION_BUSY','TRANSPORT_CAPACITY','INVALID_COAST','INVALID_DIPLOMACY','DIPLOMAT_BUSY','TRUCE','NO_CASUS','INVALID_PEACE','PEACE_REJECTED','INVALID_EVENT','EVENT_PENDING','OPTION_UNAVAILABLE','SHARED_CROWN','AT_WAR']) }),
 ]);
 
 export type SimCommand = z.infer<typeof commandSchema>;

@@ -1,0 +1,239 @@
+/* Spelets ram: en rad överst, kartan under, rummen vid vänsterkanten och korten på kartan. En uppsättning regler för alla skärmar. */
+:root {
+  --serif: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif; --sans: system-ui, sans-serif;
+  --brass: #b08d4e; --gold: #dcb765; --cream: #f0e2c0; --dim: #cdbd95; --good: #9fd08e; --bad: #f09a7f;
+  --plate: linear-gradient(165deg, #21404bf7, #11232df7); --paper: radial-gradient(ellipse at 90% 0, #fff8df, transparent 70%), #efe1bd; --ink: #33230f;
+  --rail: 78px; --room: 408px; --gap: 14px;
+}
+.atlas-app { display: flex; flex-direction: column; height: 100dvh; min-height: 0; overflow: hidden; background: #14242f; }
+.atlas-app[hidden] { display: none; }
+.atlas-app :focus-visible { outline: 2px solid #ffd98a; outline-offset: 2px; }
+.table { position: relative; display: block; flex: 1; align-self: stretch; width: 100%; max-width: none; min-height: 0; margin: 0; padding: 0; overflow: clip; }
+.table > .atlas-stage { position: absolute; inset: 0; min-height: 0; margin: 0; border: 0; background: #2b2116; box-shadow: none; }
+.table > .atlas-stage::after { display: none; }
+.table > .atlas-stage .map-canvas { position: absolute; inset: 0; height: auto; border: 0; }
+
+/* Raden */
+.game-bar { position: relative; z-index: 70; display: flex; align-items: center; gap: 18px; height: 60px; flex: none; padding: 0 14px 0 0; color: var(--cream); background: linear-gradient(180deg, #24414d, #142731 70%, #0f1f28); border-bottom: 2px solid var(--brass); box-shadow: 0 6px 22px #0008; }
+.game-bar button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+.game-bar button:disabled { cursor: default; }
+.game-bar .hud-country { display: flex; align-items: center; gap: 12px; height: 100%; max-width: 250px; padding: 0 18px 0 14px; text-align: left; border-right: 1px solid #b08d4e55; background: linear-gradient(90deg, #c9a45b22, transparent); }
+.game-bar .hud-country:hover { background: linear-gradient(90deg, #c9a45b44, transparent); }
+.hud-country .realm-arms, .hud-country .own-flag { width: 34px; height: 39px; flex: none; }
+.hud-country span:last-child { min-width: 0; }
+.hud-country strong { display: block; font: 22px/1.1 var(--serif); }
+.hud-country small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 12.5px/1.4 var(--sans); color: var(--dim); }
+.game-metrics { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+.metric button { display: grid; grid-template-columns: auto auto; column-gap: 7px; align-items: center; justify-content: start; min-height: 44px; padding: 4px 8px; border-radius: 4px; text-align: left; }
+.metric button:hover { background: #ffffff14; }
+.metric svg, .room-rail svg, .bar-menu svg { width: 20px; height: 20px; fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.metric b { font: 600 17px/1.15 var(--serif); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.metric small { grid-column: 1 / -1; font: 12px/1.2 var(--sans); color: #b9ad8c; }
+.metric.is-good b { color: var(--good); } .metric.is-bad b { color: var(--bad); }
+.metric.is-full b { color: #ffcf7a; } .metric.is-net button { padding-left: 0; } .metric.is-net { margin-left: -5px; }
+.metric.is-power:nth-of-type(6) { margin-left: 2px; border-left: 1px solid #b08d4e55; padding-left: 10px; }
+.time-controls { display: flex; align-items: center; gap: 10px; }
+.atlas-date { min-width: 154px; text-align: right; font: inherit; color: inherit; padding: 0; border: 0; }
+.atlas-date strong { display: block; font: 19px/1.15 var(--serif); white-space: nowrap; }
+.atlas-date small { font: 12.5px/1.2 var(--sans); color: var(--dim); }
+.time-controls.is-held .atlas-date small { color: #ffcf7a; }
+.game-bar .time-play { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #f0cf86, #b3883f); color: #22180c; font: 14px var(--sans); box-shadow: 0 2px 6px #0007, inset 0 0 0 2px #7b5a24; }
+.game-bar .time-play:hover:enabled { filter: brightness(1.12); }
+.game-bar .time-play:disabled { filter: grayscale(.8) brightness(.7); }
+.time-controls.is-held .time-play { animation: waiting 1.6s infinite; }
+.game-bar .time-step { min-width: 32px; min-height: 36px; color: var(--dim); font-size: 15px; } .game-bar .time-step:hover:enabled { color: #ffe1a5; } .game-bar .time-step:disabled { opacity: .35; }
+.time-speed { display: flex; align-items: flex-end; height: 36px; }
+.time-speed button { display: flex; align-items: flex-end; width: 14px; height: 36px; padding: 0 3px 6px; }
+.time-speed button::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: #4b6068; }
+.time-speed button:nth-child(2)::before { height: 12px; } .time-speed button:nth-child(3)::before { height: 16px; } .time-speed button:nth-child(4)::before { height: 20px; } .time-speed button:nth-child(5)::before { height: 24px; }
+.time-speed button.is-lit::before { background: #e0b765; } .time-speed button:hover::before { background: #ffe1a5; }
+.game-bar .bar-menu { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1px solid #b08d4e77; border-radius: 4px; font: 14px var(--sans); }
+.game-bar .bar-menu:hover, .game-bar .bar-menu[aria-expanded=true] { background: #b08d4e33; border-color: #f0cf86; }
+@keyframes waiting { 50% { box-shadow: 0 0 0 6px #ffcf7a55, 0 2px 6px #0007, inset 0 0 0 2px #7b5a24; } }
+
+/* Rummens knappar */
+.room-rail { position: absolute; left: 10px; top: 12px; z-index: 26; display: grid; gap: 5px; }
+.room-rail button { position: relative; display: grid; justify-items: center; gap: 2px; width: 72px; padding: 8px 2px 6px; color: var(--cream); background: linear-gradient(160deg, #23404cf2, #122630f2); border: 1px solid #b08d4e88; border-radius: 6px; cursor: pointer; box-shadow: 0 4px 12px #0005; }
+.room-rail button:hover, .room-rail button[aria-pressed=true] { background: linear-gradient(160deg, #6a5327, #3c3018); border-color: #f0cf86; }
+.room-rail small { font: 12px var(--sans); }
+.room-rail .is-waiting { border-color: #ffcf7a; animation: rail-wait 1.6s infinite; }
+.room-rail .is-waiting::after { content: ""; position: absolute; right: -4px; top: -4px; width: 12px; height: 12px; border-radius: 50%; background: #c4452f; border: 2px solid #ffe2a6; }
+@keyframes rail-wait { 50% { box-shadow: 0 0 0 5px #ffcf7a44, 0 4px 12px #0005; } }
+
+/* Rummet */
+.room-panel { position: absolute; left: calc(var(--rail) + 12px); top: 12px; bottom: 12px; z-index: 30; display: flex; flex-direction: column; width: var(--room); color: #e9e1c9; background: linear-gradient(180deg, #14242ff7, #102029fa); border: 1px solid #b08d4e99; border-radius: 6px; box-shadow: 0 18px 50px #0008; animation: room-in .22s cubic-bezier(.2, .7, .2, 1); }
+@keyframes room-in { from { opacity: 0; transform: translateX(-16px); } }
+.room-head { display: flex; align-items: center; gap: 13px; flex: none; padding: 12px 8px 11px 16px; border-bottom: 1px solid #b08d4e55; background: linear-gradient(180deg, #c9a45b1f, transparent); }
+.room-head > span:nth-last-of-type(1) { flex: 1; min-width: 0; }
+.room-head .realm-arms, .room-head .own-flag { width: 38px; height: 43px; flex: none; }
+.room-head h2 { margin: 0; font: 25px/1.1 var(--serif); font-weight: 400; color: #f5e6c0; }
+.room-head small { font: 13px/1.4 var(--sans); color: var(--dim); }
+.room-close { width: 44px; height: 44px; background: none; border: 0; color: var(--dim); font-size: 26px; cursor: pointer; } .room-close:hover { color: #ffe1a5; }
+.room-return { flex: none; padding: 9px 16px; text-align: left; background: #6a532744; color: #ffe1a5; border: 0; border-bottom: 1px solid #b08d4e44; font: 14px var(--sans); cursor: pointer; } .room-return:hover { background: #6a532788; }
+.room-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 14px 16px 22px; scrollbar-color: #b08d4e66 transparent; }
+.room-body > section, .room-body > details { margin-top: 0; margin-bottom: 18px; }
+.room-body .eyebrow { display: none; } .room-body .realm-goals .eyebrow { display: inline; margin: 0; font: 19px var(--serif); letter-spacing: 0; text-transform: none; color: var(--cream); } .room-body .realm-goals > header { display: flex; justify-content: space-between; align-items: baseline; }
+.room-body h2 { font: 21px/1.2 var(--serif); } .room-body h3 { font: 18px/1.25 var(--serif); font-weight: 400; color: #ecd9ab; }
+.room-body .government-panel { padding: 0; border: 0; background: none; }
+.room-body .country-tabs { position: sticky; top: -14px; z-index: 3; display: flex; flex-wrap: wrap; gap: 4px; margin: -14px -16px 14px; padding: 10px 14px; background: #12232dfa; border-bottom: 1px solid #b08d4e44; }
+.room-body .country-tabs button { flex: 0 1 auto; min-height: 34px; padding: 6px 10px; border: 1px solid transparent; border-radius: 4px; background: none; color: var(--dim); font: 14px var(--sans); cursor: pointer; }
+.room-body .country-tabs button:hover { color: #ffe1a5; } .room-body .country-tabs button[aria-pressed=true] { color: #22180c; background: linear-gradient(180deg, #e7c577, #c09345); }
+
+/* Översikten */
+.situation-overview { display: grid; gap: 18px; } .situation-overview h3 { margin: 0 0 8px; } .situation-overview p { margin: 0; color: #c9c1aa; font: 14px/1.5 var(--sans); }
+.situation-overview .realm-goals { margin: 0; } .situation-notices { display: grid; gap: 6px; margin: 0; padding: 0; border: 0; background: none; }
+.situation-notices button, .situation-entries button { display: grid; align-items: center; width: 100%; min-height: 44px; padding: 8px 12px; text-align: left; color: var(--cream); background: #21404b99; border: 1px solid #b08d4e55; border-radius: 4px; font: 14px/1.35 var(--sans); cursor: pointer; }
+.situation-notices button { grid-template-columns: 24px 1fr; background: #6a2f2566; border-color: #cf6b4c88; } .situation-notices button:hover, .situation-entries button:hover { border-color: #f0cf86; }
+.situation-entries { display: grid; gap: 6px; } .situation-entries button { grid-template-columns: 1fr auto; column-gap: 10px; } .situation-entries strong { font: 17px var(--serif); } .situation-entries small { grid-column: 1 / -1; color: var(--dim); font: 13px var(--sans); }
+.situation-entries .is-good { color: var(--good); } .situation-entries .is-bad { color: var(--bad); }
+
+/* Korten på kartan */
+.card-dock { position: absolute; bottom: 18px; z-index: 24; pointer-events: none; } .card-dock > * { pointer-events: auto; }
+.card-dock.is-left { left: calc(var(--rail) + 14px); } .has-room .card-dock.is-left { left: calc(var(--rail) + var(--room) + 28px); } .room-province .card-dock.is-left { display: none; } .card-dock.is-right { right: 14px; z-index: 22; }
+.map-card { width: 398px; color: var(--ink); background: var(--paper); border: 1px solid #7f6031; border-radius: 6px; box-shadow: 0 0 0 3px #efe1bd, 0 0 0 4px #7f6031, 0 18px 40px #0009; font: 14px/1.4 var(--sans); }
+.map-card header { display: flex; align-items: center; gap: 12px; padding: 12px 8px 10px 14px; border-bottom: 1px solid #a98a5466; }
+.map-card header .realm-arms, .map-card header .own-flag { width: 34px; height: 39px; flex: none; } .map-card header > span:last-of-type { flex: 1; min-width: 0; }
+.map-card header strong, .realm-pick.is-empty strong { display: block; font: 24px/1.1 var(--serif); } .map-card header small { font-size: 13px; color: #6f5731; }
+.map-card header button { width: 44px; height: 44px; border: 0; background: none; color: #6f5731; font-size: 24px; cursor: pointer; }
+.has-room .realm-pick { display: none; }
+.map-card p { margin: 0; padding: 10px 14px; } .realm-pick.is-empty { padding: 14px 0 6px; } .realm-pick.is-empty strong { padding: 0 14px; }
+.map-card dl { display: grid; grid-template-columns: repeat(4, auto); gap: 4px 14px; margin: 0; padding: 11px 14px; } .map-card dt { font-size: 12.5px; color: #7d6641; } .map-card dd { margin: 0; font: 600 15px/1.25 var(--serif); }
+.map-card .card-actions { display: flex; gap: 8px; padding: 2px 14px 14px; }
+.map-card .card-actions button { flex: 1; min-height: 44px; padding: 8px 9px; text-align: left; cursor: pointer; color: #f6e9c9; background: linear-gradient(170deg, #2b4a56, #1a323d); border: 1px solid #12262f; border-radius: 4px; font: 14px/1.35 var(--sans); }
+.map-card .card-actions button:hover:enabled { background: #3a5d69; } .map-card .card-actions button:disabled { opacity: .5; cursor: default; }
+.map-card .card-actions button.is-primary { color: #22180c; background: linear-gradient(180deg, #e7c577, #c09345); border-color: #7b5a24; text-align: center; font: 600 17px var(--serif); }
+.card-actions b { display: block; font-weight: 600; } .card-actions small { font-size: 12.5px; color: #d9c99f; }
+/* Hären man har valt */
+.army-card dl { grid-template-columns: minmax(0, 1.7fr) 1fr 1fr; } .morale-bar { display: block; width: 78px; height: 9px; margin-top: 6px; background: #0000001f; border: 1px solid #7f6031; border-radius: 5px; overflow: hidden; } .morale-bar i { display: block; height: 100%; background: linear-gradient(180deg, #7ea25a, #4f7436); }
+.march-hint { margin: 0 14px 12px !important; padding: 9px 12px !important; background: #2b4a5618; border-left: 3px solid #2b4a56; font: 600 14px/1.4 var(--sans); } .march-hint.is-warning { background: #8a2f2217; border-color: #8a2f22; color: #6e2117; }
+.map-card .card-actions button.is-on { color: #f6e9c9; background: #7e2f24; border-color: #4d170f; text-align: center; font: 600 16px var(--serif); } .map-canvas[data-marching=true] { cursor: crosshair !important; }
+.next-card, .demo-journey { box-sizing: border-box; width: 340px; margin: 0; padding: 14px; color: var(--cream); background: var(--plate); border: 1px solid var(--brass); border-radius: 6px; box-shadow: 0 14px 34px #0009; font: 14px/1.45 var(--sans); }
+.next-card { display: flex; gap: 12px; } .next-card > div { min-width: 0; }
+.next-seal { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #c4553c, #7a2317); color: #ffe9c4; font-size: 20px; box-shadow: 0 2px 6px #0008, inset 0 0 0 3px #5d1810; }
+.next-card.is-goal .next-seal { background: radial-gradient(circle at 35% 30%, #d9b157, #7f5c1e); box-shadow: 0 2px 6px #0008, inset 0 0 0 3px #5f4413; }
+.next-card.is-peace .next-seal, .next-card.is-offer .next-seal { background: radial-gradient(circle at 35% 30%, #7fa06e, #3b5a32); box-shadow: 0 2px 6px #0008, inset 0 0 0 3px #2a4224; }
+.next-card small, .demo-journey header small { color: var(--gold); font-size: 13px; } .next-card strong, .demo-journey h2 { display: block; margin: 0; font: 20px/1.2 var(--serif); font-weight: 400; color: #f7e9c6; }
+.next-card p, .demo-journey p { margin: 5px 0 10px; color: #d5c9a8; font: 14px/1.5 var(--sans); }
+.next-card button, .demo-actions .demo-primary { min-height: 38px; padding: 7px 14px; color: #22180c; background: linear-gradient(180deg, #e7c577, #c09345); border: 1px solid #7b5a24; border-radius: 4px; font: 600 14px var(--sans); cursor: pointer; } .next-card button:hover, .demo-actions .demo-primary:hover:enabled { filter: brightness(1.1); }
+.demo-journey header { display: flex; justify-content: space-between; align-items: center; margin: 0 0 4px; padding: 0; border: 0; } .demo-journey header button { width: 34px; height: 30px; padding: 0; background: none; border: 0; color: var(--dim); font-size: 15px; cursor: pointer; }
+.demo-progress { display: flex; gap: 6px; margin: 9px 0 4px; padding: 0; list-style: none; border: 0; } .demo-progress li { flex: 1; height: 5px; margin: 0; padding: 0; border: 0; border-radius: 3px; background: #0a171e; } .demo-progress li.is-complete { background: #8fb17e; } .demo-progress li[aria-current] { background: #e0b765; }
+.demo-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; } .demo-actions button { min-height: 38px; padding: 7px 12px; color: var(--cream); background: #ffffff10; border: 1px solid #b08d4e77; border-radius: 4px; font: 14px var(--sans); cursor: pointer; } .demo-actions button:disabled { opacity: .45; cursor: default; }
+.demo-journey .demo-hint { color: #ffcf7a; } .demo-journey .demo-skip { margin: 10px 0 0; padding: 4px 0; background: none; border: 0; color: var(--dim); font: 13px var(--sans); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* Menyn, beskeden och notiserna */
+.game-menu { position: absolute; right: 10px; top: 8px; z-index: 60; display: grid; gap: 6px; width: 300px; max-height: calc(100% - 30px); box-sizing: border-box; overflow-y: auto; padding: 14px; color: var(--cream); background: linear-gradient(180deg, #1b323dfa, #102029fc); border: 1px solid var(--brass); border-radius: 6px; box-shadow: 0 18px 50px #000a; }
+.game-menu[hidden] { display: none; } .game-menu h2 { margin: 0 0 4px; font: 22px var(--serif); font-weight: 400; }
+.game-menu .menu-row, .game-menu .save-controls button, .game-menu summary, .game-menu .ledger-open { display: flex; align-items: center; justify-content: space-between; width: 100%; box-sizing: border-box; min-height: 42px; margin: 0; padding: 8px 12px; text-align: left; color: var(--cream); background: #ffffff0d; border: 1px solid #b08d4e44; border-radius: 4px; font: 14px var(--sans); cursor: pointer; }
+.game-menu .menu-row:hover, .game-menu .save-controls button:hover:enabled, .game-menu summary:hover { border-color: #f0cf86; background: #b08d4e33; } .game-menu .is-strong { background: #6a532766; }
+.game-menu .save-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; } .game-menu button:disabled { opacity: .45; cursor: default; } .menu-note { color: var(--dim); font: 13px var(--sans); }
+.game-menu select { min-height: 34px; color: var(--cream); background: #102029; border: 1px solid #b08d4e77; border-radius: 4px; font: 14px var(--sans); } .game-menu .exercise-tool p { font: 13px/1.5 var(--sans); color: var(--dim); }
+.game-feedback, .campaign-ended, .autosave-status { position: absolute; left: 50%; top: 14px; z-index: 55; transform: translateX(-50%); margin: 0; max-width: min(560px, calc(100% - 32px)); padding: 10px 18px; color: #22301a; background: #e9efd3; border: 1px solid #7e9460; border-radius: 5px; box-shadow: 0 10px 28px #0008; font: 14px/1.45 var(--sans); }
+.game-feedback:not(.is-shown) { opacity: 0; pointer-events: none; padding: 0; border: 0; } .game-feedback.is-error, .autosave-status { color: #4a170c; background: #f6ddcd; border-color: #c0674a; }
+.table .map-notices { position: absolute; left: calc(var(--rail) + 14px); top: 12px; z-index: 28; margin: 0; } .has-room .map-notices { left: calc(var(--rail) + var(--room) + 26px); }
+.decision-kinds { display: flex; gap: 6px; margin-bottom: 12px; } .decision-kinds button { flex: 1; min-height: 40px; border: 1px solid #7f603188; border-radius: 4px; background: #ffffff55; color: var(--ink); font: 14px var(--sans); cursor: pointer; } .decision-kinds button[aria-pressed=true] { background: #2b4a56; color: #f6e9c9; }
+
+/* Kartans egna verktyg: kartläge, sök och zoom på en rad uppe till höger */
+.map-corner { position: absolute; right: 12px; top: 12px; z-index: 20; display: flex; align-items: flex-start; gap: 6px; font: 14px var(--sans); color: var(--cream); }
+.map-corner > details, .map-corner > .map-tools { position: relative; inset: auto; right: auto; top: auto; max-width: none; margin: 0; background: none; border: 0; box-shadow: none; }
+.map-corner summary, .map-corner .map-tools { min-height: 40px; box-sizing: border-box; background: linear-gradient(160deg, #23404cf2, #122630f2); border: 1px solid #b08d4e88; border-radius: 5px; box-shadow: 0 4px 12px #0005; }
+.map-corner summary { display: flex; align-items: center; gap: 5px; padding: 0 13px; list-style: none; color: var(--dim); font: 14px var(--sans); cursor: pointer; } .map-corner summary::-webkit-details-marker { display: none; } .map-corner summary::after { display: none; } .map-corner summary b { color: var(--cream); font-weight: 600; }
+.map-corner summary:hover, .map-corner details[open] > summary { border-color: #f0cf86; color: #ffe1a5; }
+.map-corner details > div { position: absolute; right: 0; top: 46px; width: 250px; box-sizing: border-box; padding: 10px; background: #12232dfb; border: 1px solid var(--brass); border-radius: 6px; box-shadow: 0 14px 34px #000a; }
+.map-corner .map-mode-bar { position: static; display: grid; grid-template-columns: 1fr 1fr; gap: 5px; width: auto; max-width: none; padding: 0; transform: none; background: none; border: 0; box-shadow: none; }
+.map-corner .map-mode-bar button { min-height: 38px; padding: 6px 10px; text-align: left; color: var(--cream); background: #ffffff0d; border: 1px solid #b08d4e44; border-radius: 4px; font: 14px var(--sans); } .map-corner .map-mode-bar button:hover { border-color: #f0cf86; } .map-corner .map-mode-bar button[aria-pressed=true] { color: #22180c; background: linear-gradient(180deg, #e7c577, #c09345); }
+.map-legend { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; margin: 10px 2px 0; padding: 9px 0 0; border-top: 1px solid #b08d4e44; list-style: none; font: 13px/1.3 var(--sans); color: var(--cream); } .map-legend li { display: flex; align-items: center; gap: 7px; } .map-legend i { flex: none; width: 14px; height: 14px; border: 1px solid #0006; border-radius: 3px; }
+.map-mode-note { margin: 9px 2px 0; font: 13px/1.45 var(--sans); color: var(--dim); }
+.map-corner .map-tools { display: flex; } .map-corner .map-tools button { width: 38px; min-height: 38px; background: none; border: 0; border-right: 1px solid #b08d4e44; color: var(--cream); font: 18px var(--sans); } .map-corner .map-tools button:last-child { border-right: 0; } .map-corner .map-tools button:hover { color: #ffe1a5; background: #ffffff14; }
+.atlas-stage .map-hover { left: 50%; right: auto; top: auto; bottom: 18px; transform: translateX(-50%); max-width: 36vw; padding: 7px 14px; background: #12232dd9; border: 1px solid #b08d4e55; border-radius: 4px; text-align: center; pointer-events: none; }
+.atlas-stage .trade-route-close { position: absolute; left: 50%; top: 14px; bottom: auto; transform: translateX(-50%); z-index: 6; }
+
+/* Ekonomin */
+.economy-summary h3 { display: flex; justify-content: space-between; margin: 0 0 4px; } .economy-summary h3 b, .economy-net b { font: 600 18px var(--serif); }
+.economy-summary dl { display: block; margin: 0 0 16px; } .economy-summary dl > div { display: flex; justify-content: space-between; padding: 6px 0; border-top: 1px solid #b08d4e2e; font: 14px/1.4 var(--sans); } .economy-summary dd { margin: 0; font-variant-numeric: tabular-nums; }
+.economy-net { display: flex; justify-content: space-between; align-items: center; margin: 0 0 14px; padding: 10px 12px; background: #21404b99; border-left: 3px solid var(--good); font: 15px var(--sans); } .economy-net.is-bad { border-color: var(--bad); } .economy-net.is-bad b { color: var(--bad); } .economy-net.is-good b { color: var(--good); }
+
+/* Menyns rader är lika breda och vänsterställda */
+.game-menu > button { width: 100%; min-height: 42px; text-align: left; } .game-menu .exercise-tool { float: none; width: 100%; margin: 0; text-align: left; } .game-menu .exercise-tool > summary { display: block; width: 100%; box-sizing: border-box; text-align: left; }
+
+/* Knappar som inte har något eget utseende */
+:where(.room-body, .game-menu, .resource-dialog, .realm-ledger) :where(button) { min-height: 38px; padding: 7px 13px; color: var(--cream); background: #ffffff12; border: 1px solid #b08d4e77; border-radius: 4px; font: 14px/1.35 var(--sans); cursor: pointer; }
+:where(.room-body, .game-menu) :where(button:hover:enabled) { border-color: #f0cf86; background: #b08d4e33; } :where(.room-body) :where(button:disabled) { opacity: .5; cursor: default; }
+.room-body .play-country { width: 100%; min-height: 44px; margin: 12px 0; color: #22180c; background: linear-gradient(180deg, #e7c577, #c09345); border-color: #7b5a24; font: 600 17px var(--serif); } .room-body .card-actions { display: flex; gap: 8px; margin: 12px 0; } .room-body .card-actions button { flex: 1; }
+.realm-goals .goal-footer button { min-height: 32px; padding: 4px 11px; font-size: 13px; color: #ffe1a5; background: #b08d4e22; border: 1px solid #b08d4e77; border-radius: 4px; }
+.room-body .military-panel { margin-top: 0; padding-top: 0; border-top: 0; } .room-body .council-heading { margin-top: 0; padding-top: 0; }
+
+/* Händelsen som en sida ur krönikan */
+.event-window { width: min(880px, calc(100vw - 36px)); }
+.event-art { position: relative; height: 210px; background: url(/art/saecula-harbor-dawn.png) 92% 40% / 128% auto; border-bottom: 3px solid #ab8b52; } .event-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #0b1a2233, transparent 45%, #e9e0c7 100%); }
+.event-paper { padding-top: 6px; } .event-options ul { font-size: 14px; } .event-options .event-cost { font-size: 14px; } .event-options button { font-size: 15px; }
+
+/* Smalare fönster */
+@media (max-width: 1480px) { .metric small { display: none; } .metric button { padding: 4px 7px; } .game-bar { gap: 10px; } }
+@media (max-width: 1280px) { :root { --room: 372px; } .map-card { width: 360px; } .next-card, .demo-journey { width: 300px; } .bar-menu span { display: none; } .atlas-date { min-width: 0; } }
+@media (max-width: 1280px) { .has-room .card-dock.is-left:not(:empty) ~ .card-dock.is-right { display: none; } }
+@media (max-width: 1080px) { .has-room .map-corner .map-modes { display: none; } .game-bar .hud-country { max-width: 190px; } .hud-country strong { font-size: 19px; } .hud-country small, .metric.is-power { display: none; } }
+@media (max-width: 740px) {
+  .game-bar { flex-wrap: wrap; height: auto; gap: 0; padding: 0; } .game-bar .hud-country { flex: 1; height: 52px; max-width: none; border-right: 0; } .bar-menu { order: 2; margin-right: 8px; } .time-controls { order: 3; width: 100%; justify-content: space-between; padding: 4px 12px 6px; box-sizing: border-box; border-top: 1px solid #b08d4e44; } .atlas-date { text-align: left; } .game-metrics { order: 4; width: 100%; flex: none; justify-content: space-between; padding: 0 6px 4px; box-sizing: border-box; }
+  .room-rail { left: 0; right: 0; top: auto; bottom: 0; z-index: 40; display: flex; gap: 0; background: #102029; border-top: 1px solid var(--brass); } .room-rail button { flex: 1; width: auto; min-width: 0; padding: 8px 0 7px; border: 0; border-radius: 0; box-shadow: none; } .room-rail small { overflow: hidden; max-width: 100%; text-overflow: ellipsis; font-size: 11.5px; }
+  .room-panel { left: 0; right: 0; top: 0; bottom: 58px; width: auto; border-radius: 0; border-width: 0; } .card-dock, .card-dock.is-left { left: 8px; right: 8px; bottom: 68px; } .map-card, .next-card, .demo-journey { width: auto; } .has-room .card-dock, .card-dock.is-left:not(:empty) ~ .card-dock.is-right { display: none; } .map-card .card-actions { flex-wrap: wrap; }
+  .table .map-notices, .has-room .map-notices { left: 0; top: 0; width: calc(100% - 70px); } .map-corner .place-search, .atlas-stage .map-hover { display: none; } .game-menu { left: 8px; right: 8px; width: auto; }
+}
+@media (max-height: 760px) { .room-rail button { padding: 5px 2px 4px; } .event-art { height: 130px; } }
+@media (prefers-reduced-motion: reduce) { .room-panel, .is-waiting, .is-held .time-play { animation: none !important; } }
+
+/* Hovet (fas 5) */
+.portrait { display: block; flex: none; filter: drop-shadow(0 2px 3px rgb(20 10 4 / .45)); }
+.court { display: grid; gap: 12px; margin-bottom: 14px; }
+.court-ruler { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; }
+.court-ruler h3 { margin: 2px 0 4px; font-size: 1.32rem; line-height: 1.15; }
+.court-ruler p { margin: 0 0 8px; }
+.court-second { display: flex; gap: 11px; align-items: center; padding: 8px 10px; border: 1px solid #b08d4e44; border-radius: 6px; background: #ffffff0b; }
+.court-second p { display: grid; margin: 0; flex: 1; line-height: 1.3; }
+.court-second .court-skills { display: grid; gap: 1px; }
+.court-second .court-skills i { width: 5px; height: 5px; }
+.court-second .court-skills svg { width: 12px; height: 12px; }
+.court-skills { display: flex; flex-wrap: wrap; gap: 5px 13px; margin: 0; padding: 0; list-style: none; }
+.court-skills li { display: flex; gap: 5px; align-items: center; }
+.court svg:not(.portrait), .court-decrees svg { fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.court-skills svg { width: 17px; height: 17px; }
+.court-skills span { display: inline-flex; gap: 2px; }
+.court-skills i { width: 7px; height: 7px; border-radius: 50%; border: 1px solid #b08d4e; }
+.court-skills i.is-on { background: var(--gold); border-color: var(--gold); }
+.court-note { margin: 0; font-size: 14px; line-height: 1.45; color: var(--dim); }
+.court-union { display: grid; gap: 8px; padding: 10px 12px; border-left: 3px solid var(--gold); background: #b08d4e1f; }
+.court-union h4, .court-union p { margin: 0; }
+.court-ask { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.court-ask p { flex: 1 0 100%; font-weight: 600; }
+.court-decrees { margin-top: 18px; }
+.decree-list { display: grid; grid-template-columns: 1fr; gap: 9px; margin-top: 9px; }
+.decree-list article { display: grid; grid-template-rows: auto 1fr auto auto; gap: 5px; padding: 10px; border: 1px solid #b08d4e55; border-radius: 6px; background: #ffffff0b; }
+.decree-list article.is-active { border-color: var(--gold); background: #b08d4e33; }
+.court-union h4, .decree-list h4 { font: 17px/1.2 var(--serif); color: var(--cream); }
+.decree-list h4 { display: flex; gap: 6px; align-items: center; margin: 0; line-height: 1.2; }
+.decree-list h4 svg { width: 16px; height: 16px; flex: none; }
+.decree-list p { margin: 0; font-size: 14px; line-height: 1.4; }
+.decree-list .decree-effect { color: var(--good); }
+.court .eyebrow { display: block; color: var(--gold); letter-spacing: 0; text-transform: none; font: 15px var(--sans); margin: 0; }
+.court-line ol { display: grid; gap: 7px; margin: 8px 0 0; padding: 0; list-style: none; }
+.court-line li { display: flex; gap: 9px; align-items: center; }
+.court-line li span { display: grid; line-height: 1.25; }
+.realm-pick header .portrait { margin: -4px 0; }
+.event-art.has-portrait { display: grid; place-items: center; }
+.event-art.has-portrait .portrait { position: relative; z-index: 1; }
+.peace-quick { margin: 8px 0 12px; padding: 11px 13px; border-left: 3px solid var(--gold); background: #b08d4e1f; line-height: 1.45; } .peace-quick p { margin: 0 0 5px; } .peace-quick ul { margin: 0 0 10px; padding-left: 18px; } .peace-own > summary { cursor: pointer; color: var(--dim); }
+.unit-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 4px 0 10px; } .unit-tiles button { display: grid; gap: 1px; padding: 8px 5px; text-align: center; line-height: 1.25; } .unit-tiles small { font: 12.5px var(--sans); color: var(--dim); } .unit-tiles [aria-checked=true] { border-color: var(--gold); background: #b08d4e44; color: #ffe6b0; }
+.military-reports summary small { float: right; color: var(--dim); font: 13px var(--sans); } .military-reports .is-won > summary { color: var(--good); } .military-reports .is-lost > summary { color: var(--bad); }
+
+/* Årsboken (fas 6) */
+.year-book { width: min(860px, calc(100vw - 32px)); max-height: calc(100dvh - 40px); padding: 0; overflow: auto; color: #33281a; background: linear-gradient(90deg, #efe5c8, #f6eed6 48%, #d9caa2 50%, #f6eed6 52%, #efe5c8); border: 1px solid #b7995d; border-radius: 5px; box-shadow: 0 24px 100px #000b; } .year-book::backdrop { background: #0a141bcc; }
+.year-book header { display: flex; gap: 18px; align-items: center; padding: 20px 28px 16px; border-bottom: 2px solid #ab8b5266; background: #efe5c8; } .year-book header > span { flex: 1; display: grid; gap: 2px; } .year-book header small { font: 14px var(--sans); color: #7b5a24; } .year-book header h2 { margin: 0; font: 32px/1.1 var(--serif); font-weight: 400; } .year-book header em { font: italic 17px var(--serif); color: #5d4a2c; }
+.year-close { width: 44px; height: 44px; align-self: start; font-size: 26px; color: #5d4a2c; background: none; border: 0; cursor: pointer; }
+.year-pages { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; padding: 20px 28px 22px; } .year-pages h3 { margin: 0 0 10px; font: 20px var(--serif); color: #7b4a1c; } .year-pages p { line-height: 1.5; }
+.year-pages dl { display: grid; gap: 0; margin: 0; } .year-pages dl div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px dotted #ab8b5288; } .year-pages dt { font: 15px var(--sans); } .year-pages dd { margin: 0; font: 600 17px var(--serif); font-variant-numeric: tabular-nums; } .year-pages dd i { display: inline-block; min-width: 62px; margin-left: 10px; text-align: right; font: 600 15px var(--sans); } .year-pages .is-up { color: #37682f; } .year-pages .is-down { color: #9a2f22; } .year-rank { margin: 14px 0 0; font: 16px var(--serif); }
+.year-pages ol { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; } .year-pages li { display: grid; grid-template-columns: 62px 1fr; gap: 10px; font: 16px/1.35 var(--serif); } .year-pages time { font: 14px/1.6 var(--sans); color: #7b5a24; } .year-pages li.is-won span { color: #37682f; } .year-pages li.is-lost span { color: #9a2f22; }
+.year-book footer { display: flex; justify-content: space-between; gap: 12px; padding: 12px 28px 18px; } .year-book footer button { min-height: 42px; min-width: 96px; padding: 8px 16px; color: #33281a; background: #ffffff55; border: 1px solid #ab8b52; border-radius: 4px; font: 15px var(--sans); cursor: pointer; } .year-book footer button:disabled { opacity: .35; } .year-book footer .is-primary { color: #f5e6c0; background: #24404c; border-color: #24404c; }
+@media (max-width: 700px) { .year-book { background: #f3ead0; } .year-pages { grid-template-columns: 1fr; gap: 22px; padding: 16px 18px; } .year-book header, .year-book footer { padding-left: 18px; padding-right: 18px; } }
+.year-shelf { display: flex; flex-wrap: wrap; gap: 7px; } .year-shelf button { min-width: 62px; font: 16px var(--serif); }
+/* Meddelandet får aldrig ligga över panelens stängknapp. */
+.game-feedback { pointer-events: none; } :root:has([data-testid="room-panel"]) :is(.game-feedback, .autosave-status) { left: calc(50% + 205px); max-width: min(440px, calc(100% - 520px)); }
+@media (max-width: 760px) { :root:has([data-testid="room-panel"]) :is(.game-feedback, .autosave-status) { left: 50%; max-width: calc(100% - 32px); top: auto; bottom: 16px; } }

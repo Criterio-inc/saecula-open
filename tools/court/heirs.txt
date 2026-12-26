@@ -1,0 +1,38 @@
+# rike | sv | en | född | död | ätt : kända efterträdare som står först i kön när spelet börjar
+france|Ludvig XI|Louis XI|1423|1483-08|Valois
+castile|Henrik IV|Henry IV|1425|1474-12|Trastámara
+aragon|Johan II av Aragonien|John II of Aragon|1398|1479-01|Trastámara
+naples|Ferrante I|Ferdinand I|1424|1494-01|Trastámara
+burgundy|Karl den djärve|Charles the Bold|1433|1477-01|Valois
+brittany|Peter II av Bretagne|Peter II of Brittany|1418|1457-09|Montfort
+savoy|Amadeus IX|Amadeus IX|1435|1472-03|Savojen
+mantua|Ludovico III Gonzaga|Ludovico III Gonzaga|1412|1478-06|Gonzaga
+urbino|Federico da Montefeltro|Federico da Montefeltro|1422|1482-09|Montefeltro
+ferrara|Borso d’Este|Borso d’Este|1413|1471-08|Este
+milan|Francesco Sforza|Francesco Sforza|1401|1466-03|Sforza
+muscovy|Ivan III|Ivan III|1440|1505-10|Rjurik
+ottomans|Mehmed II|Mehmed II|1432|1481-05|Osman
+timurids|Ulugh Beg|Ulugh Beg|1394|1449-10|Timur
+poland|=casimir-jagiellon
+lithuania|Aleksander Olelko|Alexander Olelko|1400|1454|Gediminas
+byzantium|=konstantin-palaiologos
+trebizond|David Megas Komnenos|David Megas Komnenos|1408|1463-11|Komnenos
+georgia|Georg VIII|George VIII|1417|1476|Bagrationi
+provence|Johan av Kalabrien|John of Calabria|1425|1470-12|Anjou
+lorraine|Johan II av Lothringen|John II of Lorraine|1426|1470-12|Anjou
+cleves|Johan I av Kleve|John I of Cleves|1419|1481-09|Mark
+bourbon|Johan II av Bourbon|John II of Bourbon|1426|1488-04|Bourbon
+bavaria-landshut|Ludwig IX den rike|Louis IX the Rich|1417|1479-01|Wittelsbach
+bavaria-munich|Johann IV av Bayern|John IV of Bavaria|1437|1463-11|Wittelsbach
+serbia|Lazar Branković|Lazar Branković|1421|1458-01|Branković
+golden-horde|Mahmud|Mahmud|1420|1465|Djingis
+kazan|Mahmutek|Mahmutek|1425|1467|Djingis
+crimea|Nur Devlet|Nur Devlet|1430|1503|Giray
+qara-qoyunlu|Hasan Ali|Hasan Ali|1435|1469|Qara Qoyunlu
+aq-qoyunlu|Jahangir|Jahangir|1420|1457|Bayandur
+karaman|Ishak|Ishak|1430|1466|Karaman
+shirvan|Farrukh Yassar|Farrukh Yassar|1441|1500|Shirvanshah
+hafsids|al-Mas‘ud|al-Mas‘ud|1437|1488|Hafsid
+gorizia|Johan II av Görz|John II of Gorizia|1433|1462|Görz
+wallachia|Mircea II|Mircea II|1428|1447-12|Drăculești
+hum|Vladislav Hercegović|Vladislav Hercegović|1427|1489|Kosača

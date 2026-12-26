@@ -1,3 +1,4 @@
+import {quietStart} from './quietStart';
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { mapSchema } from '../src/data/mapSchema';
@@ -11,7 +12,7 @@ import { ledgerTreasury } from '../src/sim/systems/economy';
 import { goalProgress, goalsFor, goalsMonth } from '../src/sim/systems/goals';
 
 const map = mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json', import.meta.url), 'utf8')));
-const scenario = { ...validateScenarioData(), countries: loadCountryCatalog().countries, fingerprint: 'test-goals' };
+const scenario = quietStart({ ...validateScenarioData(), countries: loadCountryCatalog().countries, fingerprint: 'test-goals' });
 function game() { const g = new WorldSession(createWorld(loadGameConfig(), map, scenario), scenario, map); g.world.ai.enabled = false; g.handle({ id: 1, type: 'chooseCountry', countryId: 'sweden' }); return g; }
 
 describe('Realm goals', () => {

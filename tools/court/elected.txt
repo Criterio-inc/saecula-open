@@ -1,0 +1,14 @@
+# rike | sv | en | född | död | ätt : den som väljs första gången tronen står tom utan arvinge
+denmark|=kristian-av-oldenburg
+norway|=kristian-av-oldenburg
+sweden|Karl Knutsson|Charles Canutesson|1408|1470-05|Bonde
+hungary|Johan Hunyadi|John Hunyadi|1406|1456-08|Hunyadi
+england|Rikard av York|Richard of York|1411|1460-12|York
+bohemia|Jiří av Poděbrady|George of Poděbrady|1420|1471-03|Poděbrady
+papal-states|Nicolaus V|Nicholas V|1397|1455-03|Parentucelli
+venice|Pasquale Malipiero|Pasquale Malipiero|1392|1462-05|Malipiero
+mamluks|Inal|Inal|1381|1461-02|Burji
+teutonic-order|Ludwig von Erlichshausen|Ludwig von Erlichshausen|1410|1467-04|
+livonian-order|Johann von Mengede|Johann von Mengede|1400|1469-08|
+florence|Piero de’ Medici|Piero de’ Medici|1416|1469-12|Medici
+epirus|Leonardo III Tocco|Leonardo III Tocco|1436|1503|Tocco

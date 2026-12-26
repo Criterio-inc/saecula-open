@@ -20,7 +20,7 @@ export async function readEnvelope(bytes:Uint8Array){
  if(raw.version===8)throw new Error('TEN_B_SAVE_REQUIRES_RELEASE');
  if(raw.version===9)throw new Error('TEN_C_SAVE_REQUIRES_RELEASE');
  if(raw.version===10)throw new Error('TEN_D_SAVE_REQUIRES_RELEASE');
- if(raw.version===11){const value=envelopeSchema.parse(raw);if(await fingerprint({payload:value.payload,rules:value.rules})!==value.sha256)throw new Error('SAVE_CHECKSUM_FAILED');const world=JSON.parse(value.payload) as {version?:number};return {version:world.version??0,raw:world as unknown,rules:value.rules};}
+ if(raw.version===11){const value=envelopeSchema.parse(raw),written=raw as unknown as z.infer<typeof envelopeSchema>;/* Summan räknas på det som står i filen. Schemat fyller i nya fält med standardvärden, och då skulle äldre sparningar se skadade ut. */if(await fingerprint({payload:written.payload,rules:written.rules})!==value.sha256)throw new Error('SAVE_CHECKSUM_FAILED');const world=JSON.parse(value.payload) as {version?:number};return {version:world.version??0,raw:world as unknown,rules:written.rules};}
  throw new Error('UNKNOWN_SAVE_VERSION');
 }
 export async function decodeSave(bytes:Uint8Array):Promise<World>{const value=await readEnvelope(bytes);if(value.version!==11)throw new Error('UNKNOWN_SAVE_VERSION');return worldSchema.parse(value.raw);}

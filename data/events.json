@@ -13,7 +13,21 @@
     "reform-closed",
     "vernacular",
     "reform-resolved",
-    "reform-settlement"
+    "reform-settlement",
+    "crown-lost",
+    "union-grievance",
+    "union-doubt",
+    "great-gun",
+    "rival-houses",
+    "new-mine",
+    "mine-wheel",
+    "plague-ashore",
+    "plague-past",
+    "succession",
+    "minor",
+    "contested",
+    "election",
+    "crown"
   ],
   "sources": [
     {
@@ -3824,6 +3838,1773 @@
             }
           },
           "effects": []
+        }
+      ]
+    },
+    {
+      "id": "throne-heir",
+      "titleKey": "event_throne_heir_title",
+      "bodyKey": "event_throne_heir_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "trigger": "succession"
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_throne_heir_a",
+          "cost": {
+            "coins": 0,
+            "months": 2.5,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "legitimacy",
+              "amount": 12
+            },
+            {
+              "kind": "prestige",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_throne_heir_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "legitimacy",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "titleKey": "event_throne_heir_c",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 12
+            },
+            {
+              "kind": "legitimacy",
+              "amount": 6
+            },
+            {
+              "kind": "autonomy",
+              "amount": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "throne-child",
+      "titleKey": "event_throne_child_title",
+      "bodyKey": "event_throne_child_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "trigger": "minor"
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_throne_child_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "stability",
+              "amount": 1
+            },
+            {
+              "kind": "autonomy",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_throne_child_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "power",
+              "track": "administration",
+              "amount": 40
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": -8
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "titleKey": "event_throne_child_c",
+          "cost": {
+            "coins": 0,
+            "months": 1.5,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "legitimacy",
+              "amount": 12
+            },
+            {
+              "kind": "loyalty",
+              "group": "rural",
+              "amount": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "throne-empty",
+      "titleKey": "event_throne_empty_title",
+      "bodyKey": "event_throne_empty_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "trigger": "contested"
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_throne_empty_a",
+          "cost": {
+            "coins": 0,
+            "months": 4.0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 12
+            },
+            {
+              "kind": "stability",
+              "amount": 1
+            },
+            {
+              "kind": "legitimacy",
+              "amount": 8
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_throne_empty_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 40
+            }
+          },
+          "effects": [
+            {
+              "kind": "legitimacy",
+              "amount": 14
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": -6
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "titleKey": "event_throne_empty_c",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-leader",
+      "titleKey": "event_new_leader_title",
+      "bodyKey": "event_new_leader_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "trigger": "election"
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_new_leader_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "stability",
+              "amount": 1
+            },
+            {
+              "kind": "power",
+              "track": "administration",
+              "amount": 15
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_new_leader_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 8
+            },
+            {
+              "kind": "loyalty",
+              "group": "guilds",
+              "amount": 6
+            },
+            {
+              "kind": "power",
+              "track": "diplomacy",
+              "amount": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "union-throne-sweden",
+      "titleKey": "event_union_throne_sweden_title",
+      "bodyKey": "event_union_throne_sweden_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "trigger": "crown",
+        "countries": [
+          "sweden"
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_union_throne_sweden_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "crown",
+              "choice": "own"
+            },
+            {
+              "kind": "prestige",
+              "amount": 10
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 6
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_union_throne_sweden_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "crown",
+              "choice": "union"
+            },
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 8
+            },
+            {
+              "kind": "legitimacy",
+              "amount": 6
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "titleKey": "event_union_throne_sweden_c",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 40,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "crown",
+              "choice": "union"
+            },
+            {
+              "kind": "legitimacy",
+              "amount": 10
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 8
+            },
+            {
+              "kind": "modifier",
+              "modifier": "administration",
+              "amount": 0.05,
+              "days": 1825
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "union-throne-norway",
+      "titleKey": "event_union_throne_norway_title",
+      "bodyKey": "event_union_throne_norway_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "trigger": "crown",
+        "countries": [
+          "norway",
+          "denmark"
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_union_throne_norway_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "crown",
+              "choice": "own"
+            },
+            {
+              "kind": "prestige",
+              "amount": 8
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_union_throne_norway_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "crown",
+              "choice": "union"
+            },
+            {
+              "kind": "stability",
+              "amount": 1
+            },
+            {
+              "kind": "legitimacy",
+              "amount": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "union-broken",
+      "titleKey": "event_union_broken_title",
+      "bodyKey": "event_union_broken_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 1,
+      "once": false,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "trigger": "crown-lost"
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_union_broken_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "claim"
+            },
+            {
+              "kind": "prestige",
+              "amount": 5
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 6
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_union_broken_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "prestige",
+              "amount": -5
+            },
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 8
+            },
+            {
+              "kind": "power",
+              "track": "diplomacy",
+              "amount": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "union-bailiffs",
+      "titleKey": "event_union_bailiffs_title",
+      "bodyKey": "event_union_bailiffs_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 6,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1530,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "countries": [
+          "sweden",
+          "norway"
+        ],
+        "sharedCrown": true
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_union_bailiffs_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 20,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": -4
+            },
+            {
+              "kind": "flag",
+              "flag": "union-grievance"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_union_bailiffs_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "rural",
+              "amount": 10
+            },
+            {
+              "kind": "legitimacy",
+              "amount": -4
+            },
+            {
+              "kind": "flag",
+              "flag": "union-grievance"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "titleKey": "event_union_bailiffs_c",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": 5
+            },
+            {
+              "kind": "legitimacy",
+              "amount": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "union-council",
+      "titleKey": "event_union_council_title",
+      "bodyKey": "event_union_council_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 25,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [
+          "union-grievance"
+        ],
+        "absentFlags": [],
+        "countries": [
+          "sweden",
+          "norway"
+        ],
+        "sharedCrown": true,
+        "flagAge": {
+          "flag": "union-grievance",
+          "days": 500
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_union_council_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 40,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "autonomy",
+              "amount": -5
+            },
+            {
+              "kind": "prestige",
+              "amount": 5
+            },
+            {
+              "kind": "flag",
+              "flag": "union-doubt"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_union_council_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "legitimacy",
+              "amount": 8
+            },
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": 6
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": -5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "union-letter",
+      "titleKey": "event_union_letter_title",
+      "bodyKey": "event_union_letter_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 25,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [
+          "union-doubt"
+        ],
+        "absentFlags": [],
+        "countries": [
+          "sweden",
+          "norway"
+        ],
+        "sharedCrown": true,
+        "flagAge": {
+          "flag": "union-doubt",
+          "days": 365
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_union_letter_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "crown",
+              "choice": "own"
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 10
+            },
+            {
+              "kind": "stability",
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_union_letter_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "power",
+              "track": "diplomacy",
+              "amount": 40
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "titleKey": "event_union_letter_c",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "crown",
+              "choice": "union"
+            },
+            {
+              "kind": "legitimacy",
+              "amount": 10
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": -12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gunfounder",
+      "titleKey": "event_gunfounder_title",
+      "bodyKey": "event_gunfounder_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 6,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1448,
+        "yearMax": 1470,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "countries": [
+          "byzantium",
+          "ottomans"
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_gunfounder_a",
+          "cost": {
+            "coins": 0,
+            "months": 5.0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "combat",
+              "amount": 0.08,
+              "days": 2920
+            },
+            {
+              "kind": "prestige",
+              "amount": 5
+            },
+            {
+              "kind": "flag",
+              "flag": "great-gun"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_gunfounder_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "clergy",
+              "amount": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gun-road",
+      "titleKey": "event_gun_road_title",
+      "bodyKey": "event_gun_road_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 25,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [
+          "great-gun"
+        ],
+        "absentFlags": [],
+        "countries": [
+          "byzantium",
+          "ottomans"
+        ],
+        "flagAge": {
+          "flag": "great-gun",
+          "days": 300
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_gun_road_a",
+          "cost": {
+            "coins": 0,
+            "months": 3.0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "movement",
+              "amount": 0.1,
+              "days": 3650
+            },
+            {
+              "kind": "modifier",
+              "modifier": "supply",
+              "amount": 0.1,
+              "days": 3650
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_gun_road_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "prestige",
+              "amount": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-roses",
+      "titleKey": "event_two_roses_title",
+      "bodyKey": "event_two_roses_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 6,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1447,
+        "yearMax": 1500,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "countries": [
+          "england"
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_two_roses_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 40,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "stability",
+              "amount": 1
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_two_roses_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": -12
+            },
+            {
+              "kind": "power",
+              "track": "military",
+              "amount": 30
+            },
+            {
+              "kind": "flag",
+              "flag": "rival-houses"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "titleKey": "event_two_roses_c",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "flag",
+              "flag": "rival-houses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roses-armed",
+      "titleKey": "event_roses_armed_title",
+      "bodyKey": "event_roses_armed_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 25,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [
+          "rival-houses"
+        ],
+        "absentFlags": [],
+        "countries": [
+          "england"
+        ],
+        "flagAge": {
+          "flag": "rival-houses",
+          "days": 700
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_roses_armed_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "legitimacy",
+              "amount": -12
+            },
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 14
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_roses_armed_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 60
+            }
+          },
+          "effects": [
+            {
+              "kind": "legitimacy",
+              "amount": 8
+            },
+            {
+              "kind": "stability",
+              "amount": -1
+            },
+            {
+              "kind": "unrest",
+              "amount": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-vein",
+      "titleKey": "event_new_vein_title",
+      "bodyKey": "event_new_vein_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 3,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "good": "iron"
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_new_vein_a",
+          "cost": {
+            "coins": 0,
+            "months": 2.5,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.06,
+              "days": 2920
+            },
+            {
+              "kind": "flag",
+              "flag": "new-mine"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_new_vein_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "guilds",
+              "amount": 12
+            },
+            {
+              "kind": "flag",
+              "flag": "new-mine"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "titleKey": "event_new_vein_c",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mine-water",
+      "titleKey": "event_mine_water_title",
+      "bodyKey": "event_mine_water_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 25,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [
+          "new-mine"
+        ],
+        "absentFlags": [],
+        "flagAge": {
+          "flag": "new-mine",
+          "days": 600
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_mine_water_a",
+          "cost": {
+            "coins": 0,
+            "months": 3.5,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": 0.1,
+              "days": 5475
+            },
+            {
+              "kind": "flag",
+              "flag": "mine-wheel"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_mine_water_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": 5
+            },
+            {
+              "kind": "loyalty",
+              "group": "rural",
+              "amount": -5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mine-town",
+      "titleKey": "event_mine_town_title",
+      "bodyKey": "event_mine_town_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 25,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [
+          "mine-wheel"
+        ],
+        "absentFlags": [],
+        "flagAge": {
+          "flag": "mine-wheel",
+          "days": 1200
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_mine_town_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 14
+            },
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.08,
+              "days": 5475
+            },
+            {
+              "kind": "autonomy",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_mine_town_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "tax",
+              "amount": 0.05,
+              "days": 3650
+            },
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": -8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silent-ship",
+      "titleKey": "event_silent_ship_title",
+      "bodyKey": "event_silent_ship_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 2,
+      "once": false,
+      "cooldownDays": 14600,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [],
+        "absentFlags": [],
+        "coastal": true
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_silent_ship_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 25,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": -0.05,
+              "days": 365
+            },
+            {
+              "kind": "power",
+              "track": "administration",
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_silent_ship_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 8
+            },
+            {
+              "kind": "modifier",
+              "modifier": "trade",
+              "amount": 0.06,
+              "days": 365
+            },
+            {
+              "kind": "flag",
+              "flag": "plague-ashore"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plague-year",
+      "titleKey": "event_plague_year_title",
+      "bodyKey": "event_plague_year_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 25,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [
+          "plague-ashore"
+        ],
+        "absentFlags": [],
+        "flagAge": {
+          "flag": "plague-ashore",
+          "days": 60
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_plague_year_a",
+          "cost": {
+            "coins": 0,
+            "months": 3.0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": 2
+            },
+            {
+              "kind": "loyalty",
+              "group": "burghers",
+              "amount": 8
+            },
+            {
+              "kind": "flag",
+              "flag": "plague-past"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_plague_year_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "production",
+              "amount": -0.08,
+              "days": 730
+            },
+            {
+              "kind": "unrest",
+              "amount": 6
+            },
+            {
+              "kind": "flag",
+              "flag": "plague-past"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after-plague",
+      "titleKey": "event_after_plague_title",
+      "bodyKey": "event_after_plague_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 25,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1444,
+        "yearMax": 1836,
+        "war": "any",
+        "flags": [
+          "plague-past"
+        ],
+        "absentFlags": [],
+        "flagAge": {
+          "flag": "plague-past",
+          "days": 500
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_after_plague_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "rural",
+              "amount": 14
+            },
+            {
+              "kind": "modifier",
+              "modifier": "tax",
+              "amount": -0.03,
+              "days": 1095
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_after_plague_b",
+          "cost": {
+            "coins": 0,
+            "months": 2.0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "development",
+              "amount": 0.1,
+              "days": 2190
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "titleKey": "event_after_plague_c",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "loyalty",
+              "group": "nobility",
+              "amount": 8
+            },
+            {
+              "kind": "unrest",
+              "amount": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "long-star",
+      "titleKey": "event_long_star_title",
+      "bodyKey": "event_long_star_body",
+      "kind": "generic",
+      "source": [],
+      "weight": 2,
+      "once": true,
+      "cooldownDays": 3650,
+      "conditions": {
+        "yearMin": 1456,
+        "yearMax": 1457,
+        "war": "any",
+        "flags": [],
+        "absentFlags": []
+      },
+      "options": [
+        {
+          "id": "a",
+          "titleKey": "event_long_star_a",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "combat",
+              "amount": 0.03,
+              "days": 730
+            },
+            {
+              "kind": "prestige",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "titleKey": "event_long_star_b",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 0,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "unrest",
+              "amount": -4
+            },
+            {
+              "kind": "legitimacy",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "titleKey": "event_long_star_c",
+          "cost": {
+            "coins": 0,
+            "power": {
+              "administration": 20,
+              "diplomacy": 0,
+              "military": 0
+            }
+          },
+          "effects": [
+            {
+              "kind": "modifier",
+              "modifier": "research",
+              "amount": 0.06,
+              "days": 1825
+            }
+          ]
         }
       ]
     }

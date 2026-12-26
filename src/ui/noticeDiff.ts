@@ -2,7 +2,7 @@
 // Ren funktion utan DOM, så att den kan provas i node. Inga spelregler här, bara iakttagelser av det simuleringen redan gjort.
 import type { World } from '../data/worldSchema';
 
-export type NoticeKind = 'warAgainstUs' | 'warWe' | 'peace' | 'battleWon' | 'battleLost' | 'battle' | 'siegeWon' | 'siegeLost' | 'provinceGained' | 'provinceLost' | 'rebellion' | 'goal';
+export type NoticeKind = 'warAgainstUs' | 'warWe' | 'peace' | 'battleWon' | 'battleLost' | 'battle' | 'siegeWon' | 'siegeLost' | 'provinceGained' | 'provinceLost' | 'rebellion' | 'goal' | 'peaceOffer' | 'peaceWish' | 'diplomaticOffer' | 'newRuler' | 'heirBorn' | 'unionLeft' | 'year';
 export interface Notice {
   key: string; kind: NoticeKind; date: string;
   /** Provinsen kartan flyger till, om det finns en. */
@@ -13,7 +13,7 @@ export interface Notice {
   important: boolean;
 }
 
-const IMPORTANT = new Set<NoticeKind>(['warAgainstUs', 'rebellion']);
+const IMPORTANT = new Set<NoticeKind>(['warAgainstUs', 'rebellion', 'peaceOffer', 'peaceWish', 'diplomaticOffer']);
 
 function notice(kind: NoticeKind, key: string, date: string, provinceId: string | null, subject: string | null): Notice {
   return { key, kind, date, provinceId, subject, important: IMPORTANT.has(kind) };
@@ -33,12 +33,20 @@ export function diffNotices(prev: World, next: World): Notice[] {
     out.push(notice(defending ? 'warAgainstUs' : 'warWe', `war:${id}`, date, war.target ?? home(enemy), enemy));
   }
   for (const [id, war] of Object.entries(prev.diplomacy.wars)) {
-    if (next.diplomacy.wars[id]) continue;
+    // Ett avslutat krig ligger kvar i listan med slutdatum en tid, så freden syns på datumet och inte först när kriget städas bort.
+    const after = next.diplomacy.wars[id];
+    if (war.ended || (after && !after.ended)) continue;
     const defending = war.defenders.includes(me);
     if (!defending && !war.attackers.includes(me)) continue;
     const enemy = defending ? war.attacker : war.defender;
     out.push(notice('peace', `peace:${id}`, date, home(enemy), enemy));
   }
+
+  // Bud som väntar på spelarens svar. Klockan stannar och lappen ligger kvar tills den har lästs.
+  const known = new Set(prev.ai.peaceOffers.map((o) => o.id)), talks = new Set(prev.ai.diplomaticOffers.map((o) => o.id)), wishes = new Set(prev.diplomacy.peaceOffers.map((o) => o.warId));
+  for (const o of next.ai.peaceOffers) if (o.to === me && !known.has(o.id)) out.push(notice('peaceOffer', `offer:${o.id}`, date, home(o.from), o.from));
+  for (const o of next.diplomacy.peaceOffers) if (o.to === me && !wishes.has(o.warId)) out.push(notice('peaceWish', `wish:${o.warId}`, date, home(o.from), o.from));
+  for (const o of next.ai.diplomaticOffers) if (o.to === me && !talks.has(o.id)) out.push(notice('diplomaticOffer', `talk:${o.id}`, date, home(o.from), o.from));
 
   const seen = new Set(prev.military.reports.map((r) => r.id));
   for (const r of next.military.reports) {
@@ -61,6 +69,12 @@ export function diffNotices(prev: World, next: World): Notice[] {
     if (prev.interior.rebellions[id] || rebellion.countryId !== me || rebellion.ended) continue;
     out.push(notice('rebellion', `rebellion:${id}`, date, rebellion.provinceId, null));
   }
+
+  // Hovet: ny härskare, en arvinge i vaggan, ett rike som lämnar unionen.
+  const before = prev.countries[me], after = next.countries[me];
+  if (before?.rulerId && after?.rulerId && before.rulerId !== after.rulerId) out.push(notice('newRuler', `ruler:${after.rulerId}`, date, home(me), after.rulerId));
+  if (after?.heirId && before && !before.heirId && next.rulers[after.heirId]?.person?.born === date) out.push(notice('heirBorn', `heir:${after.heirId}`, date, home(me), after.heirId));
+  for (const l of next.log) if (l.type === 'unionEnds' && l.countryId && l.countryId !== me && l.date > prev.date && before?.rulerId === prev.countries[l.countryId]?.rulerId) out.push(notice('unionLeft', `union:${l.countryId}`, date, home(l.countryId), l.countryId));
 
   const reached = new Set((prev.goals[me]?.completed ?? []).map((g) => g.id));
   for (const g of next.goals[me]?.completed ?? []) {

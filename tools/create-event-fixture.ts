@@ -19,7 +19,7 @@ for(let day=0;day<60000;day++){
  const pending=pendingPlayerEvent(game.world),event=scenario.events.events.find((e)=>e.id===pending?.eventId);
  if(pending&&event){
   if(mode==='reformation'&&event.id==='reform-disputation'||mode==='pending'&&developed&&scenario.balance.goods.some((g)=>game.world.trade.prices[g.id]!==g.price)&&event.options[0]!.effects.some((e)=>e.kind==='modifier')&&!eventChoiceQuote(game.world,scenario,pending,event.options[0]!).error){found=true;break;}
-  const free=event.options.find((o)=>o.id==='decline')!;if(game.handle({id:3,type:'chooseEvent',instanceId:pending.id,optionId:free.id}))throw new Error('Could not make explicit fixture choice');
+  const free=event.options.find((o)=>o.id==='decline')??event.options.find((o)=>!eventChoiceQuote(game.world,scenario,pending,o).error)!;if(game.handle({id:3,type:'chooseEvent',instanceId:pending.id,optionId:free.id}))throw new Error('Could not make explicit fixture choice');
  }
  const c=game.world.countries[game.world.playerId!]!,province=Object.values(game.world.provinces).find((p)=>game.world.ownership[p.id]===c.id&&p.development)!;
  if(developmentCount<8&&c.treasury>=developmentCost(province,c,scenario.balance)&&c.power.diplomacy>=scenario.balance.developmentPowerCost){if(game.handle({id:4,type:'developProvince',provinceId:province.id,kind:'production'}))throw new Error('Could not develop production');developed=true;developmentCount++;}

@@ -28,7 +28,12 @@ import {militaryDay} from './systems/military/tick';
 import {validMilitary} from './systems/military/validate';
 import type {World,Scenario} from '../data/worldSchema';
 import type {SimCommand,SimResponse} from './protocol';
-import {nextDay,ageRange} from './calendar';
+import {nextDay} from './calendar';
+import {courtMonth} from './systems/court/succession';
+import {mortalityWithoutCourt,validCourt} from './systems/court/legacy';
+import {personAge,skillsOf} from './systems/court/people';
+import {enactDecree} from './systems/court/decrees';
+import {leaveUnion} from './systems/court/union';
 import {SeededRandom} from './random';
 import {monthlyEconomy,developmentQuote,ledgerTreasury} from './systems/economy';
 type ErrorCode=Extract<SimResponse,{type:'error'}>['code'];
@@ -54,7 +59,7 @@ export class WorldSession {
       const incoming=command.world;
       if(incoming.fingerprint!==world.fingerprint||incoming.startDate!==world.startDate||incoming.seed!==world.seed||incoming.endYear!==world.endYear||incoming.provinceCount!==world.provinceCount||incoming.date<world.startDate||incoming.date>`${world.endYear}-12-31`)return 'INVALID_SAVE';
       const exactKeys=(a:object,b:object)=>Object.keys(a).sort().join('|')===Object.keys(b).sort().join('|');
-      if(!exactKeys(incoming.countries,world.countries)||!exactKeys(incoming.provinces,world.provinces)||!exactKeys(incoming.rulers,world.rulers)||!exactKeys(incoming.ownership,world.ownership))return 'INVALID_SAVE';
+      if(!exactKeys(incoming.countries,world.countries)||!exactKeys(incoming.provinces,world.provinces)||!validCourt(incoming,world,this.scenario)||!exactKeys(incoming.ownership,world.ownership))return 'INVALID_SAVE';
       if(Object.entries(incoming.countries).some(([id,item])=>item.id!==id)||Object.entries(incoming.provinces).some(([id,item])=>item.id!==id||item.tradeGood!==null&&!balance.goods.some((good)=>good.id===item.tradeGood))||Object.entries(incoming.rulers).some(([id,item])=>item.id!==id))return 'INVALID_SAVE';
       if(Object.values(incoming.ownership).some((id)=>id!==null&&!incoming.countries[id])||Object.values(incoming.countries).some((country)=>country.treasury!==ledgerTreasury(country)||country.loans>balance.maximumLoans||Object.values(country.power).some((value)=>value>balance.powerCap)||(country.rulerId!==null&&!incoming.rulers[country.rulerId])||(country.regentId!==null&&!incoming.rulers[country.regentId])||(country.heirId!==null&&!incoming.rulers[country.heirId]))||incoming.playerId!==null&&!incoming.countries[incoming.playerId])return 'INVALID_SAVE';
       if(!validMarket(incoming,this.scenario,this.topology,world.market)||!validPopulation(incoming,this.scenario)||!validCivic(incoming,balance)||!validPhase7(incoming,this.scenario,world.trade)||!validInterior(incoming,this.scenario)||this.topology&&(!validMilitary(incoming,this.scenario,this.topology)||!validDiplomacy(incoming,this.scenario,this.topology)||!validAi(incoming,this.scenario)))return 'INVALID_SAVE';
@@ -72,6 +77,8 @@ export class WorldSession {
       if(command.action==='take'){if(country.loans>=balance.maximumLoans)return 'LIMIT_REACHED';country.loans++;country.treasury+=balance.loanPrincipal;country.ledger.loansTaken+=balance.loanPrincipal;}
       else {if(!country.loans)return 'LIMIT_REACHED';if(country.treasury<balance.loanPrincipal)return 'INSUFFICIENT_FUNDS';country.treasury-=balance.loanPrincipal;country.loans--;country.ledger.loansRepaid+=balance.loanPrincipal;}
     }
+    else if(command.type==='enactDecree')return enactDecree(world,this.scenario,country.id,command.decreeId);
+    else if(command.type==='leaveUnion'){const error=leaveUnion(world,this.scenario,this.random,country.id);world.rngState=this.random.getState();invalidate();return error;}
     else if(command.type==='raiseStability'){if(country.stability>=3)return 'LIMIT_REACHED';const cost=stabilityCost(country,balance);if(country.power.administration<cost)return 'INSUFFICIENT_POWER';country.power.administration-=cost;country.powerLedger.spent.administration+=cost;country.stability++;}
     else if(command.type==='developProvince') {
       const province=world.provinces[command.provinceId];if(!province)return 'INVALID_PROVINCE';if(world.ownership[province.id]!==country.id)return 'NOT_OWNED';if(!province.development)return 'INVALID_PROVINCE';
@@ -110,7 +117,7 @@ export class WorldSession {
       if(this.topology)diplomacyDay(world,this.scenario,this.topology);
       invalidate();
       interiorDay(world,this.scenario);
-      for(const country of Object.values(world.countries))if(country.regentId&&country.rulerId){const person=this.scenario.rulers.rulers.find((ruler)=>ruler.id===country.rulerId);const age=person?ageRange(world.date,person.birthDate,person.birthYear):null;if(age&&age[0]>=balance.adultAge)country.regentId=null;}
+      for(const country of Object.values(world.countries))if(country.regentId&&country.rulerId){const age=personAge(world,this.scenario.rulers,country.rulerId);if(age&&age[0]>=balance.adultAge)country.regentId=null;}
       if(world.date.endsWith('-01')){
         invalidate();
         marketMonth(world,this.scenario,this.topology);
@@ -127,11 +134,9 @@ export class WorldSession {
         goalsMonth(world,this.scenario);
         invalidate();
         const activeCountries=new Set(Object.values(world.ownership));
-        for(const country of Object.values(world.countries))if(activeCountries.has(country.id))for(const kind of ['administration','diplomacy','military'] as const){const gain=balance.powerBase+balance.initialSkills[kind]+(country.advisors[kind]?balance.advisorPower:0);country.powerLedger.earned[kind]+=gain;country.powerLedger.overflow[kind]+=Math.max(0,country.power[kind]+gain-balance.powerCap);country.power[kind]=Math.min(balance.powerCap,country.power[kind]+gain);}
-        for(const person of this.scenario.rulers.rulers){const living=world.rulers[person.id];if(!living?.alive)continue;const age=ageRange(world.date,person.birthDate,person.birthYear);const risk=!age?balance.monthlyMortality.unknownAge:age[0]<40?balance.monthlyMortality.under40:age[0]<60?balance.monthlyMortality.under60:age[0]<75?balance.monthlyMortality.under75:balance.monthlyMortality.older;
-          if(this.random.next()<risk){living.alive=false;for(const country of Object.values(world.countries)){if(country.rulerId===person.id){const heir=country.heirId&&world.rulers[country.heirId]?.alive?country.heirId:null;country.rulerId=heir;country.heirId=null;if(!heir)country.legitimacy=Math.max(0,country.legitimacy-10);}if(country.regentId===person.id)country.regentId=null;if(country.heirId===person.id)country.heirId=null;}world.log.push({date:world.date,type:'rulerDeath',countryId:null,rulerId:person.id});}
-        }
-        world.rngState=this.random.getState();world.log=world.log.slice(-50);
+        for(const country of Object.values(world.countries))if(activeCountries.has(country.id)){const skills=skillsOf(world,this.scenario,country.id);for(const kind of ['administration','diplomacy','military'] as const){const gain=balance.powerBase+skills[kind]+(country.advisors[kind]?balance.advisorPower:0);country.powerLedger.earned[kind]+=gain;country.powerLedger.overflow[kind]+=Math.max(0,country.power[kind]+gain-balance.powerCap);country.power[kind]=Math.min(balance.powerCap,country.power[kind]+gain);}}
+        if(this.scenario.rulers.court)courtMonth(world,this.scenario,this.random);else mortalityWithoutCourt(world,this.scenario,this.random);
+        world.rngState=this.random.getState();world.log=world.log.slice(-200);
       }
       world.rngState=this.random.getState();
       invalidate();

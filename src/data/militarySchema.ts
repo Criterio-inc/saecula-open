@@ -3,6 +3,8 @@ import {validDate} from '../sim/calendar';
 const count=z.number().int().nonnegative(),positive=count.positive();
 export const unitKindSchema=z.enum(['infantry','cavalry','artillery','mercenaries','levy','galley','light-ship','heavy-ship','transport']);
 export const militaryBalanceSchema=z.strictObject({
+  /** Ett regemente per så många landskap står under vapen när spelet börjar. 0 = inga härar från start. */
+  startingArmyProvinces:z.number().int().nonnegative().default(0),
   version:z.literal(1),source:z.string(),confidence:z.literal('låg'),
   units:z.array(z.strictObject({id:unitKindSchema,domain:z.enum(['army','fleet']),size:positive,manpower:count,cost:positive,maintenance:count,recruitDays:positive,fire:z.number().nonnegative(),shock:z.number().nonnegative(),transport:count})),
   landKmPerDay:z.number().positive(),seaKmPerDay:z.number().positive(),terrainDays:z.strictObject({plains:z.number().positive(),forest:z.number().positive(),mountains:z.number().positive(),desert:z.number().positive(),unknown:z.number().positive()}),

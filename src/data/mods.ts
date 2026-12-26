@@ -3,7 +3,7 @@ import {z} from 'zod';
 import {scenarioSchema,type Scenario} from './worldSchema';
 import {gameConfigSchema,type GameConfig} from './schema';
 import type {AtlasMap} from './mapSchema';
-import {fingerprint,validateScenarioData} from './scenario';
+import {fingerprint,rulersBeforeCourt,validateScenarioData} from './scenario';
 import {validEventCatalog} from './eventCatalog';
 import {validInteriorCatalog} from './interiorCatalog';
 import type {ReturnTypeOfCatalog} from '../ui/catalogTypes';
@@ -51,6 +51,8 @@ export async function buildCampaign(config:GameConfig,map:AtlasMap,catalog:Retur
 export async function verifyCampaign(rules:CampaignRules,map:AtlasMap,catalog:ReturnTypeOfCatalog){
  const value=campaignRulesSchema.parse(rules);
  // V1 overlays change rules, not physical geography, country identities, or historical people.
- if(!validPresentation(value.scenario)||JSON.stringify(value.scenario.countries)!==JSON.stringify(catalog.countries)||JSON.stringify(value.scenario.rulers)!==JSON.stringify(validateScenarioData().rulers)||!validEventCatalog(value.scenario)||!validInteriorCatalog(value.scenario,map)||value.scenario.fingerprint!==await scenarioSignature(value.config,map,value.scenario))throw new Error('INVALID_MOD');
+ if(!validPresentation(value.scenario)||JSON.stringify(value.scenario.countries)!==JSON.stringify(catalog.countries)||![validateScenarioData().rulers,rulersBeforeCourt()].some(known=>JSON.stringify(value.scenario.rulers)===JSON.stringify(known))||!validEventCatalog(value.scenario)||!validInteriorCatalog(value.scenario,map)||value.scenario.fingerprint!==await scenarioSignature(rules.config,map,rules.scenario))throw new Error('INVALID_MOD');
+ // En kampanj från en äldre version får de nya fälten med standardvärden och därmed en ny signatur.
+ value.scenario.fingerprint=await scenarioSignature(value.config,map,value.scenario);
  return value;
 }

@@ -15,6 +15,11 @@ function owned(world: World, countryId: string): string[] {
   return Object.keys(world.ownership).filter((p) => world.ownership[p] === countryId);
 }
 
+/** Män i rikets arméer. */
+function soldiers(world: World, countryId: string): number {
+  return Object.values(world.military.formations).filter((f) => f.owner === countryId && f.kind === 'army').reduce((n, f) => n + f.units.reduce((s, u) => s + u.strength, 0), 0);
+}
+
 /** Hur långt riket har kommit mot ett mål, som (nu, mål). */
 export function measure(world: World, countryId: string, goal: Goal): { current: number; target: number; provinces: string[] } {
   const c = goal.condition, state = world.goals[countryId];
@@ -25,7 +30,7 @@ export function measure(world: World, countryId: string, goal: Goal): { current:
       return { current: d ? d.tax + d.production + d.manpower : 0, target: c.total, provinces: [c.province] };
     }
     case 'realmDevelopment': return { current: Math.max(0, totalDevelopment(world, countryId) - (state?.baseline.development ?? 0)), target: c.gain, provinces: [] };
-    case 'army': return { current: Object.values(world.military.formations).filter((f) => f.owner === countryId && f.kind === 'army').reduce((n, f) => n + f.units.reduce((s, u) => s + u.strength, 0), 0), target: c.strength, provinces: [] };
+    case 'army': return { current: soldiers(world, countryId), target: Math.max(c.strength, (state?.baseline.army ?? 0) + c.gain), provinces: [] };
     case 'fleet': return { current: Object.values(world.military.formations).filter((f) => f.owner === countryId && f.kind === 'fleet').reduce((n, f) => n + f.units.filter((u) => u.strength > 0).length, 0), target: c.ships, provinces: [] };
     case 'treasuryGain': return { current: Math.max(0, Math.floor(((world.countries[countryId]?.treasury ?? 0) - (state?.baseline.treasury ?? 0)) / CENTS)), target: c.amount, provinces: [] };
     case 'alliance': {
@@ -72,6 +77,6 @@ export function goalsMonth(world: World, scenario: Scenario): { countryId: strin
 /** Utgångsläget som "öka"-målen mäts från, satt när kampanjen skapas. */
 export function goalBaselines(world: World): void {
   for (const countryId of Object.keys(world.countries)) {
-    world.goals[countryId] = { baseline: { development: totalDevelopment(world, countryId), treasury: world.countries[countryId]!.treasury }, completed: [] };
+    world.goals[countryId] = { baseline: { development: totalDevelopment(world, countryId), treasury: world.countries[countryId]!.treasury, army: soldiers(world, countryId) }, completed: [] };
   }
 }

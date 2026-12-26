@@ -16,7 +16,7 @@ function ensureFont(characters: string): void {
   if (installed) BitmapFont.uninstall(FONT);
   BitmapFont.install({
     name: FONT, chars, resolution: 2, padding: 4,
-    style: { fontFamily: '"Iowan Old Style", Palatino, Georgia, serif', fontStyle: 'italic', fontSize: 64, fill: '#46301b' },
+    style: { fontFamily: '"Iowan Old Style", Palatino, Georgia, serif', fontStyle: 'italic', fontWeight: '600', fontSize: 64, fill: '#33200f', stroke: { color: '#f3e7c8', width: 7, alpha: 0.62, join: 'round' } },
   });
   installed = chars;
 }
@@ -74,6 +74,6 @@ function curved(name: string, shape: LabelShape): { container: Container; size: 
     container.addChild(glyph);
     s += widths[k]!;
   });
-  container.alpha = 0.85;
+  container.alpha = 0.94;
   return { container, size };
 }

@@ -15,9 +15,16 @@ export interface AtlasController {
   setExclusions(rectangles:{x:number;y:number;width:number;height:number}[]):void;
   /** Provinser som spelarens öppna riksmål pekar på (bara kartbordet ritar dem). */
   setGoals?(provinceIds:string[]):void;
+  /** Årstiden på kartbordet (bara kartbordet ritar den). */
+  setDate?(date:string):void;
   update(mode: MapMode, ownership: Record<string, string | null>, selected: string | null, locale: Locale,provinceData?:Province[]): void;
   updateMilitary(state:MilitaryState|null,navigation:Navigation,selectedFormation:string|null,playerId?:string|null):void;
-  focus(point:Point):void;
+  /** Vägen som den valda hären skulle ta, streckad på kartan. Tom lista tar bort den. */
+  setPlan?(points:Point[]):void;
+  /** Lugnare kartritning för äldre datorer. Auto byter själv om bilden går för långsamt. */
+  setQuality?(value:'auto'|'full'|'simple'):void;
+  /** inset: så många pixlar från vänster som är täckta av ett öppet rum. */
+  focus(point:Point,inset?:number):void;
   focusCountry(provinceIds:string[]):void;
   zoom(factor: number): void;
   reset(): void;
@@ -112,7 +119,7 @@ export async function createAtlasMap(host: HTMLElement, map: AtlasMap, callbacks
     if(pendingRender){cancelAnimationFrame(pendingRender);pendingRender=0;}
     world.position.set(x, y); world.scale.set(scale);
     const relativeZoom=scale/fitScale,detail=mapDetailLevel(relativeZoom);
-    host.dataset.detailLevel=detail;
+    host.dataset.detailLevel=detail;host.dataset.zoom=String(Math.round(relativeZoom*100));
     outlines.alpha=detail==='overview'?.18:detail==='regional'?.45:1;
     seaOutlines.visible=mode==='military'&&detail!=='overview';
     rivers.alpha=detail==='overview'?.3:detail==='regional'?.65:1;

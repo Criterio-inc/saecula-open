@@ -1,3 +1,4 @@
+import {quietStart} from './quietStart';
 import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
 import {mapSchema} from '../src/data/mapSchema';
@@ -11,7 +12,7 @@ import {topologyFor} from '../src/sim/systems/military/topology';
 import {validInterior} from '../src/sim/systems/interior/validate';
 import {validMilitary} from '../src/sim/systems/military/validate';
 import {validDiplomacy} from '../src/sim/systems/diplomacy/validate';
-import {calculateModifiers,researchQuote,unrestBreakdown,activeRebellions} from '../src/sim/systems/interior/rules';
+import {refreshModifiers,calculateModifiers,researchQuote,unrestBreakdown,activeRebellions} from '../src/sim/systems/interior/rules';
 import {economyBreakdown,ledgerTreasury,developmentCost} from '../src/sim/systems/economy';
 import {encodeSave,decodeSave} from '../src/save/localSave';
 import {context} from '../src/ai/context';
@@ -20,7 +21,7 @@ import {armyCandidates} from '../src/ai/tactics';
 import {provinceColor,unknownColor} from '../src/render/mapModes';
 import {emptyPeace} from '../src/data/diplomacySchema';
 import {knowledgeSchema,interiorBalanceSchema} from '../src/data/interiorSchema';
-const map=mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json',import.meta.url),'utf8'))),scenario={...validateScenarioData(),countries:loadCountryCatalog().countries,fingerprint:'phase6-test'},topology=topologyFor(map);
+const map=mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json',import.meta.url),'utf8'))),scenario=quietStart({...validateScenarioData(),countries:loadCountryCatalog().countries,fingerprint:'phase6-test'}),topology=topologyFor(map);
 function game(guaranteedRebels=false){const model=structuredClone(scenario);if(guaranteedRebels)model.interior.rebellionMonthlyChance=1;const s=new WorldSession(createWorld(loadGameConfig(),map,model),model,map);s.handle({id:1,type:'chooseCountry',countryId:'sweden'});s.handle({id:2,type:'setAiMode',enabled:false,spectator:false});return s;}
 // Controlled stress fixtures credit the existing ledger; no such command is
 // exposed to the human or to normal AI.
@@ -33,7 +34,7 @@ describe('Domestic decisions carry costs and consequences',()=>{
  it('centralizes at a real cost with delayed effects and shared recovery',()=>{const s=game();fund(s);const c=s.world.countries.sweden!,state=s.world.interior.countries.sweden!,cash=c.treasury;expect(s.handle({id:3,type:'centralize'})).toBeNull();expect(c.treasury).toBe(cash-s.scenario.interior.centralizationCoins);expect(state.centralization).toBe(0);expect(state.politics.project).not.toBeNull();const before=JSON.stringify(s.world);expect(s.handle({id:4,type:'centralize'})).toBe('LIMIT_REACHED');expect(JSON.stringify(s.world)).toBe(before);s.advance(190);expect(state.groups.nobility.loyalty).toBeLessThan(50);expect(state.centralization).toBe(1);expect(c.modifiers.administration).toBe(.03);valid(s);});
  it('rejects unaffordable domestic choices without partial effects',()=>{const s=game(),c=s.world.countries.sweden!;c.ledger.diplomacyPaid+=c.treasury;c.treasury=0;const before=JSON.stringify(s.world);expect(s.handle({id:3,type:'placateEstate',group:'nobility'})).toBe('INSUFFICIENT_FUNDS');expect(s.handle({id:4,type:'researchTechnology',track:'military'})).toBe('INSUFFICIENT_FUNDS');expect(JSON.stringify(s.world)).toBe(before);valid(s);});
  it('grants local autonomy with lower extraction and immediate calm, but cannot govern foreign land',()=>{const s=game(),p=s.world.provinces.varend!;p.unrest=50;const old=p.autonomy;expect(s.handle({id:3,type:'grantAutonomy',provinceId:p.id})).toBeNull();expect(p.autonomy).toBe(old+10);expect(p.unrest).toBe(30);const before=JSON.stringify(s.world);expect(s.handle({id:4,type:'grantAutonomy',provinceId:'north-scania'})).toBe('NOT_OWNED');expect(JSON.stringify(s.world)).toBe(before);valid(s);});
- it('gives actual distinct government profiles and keeps missing government data neutral',()=>{const s=game(),sweden=s.world.countries.sweden!,venice=s.world.countries.genoa!;expect(sweden.modifiers.manpower).toBeGreaterThan(0);expect(venice.modifiers.production).toBeGreaterThan(0);const unknown=Object.values(s.world.countries).find((c)=>!c.government)!;expect(Object.values(unknown.modifiers).every((v)=>v===0)).toBe(true);valid(s);});
+ it('gives actual distinct government profiles and keeps missing government data neutral',()=>{const s=game(),sweden=s.world.countries.sweden!,venice=s.world.countries.genoa!;expect(sweden.modifiers.manpower).toBeGreaterThan(0);expect(venice.modifiers.production).toBeGreaterThan(0);valid(s);const known=calculateModifiers(s.world,scenario,'novgorod'),profile=scenario.interior.governmentEffects[s.world.countries.novgorod!.government!];s.world.countries.novgorod!.government=null;refreshModifiers(s.world,scenario,'novgorod');for(const [key,value] of Object.entries(s.world.countries.novgorod!.modifiers))expect(value).toBeCloseTo(known[key as keyof typeof known]-(profile[key as keyof typeof profile]??0));});
 });
 describe('Religion, culture, conversion and unrest',()=>{
  it('gives no religious or cultural penalty for unknown evidence',()=>{const s=game(),q=unrestBreakdown(s.world,s.scenario,'varend');expect(q.reasons.find((r)=>r.key==='unrestReligion')!.value).toBe(0);expect(q.reasons.find((r)=>r.key==='unrestCulture')!.value).toBe(0);});

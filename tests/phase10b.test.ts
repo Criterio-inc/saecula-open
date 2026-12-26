@@ -1,3 +1,4 @@
+import {quietStart} from './quietStart';
 import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
 import {mapSchema} from '../src/data/mapSchema';
@@ -15,7 +16,7 @@ import {encodeSave,decodeSave} from '../src/save/localSave';
 import {tradeOutput} from '../src/sim/systems/trade';
 import {provinceIncome} from '../src/sim/systems/economy';
 import {ledgerTreasury} from '../src/sim/systems/economy';
-const map=mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json',import.meta.url),'utf8'))),scenario={...validateScenarioData(),countries:loadCountryCatalog().countries,fingerprint:'phase10b-test'},config=loadGameConfig();
+const map=mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json',import.meta.url),'utf8'))),scenario=quietStart({...validateScenarioData(),countries:loadCountryCatalog().countries,fingerprint:'phase10b-test'}),config=loadGameConfig();
 function game(){const s=new WorldSession(createWorld(config,map,scenario),scenario,map);s.handle({id:1,type:'chooseCountry',countryId:'sweden'});s.world.ai.enabled=false;return s;}
 function valid(s:WorldSession){expect(validPopulation(s.world,s.scenario)).toBe(true);expect(Object.values(s.world.countries).every(c=>c.treasury===ledgerTreasury(c))).toBe(true);}
 describe('Bounded households and common monthly basis',()=>{

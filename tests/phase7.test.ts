@@ -1,3 +1,4 @@
+import {quietStart} from './quietStart';
 import {marketProduction,warehouseProjection} from '../src/sim/systems/market/model';
 import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
@@ -22,7 +23,8 @@ import {encodeSave,decodeSave} from '../src/save/localSave';
 import sv from '../data/locales/sv.json';
 import en from '../data/locales/en.json';
 
-const map=mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json',import.meta.url),'utf8'))),base:Scenario={...validateScenarioData(),countries:loadCountryCatalog().countries,fingerprint:'phase7-tests'};
+const map=mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json',import.meta.url),'utf8'))),base:Scenario=quietStart({...validateScenarioData(),countries:loadCountryCatalog().countries,fingerprint:'phase7-tests'});
+function union(){const scenario=structuredClone(base);scenario.countries.find((c)=>c.id==='sweden')!.union='kalmar-union';scenario.countries.find((c)=>c.id==='denmark')!.union='kalmar-union';const g=new WorldSession(createWorld(loadGameConfig(),map,scenario),scenario,map);g.handle({id:1,type:'chooseCountry',countryId:'sweden'});return g;}
 function game(){const scenario=structuredClone(base),g=new WorldSession(createWorld(loadGameConfig(),map,scenario),scenario,map);g.handle({id:1,type:'chooseCountry',countryId:'sweden'});g.handle({id:2,type:'setAiMode',enabled:false,spectator:false});return g;}
 function fund(g:WorldSession,id='sweden'){const c=g.world.countries[id]!;c.treasury+=100000;c.ledger.eventReceived+=100000;for(const track of ['administration','diplomacy','military'] as const){c.powerLedger.earned[track]+=g.scenario.balance.powerCap-c.power[track];c.power[track]=g.scenario.balance.powerCap;}}
 function queue(g:WorldSession,id:string,actor='sweden',provinceId:string|null='varend'){
@@ -31,14 +33,14 @@ function queue(g:WorldSession,id:string,actor='sweden',provinceId:string|null='v
 function valid(g:WorldSession){worldSchema.parse(g.world);expect(validPhase7(g.world,g.scenario)).toBe(true);for(const c of Object.values(g.world.countries))expect(c.treasury).toBe(ledgerTreasury(c));}
 
 describe('Original event data and legal choices',()=>{
- it('has 64 distinct original events, translated choices, safe exits and referenced historical anchors',()=>{
-  expect(base.events.events).toHaveLength(64);expect(validEventCatalog(base)).toBe(true);expect(eventsCatalogSchema.safeParse(base.events).success).toBe(true);
-  expect(base.events.events.filter((e)=>e.kind==='historical')).toHaveLength(12);
+ it('has 85 distinct original events, translated choices, safe exits and referenced historical anchors',()=>{
+  expect(base.events.events).toHaveLength(85);expect(validEventCatalog(base)).toBe(true);expect(eventsCatalogSchema.safeParse(base.events).success).toBe(true);
+  expect(base.events.events.filter((e)=>e.kind==='historical')).toHaveLength(12);expect(base.events.events.filter((e)=>e.conditions.trigger||e.conditions.sharedCrown!==undefined||e.conditions.flagAge).length).toBeGreaterThan(10);
   for(const event of base.events.events)for(const key of [event.titleKey,event.bodyKey,...event.options.map((o)=>o.titleKey)]){expect(sv[key as keyof typeof sv]).toBeTruthy();expect(en[key as keyof typeof en]).toBeTruthy();}
   const broken=structuredClone(base);broken.events.events[0]!.source=['missing'];expect(validEventCatalog(broken)).toBe(false);broken.events=structuredClone(base.events);broken.events.events[1]!.id=broken.events.events[0]!.id;expect(validEventCatalog(broken)).toBe(false);
  });
  it('can reach every authored event in a compatible world without giving it an unconditional date trigger',()=>{
-  for(const event of base.events.events){const g=game(),w=g.world,c=event.conditions;w.date=`${Math.max(1444,c.yearMin)}-06-01`;const s=w.interior.countries.sweden!;for(const flag of c.flags)w.events.countries.sweden!.flags[flag]=w.date;
+  for(const event of base.events.events.filter((e)=>!e.conditions.trigger)){const g=event.conditions.sharedCrown?union():game(),w=g.world,c=event.conditions;w.date=`${Math.max(1444,c.yearMin)}-06-01`;const s=w.interior.countries.sweden!;for(const flag of c.flags)w.events.countries.sweden!.flags[flag]=w.date;if(c.flagAge)w.events.countries.sweden!.flags[c.flagAge.flag]='1444-01-01';if(c.flagAge)w.date='1836-01-01';if(c.countries&&!c.countries.includes('sweden')){for(const flag of [...c.flags,c.flagAge?.flag])if(flag)w.events.countries[c.countries[0]!]!.flags[flag]='1444-01-01';expect(eligibleEvents(w,g.scenario,c.countries[0]!,map).some((e)=>e.event.id===event.id),event.id).toBe(true);continue;}
    if(c.faith){s.faith=c.faith;s.faithOrigin='gameplay';}if(c.government)w.countries.sweden!.government=c.government as CountryState['government'];
    if(c.minTechnology)for(const track of ['administration','diplomacy','military'] as const)s.technology[track]=c.minTechnology;
    const p=w.provinces.varend!;if(c.good)p.tradeGood=c.good;if(c.minUnrest)p.unrest=c.minUnrest;if(c.minDevelopment)p.development!.tax+=c.minDevelopment;

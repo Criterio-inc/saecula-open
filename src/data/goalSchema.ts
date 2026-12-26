@@ -8,7 +8,7 @@ const condition = z.discriminatedUnion('kind', [
   z.strictObject({ kind: z.literal('own'), provinces: z.array(z.string().min(1)).min(1) }),
   z.strictObject({ kind: z.literal('develop'), province: z.string().min(1), total: count }),
   z.strictObject({ kind: z.literal('realmDevelopment'), gain: count }),
-  z.strictObject({ kind: z.literal('army'), strength: count }),
+  z.strictObject({ kind: z.literal('army'), strength: count, /** Så många fler än vid starten, när riket redan har en stor armé. */ gain: z.number().int().nonnegative().default(0) }),
   z.strictObject({ kind: z.literal('fleet'), ships: count }),
   z.strictObject({ kind: z.literal('treasuryGain'), amount: count }),
   z.strictObject({ kind: z.literal('alliance'), with: z.array(z.string().min(1)) }),
@@ -29,7 +29,7 @@ export const goalCatalogSchema = z.strictObject({
   countries: z.record(z.string(), z.array(goalSchema).min(1)),
 });
 export const goalStateSchema = z.strictObject({
-  baseline: z.strictObject({ development: z.number().nonnegative(), treasury: z.number() }),
+  baseline: z.strictObject({ development: z.number().nonnegative(), treasury: z.number(), army: z.number().nonnegative().default(0) }),
   completed: z.array(z.strictObject({ id, date: z.string() })),
 });
 

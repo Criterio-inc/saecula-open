@@ -1,0 +1,84 @@
+# namnförråd | m eller f | sv/en, … ; h = ätter
+nordic|m|Karl/Charles,Erik/Eric,Johan/John,Gustav/Gustavus,Kristian/Christian,Magnus/Magnus,Sten/Sten,Fredrik/Frederick,Valdemar/Valdemar,Håkan/Haakon,Hans/Hans,Birger/Birger,Knut/Canute,Filip/Philip
+nordic|f|Kristina/Christina,Margareta/Margaret,Katarina/Catherine,Ingeborg/Ingeborg,Dorotea/Dorothea,Elisabet/Elizabeth
+nordic|h|Bonde,Oldenburg,Vasa,Sture,Trolle,Oxenstierna,Natt och Dag,Tre Rosor,Gyldenløve,Rosenkrantz,Gyldenstierne
+german|m|Friedrich,Heinrich,Johann,Albrecht,Ludwig,Wilhelm,Georg,Philipp,Ernst,Otto,Christoph,Joachim,Moritz,Konrad,Ulrich,Eberhard,Karl,Maximilian,Bernhard,Adolf
+german|f|Anna,Elisabeth,Margarethe,Sophie,Katharina,Mechthild
+german|h|von Eyb,von Stein,Hohenlohe,Löwenstein,Fugger,von Bibra,Solms,Mansfeld,Erbach,von Rechberg,Leiningen,Henneberg,Tucher,Holzschuher,Welser
+swiss|m|Hans,Rudolf,Heinrich,Ulrich,Jakob,Konrad,Niklaus,Peter,Adrian,Melchior,Kaspar,Werner
+swiss|f|Anna,Verena,Barbara
+swiss|h|von Diesbach,von Bubenberg,Waldmann,Röist,Reding,von Hallwyl,Tschudi,Escher,von Erlach,Feer,Zwyer
+dutch|m|Willem,Jan,Dirk,Floris,Reinoud,Adolf,Karel,Filips,Hendrik,Maarten,Cornelis,Edzard
+dutch|f|Maria,Jacoba,Machteld
+dutch|h|van Brederode,van Arkel,van Culemborg,van Wassenaer,van Borssele,Cammingha,van Montfoort
+english|m|Henrik/Henry,Edvard/Edward,Rikard/Richard,Vilhelm/William,Thomas,Georg/George,Edmund,Johan/John,Robert,Humfrey/Humphrey
+english|f|Margareta/Margaret,Elisabet/Elizabeth,Anne,Maria/Mary,Katarina/Catherine
+english|h|York,Beaufort,Neville,Tudor,Stafford,de la Pole,Howard,Percy,Courtenay
+scots|m|Jakob/James,Robert,Alexander,David,Vilhelm/William,Johan/John,Donald,Angus,Archibald
+scots|f|Margareta/Margaret,Maria/Mary,Isabella
+scots|h|Douglas,Hamilton,Boyd,Lennox,Gordon,Campbell,Albany
+irish|m|Aodh,Conn,Brian,Domhnall,Toirdhealbhach,Cormac,Diarmuid,Eoghan,Seán,Ruaidhrí,Muircheartach,Feidhlimidh
+irish|f|Fionnuala,Gormlaith
+irish|h|Ó Néill,Ó Briain,Mac Cárthaigh,Ó Conchobhair,Ó Ruairc,Mac Mathghamhna,Ó Ceallaigh
+french|m|Karl/Charles,Ludvig/Louis,Filip/Philip,Johan/John,Frans/Francis,Henrik/Henry,Rene/René,Gaston,Peter,Anton/Anthony,Jakob/James
+french|f|Anna/Anne,Margareta/Margaret,Johanna/Joan,Katarina/Catherine,Klaudia/Claude
+french|h|Valois,Bourbon,Orléans,Alençon,Foix,Luxembourg,Laval,La Trémoille,Rohan,Armagnac
+castilian|m|Alfons/Alfonso,Ferdinand,Henrik/Henry,Johan/John,Peter,Filip/Philip,Karl/Charles,Sancho
+castilian|f|Isabella,Johanna/Joanna,Blanka/Blanche,Eleonora/Eleanor
+castilian|h|Trastámara,Mendoza,Luna,Guzmán,Enríquez,Pacheco,Zúñiga,Velasco
+portuguese|m|Afonso,João,Duarte,Manuel,Pedro,Fernando,Henrique,Sebastião
+portuguese|f|Isabel,Beatriz,Leonor
+portuguese|h|Avis,Bragança,Coimbra,Viseu,Noronha,Meneses
+italian|m|Francesco,Giovanni,Lorenzo,Ludovico,Galeazzo,Federico,Alessandro,Cosimo,Guidobaldo,Ercole,Alfonso,Andrea,Pietro,Niccolò,Carlo,Antonio
+italian|f|Bianca,Caterina,Isabella,Lucrezia
+italian|h|Sforza,Medici,Gonzaga,Este,Colonna,Orsini,Malatesta,Fregoso,Adorno,Mocenigo,Loredan,Barbarigo,Petrucci,Guinigi
+papal|m|Nicolaus/Nicholas,Pius,Paulus/Paul,Sixtus,Innocentius/Innocent,Alexander,Julius,Leo,Hadrianus/Adrian,Clemens/Clement,Gregorius/Gregory,Urbanus/Urban,Martinus/Martin
+papal|h|Parentucelli,Piccolomini,Barbo,della Rovere,Cibo,Borgia,Colonna
+polish|m|Kasimir/Casimir,Vladislav/Władysław,Johan/John,Aleksander/Alexander,Sigismund,Konrad,Janusz,Stefan/Stephen
+polish|f|Hedvig/Jadwiga,Anna,Zofia/Sophia
+polish|h|Jagello,Piast,Tęczyński,Oleśnicki,Ostrogski,Leszczyński
+czech|m|Jiří/George,Vladislav,Ludvig/Louis,Matyáš/Matthias,Václav/Wenceslaus,Jan/John,Zdeněk,Oldřich
+czech|f|Anna,Kateřina/Catherine
+czech|h|Poděbrady,Rožmberk,Šternberk,Jagello,Pernštejn
+hungarian|m|Mattias/Matthias,Ladislaus,Ludvig/Louis,Johan/John,Stefan/Stephen,Sigismund,Andreas/Andrew,Béla
+hungarian|f|Maria/Mary,Beatrix/Beatrice
+hungarian|h|Hunyadi,Zápolya,Garai,Újlaki,Báthory,Jagello
+lithuanian|m|Kasimir/Casimir,Aleksander/Alexander,Sigismund,Vytautas,Švitrigaila,Mykolas/Michael
+lithuanian|f|Aldona,Sofia/Sophia
+lithuanian|h|Jagello,Radvila,Goštautas,Kęsgaila,Olelkovitj
+russian|m|Ivan,Vasilij/Vasily,Dmitrij/Dmitry,Jurij/Yury,Andrej/Andrei,Michail/Mikhail,Semjon/Simeon,Boris,Fjodor/Fyodor,Aleksandr/Alexander
+russian|f|Sofia/Sophia,Marija/Maria,Jelena/Elena
+russian|h|Rjurik,Sjujskij,Belskij,Voronov,Boretskij,Morozov
+romanian|m|Vlad,Mircea,Radu,Dan,Stefan/Stephen,Petru/Peter,Bogdan,Alexandru/Alexander
+romanian|f|Maria,Elena
+romanian|h|Drăculești,Dănești,Mușat,Craiovești
+slavic|m|Stefan/Stephen,Đurađ/George,Lazar,Vuk,Tvrtko,Radoslav,Vladislav,Marin,Nikola
+slavic|f|Mara,Katarina/Catherine
+slavic|h|Branković,Crnojević,Kosača,Kotromanić,Gundulić,Sorkočević,Pavlović
+albanian|m|Gjergj/George,Gjon/John,Pal,Lekë,Andrea,Stefan
+albanian|f|Mamica,Donika
+albanian|h|Kastrioti,Dukagjini,Arianiti,Thopia,Muzaka
+greek|m|Konstantin/Constantine,Johannes/John,Manuel,Andronikos,Demetrios,Tomas/Thomas,Alexios,Michael,Theodoros/Theodore
+greek|f|Helena/Helen,Anna,Zoe
+greek|h|Palaiologos,Komnenos,Kantakouzenos,Laskaris,Notaras,Gabras
+georgian|m|Georg/George,Konstantin/Constantine,Alexander,Vakhtang,David,Bagrat,Luarsab,Simon
+georgian|f|Tamar,Rusudan
+georgian|h|Bagrationi,Dadiani,Jaqeli,Orbeliani
+circassian|m|Inal,Tabula,Kaitouko,Beslan,Temryuk,Kanoqo,Idar
+circassian|f|Goshenei,Satanay
+circassian|h|Inal,Idar,Beslan
+turkic|m|Mehmed,Bayezid,Selim,Süleyman,Ibrahim,Uzun Hasan,Yakub,Ahmed,Mustafa,Osman,Halil,Pir Ahmed,Kasım
+turkic|f|Hatice,Ayşe
+turkic|h|Osman,Karaman,Bayandur,Candar,Ramazan,Dulkadir
+tatar|m|Mahmud,Ahmed,Ibrahim,Mengli,Devlet,Islam,Sahib,Yusuf,Temir,Khalil
+tatar|f|Nur Sultan,Söyembikä
+tatar|h|Djingis,Giray,Mangit
+persian|m|Husayn,Ulugh,Abu Sa‘id,Babur,Ismail,Tahmasp,Rustam,Sultan Ali,Salghur,Farrukh
+persian|f|Gawhar,Khadija
+persian|h|Timur,Safavi,Mar’ashi,Karkiya,Shirvanshah
+arabic|m|Muhammad,Ali,Uthman,Yusuf,Ahmad,Hasan,Barakat,Yahya,Abu Bakr,Khalil,Ibrahim,Umar,Sa‘d
+arabic|f|Aisha,Fatima
+arabic|h|Hafsid,Marinid,Zayyanid,Nasrid,Wattasid,Hashim,Jabrid,Kathiri,Ayyubid
+guanche|m|Bencomo,Tenesor,Doramas,Tinguaro,Beneharo,Acaimo,Pelinor,Adjona
+guanche|f|Dácil,Guayarmina
+guanche|h|Tinerfe,Semidán

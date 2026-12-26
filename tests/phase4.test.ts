@@ -1,3 +1,4 @@
+import {quietStart} from './quietStart';
 import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
 import {mapSchema} from '../src/data/mapSchema';
@@ -17,7 +18,7 @@ import {isAccessible} from '../src/sim/systems/military/rules';
 import {validMilitary} from '../src/sim/systems/military/validate';
 import {ledgerTreasury} from '../src/sim/systems/economy';
 const map=mapSchema.parse(JSON.parse(readFileSync(new URL('../data/map.json',import.meta.url),'utf8')));
-const scenario={...validateScenarioData(),countries:loadCountryCatalog().countries,fingerprint:'test-phase4'},topology=topologyFor(map);
+const scenario=quietStart({...validateScenarioData(),countries:loadCountryCatalog().countries,fingerprint:'test-phase4'}),topology=topologyFor(map);
 function session(){const game=new WorldSession(createWorld(loadGameConfig(),map,scenario),scenario,map);game.world.ai.enabled=false;game.handle({id:1,type:'chooseCountry',countryId:'sweden'});return game;}
 function war(game:WorldSession){expect(game.handle({id:2,type:'declareWar',targetId:'denmark',cause:'border',provinceId:'north-scania'})).toBeNull();return activeWars(game.world)[0]!;}
 function occupy(game:WorldSession,owner='denmark',controller='sweden'){for(const [id,country] of Object.entries(game.world.ownership))if(country===owner)game.world.military.controllers[id]=controller;game.advance(1);}

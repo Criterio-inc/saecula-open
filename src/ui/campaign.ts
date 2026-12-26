@@ -9,6 +9,7 @@ import {createWorld} from '../sim/world';
 import type {MigrationReport} from '../save/migrations';
 import {encodeSave,readEnvelope,writeSlot,storeSave,preserveOriginal,type SaveSlot} from '../save/localSave';
 import {useUIStore} from './store';
+import {pendingPlayerEvent} from '../sim/systems/events';
 import type {Snapshot} from '../sim/protocol';
 
 let environment:{client:SimulationClient;map:AtlasMap;catalog:ReturnTypeOfCatalog;config:GameConfig}|null=null;
@@ -20,7 +21,7 @@ export function currentCampaign(){return active;}
 function requireEnvironment(){if(!environment)throw new Error('NOT_INITIALIZED');return environment;}
 function activate(rules:CampaignRules,snapshot:Snapshot,preserveContext=false){
  active=rules;savedYear=Number(snapshot.world!.date.slice(0,4));autoRetryAt=0;activateScenario(rules.scenario);
- const state=useUIStore.getState();state.setDemoJourney(null);state.setCampaignLabel(rules.modName);if(!preserveContext){state.selectProvince(null);state.selectFormation(null);state.setCountryTab('government');state.selectCountry(snapshot.world!.playerId);}state.setTradeRoute(null);state.setEventOpen(false);state.setSnapshot(snapshot,true);state.setActionError(null);state.setAutosaveStatus('idle');
+ const state=useUIStore.getState();state.setDemoJourney(null);state.setCampaignLabel(rules.modName);if(!preserveContext){state.selectProvince(null);state.selectFormation(null);state.setCountryTab('government');state.selectCountry(snapshot.world!.playerId);}state.setTradeRoute(null);state.setEventOpen(false);state.setSnapshot(snapshot,true);if(pendingPlayerEvent(snapshot.world!))state.setEventOpen(true);state.setActionError(null);state.setAutosaveStatus('idle');
 }
 export async function newCampaign(pack?:ModPackage,seed?:number){
  const env=requireEnvironment(),config={...env.config,...(seed!==undefined?{seed}:{})};
@@ -32,6 +33,7 @@ export async function newCampaign(pack?:ModPackage,seed?:number){
 export async function loadCampaign(bytes:Uint8Array):Promise<MigrationReport|null>{
  const env=requireEnvironment(),envelope=await readEnvelope(bytes);
  const rules=envelope.rules?await verifyCampaign(envelope.rules,env.map,env.catalog):await buildCampaign(env.config,env.map,env.catalog);
+ const world=envelope.raw as {fingerprint?:string};if(envelope.rules&&world.fingerprint===envelope.rules.scenario.fingerprint)world.fingerprint=rules.scenario.fingerprint;
  const {migrateWorld}=await import('../save/migrations');
  const migrated=migrateWorld(envelope.raw,envelope.version,rules,env.map);
  // Back up imported bytes before mutation. If storage is unavailable the live world remains intact.

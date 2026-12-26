@@ -252,3 +252,9 @@ Historiska vapen för 19 riken i `public/art/heraldry/`, hämtade 25 oktober 202
 ## Musik: barockstycken från Suno (25 oktober 2026)
 
 `public/audio/music-meny.m4a`, `music-fred.m4a` och `music-krig.m4a` är instrumentala stycken skapade av beställaren i Suno (modell v6-mini, gratisplan) efter projektets stilbeskrivningar. Ursprungsfilerna är omkodade till AAC med jämnad ljudnivå och mjuk in- och uttoning för att loopa. Styckena följer inte med i den öppna koden. Gratisplanen tillåter inte kommersiell användning; vid försäljning av spelet behöver styckena skapas eller licensieras under en betald Suno-plan.
+
+## Version 0.5: porträtt och ljud
+
+Porträtten av härskarna ritas av spelet självt i `src/ui/Portrait.tsx`. De är fria tolkningar och bygger inte på samtida bilder.
+
+`march`, `battle`, `victory`, `defeat`, `war`, `accession`, `heir`, `peace`, `year` och `build` (`public/audio/*.wav`) är uträknade i kod av `tools/make-sounds.mjs`, utan inspelningar eller samplingar. De är originalarbete för projektet och får användas fritt (CC0). Inga nya paket, typsnitt eller bilder har importerats.

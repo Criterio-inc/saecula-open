@@ -16,23 +16,15 @@ export function PlayerGuide({trigger=true}:{trigger?:boolean}){
   function explore(){
     setOpen(false);
     useUIStore.getState().setScreen('atlas');
-    const state=useUIStore.getState();
-    const playerId=state.world?.playerId;
-    if(step==='realm'||!playerId){
-      const picker=document.getElementById('country-picker');
-      picker?.scrollIntoView({block:'center'});picker?.focus({preventScroll:true});return;
-    }
+    const state=useUIStore.getState(),playerId=state.world?.playerId;
+    if(step==='realm'||!playerId){state.openRoom('world');requestAnimationFrame(()=>document.getElementById('country-picker')?.focus({preventScroll:true}));return;}
     state.selectCountry(playerId);
     if(step==='development'){
       const province=state.map?.provinces.find(item=>item.kind==='land'&&state.ownership[item.id]===playerId);
-      if(province){state.selectProvince(province.id);state.focusLocation(province.id);}
-    }else if(step==='economy')state.setCountryTab('economy');
-    else if(step==='world')state.setCountryTab('diplomacy');
-    requestAnimationFrame(()=>{
-      const target=document.querySelector(step==='time'?'.time-controls':step==='development'?'.province-development':'.government-panel');
-      target?.scrollIntoView({block:'nearest'});
-      target?.querySelector<HTMLElement>('button,select')?.focus({preventScroll:true});
-    });
+      if(province){state.selectProvince(province.id);state.focusLocation(province.id);state.openRoom('province');}
+    }else if(step==='economy')state.openRoom('realm','economy');
+    else if(step==='world')state.openRoom('realm','diplomacy');
+    else {state.openRoom(null);requestAnimationFrame(()=>document.querySelector<HTMLElement>('.time-play')?.focus({preventScroll:true}));}
   }
   return <>
     {trigger&&<button className="guide-open" aria-haspopup="dialog" onClick={()=>setOpen(true)}>{t('playerGuide')}</button>}

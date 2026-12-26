@@ -1,0 +1,27 @@
+# rike | nästa ordningstal för namnet (svensk form)
+sweden|Karl 8,Erik 14,Johan 3,Gustav 1,Kristian 1,Magnus 5,Sten 1,Fredrik 1,Valdemar 2,Håkan 3,Hans 1,Birger 2,Knut 3,Filip 2,Kristina 1,Margareta 2
+denmark|Karl 1,Erik 8,Johan 1,Kristian 1,Magnus 2,Fredrik 1,Valdemar 5,Hans 1,Knut 7,Margareta 2
+norway|Karl 1,Erik 4,Kristian 1,Magnus 8,Håkan 7,Hans 1,Knut 3,Filip 2,Margareta 2
+england|Henrik 7,Edvard 4,Rikard 3,Vilhelm 3,Johan 2
+france|Karl 8,Ludvig 12,Filip 7,Johan 3,Henrik 2,Frans 1
+castile|Alfons 12,Ferdinand 5,Henrik 5,Johan 3,Peter 2,Sancho 5
+aragon|Alfons 6,Ferdinand 2,Johan 3,Peter 5
+navarre|Karl 4,Johan 3,Filip 4,Sancho 8
+portugal|Afonso 6,João 2,Pedro 2,Fernando 2,Duarte 2
+scotland|Jakob 3,Robert 4,Alexander 4,David 3,Johan 2
+poland|Kasimir 5,Vladislav 4
+hungary|Ladislaus 6,Ludvig 2,Stefan 6,Andreas 4,Béla 5,Sigismund 2,Maria 2
+bohemia|Vladislav 2,Václav 5,Jan 2
+papal-states|Nicolaus 5,Pius 2,Paulus 2,Sixtus 4,Innocentius 8,Alexander 6,Julius 2,Leo 10,Hadrianus 6,Clemens 7,Gregorius 13,Urbanus 7,Martinus 6
+muscovy|Ivan 4,Vasilij 3,Dmitrij 2,Semjon 2
+ottomans|Mehmed 3,Bayezid 2
+byzantium|Konstantin 12,Johannes 9,Manuel 3,Andronikos 5,Alexios 6,Michael 10,Theodoros 3
+trebizond|Alexios 5,Johannes 5,Manuel 4
+georgia|Georg 9,Konstantin 2,Alexander 2,Vakhtang 5,David 10,Bagrat 6
+burgundy|Filip 4,Johan 2,Karl 2
+brittany|Frans 2,Johan 7
+milan|Francesco 2,Galeazzo 1
+savoy|Ludovico 2
+naples|Alfonso 2,Carlo 4,Ludovico 3
+wallachia|Vlad 3,Mircea 3,Radu 3,Dan 3
+moldavia|Stefan 3,Petru 3,Bogdan 2,Alexandru 2

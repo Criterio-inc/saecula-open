@@ -27,7 +27,7 @@ export function RealmGoals({ catalog }: { catalog: ReturnTypeOfCatalog }) {
     <header><span className="eyebrow">{t('goalsTitle')}</span><span>{done.length} / {items.length}</span></header>
     <ol>
       {shown.map(({ goal, current, target, provinces }) => <li key={goal.id} data-goal-id={goal.id}>
-        <div className="goal-text"><strong>{t(goal.titleKey as TextKey)}</strong><p>{t(goal.bodyKey as TextKey)}</p></div>
+        <div className="goal-text"><strong>{t(goal.titleKey as TextKey)}</strong><p>{t(goal.bodyKey as TextKey).replace('{n}', number(target))}</p></div>
         <div className="goal-progress" role="progressbar" aria-valuemin={0} aria-valuemax={target} aria-valuenow={Math.min(current, target)}><i style={{ width: `${Math.min(100, (current / target) * 100)}%` }} /></div>
         <div className="goal-footer">
           <small>{t('goalsProgress').replace('{current}', number(Math.min(current, target))).replace('{target}', number(target))}</small>

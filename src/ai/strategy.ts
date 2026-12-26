@@ -1,3 +1,5 @@
+import type {World} from "../data/worldSchema";
+import {heldLands,concession} from '../sim/systems/diplomacy/settle';
 import {politicalSavings} from './governance';
 import {marketCandidates} from './markets';
 import {populationQuote,supplyQuote} from '../sim/systems/population/rules';
@@ -8,26 +10,28 @@ import type {Candidate,AiContext} from './context';
 import {candidate,order,finances,ownForces,armyStrength,development,homeProvince,enemies,route,ready} from './context';
 import {definition,strength,supplyCapacity,reinforcementQuote,engaged} from '../sim/systems/military/rules';
 import {developmentCost} from '../sim/systems/economy';
-import {acceptance,relation,treaty,truce,sameWarSide,peaceAcceptance,peaceCost,daysBetween,countryStrength,provincePeaceCost,royalEligible,diplomatCount} from '../sim/systems/diplomacy/rules';
+import {acceptance,relation,treaty,truce,sameWarSide,peaceAcceptance,daysBetween,countryStrength,royalEligible,diplomatCount} from '../sim/systems/diplomacy/rules';
 import {validatePeace} from '../sim/systems/diplomacy/commands';
 import {emptyPeace} from '../data/diplomacySchema';
 export function peaceCandidates(ctx:AiContext,id:string):Candidate[]{
  const {world,scenario}=ctx,b=scenario.ai,result:Candidate[]=[];
- for(const war of ctx.wars){if(![war.attacker,war.defender].includes(id)||world.ai.peaceOffers.some((p)=>p.warId===war.id))continue;const opponent=war.attacker===id?war.defender:war.attacker,side=war.attacker===id?war.attackers:war.defenders,enemy=war.attacker===id?war.defenders:war.attackers;
-  const empty=emptyPeace(),white=peaceAcceptance(world,scenario,war,id,empty);let terms=emptyPeace();
-  const captured=Object.keys(world.provinces).filter((p)=>enemy.includes(world.ownership[p]??'')&&side.includes(world.military.controllers[p]??'')).sort((a,b)=>(a===war.target?-1:b===war.target?1:0)||provincePeaceCost(world,scenario,a)-provincePeaceCost(world,scenario,b)||a.localeCompare(b));
-  for(const p of captured){const trial={...terms,provinces:[...terms.provinces,p]};if(peaceCost(world,scenario,trial)<=100&&peaceAcceptance(world,scenario,war,id,trial).score>0)terms=trial;}
+ for(const war of ctx.wars){if(![war.attacker,war.defender].includes(id)||world.ai.peaceOffers.some((p)=>p.warId===war.id))continue;const opponent=war.attacker===id?war.defender:war.attacker;
+  const empty=emptyPeace(),white=peaceAcceptance(world,scenario,war,id,empty);let terms=heldLands(world,scenario,war,id);
   if(war.cause==='independence'&&world.diplomacy.subjects[id]===opponent){const trial={...terms,independence:true};if(!validatePeace(world,scenario,war,id,trial)&&peaceAcceptance(world,scenario,war,id,trial).score>0)terms=trial;}
   if(terms.provinces.length||terms.independence){if(!validatePeace(world,scenario,war,id,terms))result.push(candidate('settleGains','peace',war.id,order('offerPeace',{warId:war.id,beneficiary:'self',terms}),[{key:'peace',value:100},{key:'goal',value:terms.provinces.length*5},{key:'exhaustion',value:world.diplomacy.exhaustion[id]??0}]));}
   const score=war.attacker===id?war.score:-war.score,trouble=(world.diplomacy.exhaustion[id]??0)>=b.peaceExhaustion||finances(ctx,id).net<0||war.days>=b.maximumWarDays;
   if(white.score>0&&(trouble||war.days>=b.minimumWarDays)&&!terms.provinces.length)result.push(candidate('whitePeace','peace',war.id,order('offerPeace',{warId:war.id,beneficiary:'self',terms:empty}),[{key:'peace',value:75},{key:'exhaustion',value:world.diplomacy.exhaustion[id]??0}]));
-  // A losing NPC may concede an occupied goal to another NPC. Human players
-  // receive the existing peace prompt and decide for themselves.
-  if(opponent!==world.playerId&&score< -35&&war.days>=b.minimumWarDays&&trouble){const concession=emptyPeace();if(war.target&&world.ownership[war.target]===id&&world.military.controllers[war.target]!==id)concession.provinces=[war.target];if(!validatePeace(world,scenario,war,opponent,concession,true))result.push(candidate('concedePeace','peace',war.id,order('offerPeace',{warId:war.id,beneficiary:'opponent',terms:concession}),[{key:'peace',value:90},{key:'danger',value:-score}]));}
+  // Den som förlorar kan ge upp krigsmålet eller betala för fred. Spelaren får budet som en lapp och svarar själv.
+  const human=opponent===world.playerId&&!world.ai.spectator;
+  if(human?score<= -15&&war.days>=b.minimumWarDays/2:score< -35&&war.days>=b.minimumWarDays&&trouble){const terms=concession(world,war,id);if((!human||terms.provinces.length||terms.reparations)&&!validatePeace(world,scenario,war,opponent,terms,true))result.push(candidate('concedePeace','peace',war.id,order('offerPeace',{warId:war.id,beneficiary:'opponent',terms}),[{key:'peace',value:90},{key:'danger',value:-score}]));}
  }
  return result;
 }
 function coalitionPower(ctx:AiContext,target:string){const allies=new Set([target]);for(const t of ctx.world.diplomacy.treaties)if(t.type==='alliance'&&(t.a===target||t.b===target)||t.type==='guarantee'&&t.b===target)allies.add(t.a===target?t.b:t.a);for(const [s,o] of Object.entries(ctx.world.diplomacy.subjects))if(o===target)allies.add(s);const parent=ctx.world.diplomacy.subjects[target];if(parent)allies.add(parent);return [...allies].reduce((n,id)=>n+armyStrength(ctx,id),0);}
+/** Riken med samma levande kung för inte krig mot varandra. Kalmarunionen håller alltså tills kungen dör. */
+export function sharedCrown(world:World,a:string,b:string){const ruler=world.countries[a]?.rulerId;return Boolean(ruler&&ruler===world.countries[b]?.rulerId);}
+/** Tålamodet före första kriget skiljer sig mellan rikena, så att krigen sprids över de första åren. */
+function warPatience(id:string,seed:number){let h=(seed^0x9e3779b9)>>>0;for(const c of id)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0;}
 export function strategicCandidates(ctx:AiContext,id:string):Candidate[]{
  const {world,scenario,topology}=ctx,c=world.countries[id]!,b=scenario.ai,own=ctx.owned.get(id)??[],forces=ownForces(ctx,id),warSet=enemies(ctx,id),atWar=warSet.size>0,value=finances(ctx,id),dev=own.reduce((n,p)=>n+development(ctx,p),0),model=world.ai.countries[id]!;
  Object.assign(model,homeProvince(ctx,id));const home=model.home;
@@ -77,8 +81,8 @@ export function strategicCandidates(ctx:AiContext,id:string):Candidate[]{
   if(world.diplomacy.rivals[id]===other&&r.opinion> -40)add(candidate('insultRival','diplomacy',other,order('diplomaticAction',{targetId:other,action:'insult'}),[{key:'relations',value:8}]));
 
  }
- if(!world.diplomacy.subjects[id]&&ctx.wars.filter((w)=>w.attackers.includes(id)||w.defenders.includes(id)).length<b.maximumConcurrentWars&&(!model.lastWar||daysBetween(model.lastWar,world.date)>=b.warCooldownDays)&&c.stability>=0&&c.treasury>=reserve){
-  for(const [other,p] of neighbors){if(treaty(world,id,other,'alliance')||treaty(world,id,other,'marriage')||truce(world,id,other,scenario)||sameWarSide(world,id,other)||warSet.has(other)||world.diplomacy.subjects[other]===id||ctx.wars.some((w)=>w.attackers.includes(other)||w.defenders.includes(other)))continue;const hostilePower=Math.max(1000,coalitionPower(ctx,other)),ratio=armyStrength(ctx,id)/hostilePower,threat=Math.max(0,...Object.values(world.diplomacy.threat).map((r)=>r[id]??0));const lead=armies.find((f)=>!f.recruitDays&&!f.embarkedOn),reachable=lead&&topology.landNeighbors(p).some((edge)=>world.ownership[edge]===id&&route(ctx,lead,edge)!==null);if(!lead||!reachable||ratio<b.attackRatio||threat>=scenario.diplomacy.coalitionThreshold||world.diplomacy.coalitions[id]?.length)continue;
+ if(!world.diplomacy.subjects[id]&&ctx.wars.filter((w)=>w.attackers.includes(id)||w.defenders.includes(id)).length<b.maximumConcurrentWars&&(model.lastWar?daysBetween(model.lastWar,world.date)>=b.warCooldownDays:daysBetween(world.startDate,world.date)>=60+warPatience(id,world.seed)%b.warCooldownDays)&&c.stability>=0&&c.treasury>=reserve){
+  for(const [other,p] of neighbors){if(sharedCrown(world,id,other)||treaty(world,id,other,'alliance')||treaty(world,id,other,'marriage')||truce(world,id,other,scenario)||sameWarSide(world,id,other)||warSet.has(other)||world.diplomacy.subjects[other]===id||ctx.wars.some((w)=>w.attackers.includes(other)||w.defenders.includes(other)))continue;const hostilePower=Math.max(1000,coalitionPower(ctx,other)),ratio=armyStrength(ctx,id)/hostilePower,threat=Math.max(0,...Object.values(world.diplomacy.threat).map((r)=>r[id]??0));const lead=armies.find((f)=>!f.recruitDays&&!f.embarkedOn),reachable=lead&&topology.landNeighbors(p).some((edge)=>world.ownership[edge]===id&&route(ctx,lead,edge)!==null);if(!lead||!reachable||ratio<b.attackRatio||threat>=scenario.diplomacy.coalitionThreshold||world.diplomacy.coalitions[id]?.length)continue;
    add(candidate('declareBorderWar','war',other,order('declareWar',{targetId:other,cause:'border',provinceId:p}),[{key:'goal',value:b.warScore},{key:'strength',value:Math.min(40,(ratio-b.attackRatio)*15)},{key:'threat',value:-threat},{key:'relations',value:-Math.max(0,relation(world,id,other).opinion)/2},{key:'maintenance',value:-value.expenses/Math.max(1,value.income)*10}]));
   }
  }

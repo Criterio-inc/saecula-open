@@ -16,6 +16,7 @@ export function calculateModifiers(world:World,scenario:Scenario,id:string):Modi
  for(const group of scenario.knowledge.traditions)for(const step of group.steps)if(step.level<=(c.traditions[group.id]??0))m[step.effect]+=step.amount;
  for(const step of scenario.knowledge.national.find((n)=>n.countryId===id)?.steps??[])if(step.level<=c.nationalTradition)m[step.effect]+=step.amount;
  for(const active of world.events.active)if(active.countryId===id&&active.expires>world.date){const effect=scenario.events.events.find((e)=>e.id===active.eventId)?.options.find((o)=>o.id===active.optionId)?.effects[active.effectIndex];if(effect?.kind==='modifier')m[effect.modifier]+=effect.amount;}
+ for(const decree of world.court.decrees[id]??[])if(decree.expires>world.date)add(scenario.rulers.court?.decrees.find((d)=>d.id===decree.id)?.effects??{});
  return m;
 }
 export function refreshModifiers(world:World,scenario:Scenario,id:string){syncInfluence(world.interior.countries[id]!,scenario);world.countries[id]!.modifiers=calculateModifiers(world,scenario,id);world.military.technology[id]=world.interior.countries[id]!.technology.military;world.interior.revision++;world.economyRevision++;}

@@ -8,6 +8,9 @@ import type {Snapshot} from '../sim/protocol';
 import {readPreferences,savePreferences,type Preferences} from './preferences';
 import type {MigrationReport} from '../save/migrations';
 
+export type CountryTab='government'|'economy'|'military'|'diplomacy'|'politics'|'religion'|'culture'|'technology'|'traditions'|'trade'|'events';
+/** Rummen vid kartans kant. Ett i taget är öppet, eller inget. */
+export type Room='realm'|'province'|'overview'|'world';
 export type EngineStatus = 'loading' | 'ready' | 'failed';
 export interface DemoJourneyState {playerId:string;fingerprint:string;seed:number;startDate:string;step:number;visited:boolean;open:boolean;collapsed:boolean;}
 interface UIState {
@@ -48,9 +51,17 @@ interface UIState {
   selectedFormation:string|null;
   eventOpen:boolean;
   setEventOpen:(open:boolean)=>void;
-  countryTab:'government'|'economy'|'military'|'diplomacy'|'politics'|'religion'|'culture'|'technology'|'traditions'|'trade'|'events';
-  setCountryTab:(tab:'government'|'economy'|'military'|'diplomacy'|'politics'|'religion'|'culture'|'technology'|'traditions'|'trade'|'events')=>void;
+  countryTab:CountryTab;
+  setCountryTab:(tab:CountryTab)=>void;
+  room:Room|null;
+  /** Öppnar ett rum och stänger det som var öppet. Med flik väljs också vilken del av riket som visas. */
+  openRoom:(room:Room|null,tab?:CountryTab)=>void;
+  menuOpen:boolean;
+  setMenuOpen:(open:boolean)=>void;
   selectFormation:(id:string|null)=>void;
+  /** Nästa klick på kartan är målet för den valda hären. */
+  marching:boolean;
+  setMarching:(marching:boolean)=>void;
   viewRevision:number;
   actionError:string|null;
   setActionError:(error:string|null)=>void;
@@ -83,7 +94,9 @@ export const useUIStore = create<UIState>((set) => ({
   setEventOpen:(eventOpen)=>set({eventOpen}),
   focusLocation:(id)=>set((state)=>({focusRequest:{id,revision:(state.focusRequest?.revision??0)+1}})),
   setCountryTab:(countryTab)=>set({countryTab}),
-  selectFormation:(selectedFormation)=>set({selectedFormation,...(selectedFormation?{countryTab:'military' as const}:{})}),
+  room:null,openRoom:(room,tab)=>set({room,menuOpen:false,...(tab?{countryTab:tab}:{})}),menuOpen:false,setMenuOpen:(menuOpen)=>set({menuOpen}),
+  marching:false,setMarching:(marching)=>set({marching,...(marching?{actionError:null}:{})}),
+  selectFormation:(selectedFormation)=>set({selectedFormation,marching:false,...(selectedFormation?{countryTab:'military' as const}:{})}),
   setActionError:(actionError)=>set({actionError}),
   setSnapshot:(snapshot,forceView=false)=>set((state)=>{const incoming=snapshot.ownership??state.ownership;const same=Object.keys(incoming).length===Object.keys(state.ownership).length&&Object.keys(incoming).every((id)=>incoming[id]===state.ownership[id]);return {world:snapshot.world??null,...(snapshot.navigation?{navigation:snapshot.navigation}:{}),ownership:same?state.ownership:incoming,viewRevision:state.viewRevision+(forceView||snapshot.world?.economyRevision!==state.world?.economyRevision||snapshot.world?.playerId!==state.world?.playerId?1:0)};}),
   setLocale: (locale) => set(state=>{const preferences={...state.preferences,locale};savePreferences(preferences);return {locale,preferences};}),

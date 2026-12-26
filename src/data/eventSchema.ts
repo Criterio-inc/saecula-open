@@ -3,6 +3,9 @@ import {validDate} from '../sim/calendar';
 import {modifierSchema,estateSchema,powerTrackSchema} from './interiorSchema';
 import {gameplayGovernmentSchema} from './rulerSchema';
 const count=z.number().int().nonnegative().safe(),date=z.string().refine(validDate),id=z.string().regex(/^[a-z][a-z0-9-]*$/);
+/** Berättelser med utlösare dras aldrig i lotteriet. Reglerna väcker dem när något har hänt. */
+export const storyTriggers=['succession','minor','contested','election','crown','crown-lost'] as const;
+export type StoryTrigger=(typeof storyTriggers)[number];
 export const eventEffectSchema=z.discriminatedUnion('kind',[
  z.strictObject({kind:z.literal('money'),amount:z.number().int().safe()}),
  z.strictObject({kind:z.literal('power'),track:powerTrackSchema,amount:z.number().int()}),
@@ -11,9 +14,11 @@ export const eventEffectSchema=z.discriminatedUnion('kind',[
  z.strictObject({kind:z.literal('modifier'),modifier:modifierSchema,amount:z.number().finite().min(-10).max(10),days:count.positive().max(36525)}).refine((e)=>e.modifier==='acceptance'||Math.abs(e.amount)<=.5,'Percentage effects must be between -0.5 and 0.5'),
  z.strictObject({kind:z.literal('flag'),flag:id}),
  z.strictObject({kind:z.literal('faith'),religion:id}),
+ z.strictObject({kind:z.literal('crown'),choice:z.enum(['own','union'])}),
+ z.strictObject({kind:z.literal('claim')}),
 ]);
-export const eventOptionSchema=z.strictObject({id,titleKey:z.string().min(1),cost:z.strictObject({coins:count,power:z.strictObject({administration:count,diplomacy:count,military:count})}),effects:z.array(eventEffectSchema).max(12)});
-export const eventDefinitionSchema=z.strictObject({id,titleKey:z.string().min(1),bodyKey:z.string().min(1),kind:z.enum(['generic','historical']),source:z.array(id),weight:z.number().positive().finite(),once:z.boolean(),cooldownDays:count.positive(),conditions:z.strictObject({yearMin:z.number().int().min(1444),yearMax:z.number().int().max(1836),war:z.enum(['any','peace','war']),flags:z.array(id),absentFlags:z.array(id),faith:id.optional(),government:gameplayGovernmentSchema.optional(),minTechnology:count.max(30).optional(),minDevelopment:count.optional(),minUnrest:z.number().min(0).max(100).optional(),coastal:z.boolean().optional(),good:id.optional()}),options:z.array(eventOptionSchema).min(2).max(4)});
+export const eventOptionSchema=z.strictObject({id,titleKey:z.string().min(1),cost:z.strictObject({coins:count,months:z.number().positive().max(24).optional(),power:z.strictObject({administration:count,diplomacy:count,military:count})}),effects:z.array(eventEffectSchema).max(12)});
+export const eventDefinitionSchema=z.strictObject({id,titleKey:z.string().min(1),bodyKey:z.string().min(1),kind:z.enum(['generic','historical']),source:z.array(id),weight:z.number().positive().finite(),once:z.boolean(),cooldownDays:count.positive(),conditions:z.strictObject({yearMin:z.number().int().min(1444),yearMax:z.number().int().max(1836),war:z.enum(['any','peace','war']),flags:z.array(id),absentFlags:z.array(id),trigger:z.enum(storyTriggers).optional(),countries:z.array(id).min(1).optional(),sharedCrown:z.boolean().optional(),flagAge:z.strictObject({flag:id,days:count}).optional(),faith:id.optional(),government:gameplayGovernmentSchema.optional(),minTechnology:count.max(30).optional(),minDevelopment:count.optional(),minUnrest:z.number().min(0).max(100).optional(),coastal:z.boolean().optional(),good:id.optional()}),options:z.array(eventOptionSchema).min(2).max(4)});
 export const eventsCatalogSchema=z.strictObject({version:z.literal(1),balance:z.strictObject({monthlyChance:z.number().min(0).max(1),countryCooldownDays:count.positive(),historyLimit:count.positive().max(1000)}),flags:z.array(id),sources:z.array(z.strictObject({id,url:z.url(),publisher:z.string(),title:z.string(),notes:z.string()})),events:z.array(eventDefinitionSchema).min(60)});
 export type EventsCatalog=z.infer<typeof eventsCatalogSchema>;
 export type EventDefinition=z.infer<typeof eventDefinitionSchema>;

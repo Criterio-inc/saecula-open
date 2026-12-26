@@ -156,5 +156,6 @@
   "reportLimit": 50,
   "exerciseTreasury": 200000,
   "exerciseManpower": 30000,
-  "fortMaintenance": 100
+  "fortMaintenance": 100,
+  "startingArmyProvinces": 4
 }

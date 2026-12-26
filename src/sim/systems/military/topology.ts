@@ -8,13 +8,24 @@ function representative(geometry:MultiPolygon):Point {
   const box=geometryBounds([largest]);for(let i=1;i<20;i++)for(let j=1;j<20;j++){const p:Point=[box[0]+(box[2]-box[0])*i/20,box[1]+(box[3]-box[1])*j/20];if(contains(p,geometry))return p;}
   return [...largest[0]![0]!];
 }
-export class MilitaryTopology {
+/** Landskap, sund och floder. Räcker för marscher på land och är billig nog att bygga på skärmsidan. */
+export class LandTopology {
   readonly provinces:Map<string,Province>;
+  private readonly straits:Set<string>;
+  constructor(readonly map:AtlasMap){this.provinces=new Map(map.provinces.map((p)=>[p.id,p]));this.straits=new Set(map.crossings.flatMap((crossing)=>[`${crossing.from}:${crossing.to}`,`${crossing.to}:${crossing.from}`]));}
+  point(id:string):Point {return this.provinces.get(id)?.center??[0,0];}
+  landNeighbors(id:string){return this.provinces.get(id)?.neighbors.filter((next)=>this.provinces.get(next)?.kind==='land')??[];}
+  isStrait(from:string,to:string){return this.straits.has(`${from}:${to}`);}
+  crossesRiver(from:string,to:string){
+    const a=this.point(from),b=this.point(to);const cross=(p:Point,q:Point,r:Point)=>(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]);
+    return this.map.rivers.some((line)=>line.some((c,i)=>{const d=line[i+1];return d&&cross(a,b,c)*cross(a,b,d)<0&&cross(c,d,a)*cross(c,d,b)<0;}));
+  }
+}
+export class MilitaryTopology extends LandTopology {
   readonly sea=new Map<string,SeaNode>();
   readonly coastNodes=new Map<string,string[]>();
-  private readonly straits:Set<string>;
-  constructor(readonly map:AtlasMap){
-    this.provinces=new Map(map.provinces.map((p)=>[p.id,p]));this.straits=new Set(map.crossings.flatMap((crossing)=>[`${crossing.from}:${crossing.to}`,`${crossing.to}:${crossing.from}`]));
+  constructor(map:AtlasMap){
+    super(map);
     // The generated polygons are already clipped to physical water masks. Classify
     // each existing piece instead of clipping coincident boundaries a second time.
     for(const province of map.provinces)if(province.kind==='sea')for(let part=0;part<province.geometry.length;part++){
@@ -30,13 +41,7 @@ export class MilitaryTopology {
     for(const node of nodes){node.neighbors.sort();node.coasts.sort();for(const id of node.coasts){const list=this.coastNodes.get(id)??[];list.push(node.id);this.coastNodes.set(id,list);}}
     for(const list of this.coastNodes.values())list.sort();
   }
-  point(id:string):Point {return this.sea.get(id)?.center??this.provinces.get(id)?.center??[0,0];}
-  landNeighbors(id:string){return this.provinces.get(id)?.neighbors.filter((next)=>this.provinces.get(next)?.kind==='land')??[];}
-  isStrait(from:string,to:string){return this.straits.has(`${from}:${to}`);}
-  crossesRiver(from:string,to:string){
-    const a=this.point(from),b=this.point(to);const cross=(p:Point,q:Point,r:Point)=>(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]);
-    return this.map.rivers.some((line)=>line.some((c,i)=>{const d=line[i+1];return d&&cross(a,b,c)*cross(a,b,d)<0&&cross(c,d,a)*cross(c,d,b)<0;}));
-  }
+  override point(id:string):Point {return this.sea.get(id)?.center??super.point(id);}
 }
 const cache=new WeakMap<AtlasMap,MilitaryTopology>();
 export function topologyFor(map:AtlasMap){let topology=cache.get(map);if(!topology){topology=new MilitaryTopology(map);cache.set(map,topology);}return topology;}

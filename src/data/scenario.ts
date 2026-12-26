@@ -14,6 +14,8 @@ import rawMilitary from '../../data/military.json';
 import {militaryBalanceSchema,type MilitaryBalance} from './militarySchema';
 import rawBalance from '../../data/balance.json';
 import rawRulers from '../../data/rulers.json';
+import rawCourt from '../../data/court.json';
+import {mergeCourt} from './courtCatalog';
 import {balanceSchema} from './worldSchema';
 import {rulerCatalogSchema} from './rulerSchema';
 import type {Balance} from './worldSchema';
@@ -26,9 +28,12 @@ export let identity=rawIdentity as Identity;
 export let aiBalance=rawAi as unknown as AiBalance;
 export let diplomacyBalance=rawDiplomacy as unknown as DiplomacyBalance;
 export let balance=rawBalance as unknown as Balance;
-export let rulerCatalog=rawRulers as unknown as RulerCatalog;
+const fullRulers=mergeCourt(rawRulers,rawCourt);
+export let rulerCatalog=fullRulers as unknown as RulerCatalog;
 export let militaryBalance=rawMilitary as unknown as MilitaryBalance;
-export function validateScenarioData(){const population=balanceSchema.parse(rawBalance).population;if(population.needBasket.some(item=>!rawBalance.goods.some(g=>g.id===item.good)))throw new Error('Invalid population need basket');return {goals:goalCatalogSchema.parse(rawGoals),events:eventsCatalogSchema.parse(rawEvents),interior:interiorBalanceSchema.parse(rawInterior),knowledge:knowledgeSchema.parse(rawKnowledge),identity:identitySchema.parse(rawIdentity),ai:aiBalanceSchema.parse(rawAi),diplomacy:diplomacyBalanceSchema.parse(rawDiplomacy),military:militaryBalanceSchema.parse(rawMilitary),balance:balanceSchema.parse(rawBalance),rulers:rulerCatalogSchema.parse(rawRulers)};}
+export function validateScenarioData(){const population=balanceSchema.parse(rawBalance).population;if(population.needBasket.some(item=>!rawBalance.goods.some(g=>g.id===item.good)))throw new Error('Invalid population need basket');return {goals:goalCatalogSchema.parse(rawGoals),events:eventsCatalogSchema.parse(rawEvents),interior:interiorBalanceSchema.parse(rawInterior),knowledge:knowledgeSchema.parse(rawKnowledge),identity:identitySchema.parse(rawIdentity),ai:aiBalanceSchema.parse(rawAi),diplomacy:diplomacyBalanceSchema.parse(rawDiplomacy),military:militaryBalanceSchema.parse(rawMilitary),balance:balanceSchema.parse(rawBalance),rulers:rulerCatalogSchema.parse(fullRulers)};}
+/** Härskarlistan utan hov, som kampanjer från 0.4 och äldre har med sig. */
+export const rulersBeforeCourt=()=>rulerCatalogSchema.parse(rawRulers);
 export async function fingerprint(input:unknown):Promise<string>{const bytes=new TextEncoder().encode(JSON.stringify(input));const digest=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(digest)].map((value)=>value.toString(16).padStart(2,'0')).join('');}
 
 /** UI imports are live bindings; the worker receives an independently validated scenario. */

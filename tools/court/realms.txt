@@ -1,0 +1,238 @@
+# rike | styrelse | titel | namnförråd | härskare sv | en | född | död | ätt | säkerhet
+# Styrelse: M furstemakt, R köpmannarepublik, N adelsrepublik, T kyrkligt styre, H stammar och horder. - = tas från data/rulers.json
+# Namnen är allmänt kända uppgifter ur regentlängder och är inte kontrollerade mot en särskild källa. Tom härskare = spelets egen.
+england|-|king|english
+france|-|king|french
+castile|-|king|castilian
+aragon|-|king|castilian
+portugal|-|king|portuguese
+burgundy|-|duke|french
+scotland|-|king|scots
+brittany|-|duke|french
+navarre|-|king|castilian
+granada|-|emir|arabic
+bourbon|-|duke|french
+orleans|-|duke|french
+foix-bearn|-|count|french
+desmond-earldom|-|earl|irish
+ormond|-|earl|english
+sweden|-|king|nordic
+denmark|-|king|nordic
+norway|-|king|nordic
+austria|-|duke|german
+venice|-|doge|italian
+genoa|-|doge|italian
+brandenburg|-|elector|german
+milan|-|duke|italian
+ferrara|-|marquis|italian
+mantua|-|marquis|italian
+savoy|-|duke|italian
+urbino|-|duke|italian
+papal-states|-|pope|papal
+bavaria-munich|-|duke|german
+bavaria-landshut|-|duke|german
+saxony|-|elector|german
+palatinate|-|elector|german
+hesse|-|landgrave|german
+baden|-|margrave|german
+wurttemberg-stuttgart|-|count|german
+wurttemberg-urach|-|count|german
+ansbach|-|margrave|german
+kulmbach|-|margrave|german
+mainz|-|archbishop|german
+trier|-|archbishop|german
+cologne|-|archbishop|german
+poland|-|king|polish
+hungary|-|king|hungarian
+lithuania|-|grandduke|lithuanian
+muscovy|-|grandprince|russian
+ottomans|-|sultan|turkic
+bosnia|-|king|slavic
+karaman|-|bey|turkic
+candar|-|bey|turkic
+dulkadir|-|bey|turkic
+cyprus|-|king|french
+qara-qoyunlu|-|sultan|turkic
+timurids|-|sultan|persian
+mamluks|-|sultan|arabic
+novgorod|-|archbishop|russian|Jevfimij II|Euthymius II||1458||medel
+hafsids|M|caliph|arabic|Abu Amr Uthman|Abu Amr Uthman|1419|1488|Hafsid|medel
+marinids|M|sultan|arabic|Abd al-Haqq II|Abd al-Haqq II|1419|1465|Marinid|medel
+golden-horde|H|khan|tatar|Küchük Muhammad|Küchük Muhammad|1391|1459|Djingis|medel
+livonian-order|T|landmaster|german|Heidenreich Vincke von Overberg|Heidenreich Vincke von Overberg||1450||medel
+bohemia|-|leader|czech|Hynce Ptáček av Pirkštejn|Hynce Ptáček of Pirkštejn|1404|1444-08|Pirkštejn|medel
+nogai|H|bey|tatar|Vaqqas|Waqqas||1447|Mangit|låg
+moldavia|M|prince|romanian|Stefan II|Stephen II|1410|1447|Mușat|medel
+kazan|M|khan|tatar|Ulugh Muhammad|Ulugh Muhammad|1405|1445-10|Djingis|medel
+naples|M|king|italian|=alfonso-v-aragon
+teutonic-order|T|grandmaster|german|Konrad von Erlichshausen|Konrad von Erlichshausen|1390|1449-11||medel
+zayyanids|M|sultan|arabic|Abu al-Abbas Ahmad|Abu al-Abbas Ahmad||1461|Zayyanid|låg
+hormuz|M|kingrank|persian|Fakhr ad-Din Turanshah|Fakhr ad-Din Turanshah||1470|Hormuz|låg
+ryazan|-|grandprince|russian|Ivan Fjodorovitj|Ivan Fyodorovich||1456|Rjurik|medel
+wallachia|-|prince|romanian|Vlad II Dracul|Vlad II Dracul|1395|1447-11|Drăculești|medel
+crimea|M|khan|tatar|Hacı I Giray|Hacı I Giray|1397|1466|Giray|medel
+shirvan|M|shah|persian|Khalilullah I|Khalilullah I||1465|Shirvanshah|medel
+provence|M|duke|french|René av Anjou|René of Anjou|1409|1480|Anjou|medel
+lord-of-the-isles|M|lord|scots|Alexander MacDonald|Alexander MacDonald||1449-05|MacDonald|medel
+aq-qoyunlu|-|bey|turkic|Hamza|Hamza||1444-10|Bayandur|låg
+tver|-|grandprince|russian|Boris Aleksandrovitj|Boris Alexandrovich|1399|1461|Rjurik|medel
+pskov|-|posadnik|russian
+byzantium|-|emperor|greek|Johannes VIII Palaiologos|John VIII Palaiologos|1392|1448-10|Palaiologos|hög
+morea|-|despot|greek|Konstantin Palaiologos|Constantine Palaiologos|1405|1453-05|Palaiologos|medel
+georgia|-|king|georgian|Vakhtang IV|Vakhtang IV|1413|1446-12|Bagrationi|medel
+masovia|M|duke|polish|Bolesław IV|Bolesław IV|1421|1454|Piast|medel
+circassia|H|prince|circassian
+naxos|M|duke|italian|Giacomo II Crispo|Giacomo II Crispo||1447|Crispo|medel
+hejaz|M|sharif|arabic
+armagnac|M|count|french|Jean IV d’Armagnac|John IV of Armagnac|1396|1450|Armagnac|medel
+yaroslavl|-|princerank|russian|Aleksandr Fjodorovitj|Alexander Fyodorovich||1471|Rjurik|medel
+trebizond|-|emperor|greek|Johannes IV Megas Komnenos|John IV Megas Komnenos|1403|1460|Komnenos|medel
+rhodes|-|grandmaster|french|Jean de Lastic|Jean de Lastic|1371|1454-05||medel
+nassau|M|count|german|Johan IV av Nassau|John IV of Nassau|1410|1475|Nassau|medel
+gorizia|M|count|german|Heinrich VI av Görz|Henry VI of Gorizia|1376|1454|Görz|medel
+osel-wiek|T|bishop|german|Ludolf Grove|Ludolf Grove||1458||låg
+great-perm|M|princerank|russian
+hum|M|duke|slavic|Stjepan Vukčić Kosača|Stjepan Vukčić Kosača|1404|1466|Kosača|medel
+zaydi-imamate|T|imam|arabic|al-Mansur an-Nasir|al-Mansur an-Nasir||1462|Rassid|låg
+canarians|H|chief|guanche
+florence|-|gonfaloniere|italian|Cosimo de’ Medici|Cosimo de’ Medici|1389|1464-08|Medici|hög
+zurich|R|mayor|swiss
+bern|R|schultheiss|swiss|Rudolf Hofmeister|Rudolf Hofmeister|1375|1451||medel
+schwyz|R|landammann|swiss|Ital Reding|Ital Reding|1370|1447||medel
+uri|R|landammann|swiss
+glarus|R|landammann|swiss
+lucerne|R|schultheiss|swiss
+appenzell|R|landammann|swiss
+zug|R|landammann|swiss
+unterwalden|R|landammann|swiss
+schleswig-holstein|M|duke|german|Adolf VIII av Holstein|Adolf VIII of Holstein|1401|1459-12|Schauenburg|hög
+nuremberg|-|mayor|german
+rothenburg|R|mayor|german
+schweinfurt|R|mayor|german
+weissenburg|R|mayor|german
+augsburg|-|mayor|german
+kaufbeuren|R|mayor|german
+kempten-abbey|T|abbot|german
+lindau|R|mayor|german
+ulm|R|mayor|german
+nordlingen|R|mayor|german
+bamberg|T|bishop|german|Anton von Rotenhan|Anton von Rotenhan|1390|1459||medel
+wurzburg|T|bishop|german|Gottfried IV Schenk von Limpurg|Gottfried IV Schenk von Limpurg|1404|1455||medel
+freising|T|bishop|german|Heinrich II von Schlick|Heinrich II von Schlick||1448||låg
+salzburg|T|archbishop|german|Friedrich IV Truchseß von Emmerberg|Friedrich IV Truchseß von Emmerberg||1452||medel
+mecklenburg|M|duke|german|Heinrich IV av Mecklenburg|Henry IV of Mecklenburg|1417|1477|Mecklenburg|medel
+pomerania-wolgast|M|duke|german|Wartislaw IX|Wartislaw IX|1400|1457|Greif|medel
+pomerania-stettin|M|duke|german|Joachim I av Pommern|Joachim I of Pomerania|1424|1451|Greif|medel
+lubeck|R|mayor|german
+hamburg|R|mayor|german
+bremen|R|mayor|german
+lucca|R|gonfaloniere|italian
+siena|R|gonfaloniere|italian
+saluzzo|M|marquis|italian|Ludovico I av Saluzzo|Ludovico I of Saluzzo|1405|1475|Del Vasto|medel
+montferrat|M|marquis|italian|Gian Giacomo Paleologo|Gian Giacomo Palaeologus|1395|1445-03|Palaiologos|medel
+rimini|M|lord|italian|Sigismondo Pandolfo Malatesta|Sigismondo Pandolfo Malatesta|1417|1468|Malatesta|hög
+pesaro|M|lord|italian|Galeazzo Malatesta|Galeazzo Malatesta|1385|1461|Malatesta|medel
+piombino|M|lord|italian
+solothurn|R|schultheiss|swiss
+schaffhausen|R|mayor|swiss
+valais|T|bishop|swiss|Wilhelm III von Raron|Wilhelm III von Raron||1451||medel
+regensburg|R|mayor|german
+memmingen|R|mayor|german
+dinkelsbuhl|R|mayor|german
+heilbronn|R|mayor|german
+rottweil|R|mayor|german
+schwabisch-hall|R|mayor|german
+konstanz|R|mayor|german
+ravensburg|R|mayor|german
+biberach|R|mayor|german
+strasbourg|R|mayor|german
+metz|R|mayor|french
+colmar|R|mayor|german
+rostov|-|princerank|russian
+ramazan|M|bey|turkic
+hasankeyf|-|emir|arabic|al-Kamil Khalil II|al-Kamil Khalil II||1452|Ayyubid|låg
+ragusa|N|rector|slavic
+cleves|M|duke|german|Adolf I av Kleve|Adolf I of Cleves|1373|1448-09|Mark|hög
+julich-berg|M|duke|german|Gerhard II av Jülich-Berg|Gerhard II of Jülich-Berg|1416|1475|Jülich|medel
+brunswick-luneburg|M|duke|german|Friedrich II den fromme|Frederick II the Pious|1408|1478|Welf|medel
+brunswick-wolfenbuttel|M|duke|german|Heinrich den fredsamme|Henry the Peaceful|1411|1473|Welf|medel
+brunswick-calenberg|M|duke|german|Wilhelm den segerrike|William the Victorious|1392|1482|Welf|medel
+oldenburg|M|count|german|Kristian av Oldenburg|Christian of Oldenburg|1426|1481-05|Oldenburg|hög
+east-frisia|M|count|german|Ulrich Cirksena|Ulrich Cirksena|1408|1466|Cirksena|medel
+magdeburg|T|archbishop|german|Günther II von Schwarzburg|Günther II von Schwarzburg|1382|1445-03||medel
+munster|T|bishop|german|Heinrich II von Moers|Heinrich II von Moers|1391|1450-06|Moers|medel
+osnabruck|T|bishop|german|=heinrich-ii-von-moers
+paderborn|T|bishop|german|=dietrich-moers
+hildesheim|T|bishop|german|Magnus av Sachsen-Lauenburg|Magnus of Saxe-Lauenburg|1390|1452||medel
+anhalt|M|princerank|german|Georg I av Anhalt|George I of Anhalt|1390|1474|Askanien|medel
+fulda|T|abbot|german|Hermann II von Buchenau|Hermann II von Buchenau||1449||låg
+frankfurt|R|mayor|german
+aachen|R|mayor|german
+dortmund|R|mayor|german
+basel|R|mayor|swiss
+grisons|N|landammann|swiss
+trent|T|bishop|italian|Alexander av Masovien|Alexander of Masovia|1400|1444-06|Piast|medel
+cilli|M|count|german|Friedrich II av Cilli|Frederick II of Celje|1379|1454-06|Cilli|medel
+bavaria-ingolstadt|M|duke|german|Ludwig VIII puckelryggen|Louis VIII the Hunchback|1403|1445-04|Wittelsbach|medel
+palatinate-neumarkt|M|count|german|=christopher-bavaria
+palatinate-zweibrucken|M|count|german|Stefan av Pfalz|Stephen of the Palatinate|1385|1459|Wittelsbach|medel
+passau|T|bishop|german|Leonhard von Laiming|Leonhard von Laiming|1381|1451||medel
+mecklenburg-stargard|M|duke|german|Heinrich av Stargard|Henry of Stargard||1466|Mecklenburg|låg
+pomerania-stolp|M|duke|german|Bogislaw IX|Bogislaw IX|1407|1446-12|Greif|medel
+riga|T|archbishop|german|Henning Scharpenberg|Henning Scharpenberg||1448-04||medel
+dorpat|T|bishop|german|Bartholomäus Savijerwe|Bartholomew Savijerwe||1459||låg
+theodoro|M|princerank|greek|Alexios I av Theodoro|Alexios I of Theodoro||1445|Gabras|låg
+vyatka|N|voivode|russian
+dithmarschen|N|elder|german
+saxe-lauenburg|M|duke|german|Bernhard II av Sachsen-Lauenburg|Bernard II of Saxe-Lauenburg|1385|1463|Askanien|medel
+kastrioti|M|lord|albanian|Gjergj Kastrioti Skanderbeg|George Kastrioti Skanderbeg|1405|1468-01|Kastrioti|hög
+epirus|M|despot|italian|Carlo II Tocco|Carlo II Tocco||1448-09|Tocco|medel
+athens|M|duke|italian|Nerio II Acciaioli|Nerio II Acciaioli|1416|1451|Acciaioli|medel
+nabhanids|M|kingrank|arabic
+mushasha|T|sayyid|arabic|Muhammad ibn Falah|Muhammad ibn Falah||1462|Musha’sha’|låg
+gilan|M|emir|persian
+mazandaran|M|emir|persian
+jabrids|H|sheikh|arabic
+kathiri|M|sultan|arabic
+lorraine|M|duchess|french|Isabella av Lothringen|Isabella of Lorraine|1400|1453-02|Châtenois|medel|f
+albret|M|count|french|Charles II d’Albret|Charles II of Albret|1407|1471|Albret|medel
+nevers|M|count|french|Karl I av Nevers|Charles I of Nevers|1414|1464-05|Valois|medel
+cambrai|T|bishop|french|Jean de Bourgogne|John of Burgundy|1404|1479||medel
+verdun|T|bishop|french|Guillaume Fillastre|Guillaume Fillastre|1400|1473||låg
+liege|T|bishop|dutch|Johannes van Heinsberg|John of Heinsberg|1396|1459||medel
+utrecht|T|bishop|dutch|Rudolf van Diepholt|Rudolf van Diepholt|1390|1455-03||medel
+guelders|M|duke|dutch|Arnold van Egmond|Arnold of Egmond|1410|1473-02|Egmond|medel
+frisia|N|elder|dutch
+groningen|R|mayor|dutch
+tyrone|H|chief|irish|Eoghan Ó Néill|Eoghan O’Neill||1456|Ó Néill|medel
+tyrconnell|H|chief|irish|Neachtan Ó Domhnaill|Naghtan O’Donnell||1452|Ó Domhnaill|medel
+fermanagh|H|chief|irish|Tomás Óg Mág Uidhir|Thomas Óg Maguire||1480|Mág Uidhir|medel
+breifne|H|chief|irish|Eoghan Ó Raghallaigh|Owen O’Reilly||1449|Ó Raghallaigh|låg
+oriel|H|chief|irish
+connacht|H|chief|irish
+clanricarde|H|chief|irish|Uilleag Ruadh de Búrca|Ulick Ruadh Burke||1485|de Búrca|låg
+mayo|H|chief|irish|Éamonn na Féasóige de Búrca|Edmund na Féasóige Bourke||1458|de Búrca|låg
+thomond|H|chief|irish|Mathghamhain Dall Ó Briain|Mahon Dall O’Brien||1446|Ó Briain|låg
+mccarthy-mor|H|chief|irish
+leinster|H|chief|irish|Donnchadh Mac Murchadha|Donagh MacMurrough||1478|Mac Murchadha|låg
+offaly|H|chief|irish|Calbhach Ó Conchobhair Failghe|Calvagh O’Connor Faly||1458|Ó Conchobhair|medel
+kildare|M|earl|english|Thomas FitzGerald av Kildare|Thomas FitzGerald of Kildare|1421|1478-03|FitzGerald|medel
+serbia|M|despot|slavic|Đurađ Branković|George Branković|1377|1456-12|Branković|hög
+windsheim|R|mayor|german
+kempten-city|R|mayor|german
+eichstatt|T|bishop|german|Albrecht II von Hohenrechberg|Albrecht II von Hohenrechberg||1445||låg
+stgallen-city|R|mayor|swiss
+stgallen-abbey|T|abbot|swiss
+reutlingen|R|mayor|german
+isny|R|mayor|german
+wangen|R|mayor|german
+uberlingen|R|mayor|german
+kaysersberg|R|mayor|german
+mulhouse|R|mayor|german
+munster-alsace|R|mayor|german
+obernai|R|mayor|german
+rosheim|R|mayor|german
+selestat|R|mayor|german
+turckheim|R|mayor|german
+wissembourg|R|mayor|german
+haguenau|R|mayor|german

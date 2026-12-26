@@ -129,3 +129,13 @@ De tretton varorna och befolkningsidentiteterna bevaras. Ingen ny ägare, folkm�
 Godkända A-val 22 oktober 2026. Sex institutionella grupper, normaliserade inflytandevikter, tolv reformer, två nya regeringsformer, projektkostnader, risk och AI-prioriteringar är egen dokumenterad spelmodell, inte historiska omdömen. Underlaget använder redan bokförda civila hushåll, försörjning, verkliga mottagna handelsbetalningar och centralisering. Neutral startlojalitet 50 och basvikter märks som antaganden. Ingen ny historisk befolkning, person, kultur, religion, ägare eller startregering tilldelas. De 226 olösta landprovinserna bevaras.
 
 Ingen ny extern resurs eller dependency har införts. Befintlig originalillustration och lokala ljud används vidare. Modellen och godkännandet finns i docs/PHASE10D_MODEL.md respektive docs/PHASE10D_DECISIONS.md.
+
+## Version 0.5: hov, startrikedom och startarméer
+
+`data/court.json` byggs av `node tools/compile-court.mjs` ur textfilerna i `tools/court/`. Där står 144 kända personer: härskare, regenter, arvingar och valda efterträdare kring 1444, med ungefärliga levnadsår, titel och styrelsesätt för varje rike. Uppgifterna är sammanställda ur allmän historisk kunskap av Claude i december 2026 och är inte kontrollerade post för post mot en publicerad källa. De saknar därför källhänvisning och ska läsas som trovärdiga, inte som belagda. De äldre posterna i `data/rulers.json` har kvar sina källor och går före när båda finns.
+
+79 riken saknar ett känt namn i underlaget. De har fått spelets egna påhittade härskare, och spelet skriver ut att personen är påhittad. Kända personer har alltid förmågan 3/3/3 enligt beslutet i fas 2; bara spelets egna personer har slumpade förmågor. Alla efterföljare som inte står i listorna är påhittade.
+
+`data/wealth.json` höjer eller sänker startutvecklingen i trakter som var rika eller fattiga och ger vissa landskap en känd handelsvara. Det är en grov bedömning med låg säkerhet, märkt så i filen. Startarméerna (ett regemente per fyra landskap, högst åtta) är spelbalans och inga historiska styrketal.
+
+De 21 berättelserna om tronskiften, unionen, kanonen, gruvan och pesten är egen prosa (`tools/stories.py`). Kalmarunionens spelregler utgår från att Kristofer av Bayern var kung i alla tre riken 1444 och att Sverige och Danmark valde var sin kung 1448. Vad som händer i spelet är öppet.

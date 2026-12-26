@@ -6,7 +6,8 @@ export type AudioStatus='audioOff'|'audioStarting'|'audioPlaying'|'audioPaused'|
 export type MusicMood='menu'|'peace'|'war';
 export const useAudioStatus=create<{status:AudioStatus}>(()=>({status:'audioOff'}));
 // Barockmusik från Suno, ett stycke per stämning, som loopar mjukt (filerna tonar in och ut).
-const MUSIC:Record<MusicMood,string>={menu:'/audio/music-meny.m4a',peace:'/audio/music-fred.m4a',war:'/audio/music-krig.m4a'};
+const AUDIO=`${import.meta.env.BASE_URL}audio/`;
+const MUSIC:Record<MusicMood,string>={menu:`${AUDIO}music-meny.m4a`,peace:`${AUDIO}music-fred.m4a`,war:`${AUDIO}music-krig.m4a`};
 const FADE_MS=2500;
 let music:HTMLAudioElement|undefined;
 let mood:MusicMood='menu';
@@ -56,10 +57,14 @@ export function setAudioEnabled(enabled:boolean){
  // Start within the click/change gesture, before React effects lose browser activation.
  requestAudio();
 }
-export function playEffect(file:'paper-click'|'council-bell'){
+export type EffectName='paper-click'|'council-bell'|'march'|'battle'|'victory'|'defeat'|'war'|'peace'|'accession'|'heir'|'year'|'build';
+let busyUntil=0;
+/** Ett längre ljud i taget: när mycket händer samma dag hörs bara det viktigaste. */
+export function playScene(file:EffectName,seconds=1.6){const now=performance.now();if(now<busyUntil)return;busyUntil=now+seconds*1000;playEffect(file);}
+export function playEffect(file:EffectName){
  const p=useUIStore.getState().preferences;
  if(!p.soundEnabled||document.hidden||p.effectsVolume===0)return;
- const effect=new Audio(`/audio/${file}.wav`);effect.volume=p.effectsVolume;
+ const effect=new Audio(`${AUDIO}${file}.wav`);effect.volume=p.effectsVolume;
  void effect.play().catch(error=>status(error instanceof DOMException&&error.name==='NotAllowedError'?'audioBlocked':'audioFailed'));
 }
 export function testAudio(){setAudioEnabled(true);playEffect('council-bell');}

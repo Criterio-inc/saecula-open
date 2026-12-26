@@ -4,11 +4,11 @@ import type {Formation,UnitKind} from '../../../data/militarySchema';
 import type {SimCommand,SimResponse} from '../../protocol';
 import type {SeededRandom} from '../../random';
 import type {MilitaryTopology} from './topology';
-import {findPath} from '../../pathfinding';
-import {definition,strength,engaged,hasHostilities,transportCapacity,movementDays,isAccessible,blockedEdge,refreshBlockades,removeFormation,reinforcementQuote} from './rules';
+import {planMarch} from './march';
+import {definition,strength,engaged,hasHostilities,transportCapacity,movementDays,isAccessible,refreshBlockades,removeFormation,reinforcementQuote} from './rules';
 type ErrorCode=Extract<SimResponse,{type:'error'}>['code'];
-export const militaryCommands=new Set(['recruit','moveFormation','mergeFormations','appointLeader','buildFort','embark','disembark','blockade','retreat','dismissFormation','reinforceFormation','beginExercise']);
-function newFormation(world:World,scenario:Scenario,owner:string,location:string,type:UnitKind,ready=false):Formation {
+export const militaryCommands=new Set(['recruit','moveFormation','mergeFormations','splitFormation','appointLeader','buildFort','embark','disembark','blockade','retreat','dismissFormation','reinforceFormation','beginExercise']);
+export function newFormation(world:World,scenario:Scenario,owner:string,location:string,type:UnitKind,ready=false):Formation {
   const unit=definition(scenario.military,type),number=world.military.nextId++,id=`f${number}`;
   const formation:Formation={id,owner,kind:unit.domain,location,units:[{id:`u${number}`,type,strength:unit.size}],morale:scenario.military.moraleMax,leaderId:null,recruitDays:ready?0:unit.recruitDays,route:[],remainingDays:0,arrivalFrom:null,arrivalDate:null,retreating:false,embarkedOn:null,cargo:[],blockading:false};
   const country=world.countries[owner]!;country.treasury-=unit.cost;country.ledger.recruitment+=unit.cost;country.manpower-=unit.manpower;world.military.manpowerSpent[owner]=(world.military.manpowerSpent[owner]??0)+unit.manpower;world.military.formations[id]=formation;takePeople(world,scenario.balance,owner,unit.manpower,formation.units[0]!.id,'unit',location);return formation;
@@ -50,17 +50,23 @@ export function handleMilitary(world:World,scenario:Scenario,topology:MilitaryTo
     if(command.type==='retreat'){
       if(!engaged(world,formation.id))return 'FORMATION_BUSY';const targets=formation.kind==='army'?topology.landNeighbors(formation.location).filter((id)=>world.military.controllers[id]===player):topology.sea.get(formation.location)?.neighbors??[];const target=[...targets].sort()[0];if(!target)return 'NO_ROUTE';formation.route=[target];formation.remainingDays=movementDays(world,formation,formation.location,target,balance,topology);formation.retreating=true;formation.blockading=false;
     }else{
-      if(formation.recruitDays||formation.remainingDays||formation.embarkedOn||engaged(world,formation.id))return 'FORMATION_BUSY';
+      // En här på marsch får en ny order mitt i vägen och börjar om från landskapet den lämnade. Flyende styrkor lyssnar inte.
+      const redirect=command.type==='moveFormation'&&!formation.retreating;
+      if(formation.recruitDays||formation.remainingDays&&!redirect||formation.embarkedOn||engaged(world,formation.id))return 'FORMATION_BUSY';
       if(command.type==='moveFormation'){
         const land=formation.kind==='army';if(land&&!isAccessible(world,player,command.targetId))return 'MILITARY_ACCESS';if(!land&&!topology.sea.has(command.targetId))return 'INVALID_COAST';
-        const route=findPath(formation.location,command.targetId,(id)=>land?topology.landNeighbors(id):topology.sea.get(id)?.neighbors??[],(from,to)=>land&&blockedEdge(world,formation,from,to,topology)?Infinity:movementDays(world,formation,from,to,balance,topology),(id)=>!land||isAccessible(world,player,id));
-        if(!route)return 'NO_ROUTE';formation.route=route;formation.remainingDays=route.length?movementDays(world,formation,formation.location,route[0]!,balance,topology):0;formation.blockading=false;formation.retreating=false;
+        const plan=planMarch(world,formation,command.targetId,balance,topology,(id)=>topology.sea.get(id)?.neighbors??[]);if(!plan)return 'NO_ROUTE';
+        const route=plan.route;if(formation.remainingDays&&route[0]===formation.route[0]){formation.route=route;world.military.revision++;return null;}formation.route=route;formation.remainingDays=route.length?movementDays(world,formation,formation.location,route[0]!,balance,topology):0;formation.blockading=false;formation.retreating=false;
       }else if(command.type==='appointLeader'){
         if(formation.leaderId)return 'LIMIT_REACHED';if(country.treasury<balance.leaderCost)return 'INSUFFICIENT_FUNDS';if(country.power.military<balance.leaderPower)return 'INSUFFICIENT_POWER';
         const number=world.military.nextId++,id=`l${number}`,attribute=()=>Math.floor(random.next()*5);world.military.leaders[id]={id,owner:player,kind:formation.kind,number,fire:attribute(),shock:attribute(),maneuver:attribute(),siege:attribute(),source:balance.source};formation.leaderId=id;country.treasury-=balance.leaderCost;country.ledger.leaders+=balance.leaderCost;country.power.military-=balance.leaderPower;country.powerLedger.spent.military+=balance.leaderPower;
       }else if(command.type==='mergeFormations'){
         const other=world.military.formations[command.otherId];if(!other||other.id===formation.id)return 'INVALID_FORMATION';if(other.owner!==player)return 'NOT_OWNED';if(other.kind!==formation.kind||other.location!==formation.location||other.remainingDays||other.recruitDays||other.embarkedOn||other.cargo.length||formation.cargo.length||engaged(world,other.id))return 'FORMATION_BUSY';
         formation.morale=Math.min(formation.morale,other.morale);formation.units.push(...other.units);formation.leaderId??=other.leaderId;delete world.military.formations[other.id];
+      }else if(command.type==='splitFormation'){
+        // Halva hären blir en egen styrka. Befälet stannar hos den första.
+        if(formation.units.length<2||formation.cargo.length)return 'LIMIT_REACHED';const id=`f${world.military.nextId++}`,units=formation.units.splice(Math.ceil(formation.units.length/2));
+        world.military.formations[id]={...formation,id,units,leaderId:null,route:[],cargo:[]};
       }else if(command.type==='reinforceFormation'){
         const home=formation.kind==='army'?world.military.controllers[formation.location]===player:topology.sea.get(formation.location)?.coasts.some((id)=>world.military.controllers[id]===player);if(!home)return 'MILITARY_ACCESS';
         const {missing,cost,manpower}=reinforcementQuote(formation,balance);

@@ -1,0 +1,6386 @@
+{
+ "version": 1,
+ "people": [
+  {
+   "id": "jevfimij-ii",
+   "name": {
+    "sv": "Jevfimij II",
+    "en": "Euthymius II"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "abu-amr-uthman",
+   "name": {
+    "sv": "Abu Amr Uthman",
+    "en": "Abu Amr Uthman"
+   },
+   "birthDate": null,
+   "birthYear": 1419,
+   "dynasty": "Hafsid",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "abd-al-haqq-ii",
+   "name": {
+    "sv": "Abd al-Haqq II",
+    "en": "Abd al-Haqq II"
+   },
+   "birthDate": null,
+   "birthYear": 1419,
+   "dynasty": "Marinid",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "kuchuk-muhammad",
+   "name": {
+    "sv": "Küchük Muhammad",
+    "en": "Küchük Muhammad"
+   },
+   "birthDate": null,
+   "birthYear": 1391,
+   "dynasty": "Djingis",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "heidenreich-vincke-von-overberg",
+   "name": {
+    "sv": "Heidenreich Vincke von Overberg",
+    "en": "Heidenreich Vincke von Overberg"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "hynce-ptacek-av-pirkstejn",
+   "name": {
+    "sv": "Hynce Ptáček av Pirkštejn",
+    "en": "Hynce Ptáček of Pirkštejn"
+   },
+   "birthDate": null,
+   "birthYear": 1404,
+   "dynasty": "Pirkštejn",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "vaqqas",
+   "name": {
+    "sv": "Vaqqas",
+    "en": "Waqqas"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Mangit",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "stefan-ii",
+   "name": {
+    "sv": "Stefan II",
+    "en": "Stephen II"
+   },
+   "birthDate": null,
+   "birthYear": 1410,
+   "dynasty": "Mușat",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ulugh-muhammad",
+   "name": {
+    "sv": "Ulugh Muhammad",
+    "en": "Ulugh Muhammad"
+   },
+   "birthDate": null,
+   "birthYear": 1405,
+   "dynasty": "Djingis",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "konrad-von-erlichshausen",
+   "name": {
+    "sv": "Konrad von Erlichshausen",
+    "en": "Konrad von Erlichshausen"
+   },
+   "birthDate": null,
+   "birthYear": 1390,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "abu-al-abbas-ahmad",
+   "name": {
+    "sv": "Abu al-Abbas Ahmad",
+    "en": "Abu al-Abbas Ahmad"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Zayyanid",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "fakhr-ad-din-turanshah",
+   "name": {
+    "sv": "Fakhr ad-Din Turanshah",
+    "en": "Fakhr ad-Din Turanshah"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Hormuz",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ivan-fjodorovitj",
+   "name": {
+    "sv": "Ivan Fjodorovitj",
+    "en": "Ivan Fyodorovich"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Rjurik",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "vlad-ii-dracul",
+   "name": {
+    "sv": "Vlad II Dracul",
+    "en": "Vlad II Dracul"
+   },
+   "birthDate": null,
+   "birthYear": 1395,
+   "dynasty": "Drăculești",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "haci-i-giray",
+   "name": {
+    "sv": "Hacı I Giray",
+    "en": "Hacı I Giray"
+   },
+   "birthDate": null,
+   "birthYear": 1397,
+   "dynasty": "Giray",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "khalilullah-i",
+   "name": {
+    "sv": "Khalilullah I",
+    "en": "Khalilullah I"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Shirvanshah",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "rene-av-anjou",
+   "name": {
+    "sv": "René av Anjou",
+    "en": "René of Anjou"
+   },
+   "birthDate": null,
+   "birthYear": 1409,
+   "dynasty": "Anjou",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "alexander-macdonald",
+   "name": {
+    "sv": "Alexander MacDonald",
+    "en": "Alexander MacDonald"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "MacDonald",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "hamza",
+   "name": {
+    "sv": "Hamza",
+    "en": "Hamza"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Bayandur",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "boris-aleksandrovitj",
+   "name": {
+    "sv": "Boris Aleksandrovitj",
+    "en": "Boris Alexandrovich"
+   },
+   "birthDate": null,
+   "birthYear": 1399,
+   "dynasty": "Rjurik",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johannes-viii-palaiologos",
+   "name": {
+    "sv": "Johannes VIII Palaiologos",
+    "en": "John VIII Palaiologos"
+   },
+   "birthDate": null,
+   "birthYear": 1392,
+   "dynasty": "Palaiologos",
+   "source": [],
+   "confidence": "hög",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "konstantin-palaiologos",
+   "name": {
+    "sv": "Konstantin Palaiologos",
+    "en": "Constantine Palaiologos"
+   },
+   "birthDate": null,
+   "birthYear": 1405,
+   "dynasty": "Palaiologos",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "vakhtang-iv",
+   "name": {
+    "sv": "Vakhtang IV",
+    "en": "Vakhtang IV"
+   },
+   "birthDate": null,
+   "birthYear": 1413,
+   "dynasty": "Bagrationi",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "boleslaw-iv",
+   "name": {
+    "sv": "Bolesław IV",
+    "en": "Bolesław IV"
+   },
+   "birthDate": null,
+   "birthYear": 1421,
+   "dynasty": "Piast",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "giacomo-ii-crispo",
+   "name": {
+    "sv": "Giacomo II Crispo",
+    "en": "Giacomo II Crispo"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Crispo",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "jean-iv-d-armagnac",
+   "name": {
+    "sv": "Jean IV d’Armagnac",
+    "en": "John IV of Armagnac"
+   },
+   "birthDate": null,
+   "birthYear": 1396,
+   "dynasty": "Armagnac",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "aleksandr-fjodorovitj",
+   "name": {
+    "sv": "Aleksandr Fjodorovitj",
+    "en": "Alexander Fyodorovich"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Rjurik",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johannes-iv-megas-komnenos",
+   "name": {
+    "sv": "Johannes IV Megas Komnenos",
+    "en": "John IV Megas Komnenos"
+   },
+   "birthDate": null,
+   "birthYear": 1403,
+   "dynasty": "Komnenos",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "jean-de-lastic",
+   "name": {
+    "sv": "Jean de Lastic",
+    "en": "Jean de Lastic"
+   },
+   "birthDate": null,
+   "birthYear": 1371,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johan-iv-av-nassau",
+   "name": {
+    "sv": "Johan IV av Nassau",
+    "en": "John IV of Nassau"
+   },
+   "birthDate": null,
+   "birthYear": 1410,
+   "dynasty": "Nassau",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "heinrich-vi-av-gorz",
+   "name": {
+    "sv": "Heinrich VI av Görz",
+    "en": "Henry VI of Gorizia"
+   },
+   "birthDate": null,
+   "birthYear": 1376,
+   "dynasty": "Görz",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ludolf-grove",
+   "name": {
+    "sv": "Ludolf Grove",
+    "en": "Ludolf Grove"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": null,
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "stjepan-vukcic-kosaca",
+   "name": {
+    "sv": "Stjepan Vukčić Kosača",
+    "en": "Stjepan Vukčić Kosača"
+   },
+   "birthDate": null,
+   "birthYear": 1404,
+   "dynasty": "Kosača",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "al-mansur-an-nasir",
+   "name": {
+    "sv": "al-Mansur an-Nasir",
+    "en": "al-Mansur an-Nasir"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Rassid",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "cosimo-de-medici",
+   "name": {
+    "sv": "Cosimo de’ Medici",
+    "en": "Cosimo de’ Medici"
+   },
+   "birthDate": null,
+   "birthYear": 1389,
+   "dynasty": "Medici",
+   "source": [],
+   "confidence": "hög",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "rudolf-hofmeister",
+   "name": {
+    "sv": "Rudolf Hofmeister",
+    "en": "Rudolf Hofmeister"
+   },
+   "birthDate": null,
+   "birthYear": 1375,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ital-reding",
+   "name": {
+    "sv": "Ital Reding",
+    "en": "Ital Reding"
+   },
+   "birthDate": null,
+   "birthYear": 1370,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "adolf-viii-av-holstein",
+   "name": {
+    "sv": "Adolf VIII av Holstein",
+    "en": "Adolf VIII of Holstein"
+   },
+   "birthDate": null,
+   "birthYear": 1401,
+   "dynasty": "Schauenburg",
+   "source": [],
+   "confidence": "hög",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "anton-von-rotenhan",
+   "name": {
+    "sv": "Anton von Rotenhan",
+    "en": "Anton von Rotenhan"
+   },
+   "birthDate": null,
+   "birthYear": 1390,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "gottfried-iv-schenk-von-limpurg",
+   "name": {
+    "sv": "Gottfried IV Schenk von Limpurg",
+    "en": "Gottfried IV Schenk von Limpurg"
+   },
+   "birthDate": null,
+   "birthYear": 1404,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "heinrich-ii-von-schlick",
+   "name": {
+    "sv": "Heinrich II von Schlick",
+    "en": "Heinrich II von Schlick"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": null,
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "friedrich-iv-truchsess-von-emmerberg",
+   "name": {
+    "sv": "Friedrich IV Truchseß von Emmerberg",
+    "en": "Friedrich IV Truchseß von Emmerberg"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "heinrich-iv-av-mecklenburg",
+   "name": {
+    "sv": "Heinrich IV av Mecklenburg",
+    "en": "Henry IV of Mecklenburg"
+   },
+   "birthDate": null,
+   "birthYear": 1417,
+   "dynasty": "Mecklenburg",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "wartislaw-ix",
+   "name": {
+    "sv": "Wartislaw IX",
+    "en": "Wartislaw IX"
+   },
+   "birthDate": null,
+   "birthYear": 1400,
+   "dynasty": "Greif",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "joachim-i-av-pommern",
+   "name": {
+    "sv": "Joachim I av Pommern",
+    "en": "Joachim I of Pomerania"
+   },
+   "birthDate": null,
+   "birthYear": 1424,
+   "dynasty": "Greif",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ludovico-i-av-saluzzo",
+   "name": {
+    "sv": "Ludovico I av Saluzzo",
+    "en": "Ludovico I of Saluzzo"
+   },
+   "birthDate": null,
+   "birthYear": 1405,
+   "dynasty": "Del Vasto",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "gian-giacomo-paleologo",
+   "name": {
+    "sv": "Gian Giacomo Paleologo",
+    "en": "Gian Giacomo Palaeologus"
+   },
+   "birthDate": null,
+   "birthYear": 1395,
+   "dynasty": "Palaiologos",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "sigismondo-pandolfo-malatesta",
+   "name": {
+    "sv": "Sigismondo Pandolfo Malatesta",
+    "en": "Sigismondo Pandolfo Malatesta"
+   },
+   "birthDate": null,
+   "birthYear": 1417,
+   "dynasty": "Malatesta",
+   "source": [],
+   "confidence": "hög",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "galeazzo-malatesta",
+   "name": {
+    "sv": "Galeazzo Malatesta",
+    "en": "Galeazzo Malatesta"
+   },
+   "birthDate": null,
+   "birthYear": 1385,
+   "dynasty": "Malatesta",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "wilhelm-iii-von-raron",
+   "name": {
+    "sv": "Wilhelm III von Raron",
+    "en": "Wilhelm III von Raron"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "al-kamil-khalil-ii",
+   "name": {
+    "sv": "al-Kamil Khalil II",
+    "en": "al-Kamil Khalil II"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Ayyubid",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "adolf-i-av-kleve",
+   "name": {
+    "sv": "Adolf I av Kleve",
+    "en": "Adolf I of Cleves"
+   },
+   "birthDate": null,
+   "birthYear": 1373,
+   "dynasty": "Mark",
+   "source": [],
+   "confidence": "hög",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "gerhard-ii-av-julich-berg",
+   "name": {
+    "sv": "Gerhard II av Jülich-Berg",
+    "en": "Gerhard II of Jülich-Berg"
+   },
+   "birthDate": null,
+   "birthYear": 1416,
+   "dynasty": "Jülich",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "friedrich-ii-den-fromme",
+   "name": {
+    "sv": "Friedrich II den fromme",
+    "en": "Frederick II the Pious"
+   },
+   "birthDate": null,
+   "birthYear": 1408,
+   "dynasty": "Welf",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "heinrich-den-fredsamme",
+   "name": {
+    "sv": "Heinrich den fredsamme",
+    "en": "Henry the Peaceful"
+   },
+   "birthDate": null,
+   "birthYear": 1411,
+   "dynasty": "Welf",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "wilhelm-den-segerrike",
+   "name": {
+    "sv": "Wilhelm den segerrike",
+    "en": "William the Victorious"
+   },
+   "birthDate": null,
+   "birthYear": 1392,
+   "dynasty": "Welf",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "kristian-av-oldenburg",
+   "name": {
+    "sv": "Kristian av Oldenburg",
+    "en": "Christian of Oldenburg"
+   },
+   "birthDate": null,
+   "birthYear": 1426,
+   "dynasty": "Oldenburg",
+   "source": [],
+   "confidence": "hög",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ulrich-cirksena",
+   "name": {
+    "sv": "Ulrich Cirksena",
+    "en": "Ulrich Cirksena"
+   },
+   "birthDate": null,
+   "birthYear": 1408,
+   "dynasty": "Cirksena",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "gunther-ii-von-schwarzburg",
+   "name": {
+    "sv": "Günther II von Schwarzburg",
+    "en": "Günther II von Schwarzburg"
+   },
+   "birthDate": null,
+   "birthYear": 1382,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "heinrich-ii-von-moers",
+   "name": {
+    "sv": "Heinrich II von Moers",
+    "en": "Heinrich II von Moers"
+   },
+   "birthDate": null,
+   "birthYear": 1391,
+   "dynasty": "Moers",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "magnus-av-sachsen-lauenburg",
+   "name": {
+    "sv": "Magnus av Sachsen-Lauenburg",
+    "en": "Magnus of Saxe-Lauenburg"
+   },
+   "birthDate": null,
+   "birthYear": 1390,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "georg-i-av-anhalt",
+   "name": {
+    "sv": "Georg I av Anhalt",
+    "en": "George I of Anhalt"
+   },
+   "birthDate": null,
+   "birthYear": 1390,
+   "dynasty": "Askanien",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "hermann-ii-von-buchenau",
+   "name": {
+    "sv": "Hermann II von Buchenau",
+    "en": "Hermann II von Buchenau"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": null,
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "alexander-av-masovien",
+   "name": {
+    "sv": "Alexander av Masovien",
+    "en": "Alexander of Masovia"
+   },
+   "birthDate": null,
+   "birthYear": 1400,
+   "dynasty": "Piast",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "friedrich-ii-av-cilli",
+   "name": {
+    "sv": "Friedrich II av Cilli",
+    "en": "Frederick II of Celje"
+   },
+   "birthDate": null,
+   "birthYear": 1379,
+   "dynasty": "Cilli",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ludwig-viii-puckelryggen",
+   "name": {
+    "sv": "Ludwig VIII puckelryggen",
+    "en": "Louis VIII the Hunchback"
+   },
+   "birthDate": null,
+   "birthYear": 1403,
+   "dynasty": "Wittelsbach",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "stefan-av-pfalz",
+   "name": {
+    "sv": "Stefan av Pfalz",
+    "en": "Stephen of the Palatinate"
+   },
+   "birthDate": null,
+   "birthYear": 1385,
+   "dynasty": "Wittelsbach",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "leonhard-von-laiming",
+   "name": {
+    "sv": "Leonhard von Laiming",
+    "en": "Leonhard von Laiming"
+   },
+   "birthDate": null,
+   "birthYear": 1381,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "heinrich-av-stargard",
+   "name": {
+    "sv": "Heinrich av Stargard",
+    "en": "Henry of Stargard"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Mecklenburg",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "bogislaw-ix",
+   "name": {
+    "sv": "Bogislaw IX",
+    "en": "Bogislaw IX"
+   },
+   "birthDate": null,
+   "birthYear": 1407,
+   "dynasty": "Greif",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "henning-scharpenberg",
+   "name": {
+    "sv": "Henning Scharpenberg",
+    "en": "Henning Scharpenberg"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "bartholomaus-savijerwe",
+   "name": {
+    "sv": "Bartholomäus Savijerwe",
+    "en": "Bartholomew Savijerwe"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": null,
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "alexios-i-av-theodoro",
+   "name": {
+    "sv": "Alexios I av Theodoro",
+    "en": "Alexios I of Theodoro"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Gabras",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "bernhard-ii-av-sachsen-lauenburg",
+   "name": {
+    "sv": "Bernhard II av Sachsen-Lauenburg",
+    "en": "Bernard II of Saxe-Lauenburg"
+   },
+   "birthDate": null,
+   "birthYear": 1385,
+   "dynasty": "Askanien",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "gjergj-kastrioti-skanderbeg",
+   "name": {
+    "sv": "Gjergj Kastrioti Skanderbeg",
+    "en": "George Kastrioti Skanderbeg"
+   },
+   "birthDate": null,
+   "birthYear": 1405,
+   "dynasty": "Kastrioti",
+   "source": [],
+   "confidence": "hög",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "carlo-ii-tocco",
+   "name": {
+    "sv": "Carlo II Tocco",
+    "en": "Carlo II Tocco"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Tocco",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "nerio-ii-acciaioli",
+   "name": {
+    "sv": "Nerio II Acciaioli",
+    "en": "Nerio II Acciaioli"
+   },
+   "birthDate": null,
+   "birthYear": 1416,
+   "dynasty": "Acciaioli",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "muhammad-ibn-falah",
+   "name": {
+    "sv": "Muhammad ibn Falah",
+    "en": "Muhammad ibn Falah"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Musha’sha’",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "isabella-av-lothringen",
+   "name": {
+    "sv": "Isabella av Lothringen",
+    "en": "Isabella of Lorraine"
+   },
+   "birthDate": null,
+   "birthYear": 1400,
+   "dynasty": "Châtenois",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ],
+   "female": true
+  },
+  {
+   "id": "charles-ii-d-albret",
+   "name": {
+    "sv": "Charles II d’Albret",
+    "en": "Charles II of Albret"
+   },
+   "birthDate": null,
+   "birthYear": 1407,
+   "dynasty": "Albret",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "karl-i-av-nevers",
+   "name": {
+    "sv": "Karl I av Nevers",
+    "en": "Charles I of Nevers"
+   },
+   "birthDate": null,
+   "birthYear": 1414,
+   "dynasty": "Valois",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "jean-de-bourgogne",
+   "name": {
+    "sv": "Jean de Bourgogne",
+    "en": "John of Burgundy"
+   },
+   "birthDate": null,
+   "birthYear": 1404,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "guillaume-fillastre",
+   "name": {
+    "sv": "Guillaume Fillastre",
+    "en": "Guillaume Fillastre"
+   },
+   "birthDate": null,
+   "birthYear": 1400,
+   "dynasty": null,
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johannes-van-heinsberg",
+   "name": {
+    "sv": "Johannes van Heinsberg",
+    "en": "John of Heinsberg"
+   },
+   "birthDate": null,
+   "birthYear": 1396,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "rudolf-van-diepholt",
+   "name": {
+    "sv": "Rudolf van Diepholt",
+    "en": "Rudolf van Diepholt"
+   },
+   "birthDate": null,
+   "birthYear": 1390,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "arnold-van-egmond",
+   "name": {
+    "sv": "Arnold van Egmond",
+    "en": "Arnold of Egmond"
+   },
+   "birthDate": null,
+   "birthYear": 1410,
+   "dynasty": "Egmond",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "eoghan-o-neill",
+   "name": {
+    "sv": "Eoghan Ó Néill",
+    "en": "Eoghan O’Neill"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Ó Néill",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "neachtan-o-domhnaill",
+   "name": {
+    "sv": "Neachtan Ó Domhnaill",
+    "en": "Naghtan O’Donnell"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Ó Domhnaill",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "tomas-og-mag-uidhir",
+   "name": {
+    "sv": "Tomás Óg Mág Uidhir",
+    "en": "Thomas Óg Maguire"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Mág Uidhir",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "eoghan-o-raghallaigh",
+   "name": {
+    "sv": "Eoghan Ó Raghallaigh",
+    "en": "Owen O’Reilly"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Ó Raghallaigh",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "uilleag-ruadh-de-burca",
+   "name": {
+    "sv": "Uilleag Ruadh de Búrca",
+    "en": "Ulick Ruadh Burke"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "de Búrca",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "eamonn-na-feasoige-de-burca",
+   "name": {
+    "sv": "Éamonn na Féasóige de Búrca",
+    "en": "Edmund na Féasóige Bourke"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "de Búrca",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "mathghamhain-dall-o-briain",
+   "name": {
+    "sv": "Mathghamhain Dall Ó Briain",
+    "en": "Mahon Dall O’Brien"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Ó Briain",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "donnchadh-mac-murchadha",
+   "name": {
+    "sv": "Donnchadh Mac Murchadha",
+    "en": "Donagh MacMurrough"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Mac Murchadha",
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "calbhach-o-conchobhair-failghe",
+   "name": {
+    "sv": "Calbhach Ó Conchobhair Failghe",
+    "en": "Calvagh O’Connor Faly"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": "Ó Conchobhair",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "thomas-fitzgerald-av-kildare",
+   "name": {
+    "sv": "Thomas FitzGerald av Kildare",
+    "en": "Thomas FitzGerald of Kildare"
+   },
+   "birthDate": null,
+   "birthYear": 1421,
+   "dynasty": "FitzGerald",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "durad-brankovic",
+   "name": {
+    "sv": "Đurađ Branković",
+    "en": "George Branković"
+   },
+   "birthDate": null,
+   "birthYear": 1377,
+   "dynasty": "Branković",
+   "source": [],
+   "confidence": "hög",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "albrecht-ii-von-hohenrechberg",
+   "name": {
+    "sv": "Albrecht II von Hohenrechberg",
+    "en": "Albrecht II von Hohenrechberg"
+   },
+   "birthDate": null,
+   "birthYear": null,
+   "dynasty": null,
+   "source": [],
+   "confidence": "låg",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ludvig-xi",
+   "name": {
+    "sv": "Ludvig XI",
+    "en": "Louis XI"
+   },
+   "birthDate": null,
+   "birthYear": 1423,
+   "dynasty": "Valois",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "henrik-iv",
+   "name": {
+    "sv": "Henrik IV",
+    "en": "Henry IV"
+   },
+   "birthDate": null,
+   "birthYear": 1425,
+   "dynasty": "Trastámara",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johan-ii-av-aragonien",
+   "name": {
+    "sv": "Johan II av Aragonien",
+    "en": "John II of Aragon"
+   },
+   "birthDate": null,
+   "birthYear": 1398,
+   "dynasty": "Trastámara",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ferrante-i",
+   "name": {
+    "sv": "Ferrante I",
+    "en": "Ferdinand I"
+   },
+   "birthDate": null,
+   "birthYear": 1424,
+   "dynasty": "Trastámara",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "karl-den-djarve",
+   "name": {
+    "sv": "Karl den djärve",
+    "en": "Charles the Bold"
+   },
+   "birthDate": null,
+   "birthYear": 1433,
+   "dynasty": "Valois",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "peter-ii-av-bretagne",
+   "name": {
+    "sv": "Peter II av Bretagne",
+    "en": "Peter II of Brittany"
+   },
+   "birthDate": null,
+   "birthYear": 1418,
+   "dynasty": "Montfort",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "amadeus-ix",
+   "name": {
+    "sv": "Amadeus IX",
+    "en": "Amadeus IX"
+   },
+   "birthDate": null,
+   "birthYear": 1435,
+   "dynasty": "Savojen",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ludovico-iii-gonzaga",
+   "name": {
+    "sv": "Ludovico III Gonzaga",
+    "en": "Ludovico III Gonzaga"
+   },
+   "birthDate": null,
+   "birthYear": 1412,
+   "dynasty": "Gonzaga",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "federico-da-montefeltro",
+   "name": {
+    "sv": "Federico da Montefeltro",
+    "en": "Federico da Montefeltro"
+   },
+   "birthDate": null,
+   "birthYear": 1422,
+   "dynasty": "Montefeltro",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "borso-d-este",
+   "name": {
+    "sv": "Borso d’Este",
+    "en": "Borso d’Este"
+   },
+   "birthDate": null,
+   "birthYear": 1413,
+   "dynasty": "Este",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "francesco-sforza",
+   "name": {
+    "sv": "Francesco Sforza",
+    "en": "Francesco Sforza"
+   },
+   "birthDate": null,
+   "birthYear": 1401,
+   "dynasty": "Sforza",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ivan-iii",
+   "name": {
+    "sv": "Ivan III",
+    "en": "Ivan III"
+   },
+   "birthDate": null,
+   "birthYear": 1440,
+   "dynasty": "Rjurik",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "mehmed-ii",
+   "name": {
+    "sv": "Mehmed II",
+    "en": "Mehmed II"
+   },
+   "birthDate": null,
+   "birthYear": 1432,
+   "dynasty": "Osman",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ulugh-beg",
+   "name": {
+    "sv": "Ulugh Beg",
+    "en": "Ulugh Beg"
+   },
+   "birthDate": null,
+   "birthYear": 1394,
+   "dynasty": "Timur",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "aleksander-olelko",
+   "name": {
+    "sv": "Aleksander Olelko",
+    "en": "Alexander Olelko"
+   },
+   "birthDate": null,
+   "birthYear": 1400,
+   "dynasty": "Gediminas",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "david-megas-komnenos",
+   "name": {
+    "sv": "David Megas Komnenos",
+    "en": "David Megas Komnenos"
+   },
+   "birthDate": null,
+   "birthYear": 1408,
+   "dynasty": "Komnenos",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "georg-viii",
+   "name": {
+    "sv": "Georg VIII",
+    "en": "George VIII"
+   },
+   "birthDate": null,
+   "birthYear": 1417,
+   "dynasty": "Bagrationi",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johan-av-kalabrien",
+   "name": {
+    "sv": "Johan av Kalabrien",
+    "en": "John of Calabria"
+   },
+   "birthDate": null,
+   "birthYear": 1425,
+   "dynasty": "Anjou",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johan-ii-av-lothringen",
+   "name": {
+    "sv": "Johan II av Lothringen",
+    "en": "John II of Lorraine"
+   },
+   "birthDate": null,
+   "birthYear": 1426,
+   "dynasty": "Anjou",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johan-i-av-kleve",
+   "name": {
+    "sv": "Johan I av Kleve",
+    "en": "John I of Cleves"
+   },
+   "birthDate": null,
+   "birthYear": 1419,
+   "dynasty": "Mark",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johan-ii-av-bourbon",
+   "name": {
+    "sv": "Johan II av Bourbon",
+    "en": "John II of Bourbon"
+   },
+   "birthDate": null,
+   "birthYear": 1426,
+   "dynasty": "Bourbon",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ludwig-ix-den-rike",
+   "name": {
+    "sv": "Ludwig IX den rike",
+    "en": "Louis IX the Rich"
+   },
+   "birthDate": null,
+   "birthYear": 1417,
+   "dynasty": "Wittelsbach",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johann-iv-av-bayern",
+   "name": {
+    "sv": "Johann IV av Bayern",
+    "en": "John IV of Bavaria"
+   },
+   "birthDate": null,
+   "birthYear": 1437,
+   "dynasty": "Wittelsbach",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "lazar-brankovic",
+   "name": {
+    "sv": "Lazar Branković",
+    "en": "Lazar Branković"
+   },
+   "birthDate": null,
+   "birthYear": 1421,
+   "dynasty": "Branković",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "mahmud",
+   "name": {
+    "sv": "Mahmud",
+    "en": "Mahmud"
+   },
+   "birthDate": null,
+   "birthYear": 1420,
+   "dynasty": "Djingis",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "mahmutek",
+   "name": {
+    "sv": "Mahmutek",
+    "en": "Mahmutek"
+   },
+   "birthDate": null,
+   "birthYear": 1425,
+   "dynasty": "Djingis",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "nur-devlet",
+   "name": {
+    "sv": "Nur Devlet",
+    "en": "Nur Devlet"
+   },
+   "birthDate": null,
+   "birthYear": 1430,
+   "dynasty": "Giray",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "hasan-ali",
+   "name": {
+    "sv": "Hasan Ali",
+    "en": "Hasan Ali"
+   },
+   "birthDate": null,
+   "birthYear": 1435,
+   "dynasty": "Qara Qoyunlu",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "jahangir",
+   "name": {
+    "sv": "Jahangir",
+    "en": "Jahangir"
+   },
+   "birthDate": null,
+   "birthYear": 1420,
+   "dynasty": "Bayandur",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ishak",
+   "name": {
+    "sv": "Ishak",
+    "en": "Ishak"
+   },
+   "birthDate": null,
+   "birthYear": 1430,
+   "dynasty": "Karaman",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "farrukh-yassar",
+   "name": {
+    "sv": "Farrukh Yassar",
+    "en": "Farrukh Yassar"
+   },
+   "birthDate": null,
+   "birthYear": 1441,
+   "dynasty": "Shirvanshah",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "al-mas-ud",
+   "name": {
+    "sv": "al-Mas‘ud",
+    "en": "al-Mas‘ud"
+   },
+   "birthDate": null,
+   "birthYear": 1437,
+   "dynasty": "Hafsid",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johan-ii-av-gorz",
+   "name": {
+    "sv": "Johan II av Görz",
+    "en": "John II of Gorizia"
+   },
+   "birthDate": null,
+   "birthYear": 1433,
+   "dynasty": "Görz",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "mircea-ii",
+   "name": {
+    "sv": "Mircea II",
+    "en": "Mircea II"
+   },
+   "birthDate": null,
+   "birthYear": 1428,
+   "dynasty": "Drăculești",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "vladislav-hercegovic",
+   "name": {
+    "sv": "Vladislav Hercegović",
+    "en": "Vladislav Hercegović"
+   },
+   "birthDate": null,
+   "birthYear": 1427,
+   "dynasty": "Kosača",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "karl-knutsson",
+   "name": {
+    "sv": "Karl Knutsson",
+    "en": "Charles Canutesson"
+   },
+   "birthDate": null,
+   "birthYear": 1408,
+   "dynasty": "Bonde",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johan-hunyadi",
+   "name": {
+    "sv": "Johan Hunyadi",
+    "en": "John Hunyadi"
+   },
+   "birthDate": null,
+   "birthYear": 1406,
+   "dynasty": "Hunyadi",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "rikard-av-york",
+   "name": {
+    "sv": "Rikard av York",
+    "en": "Richard of York"
+   },
+   "birthDate": null,
+   "birthYear": 1411,
+   "dynasty": "York",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "jiri-av-podebrady",
+   "name": {
+    "sv": "Jiří av Poděbrady",
+    "en": "George of Poděbrady"
+   },
+   "birthDate": null,
+   "birthYear": 1420,
+   "dynasty": "Poděbrady",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "nicolaus-v",
+   "name": {
+    "sv": "Nicolaus V",
+    "en": "Nicholas V"
+   },
+   "birthDate": null,
+   "birthYear": 1397,
+   "dynasty": "Parentucelli",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "pasquale-malipiero",
+   "name": {
+    "sv": "Pasquale Malipiero",
+    "en": "Pasquale Malipiero"
+   },
+   "birthDate": null,
+   "birthYear": 1392,
+   "dynasty": "Malipiero",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "inal",
+   "name": {
+    "sv": "Inal",
+    "en": "Inal"
+   },
+   "birthDate": null,
+   "birthYear": 1381,
+   "dynasty": "Burji",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "ludwig-von-erlichshausen",
+   "name": {
+    "sv": "Ludwig von Erlichshausen",
+    "en": "Ludwig von Erlichshausen"
+   },
+   "birthDate": null,
+   "birthYear": 1410,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "johann-von-mengede",
+   "name": {
+    "sv": "Johann von Mengede",
+    "en": "Johann von Mengede"
+   },
+   "birthDate": null,
+   "birthYear": 1400,
+   "dynasty": null,
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "piero-de-medici",
+   "name": {
+    "sv": "Piero de’ Medici",
+    "en": "Piero de’ Medici"
+   },
+   "birthDate": null,
+   "birthYear": 1416,
+   "dynasty": "Medici",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  },
+  {
+   "id": "leonardo-iii-tocco",
+   "name": {
+    "sv": "Leonardo III Tocco",
+    "en": "Leonardo III Tocco"
+   },
+   "birthDate": null,
+   "birthYear": 1436,
+   "dynasty": "Tocco",
+   "source": [],
+   "confidence": "medel",
+   "notes": [
+    "Allmänt känd uppgift ur regentlängder. Inte kontrollerad mot en särskild källa."
+   ]
+  }
+ ],
+ "governments": [
+  {
+   "countryId": "novgorod",
+   "government": null,
+   "rulerId": "jevfimij-ii"
+  },
+  {
+   "countryId": "hafsids",
+   "government": "feudal-monarchy",
+   "rulerId": "abu-amr-uthman"
+  },
+  {
+   "countryId": "marinids",
+   "government": "feudal-monarchy",
+   "rulerId": "abd-al-haqq-ii"
+  },
+  {
+   "countryId": "golden-horde",
+   "government": "tribal",
+   "rulerId": "kuchuk-muhammad"
+  },
+  {
+   "countryId": "livonian-order",
+   "government": "theocracy",
+   "rulerId": "heidenreich-vincke-von-overberg"
+  },
+  {
+   "countryId": "bohemia",
+   "government": null,
+   "rulerId": "hynce-ptacek-av-pirkstejn"
+  },
+  {
+   "countryId": "nogai",
+   "government": "tribal",
+   "rulerId": "vaqqas"
+  },
+  {
+   "countryId": "moldavia",
+   "government": "feudal-monarchy",
+   "rulerId": "stefan-ii"
+  },
+  {
+   "countryId": "kazan",
+   "government": "feudal-monarchy",
+   "rulerId": "ulugh-muhammad"
+  },
+  {
+   "countryId": "teutonic-order",
+   "government": "theocracy",
+   "rulerId": "konrad-von-erlichshausen"
+  },
+  {
+   "countryId": "zayyanids",
+   "government": "feudal-monarchy",
+   "rulerId": "abu-al-abbas-ahmad"
+  },
+  {
+   "countryId": "hormuz",
+   "government": "feudal-monarchy",
+   "rulerId": "fakhr-ad-din-turanshah"
+  },
+  {
+   "countryId": "ryazan",
+   "government": null,
+   "rulerId": "ivan-fjodorovitj"
+  },
+  {
+   "countryId": "wallachia",
+   "government": null,
+   "rulerId": "vlad-ii-dracul"
+  },
+  {
+   "countryId": "crimea",
+   "government": "feudal-monarchy",
+   "rulerId": "haci-i-giray"
+  },
+  {
+   "countryId": "shirvan",
+   "government": "feudal-monarchy",
+   "rulerId": "khalilullah-i"
+  },
+  {
+   "countryId": "provence",
+   "government": "feudal-monarchy",
+   "rulerId": "rene-av-anjou"
+  },
+  {
+   "countryId": "lord-of-the-isles",
+   "government": "feudal-monarchy",
+   "rulerId": "alexander-macdonald"
+  },
+  {
+   "countryId": "aq-qoyunlu",
+   "government": null,
+   "rulerId": "hamza"
+  },
+  {
+   "countryId": "tver",
+   "government": null,
+   "rulerId": "boris-aleksandrovitj"
+  },
+  {
+   "countryId": "byzantium",
+   "government": null,
+   "rulerId": "johannes-viii-palaiologos"
+  },
+  {
+   "countryId": "morea",
+   "government": null,
+   "rulerId": "konstantin-palaiologos"
+  },
+  {
+   "countryId": "georgia",
+   "government": null,
+   "rulerId": "vakhtang-iv"
+  },
+  {
+   "countryId": "masovia",
+   "government": "feudal-monarchy",
+   "rulerId": "boleslaw-iv"
+  },
+  {
+   "countryId": "circassia",
+   "government": "tribal",
+   "rulerId": null
+  },
+  {
+   "countryId": "naxos",
+   "government": "feudal-monarchy",
+   "rulerId": "giacomo-ii-crispo"
+  },
+  {
+   "countryId": "hejaz",
+   "government": "feudal-monarchy",
+   "rulerId": null
+  },
+  {
+   "countryId": "armagnac",
+   "government": "feudal-monarchy",
+   "rulerId": "jean-iv-d-armagnac"
+  },
+  {
+   "countryId": "yaroslavl",
+   "government": null,
+   "rulerId": "aleksandr-fjodorovitj"
+  },
+  {
+   "countryId": "trebizond",
+   "government": null,
+   "rulerId": "johannes-iv-megas-komnenos"
+  },
+  {
+   "countryId": "rhodes",
+   "government": null,
+   "rulerId": "jean-de-lastic"
+  },
+  {
+   "countryId": "nassau",
+   "government": "feudal-monarchy",
+   "rulerId": "johan-iv-av-nassau"
+  },
+  {
+   "countryId": "gorizia",
+   "government": "feudal-monarchy",
+   "rulerId": "heinrich-vi-av-gorz"
+  },
+  {
+   "countryId": "osel-wiek",
+   "government": "theocracy",
+   "rulerId": "ludolf-grove"
+  },
+  {
+   "countryId": "great-perm",
+   "government": "feudal-monarchy",
+   "rulerId": null
+  },
+  {
+   "countryId": "hum",
+   "government": "feudal-monarchy",
+   "rulerId": "stjepan-vukcic-kosaca"
+  },
+  {
+   "countryId": "zaydi-imamate",
+   "government": "theocracy",
+   "rulerId": "al-mansur-an-nasir"
+  },
+  {
+   "countryId": "canarians",
+   "government": "tribal",
+   "rulerId": null
+  },
+  {
+   "countryId": "florence",
+   "government": null,
+   "rulerId": "cosimo-de-medici"
+  },
+  {
+   "countryId": "zurich",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "bern",
+   "government": "merchant-republic",
+   "rulerId": "rudolf-hofmeister"
+  },
+  {
+   "countryId": "schwyz",
+   "government": "merchant-republic",
+   "rulerId": "ital-reding"
+  },
+  {
+   "countryId": "uri",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "glarus",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "lucerne",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "appenzell",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "zug",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "unterwalden",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "schleswig-holstein",
+   "government": "feudal-monarchy",
+   "rulerId": "adolf-viii-av-holstein"
+  },
+  {
+   "countryId": "rothenburg",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "schweinfurt",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "weissenburg",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "kaufbeuren",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "kempten-abbey",
+   "government": "theocracy",
+   "rulerId": null
+  },
+  {
+   "countryId": "lindau",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "ulm",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "nordlingen",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "bamberg",
+   "government": "theocracy",
+   "rulerId": "anton-von-rotenhan"
+  },
+  {
+   "countryId": "wurzburg",
+   "government": "theocracy",
+   "rulerId": "gottfried-iv-schenk-von-limpurg"
+  },
+  {
+   "countryId": "freising",
+   "government": "theocracy",
+   "rulerId": "heinrich-ii-von-schlick"
+  },
+  {
+   "countryId": "salzburg",
+   "government": "theocracy",
+   "rulerId": "friedrich-iv-truchsess-von-emmerberg"
+  },
+  {
+   "countryId": "mecklenburg",
+   "government": "feudal-monarchy",
+   "rulerId": "heinrich-iv-av-mecklenburg"
+  },
+  {
+   "countryId": "pomerania-wolgast",
+   "government": "feudal-monarchy",
+   "rulerId": "wartislaw-ix"
+  },
+  {
+   "countryId": "pomerania-stettin",
+   "government": "feudal-monarchy",
+   "rulerId": "joachim-i-av-pommern"
+  },
+  {
+   "countryId": "lubeck",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "hamburg",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "bremen",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "lucca",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "siena",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "saluzzo",
+   "government": "feudal-monarchy",
+   "rulerId": "ludovico-i-av-saluzzo"
+  },
+  {
+   "countryId": "montferrat",
+   "government": "feudal-monarchy",
+   "rulerId": "gian-giacomo-paleologo"
+  },
+  {
+   "countryId": "rimini",
+   "government": "feudal-monarchy",
+   "rulerId": "sigismondo-pandolfo-malatesta"
+  },
+  {
+   "countryId": "pesaro",
+   "government": "feudal-monarchy",
+   "rulerId": "galeazzo-malatesta"
+  },
+  {
+   "countryId": "piombino",
+   "government": "feudal-monarchy",
+   "rulerId": null
+  },
+  {
+   "countryId": "solothurn",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "schaffhausen",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "valais",
+   "government": "theocracy",
+   "rulerId": "wilhelm-iii-von-raron"
+  },
+  {
+   "countryId": "regensburg",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "memmingen",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "dinkelsbuhl",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "heilbronn",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "rottweil",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "schwabisch-hall",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "konstanz",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "ravensburg",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "biberach",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "strasbourg",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "metz",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "colmar",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "ramazan",
+   "government": "feudal-monarchy",
+   "rulerId": null
+  },
+  {
+   "countryId": "hasankeyf",
+   "government": null,
+   "rulerId": "al-kamil-khalil-ii"
+  },
+  {
+   "countryId": "ragusa",
+   "government": "noble-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "cleves",
+   "government": "feudal-monarchy",
+   "rulerId": "adolf-i-av-kleve"
+  },
+  {
+   "countryId": "julich-berg",
+   "government": "feudal-monarchy",
+   "rulerId": "gerhard-ii-av-julich-berg"
+  },
+  {
+   "countryId": "brunswick-luneburg",
+   "government": "feudal-monarchy",
+   "rulerId": "friedrich-ii-den-fromme"
+  },
+  {
+   "countryId": "brunswick-wolfenbuttel",
+   "government": "feudal-monarchy",
+   "rulerId": "heinrich-den-fredsamme"
+  },
+  {
+   "countryId": "brunswick-calenberg",
+   "government": "feudal-monarchy",
+   "rulerId": "wilhelm-den-segerrike"
+  },
+  {
+   "countryId": "oldenburg",
+   "government": "feudal-monarchy",
+   "rulerId": "kristian-av-oldenburg"
+  },
+  {
+   "countryId": "east-frisia",
+   "government": "feudal-monarchy",
+   "rulerId": "ulrich-cirksena"
+  },
+  {
+   "countryId": "magdeburg",
+   "government": "theocracy",
+   "rulerId": "gunther-ii-von-schwarzburg"
+  },
+  {
+   "countryId": "munster",
+   "government": "theocracy",
+   "rulerId": "heinrich-ii-von-moers"
+  },
+  {
+   "countryId": "hildesheim",
+   "government": "theocracy",
+   "rulerId": "magnus-av-sachsen-lauenburg"
+  },
+  {
+   "countryId": "anhalt",
+   "government": "feudal-monarchy",
+   "rulerId": "georg-i-av-anhalt"
+  },
+  {
+   "countryId": "fulda",
+   "government": "theocracy",
+   "rulerId": "hermann-ii-von-buchenau"
+  },
+  {
+   "countryId": "frankfurt",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "aachen",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "dortmund",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "basel",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "grisons",
+   "government": "noble-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "trent",
+   "government": "theocracy",
+   "rulerId": "alexander-av-masovien"
+  },
+  {
+   "countryId": "cilli",
+   "government": "feudal-monarchy",
+   "rulerId": "friedrich-ii-av-cilli"
+  },
+  {
+   "countryId": "bavaria-ingolstadt",
+   "government": "feudal-monarchy",
+   "rulerId": "ludwig-viii-puckelryggen"
+  },
+  {
+   "countryId": "palatinate-zweibrucken",
+   "government": "feudal-monarchy",
+   "rulerId": "stefan-av-pfalz"
+  },
+  {
+   "countryId": "passau",
+   "government": "theocracy",
+   "rulerId": "leonhard-von-laiming"
+  },
+  {
+   "countryId": "mecklenburg-stargard",
+   "government": "feudal-monarchy",
+   "rulerId": "heinrich-av-stargard"
+  },
+  {
+   "countryId": "pomerania-stolp",
+   "government": "feudal-monarchy",
+   "rulerId": "bogislaw-ix"
+  },
+  {
+   "countryId": "riga",
+   "government": "theocracy",
+   "rulerId": "henning-scharpenberg"
+  },
+  {
+   "countryId": "dorpat",
+   "government": "theocracy",
+   "rulerId": "bartholomaus-savijerwe"
+  },
+  {
+   "countryId": "theodoro",
+   "government": "feudal-monarchy",
+   "rulerId": "alexios-i-av-theodoro"
+  },
+  {
+   "countryId": "vyatka",
+   "government": "noble-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "dithmarschen",
+   "government": "noble-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "saxe-lauenburg",
+   "government": "feudal-monarchy",
+   "rulerId": "bernhard-ii-av-sachsen-lauenburg"
+  },
+  {
+   "countryId": "kastrioti",
+   "government": "feudal-monarchy",
+   "rulerId": "gjergj-kastrioti-skanderbeg"
+  },
+  {
+   "countryId": "epirus",
+   "government": "feudal-monarchy",
+   "rulerId": "carlo-ii-tocco"
+  },
+  {
+   "countryId": "athens",
+   "government": "feudal-monarchy",
+   "rulerId": "nerio-ii-acciaioli"
+  },
+  {
+   "countryId": "nabhanids",
+   "government": "feudal-monarchy",
+   "rulerId": null
+  },
+  {
+   "countryId": "mushasha",
+   "government": "theocracy",
+   "rulerId": "muhammad-ibn-falah"
+  },
+  {
+   "countryId": "gilan",
+   "government": "feudal-monarchy",
+   "rulerId": null
+  },
+  {
+   "countryId": "mazandaran",
+   "government": "feudal-monarchy",
+   "rulerId": null
+  },
+  {
+   "countryId": "jabrids",
+   "government": "tribal",
+   "rulerId": null
+  },
+  {
+   "countryId": "kathiri",
+   "government": "feudal-monarchy",
+   "rulerId": null
+  },
+  {
+   "countryId": "lorraine",
+   "government": "feudal-monarchy",
+   "rulerId": "isabella-av-lothringen"
+  },
+  {
+   "countryId": "albret",
+   "government": "feudal-monarchy",
+   "rulerId": "charles-ii-d-albret"
+  },
+  {
+   "countryId": "nevers",
+   "government": "feudal-monarchy",
+   "rulerId": "karl-i-av-nevers"
+  },
+  {
+   "countryId": "cambrai",
+   "government": "theocracy",
+   "rulerId": "jean-de-bourgogne"
+  },
+  {
+   "countryId": "verdun",
+   "government": "theocracy",
+   "rulerId": "guillaume-fillastre"
+  },
+  {
+   "countryId": "liege",
+   "government": "theocracy",
+   "rulerId": "johannes-van-heinsberg"
+  },
+  {
+   "countryId": "utrecht",
+   "government": "theocracy",
+   "rulerId": "rudolf-van-diepholt"
+  },
+  {
+   "countryId": "guelders",
+   "government": "feudal-monarchy",
+   "rulerId": "arnold-van-egmond"
+  },
+  {
+   "countryId": "frisia",
+   "government": "noble-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "groningen",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "tyrone",
+   "government": "tribal",
+   "rulerId": "eoghan-o-neill"
+  },
+  {
+   "countryId": "tyrconnell",
+   "government": "tribal",
+   "rulerId": "neachtan-o-domhnaill"
+  },
+  {
+   "countryId": "fermanagh",
+   "government": "tribal",
+   "rulerId": "tomas-og-mag-uidhir"
+  },
+  {
+   "countryId": "breifne",
+   "government": "tribal",
+   "rulerId": "eoghan-o-raghallaigh"
+  },
+  {
+   "countryId": "oriel",
+   "government": "tribal",
+   "rulerId": null
+  },
+  {
+   "countryId": "connacht",
+   "government": "tribal",
+   "rulerId": null
+  },
+  {
+   "countryId": "clanricarde",
+   "government": "tribal",
+   "rulerId": "uilleag-ruadh-de-burca"
+  },
+  {
+   "countryId": "mayo",
+   "government": "tribal",
+   "rulerId": "eamonn-na-feasoige-de-burca"
+  },
+  {
+   "countryId": "thomond",
+   "government": "tribal",
+   "rulerId": "mathghamhain-dall-o-briain"
+  },
+  {
+   "countryId": "mccarthy-mor",
+   "government": "tribal",
+   "rulerId": null
+  },
+  {
+   "countryId": "leinster",
+   "government": "tribal",
+   "rulerId": "donnchadh-mac-murchadha"
+  },
+  {
+   "countryId": "offaly",
+   "government": "tribal",
+   "rulerId": "calbhach-o-conchobhair-failghe"
+  },
+  {
+   "countryId": "kildare",
+   "government": "feudal-monarchy",
+   "rulerId": "thomas-fitzgerald-av-kildare"
+  },
+  {
+   "countryId": "serbia",
+   "government": "feudal-monarchy",
+   "rulerId": "durad-brankovic"
+  },
+  {
+   "countryId": "windsheim",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "kempten-city",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "eichstatt",
+   "government": "theocracy",
+   "rulerId": "albrecht-ii-von-hohenrechberg"
+  },
+  {
+   "countryId": "stgallen-city",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "stgallen-abbey",
+   "government": "theocracy",
+   "rulerId": null
+  },
+  {
+   "countryId": "reutlingen",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "isny",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "wangen",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "uberlingen",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "kaysersberg",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "mulhouse",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "munster-alsace",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "obernai",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "rosheim",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "selestat",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "turckheim",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "wissembourg",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "haguenau",
+   "government": "merchant-republic",
+   "rulerId": null
+  },
+  {
+   "countryId": "naples",
+   "government": "feudal-monarchy",
+   "rulerId": "alfonso-v-aragon"
+  },
+  {
+   "countryId": "osnabruck",
+   "government": "theocracy",
+   "rulerId": "heinrich-ii-von-moers"
+  },
+  {
+   "countryId": "paderborn",
+   "government": "theocracy",
+   "rulerId": "dietrich-moers"
+  },
+  {
+   "countryId": "palatinate-neumarkt",
+   "government": "feudal-monarchy",
+   "rulerId": "christopher-bavaria"
+  }
+ ],
+ "childless": [
+  "christopher-bavaria",
+  "filippo-maria-visconti",
+  "ladislaus-posthumous"
+ ],
+ "lifespans": {
+  "henry-vi-england": "1471-05",
+  "charles-vii-france": "1461-07",
+  "john-ii-castile": "1454-07",
+  "alfonso-v-aragon": "1458-06",
+  "afonso-v-portugal": "1481-08",
+  "philip-iii-burgundy": "1467-06",
+  "james-ii-scotland": "1460-08",
+  "pedro-coimbra-portugal": "1449-05",
+  "francis-i-brittany": "1450-07",
+  "john-ii-navarre": "1479-01",
+  "muhammad-ix-granada": "1453",
+  "charles-i-bourbon": "1456-12",
+  "charles-orleans": "1465-01",
+  "gaston-iv-foix-bearn": "1472-07",
+  "james-fitzgerald-desmond": "1463",
+  "james-butler-ormond": "1452-08",
+  "christopher-bavaria": "1448-01",
+  "ladislaus-posthumous": "1457-11",
+  "frederick-habsburg": "1493-08",
+  "francesco-foscari": "1457-11",
+  "raffaele-adorno": "1458",
+  "frederick-ii-brandenburg": "1471-02",
+  "filippo-maria-visconti": "1447-08",
+  "leonello-este": "1450-10",
+  "gianfrancesco-gonzaga": "1444-09",
+  "louis-savoy": "1465-01",
+  "oddantonio-montefeltro": "1444-07",
+  "eugene-iv": "1447-02",
+  "albrecht-iii-bavaria": "1460-02",
+  "heinrich-xvi-bavaria": "1450-07",
+  "frederick-ii-saxony": "1464-09",
+  "ludwig-iv-palatinate": "1449-08",
+  "ludwig-i-hesse": "1458-01",
+  "jakob-i-baden": "1453-10",
+  "ulrich-v-wurttemberg": "1480-09",
+  "ludwig-i-wurttemberg": "1450-09",
+  "albrecht-achilles": "1486-03",
+  "johann-alchemist": "1464-11",
+  "dietrich-erbach": "1459-05",
+  "jakob-sierck": "1456-05",
+  "dietrich-moers": "1463-02",
+  "wladyslaw-iii-jagiellon": "1444-11",
+  "casimir-jagiellon": "1492-06",
+  "vasily-ii-rurik": "1462-03",
+  "murad-ii-osman": "1451-02",
+  "stjepan-tomas-bosnia": "1461-07",
+  "ibrahim-karaman": "1464",
+  "ismail-candar": "1479",
+  "suleyman-dulkadir": "1454",
+  "john-ii-cyprus": "1458-07",
+  "jahanshah-qara-qoyunlu": "1467-11",
+  "shah-rukh-timurid": "1447-03",
+  "jaqmaq-mamluk": "1453-02",
+  "jevfimij-ii": "1458",
+  "abu-amr-uthman": "1488",
+  "abd-al-haqq-ii": "1465",
+  "kuchuk-muhammad": "1459",
+  "heidenreich-vincke-von-overberg": "1450",
+  "hynce-ptacek-av-pirkstejn": "1444-08",
+  "vaqqas": "1447",
+  "stefan-ii": "1447",
+  "ulugh-muhammad": "1445-10",
+  "konrad-von-erlichshausen": "1449-11",
+  "abu-al-abbas-ahmad": "1461",
+  "fakhr-ad-din-turanshah": "1470",
+  "ivan-fjodorovitj": "1456",
+  "vlad-ii-dracul": "1447-11",
+  "haci-i-giray": "1466",
+  "khalilullah-i": "1465",
+  "rene-av-anjou": "1480",
+  "alexander-macdonald": "1449-05",
+  "hamza": "1444-10",
+  "boris-aleksandrovitj": "1461",
+  "johannes-viii-palaiologos": "1448-10",
+  "konstantin-palaiologos": "1453-05",
+  "vakhtang-iv": "1446-12",
+  "boleslaw-iv": "1454",
+  "giacomo-ii-crispo": "1447",
+  "jean-iv-d-armagnac": "1450",
+  "aleksandr-fjodorovitj": "1471",
+  "johannes-iv-megas-komnenos": "1460",
+  "jean-de-lastic": "1454-05",
+  "johan-iv-av-nassau": "1475",
+  "heinrich-vi-av-gorz": "1454",
+  "ludolf-grove": "1458",
+  "stjepan-vukcic-kosaca": "1466",
+  "al-mansur-an-nasir": "1462",
+  "cosimo-de-medici": "1464-08",
+  "rudolf-hofmeister": "1451",
+  "ital-reding": "1447",
+  "adolf-viii-av-holstein": "1459-12",
+  "anton-von-rotenhan": "1459",
+  "gottfried-iv-schenk-von-limpurg": "1455",
+  "heinrich-ii-von-schlick": "1448",
+  "friedrich-iv-truchsess-von-emmerberg": "1452",
+  "heinrich-iv-av-mecklenburg": "1477",
+  "wartislaw-ix": "1457",
+  "joachim-i-av-pommern": "1451",
+  "ludovico-i-av-saluzzo": "1475",
+  "gian-giacomo-paleologo": "1445-03",
+  "sigismondo-pandolfo-malatesta": "1468",
+  "galeazzo-malatesta": "1461",
+  "wilhelm-iii-von-raron": "1451",
+  "al-kamil-khalil-ii": "1452",
+  "adolf-i-av-kleve": "1448-09",
+  "gerhard-ii-av-julich-berg": "1475",
+  "friedrich-ii-den-fromme": "1478",
+  "heinrich-den-fredsamme": "1473",
+  "wilhelm-den-segerrike": "1482",
+  "kristian-av-oldenburg": "1481-05",
+  "ulrich-cirksena": "1466",
+  "gunther-ii-von-schwarzburg": "1445-03",
+  "heinrich-ii-von-moers": "1450-06",
+  "magnus-av-sachsen-lauenburg": "1452",
+  "georg-i-av-anhalt": "1474",
+  "hermann-ii-von-buchenau": "1449",
+  "alexander-av-masovien": "1444-06",
+  "friedrich-ii-av-cilli": "1454-06",
+  "ludwig-viii-puckelryggen": "1445-04",
+  "stefan-av-pfalz": "1459",
+  "leonhard-von-laiming": "1451",
+  "heinrich-av-stargard": "1466",
+  "bogislaw-ix": "1446-12",
+  "henning-scharpenberg": "1448-04",
+  "bartholomaus-savijerwe": "1459",
+  "alexios-i-av-theodoro": "1445",
+  "bernhard-ii-av-sachsen-lauenburg": "1463",
+  "gjergj-kastrioti-skanderbeg": "1468-01",
+  "carlo-ii-tocco": "1448-09",
+  "nerio-ii-acciaioli": "1451",
+  "muhammad-ibn-falah": "1462",
+  "isabella-av-lothringen": "1453-02",
+  "charles-ii-d-albret": "1471",
+  "karl-i-av-nevers": "1464-05",
+  "jean-de-bourgogne": "1479",
+  "guillaume-fillastre": "1473",
+  "johannes-van-heinsberg": "1459",
+  "rudolf-van-diepholt": "1455-03",
+  "arnold-van-egmond": "1473-02",
+  "eoghan-o-neill": "1456",
+  "neachtan-o-domhnaill": "1452",
+  "tomas-og-mag-uidhir": "1480",
+  "eoghan-o-raghallaigh": "1449",
+  "uilleag-ruadh-de-burca": "1485",
+  "eamonn-na-feasoige-de-burca": "1458",
+  "mathghamhain-dall-o-briain": "1446",
+  "donnchadh-mac-murchadha": "1478",
+  "calbhach-o-conchobhair-failghe": "1458",
+  "thomas-fitzgerald-av-kildare": "1478-03",
+  "durad-brankovic": "1456-12",
+  "albrecht-ii-von-hohenrechberg": "1445",
+  "ludvig-xi": "1483-08",
+  "henrik-iv": "1474-12",
+  "johan-ii-av-aragonien": "1479-01",
+  "ferrante-i": "1494-01",
+  "karl-den-djarve": "1477-01",
+  "peter-ii-av-bretagne": "1457-09",
+  "amadeus-ix": "1472-03",
+  "ludovico-iii-gonzaga": "1478-06",
+  "federico-da-montefeltro": "1482-09",
+  "borso-d-este": "1471-08",
+  "francesco-sforza": "1466-03",
+  "ivan-iii": "1505-10",
+  "mehmed-ii": "1481-05",
+  "ulugh-beg": "1449-10",
+  "aleksander-olelko": "1454",
+  "david-megas-komnenos": "1463-11",
+  "georg-viii": "1476",
+  "johan-av-kalabrien": "1470-12",
+  "johan-ii-av-lothringen": "1470-12",
+  "johan-i-av-kleve": "1481-09",
+  "johan-ii-av-bourbon": "1488-04",
+  "ludwig-ix-den-rike": "1479-01",
+  "johann-iv-av-bayern": "1463-11",
+  "lazar-brankovic": "1458-01",
+  "mahmud": "1465",
+  "mahmutek": "1467",
+  "nur-devlet": "1503",
+  "hasan-ali": "1469",
+  "jahangir": "1457",
+  "ishak": "1466",
+  "farrukh-yassar": "1500",
+  "al-mas-ud": "1488",
+  "johan-ii-av-gorz": "1462",
+  "mircea-ii": "1447-12",
+  "vladislav-hercegovic": "1489",
+  "karl-knutsson": "1470-05",
+  "johan-hunyadi": "1456-08",
+  "rikard-av-york": "1460-12",
+  "jiri-av-podebrady": "1471-03",
+  "nicolaus-v": "1455-03",
+  "pasquale-malipiero": "1462-05",
+  "inal": "1461-02",
+  "ludwig-von-erlichshausen": "1467-04",
+  "johann-von-mengede": "1469-08",
+  "piero-de-medici": "1469-12",
+  "leonardo-iii-tocco": "1503"
+ },
+ "realms": {
+  "england": {
+   "title": "king",
+   "pool": "english"
+  },
+  "france": {
+   "title": "king",
+   "pool": "french"
+  },
+  "castile": {
+   "title": "king",
+   "pool": "castilian"
+  },
+  "aragon": {
+   "title": "king",
+   "pool": "castilian"
+  },
+  "portugal": {
+   "title": "king",
+   "pool": "portuguese"
+  },
+  "burgundy": {
+   "title": "duke",
+   "pool": "french"
+  },
+  "scotland": {
+   "title": "king",
+   "pool": "scots"
+  },
+  "brittany": {
+   "title": "duke",
+   "pool": "french"
+  },
+  "navarre": {
+   "title": "king",
+   "pool": "castilian"
+  },
+  "granada": {
+   "title": "emir",
+   "pool": "arabic"
+  },
+  "bourbon": {
+   "title": "duke",
+   "pool": "french"
+  },
+  "orleans": {
+   "title": "duke",
+   "pool": "french"
+  },
+  "foix-bearn": {
+   "title": "count",
+   "pool": "french"
+  },
+  "desmond-earldom": {
+   "title": "earl",
+   "pool": "irish"
+  },
+  "ormond": {
+   "title": "earl",
+   "pool": "english"
+  },
+  "sweden": {
+   "title": "king",
+   "pool": "nordic"
+  },
+  "denmark": {
+   "title": "king",
+   "pool": "nordic"
+  },
+  "norway": {
+   "title": "king",
+   "pool": "nordic"
+  },
+  "austria": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "venice": {
+   "title": "doge",
+   "pool": "italian"
+  },
+  "genoa": {
+   "title": "doge",
+   "pool": "italian"
+  },
+  "brandenburg": {
+   "title": "elector",
+   "pool": "german"
+  },
+  "milan": {
+   "title": "duke",
+   "pool": "italian"
+  },
+  "ferrara": {
+   "title": "marquis",
+   "pool": "italian"
+  },
+  "mantua": {
+   "title": "marquis",
+   "pool": "italian"
+  },
+  "savoy": {
+   "title": "duke",
+   "pool": "italian"
+  },
+  "urbino": {
+   "title": "duke",
+   "pool": "italian"
+  },
+  "papal-states": {
+   "title": "pope",
+   "pool": "papal"
+  },
+  "bavaria-munich": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "bavaria-landshut": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "saxony": {
+   "title": "elector",
+   "pool": "german"
+  },
+  "palatinate": {
+   "title": "elector",
+   "pool": "german"
+  },
+  "hesse": {
+   "title": "landgrave",
+   "pool": "german"
+  },
+  "baden": {
+   "title": "margrave",
+   "pool": "german"
+  },
+  "wurttemberg-stuttgart": {
+   "title": "count",
+   "pool": "german"
+  },
+  "wurttemberg-urach": {
+   "title": "count",
+   "pool": "german"
+  },
+  "ansbach": {
+   "title": "margrave",
+   "pool": "german"
+  },
+  "kulmbach": {
+   "title": "margrave",
+   "pool": "german"
+  },
+  "mainz": {
+   "title": "archbishop",
+   "pool": "german"
+  },
+  "trier": {
+   "title": "archbishop",
+   "pool": "german"
+  },
+  "cologne": {
+   "title": "archbishop",
+   "pool": "german"
+  },
+  "poland": {
+   "title": "king",
+   "pool": "polish"
+  },
+  "hungary": {
+   "title": "king",
+   "pool": "hungarian"
+  },
+  "lithuania": {
+   "title": "grandduke",
+   "pool": "lithuanian"
+  },
+  "muscovy": {
+   "title": "grandprince",
+   "pool": "russian"
+  },
+  "ottomans": {
+   "title": "sultan",
+   "pool": "turkic"
+  },
+  "bosnia": {
+   "title": "king",
+   "pool": "slavic"
+  },
+  "karaman": {
+   "title": "bey",
+   "pool": "turkic"
+  },
+  "candar": {
+   "title": "bey",
+   "pool": "turkic"
+  },
+  "dulkadir": {
+   "title": "bey",
+   "pool": "turkic"
+  },
+  "cyprus": {
+   "title": "king",
+   "pool": "french"
+  },
+  "qara-qoyunlu": {
+   "title": "sultan",
+   "pool": "turkic"
+  },
+  "timurids": {
+   "title": "sultan",
+   "pool": "persian"
+  },
+  "mamluks": {
+   "title": "sultan",
+   "pool": "arabic"
+  },
+  "novgorod": {
+   "title": "archbishop",
+   "pool": "russian"
+  },
+  "hafsids": {
+   "title": "caliph",
+   "pool": "arabic"
+  },
+  "marinids": {
+   "title": "sultan",
+   "pool": "arabic"
+  },
+  "golden-horde": {
+   "title": "khan",
+   "pool": "tatar"
+  },
+  "livonian-order": {
+   "title": "landmaster",
+   "pool": "german"
+  },
+  "bohemia": {
+   "title": "leader",
+   "pool": "czech"
+  },
+  "nogai": {
+   "title": "bey",
+   "pool": "tatar"
+  },
+  "moldavia": {
+   "title": "prince",
+   "pool": "romanian"
+  },
+  "kazan": {
+   "title": "khan",
+   "pool": "tatar"
+  },
+  "naples": {
+   "title": "king",
+   "pool": "italian"
+  },
+  "teutonic-order": {
+   "title": "grandmaster",
+   "pool": "german"
+  },
+  "zayyanids": {
+   "title": "sultan",
+   "pool": "arabic"
+  },
+  "hormuz": {
+   "title": "kingrank",
+   "pool": "persian"
+  },
+  "ryazan": {
+   "title": "grandprince",
+   "pool": "russian"
+  },
+  "wallachia": {
+   "title": "prince",
+   "pool": "romanian"
+  },
+  "crimea": {
+   "title": "khan",
+   "pool": "tatar"
+  },
+  "shirvan": {
+   "title": "shah",
+   "pool": "persian"
+  },
+  "provence": {
+   "title": "duke",
+   "pool": "french"
+  },
+  "lord-of-the-isles": {
+   "title": "lord",
+   "pool": "scots"
+  },
+  "aq-qoyunlu": {
+   "title": "bey",
+   "pool": "turkic"
+  },
+  "tver": {
+   "title": "grandprince",
+   "pool": "russian"
+  },
+  "pskov": {
+   "title": "posadnik",
+   "pool": "russian"
+  },
+  "byzantium": {
+   "title": "emperor",
+   "pool": "greek"
+  },
+  "morea": {
+   "title": "despot",
+   "pool": "greek"
+  },
+  "georgia": {
+   "title": "king",
+   "pool": "georgian"
+  },
+  "masovia": {
+   "title": "duke",
+   "pool": "polish"
+  },
+  "circassia": {
+   "title": "prince",
+   "pool": "circassian"
+  },
+  "naxos": {
+   "title": "duke",
+   "pool": "italian"
+  },
+  "hejaz": {
+   "title": "sharif",
+   "pool": "arabic"
+  },
+  "armagnac": {
+   "title": "count",
+   "pool": "french"
+  },
+  "yaroslavl": {
+   "title": "princerank",
+   "pool": "russian"
+  },
+  "trebizond": {
+   "title": "emperor",
+   "pool": "greek"
+  },
+  "rhodes": {
+   "title": "grandmaster",
+   "pool": "french"
+  },
+  "nassau": {
+   "title": "count",
+   "pool": "german"
+  },
+  "gorizia": {
+   "title": "count",
+   "pool": "german"
+  },
+  "osel-wiek": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "great-perm": {
+   "title": "princerank",
+   "pool": "russian"
+  },
+  "hum": {
+   "title": "duke",
+   "pool": "slavic"
+  },
+  "zaydi-imamate": {
+   "title": "imam",
+   "pool": "arabic"
+  },
+  "canarians": {
+   "title": "chief",
+   "pool": "guanche"
+  },
+  "florence": {
+   "title": "gonfaloniere",
+   "pool": "italian"
+  },
+  "zurich": {
+   "title": "mayor",
+   "pool": "swiss"
+  },
+  "bern": {
+   "title": "schultheiss",
+   "pool": "swiss"
+  },
+  "schwyz": {
+   "title": "landammann",
+   "pool": "swiss"
+  },
+  "uri": {
+   "title": "landammann",
+   "pool": "swiss"
+  },
+  "glarus": {
+   "title": "landammann",
+   "pool": "swiss"
+  },
+  "lucerne": {
+   "title": "schultheiss",
+   "pool": "swiss"
+  },
+  "appenzell": {
+   "title": "landammann",
+   "pool": "swiss"
+  },
+  "zug": {
+   "title": "landammann",
+   "pool": "swiss"
+  },
+  "unterwalden": {
+   "title": "landammann",
+   "pool": "swiss"
+  },
+  "schleswig-holstein": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "nuremberg": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "rothenburg": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "schweinfurt": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "weissenburg": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "augsburg": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "kaufbeuren": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "kempten-abbey": {
+   "title": "abbot",
+   "pool": "german"
+  },
+  "lindau": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "ulm": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "nordlingen": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "bamberg": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "wurzburg": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "freising": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "salzburg": {
+   "title": "archbishop",
+   "pool": "german"
+  },
+  "mecklenburg": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "pomerania-wolgast": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "pomerania-stettin": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "lubeck": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "hamburg": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "bremen": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "lucca": {
+   "title": "gonfaloniere",
+   "pool": "italian"
+  },
+  "siena": {
+   "title": "gonfaloniere",
+   "pool": "italian"
+  },
+  "saluzzo": {
+   "title": "marquis",
+   "pool": "italian"
+  },
+  "montferrat": {
+   "title": "marquis",
+   "pool": "italian"
+  },
+  "rimini": {
+   "title": "lord",
+   "pool": "italian"
+  },
+  "pesaro": {
+   "title": "lord",
+   "pool": "italian"
+  },
+  "piombino": {
+   "title": "lord",
+   "pool": "italian"
+  },
+  "solothurn": {
+   "title": "schultheiss",
+   "pool": "swiss"
+  },
+  "schaffhausen": {
+   "title": "mayor",
+   "pool": "swiss"
+  },
+  "valais": {
+   "title": "bishop",
+   "pool": "swiss"
+  },
+  "regensburg": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "memmingen": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "dinkelsbuhl": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "heilbronn": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "rottweil": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "schwabisch-hall": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "konstanz": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "ravensburg": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "biberach": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "strasbourg": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "metz": {
+   "title": "mayor",
+   "pool": "french"
+  },
+  "colmar": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "rostov": {
+   "title": "princerank",
+   "pool": "russian"
+  },
+  "ramazan": {
+   "title": "bey",
+   "pool": "turkic"
+  },
+  "hasankeyf": {
+   "title": "emir",
+   "pool": "arabic"
+  },
+  "ragusa": {
+   "title": "rector",
+   "pool": "slavic"
+  },
+  "cleves": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "julich-berg": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "brunswick-luneburg": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "brunswick-wolfenbuttel": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "brunswick-calenberg": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "oldenburg": {
+   "title": "count",
+   "pool": "german"
+  },
+  "east-frisia": {
+   "title": "count",
+   "pool": "german"
+  },
+  "magdeburg": {
+   "title": "archbishop",
+   "pool": "german"
+  },
+  "munster": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "osnabruck": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "paderborn": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "hildesheim": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "anhalt": {
+   "title": "princerank",
+   "pool": "german"
+  },
+  "fulda": {
+   "title": "abbot",
+   "pool": "german"
+  },
+  "frankfurt": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "aachen": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "dortmund": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "basel": {
+   "title": "mayor",
+   "pool": "swiss"
+  },
+  "grisons": {
+   "title": "landammann",
+   "pool": "swiss"
+  },
+  "trent": {
+   "title": "bishop",
+   "pool": "italian"
+  },
+  "cilli": {
+   "title": "count",
+   "pool": "german"
+  },
+  "bavaria-ingolstadt": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "palatinate-neumarkt": {
+   "title": "count",
+   "pool": "german"
+  },
+  "palatinate-zweibrucken": {
+   "title": "count",
+   "pool": "german"
+  },
+  "passau": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "mecklenburg-stargard": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "pomerania-stolp": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "riga": {
+   "title": "archbishop",
+   "pool": "german"
+  },
+  "dorpat": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "theodoro": {
+   "title": "princerank",
+   "pool": "greek"
+  },
+  "vyatka": {
+   "title": "voivode",
+   "pool": "russian"
+  },
+  "dithmarschen": {
+   "title": "elder",
+   "pool": "german"
+  },
+  "saxe-lauenburg": {
+   "title": "duke",
+   "pool": "german"
+  },
+  "kastrioti": {
+   "title": "lord",
+   "pool": "albanian"
+  },
+  "epirus": {
+   "title": "despot",
+   "pool": "italian"
+  },
+  "athens": {
+   "title": "duke",
+   "pool": "italian"
+  },
+  "nabhanids": {
+   "title": "kingrank",
+   "pool": "arabic"
+  },
+  "mushasha": {
+   "title": "sayyid",
+   "pool": "arabic"
+  },
+  "gilan": {
+   "title": "emir",
+   "pool": "persian"
+  },
+  "mazandaran": {
+   "title": "emir",
+   "pool": "persian"
+  },
+  "jabrids": {
+   "title": "sheikh",
+   "pool": "arabic"
+  },
+  "kathiri": {
+   "title": "sultan",
+   "pool": "arabic"
+  },
+  "lorraine": {
+   "title": "duchess",
+   "pool": "french"
+  },
+  "albret": {
+   "title": "count",
+   "pool": "french"
+  },
+  "nevers": {
+   "title": "count",
+   "pool": "french"
+  },
+  "cambrai": {
+   "title": "bishop",
+   "pool": "french"
+  },
+  "verdun": {
+   "title": "bishop",
+   "pool": "french"
+  },
+  "liege": {
+   "title": "bishop",
+   "pool": "dutch"
+  },
+  "utrecht": {
+   "title": "bishop",
+   "pool": "dutch"
+  },
+  "guelders": {
+   "title": "duke",
+   "pool": "dutch"
+  },
+  "frisia": {
+   "title": "elder",
+   "pool": "dutch"
+  },
+  "groningen": {
+   "title": "mayor",
+   "pool": "dutch"
+  },
+  "tyrone": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "tyrconnell": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "fermanagh": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "breifne": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "oriel": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "connacht": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "clanricarde": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "mayo": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "thomond": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "mccarthy-mor": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "leinster": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "offaly": {
+   "title": "chief",
+   "pool": "irish"
+  },
+  "kildare": {
+   "title": "earl",
+   "pool": "english"
+  },
+  "serbia": {
+   "title": "despot",
+   "pool": "slavic"
+  },
+  "windsheim": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "kempten-city": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "eichstatt": {
+   "title": "bishop",
+   "pool": "german"
+  },
+  "stgallen-city": {
+   "title": "mayor",
+   "pool": "swiss"
+  },
+  "stgallen-abbey": {
+   "title": "abbot",
+   "pool": "swiss"
+  },
+  "reutlingen": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "isny": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "wangen": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "uberlingen": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "kaysersberg": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "mulhouse": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "munster-alsace": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "obernai": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "rosheim": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "selestat": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "turckheim": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "wissembourg": {
+   "title": "mayor",
+   "pool": "german"
+  },
+  "haguenau": {
+   "title": "mayor",
+   "pool": "german"
+  }
+ },
+ "heirs": {
+  "france": "ludvig-xi",
+  "castile": "henrik-iv",
+  "aragon": "johan-ii-av-aragonien",
+  "naples": "ferrante-i",
+  "burgundy": "karl-den-djarve",
+  "brittany": "peter-ii-av-bretagne",
+  "savoy": "amadeus-ix",
+  "mantua": "ludovico-iii-gonzaga",
+  "urbino": "federico-da-montefeltro",
+  "ferrara": "borso-d-este",
+  "milan": "francesco-sforza",
+  "muscovy": "ivan-iii",
+  "ottomans": "mehmed-ii",
+  "timurids": "ulugh-beg",
+  "poland": "casimir-jagiellon",
+  "lithuania": "aleksander-olelko",
+  "byzantium": "konstantin-palaiologos",
+  "trebizond": "david-megas-komnenos",
+  "georgia": "georg-viii",
+  "provence": "johan-av-kalabrien",
+  "lorraine": "johan-ii-av-lothringen",
+  "cleves": "johan-i-av-kleve",
+  "bourbon": "johan-ii-av-bourbon",
+  "bavaria-landshut": "ludwig-ix-den-rike",
+  "bavaria-munich": "johann-iv-av-bayern",
+  "serbia": "lazar-brankovic",
+  "golden-horde": "mahmud",
+  "kazan": "mahmutek",
+  "crimea": "nur-devlet",
+  "qara-qoyunlu": "hasan-ali",
+  "aq-qoyunlu": "jahangir",
+  "karaman": "ishak",
+  "shirvan": "farrukh-yassar",
+  "hafsids": "al-mas-ud",
+  "gorizia": "johan-ii-av-gorz",
+  "wallachia": "mircea-ii",
+  "hum": "vladislav-hercegovic"
+ },
+ "elected": {
+  "denmark": "kristian-av-oldenburg",
+  "norway": "kristian-av-oldenburg",
+  "sweden": "karl-knutsson",
+  "hungary": "johan-hunyadi",
+  "england": "rikard-av-york",
+  "bohemia": "jiri-av-podebrady",
+  "papal-states": "nicolaus-v",
+  "venice": "pasquale-malipiero",
+  "mamluks": "inal",
+  "teutonic-order": "ludwig-von-erlichshausen",
+  "livonian-order": "johann-von-mengede",
+  "florence": "piero-de-medici",
+  "epirus": "leonardo-iii-tocco"
+ },
+ "unions": {
+  "kalmar-union": {
+   "senior": "denmark"
+  }
+ },
+ "pools": {
+  "nordic": {
+   "m": [
+    {
+     "sv": "Karl",
+     "en": "Charles"
+    },
+    {
+     "sv": "Erik",
+     "en": "Eric"
+    },
+    {
+     "sv": "Johan",
+     "en": "John"
+    },
+    {
+     "sv": "Gustav",
+     "en": "Gustavus"
+    },
+    {
+     "sv": "Kristian",
+     "en": "Christian"
+    },
+    {
+     "sv": "Magnus",
+     "en": "Magnus"
+    },
+    {
+     "sv": "Sten",
+     "en": "Sten"
+    },
+    {
+     "sv": "Fredrik",
+     "en": "Frederick"
+    },
+    {
+     "sv": "Valdemar",
+     "en": "Valdemar"
+    },
+    {
+     "sv": "Håkan",
+     "en": "Haakon"
+    },
+    {
+     "sv": "Hans",
+     "en": "Hans"
+    },
+    {
+     "sv": "Birger",
+     "en": "Birger"
+    },
+    {
+     "sv": "Knut",
+     "en": "Canute"
+    },
+    {
+     "sv": "Filip",
+     "en": "Philip"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Kristina",
+     "en": "Christina"
+    },
+    {
+     "sv": "Margareta",
+     "en": "Margaret"
+    },
+    {
+     "sv": "Katarina",
+     "en": "Catherine"
+    },
+    {
+     "sv": "Ingeborg",
+     "en": "Ingeborg"
+    },
+    {
+     "sv": "Dorotea",
+     "en": "Dorothea"
+    },
+    {
+     "sv": "Elisabet",
+     "en": "Elizabeth"
+    }
+   ],
+   "houses": [
+    "Bonde",
+    "Oldenburg",
+    "Vasa",
+    "Sture",
+    "Trolle",
+    "Oxenstierna",
+    "Natt och Dag",
+    "Tre Rosor",
+    "Gyldenløve",
+    "Rosenkrantz",
+    "Gyldenstierne"
+   ]
+  },
+  "german": {
+   "m": [
+    {
+     "sv": "Friedrich",
+     "en": "Friedrich"
+    },
+    {
+     "sv": "Heinrich",
+     "en": "Heinrich"
+    },
+    {
+     "sv": "Johann",
+     "en": "Johann"
+    },
+    {
+     "sv": "Albrecht",
+     "en": "Albrecht"
+    },
+    {
+     "sv": "Ludwig",
+     "en": "Ludwig"
+    },
+    {
+     "sv": "Wilhelm",
+     "en": "Wilhelm"
+    },
+    {
+     "sv": "Georg",
+     "en": "Georg"
+    },
+    {
+     "sv": "Philipp",
+     "en": "Philipp"
+    },
+    {
+     "sv": "Ernst",
+     "en": "Ernst"
+    },
+    {
+     "sv": "Otto",
+     "en": "Otto"
+    },
+    {
+     "sv": "Christoph",
+     "en": "Christoph"
+    },
+    {
+     "sv": "Joachim",
+     "en": "Joachim"
+    },
+    {
+     "sv": "Moritz",
+     "en": "Moritz"
+    },
+    {
+     "sv": "Konrad",
+     "en": "Konrad"
+    },
+    {
+     "sv": "Ulrich",
+     "en": "Ulrich"
+    },
+    {
+     "sv": "Eberhard",
+     "en": "Eberhard"
+    },
+    {
+     "sv": "Karl",
+     "en": "Karl"
+    },
+    {
+     "sv": "Maximilian",
+     "en": "Maximilian"
+    },
+    {
+     "sv": "Bernhard",
+     "en": "Bernhard"
+    },
+    {
+     "sv": "Adolf",
+     "en": "Adolf"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Anna",
+     "en": "Anna"
+    },
+    {
+     "sv": "Elisabeth",
+     "en": "Elisabeth"
+    },
+    {
+     "sv": "Margarethe",
+     "en": "Margarethe"
+    },
+    {
+     "sv": "Sophie",
+     "en": "Sophie"
+    },
+    {
+     "sv": "Katharina",
+     "en": "Katharina"
+    },
+    {
+     "sv": "Mechthild",
+     "en": "Mechthild"
+    }
+   ],
+   "houses": [
+    "von Eyb",
+    "von Stein",
+    "Hohenlohe",
+    "Löwenstein",
+    "Fugger",
+    "von Bibra",
+    "Solms",
+    "Mansfeld",
+    "Erbach",
+    "von Rechberg",
+    "Leiningen",
+    "Henneberg",
+    "Tucher",
+    "Holzschuher",
+    "Welser"
+   ]
+  },
+  "swiss": {
+   "m": [
+    {
+     "sv": "Hans",
+     "en": "Hans"
+    },
+    {
+     "sv": "Rudolf",
+     "en": "Rudolf"
+    },
+    {
+     "sv": "Heinrich",
+     "en": "Heinrich"
+    },
+    {
+     "sv": "Ulrich",
+     "en": "Ulrich"
+    },
+    {
+     "sv": "Jakob",
+     "en": "Jakob"
+    },
+    {
+     "sv": "Konrad",
+     "en": "Konrad"
+    },
+    {
+     "sv": "Niklaus",
+     "en": "Niklaus"
+    },
+    {
+     "sv": "Peter",
+     "en": "Peter"
+    },
+    {
+     "sv": "Adrian",
+     "en": "Adrian"
+    },
+    {
+     "sv": "Melchior",
+     "en": "Melchior"
+    },
+    {
+     "sv": "Kaspar",
+     "en": "Kaspar"
+    },
+    {
+     "sv": "Werner",
+     "en": "Werner"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Anna",
+     "en": "Anna"
+    },
+    {
+     "sv": "Verena",
+     "en": "Verena"
+    },
+    {
+     "sv": "Barbara",
+     "en": "Barbara"
+    }
+   ],
+   "houses": [
+    "von Diesbach",
+    "von Bubenberg",
+    "Waldmann",
+    "Röist",
+    "Reding",
+    "von Hallwyl",
+    "Tschudi",
+    "Escher",
+    "von Erlach",
+    "Feer",
+    "Zwyer"
+   ]
+  },
+  "dutch": {
+   "m": [
+    {
+     "sv": "Willem",
+     "en": "Willem"
+    },
+    {
+     "sv": "Jan",
+     "en": "Jan"
+    },
+    {
+     "sv": "Dirk",
+     "en": "Dirk"
+    },
+    {
+     "sv": "Floris",
+     "en": "Floris"
+    },
+    {
+     "sv": "Reinoud",
+     "en": "Reinoud"
+    },
+    {
+     "sv": "Adolf",
+     "en": "Adolf"
+    },
+    {
+     "sv": "Karel",
+     "en": "Karel"
+    },
+    {
+     "sv": "Filips",
+     "en": "Filips"
+    },
+    {
+     "sv": "Hendrik",
+     "en": "Hendrik"
+    },
+    {
+     "sv": "Maarten",
+     "en": "Maarten"
+    },
+    {
+     "sv": "Cornelis",
+     "en": "Cornelis"
+    },
+    {
+     "sv": "Edzard",
+     "en": "Edzard"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Maria",
+     "en": "Maria"
+    },
+    {
+     "sv": "Jacoba",
+     "en": "Jacoba"
+    },
+    {
+     "sv": "Machteld",
+     "en": "Machteld"
+    }
+   ],
+   "houses": [
+    "van Brederode",
+    "van Arkel",
+    "van Culemborg",
+    "van Wassenaer",
+    "van Borssele",
+    "Cammingha",
+    "van Montfoort"
+   ]
+  },
+  "english": {
+   "m": [
+    {
+     "sv": "Henrik",
+     "en": "Henry"
+    },
+    {
+     "sv": "Edvard",
+     "en": "Edward"
+    },
+    {
+     "sv": "Rikard",
+     "en": "Richard"
+    },
+    {
+     "sv": "Vilhelm",
+     "en": "William"
+    },
+    {
+     "sv": "Thomas",
+     "en": "Thomas"
+    },
+    {
+     "sv": "Georg",
+     "en": "George"
+    },
+    {
+     "sv": "Edmund",
+     "en": "Edmund"
+    },
+    {
+     "sv": "Johan",
+     "en": "John"
+    },
+    {
+     "sv": "Robert",
+     "en": "Robert"
+    },
+    {
+     "sv": "Humfrey",
+     "en": "Humphrey"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Margareta",
+     "en": "Margaret"
+    },
+    {
+     "sv": "Elisabet",
+     "en": "Elizabeth"
+    },
+    {
+     "sv": "Anne",
+     "en": "Anne"
+    },
+    {
+     "sv": "Maria",
+     "en": "Mary"
+    },
+    {
+     "sv": "Katarina",
+     "en": "Catherine"
+    }
+   ],
+   "houses": [
+    "York",
+    "Beaufort",
+    "Neville",
+    "Tudor",
+    "Stafford",
+    "de la Pole",
+    "Howard",
+    "Percy",
+    "Courtenay"
+   ]
+  },
+  "scots": {
+   "m": [
+    {
+     "sv": "Jakob",
+     "en": "James"
+    },
+    {
+     "sv": "Robert",
+     "en": "Robert"
+    },
+    {
+     "sv": "Alexander",
+     "en": "Alexander"
+    },
+    {
+     "sv": "David",
+     "en": "David"
+    },
+    {
+     "sv": "Vilhelm",
+     "en": "William"
+    },
+    {
+     "sv": "Johan",
+     "en": "John"
+    },
+    {
+     "sv": "Donald",
+     "en": "Donald"
+    },
+    {
+     "sv": "Angus",
+     "en": "Angus"
+    },
+    {
+     "sv": "Archibald",
+     "en": "Archibald"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Margareta",
+     "en": "Margaret"
+    },
+    {
+     "sv": "Maria",
+     "en": "Mary"
+    },
+    {
+     "sv": "Isabella",
+     "en": "Isabella"
+    }
+   ],
+   "houses": [
+    "Douglas",
+    "Hamilton",
+    "Boyd",
+    "Lennox",
+    "Gordon",
+    "Campbell",
+    "Albany"
+   ]
+  },
+  "irish": {
+   "m": [
+    {
+     "sv": "Aodh",
+     "en": "Aodh"
+    },
+    {
+     "sv": "Conn",
+     "en": "Conn"
+    },
+    {
+     "sv": "Brian",
+     "en": "Brian"
+    },
+    {
+     "sv": "Domhnall",
+     "en": "Domhnall"
+    },
+    {
+     "sv": "Toirdhealbhach",
+     "en": "Toirdhealbhach"
+    },
+    {
+     "sv": "Cormac",
+     "en": "Cormac"
+    },
+    {
+     "sv": "Diarmuid",
+     "en": "Diarmuid"
+    },
+    {
+     "sv": "Eoghan",
+     "en": "Eoghan"
+    },
+    {
+     "sv": "Seán",
+     "en": "Seán"
+    },
+    {
+     "sv": "Ruaidhrí",
+     "en": "Ruaidhrí"
+    },
+    {
+     "sv": "Muircheartach",
+     "en": "Muircheartach"
+    },
+    {
+     "sv": "Feidhlimidh",
+     "en": "Feidhlimidh"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Fionnuala",
+     "en": "Fionnuala"
+    },
+    {
+     "sv": "Gormlaith",
+     "en": "Gormlaith"
+    }
+   ],
+   "houses": [
+    "Ó Néill",
+    "Ó Briain",
+    "Mac Cárthaigh",
+    "Ó Conchobhair",
+    "Ó Ruairc",
+    "Mac Mathghamhna",
+    "Ó Ceallaigh"
+   ]
+  },
+  "french": {
+   "m": [
+    {
+     "sv": "Karl",
+     "en": "Charles"
+    },
+    {
+     "sv": "Ludvig",
+     "en": "Louis"
+    },
+    {
+     "sv": "Filip",
+     "en": "Philip"
+    },
+    {
+     "sv": "Johan",
+     "en": "John"
+    },
+    {
+     "sv": "Frans",
+     "en": "Francis"
+    },
+    {
+     "sv": "Henrik",
+     "en": "Henry"
+    },
+    {
+     "sv": "Rene",
+     "en": "René"
+    },
+    {
+     "sv": "Gaston",
+     "en": "Gaston"
+    },
+    {
+     "sv": "Peter",
+     "en": "Peter"
+    },
+    {
+     "sv": "Anton",
+     "en": "Anthony"
+    },
+    {
+     "sv": "Jakob",
+     "en": "James"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Anna",
+     "en": "Anne"
+    },
+    {
+     "sv": "Margareta",
+     "en": "Margaret"
+    },
+    {
+     "sv": "Johanna",
+     "en": "Joan"
+    },
+    {
+     "sv": "Katarina",
+     "en": "Catherine"
+    },
+    {
+     "sv": "Klaudia",
+     "en": "Claude"
+    }
+   ],
+   "houses": [
+    "Valois",
+    "Bourbon",
+    "Orléans",
+    "Alençon",
+    "Foix",
+    "Luxembourg",
+    "Laval",
+    "La Trémoille",
+    "Rohan",
+    "Armagnac"
+   ]
+  },
+  "castilian": {
+   "m": [
+    {
+     "sv": "Alfons",
+     "en": "Alfonso"
+    },
+    {
+     "sv": "Ferdinand",
+     "en": "Ferdinand"
+    },
+    {
+     "sv": "Henrik",
+     "en": "Henry"
+    },
+    {
+     "sv": "Johan",
+     "en": "John"
+    },
+    {
+     "sv": "Peter",
+     "en": "Peter"
+    },
+    {
+     "sv": "Filip",
+     "en": "Philip"
+    },
+    {
+     "sv": "Karl",
+     "en": "Charles"
+    },
+    {
+     "sv": "Sancho",
+     "en": "Sancho"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Isabella",
+     "en": "Isabella"
+    },
+    {
+     "sv": "Johanna",
+     "en": "Joanna"
+    },
+    {
+     "sv": "Blanka",
+     "en": "Blanche"
+    },
+    {
+     "sv": "Eleonora",
+     "en": "Eleanor"
+    }
+   ],
+   "houses": [
+    "Trastámara",
+    "Mendoza",
+    "Luna",
+    "Guzmán",
+    "Enríquez",
+    "Pacheco",
+    "Zúñiga",
+    "Velasco"
+   ]
+  },
+  "portuguese": {
+   "m": [
+    {
+     "sv": "Afonso",
+     "en": "Afonso"
+    },
+    {
+     "sv": "João",
+     "en": "João"
+    },
+    {
+     "sv": "Duarte",
+     "en": "Duarte"
+    },
+    {
+     "sv": "Manuel",
+     "en": "Manuel"
+    },
+    {
+     "sv": "Pedro",
+     "en": "Pedro"
+    },
+    {
+     "sv": "Fernando",
+     "en": "Fernando"
+    },
+    {
+     "sv": "Henrique",
+     "en": "Henrique"
+    },
+    {
+     "sv": "Sebastião",
+     "en": "Sebastião"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Isabel",
+     "en": "Isabel"
+    },
+    {
+     "sv": "Beatriz",
+     "en": "Beatriz"
+    },
+    {
+     "sv": "Leonor",
+     "en": "Leonor"
+    }
+   ],
+   "houses": [
+    "Avis",
+    "Bragança",
+    "Coimbra",
+    "Viseu",
+    "Noronha",
+    "Meneses"
+   ]
+  },
+  "italian": {
+   "m": [
+    {
+     "sv": "Francesco",
+     "en": "Francesco"
+    },
+    {
+     "sv": "Giovanni",
+     "en": "Giovanni"
+    },
+    {
+     "sv": "Lorenzo",
+     "en": "Lorenzo"
+    },
+    {
+     "sv": "Ludovico",
+     "en": "Ludovico"
+    },
+    {
+     "sv": "Galeazzo",
+     "en": "Galeazzo"
+    },
+    {
+     "sv": "Federico",
+     "en": "Federico"
+    },
+    {
+     "sv": "Alessandro",
+     "en": "Alessandro"
+    },
+    {
+     "sv": "Cosimo",
+     "en": "Cosimo"
+    },
+    {
+     "sv": "Guidobaldo",
+     "en": "Guidobaldo"
+    },
+    {
+     "sv": "Ercole",
+     "en": "Ercole"
+    },
+    {
+     "sv": "Alfonso",
+     "en": "Alfonso"
+    },
+    {
+     "sv": "Andrea",
+     "en": "Andrea"
+    },
+    {
+     "sv": "Pietro",
+     "en": "Pietro"
+    },
+    {
+     "sv": "Niccolò",
+     "en": "Niccolò"
+    },
+    {
+     "sv": "Carlo",
+     "en": "Carlo"
+    },
+    {
+     "sv": "Antonio",
+     "en": "Antonio"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Bianca",
+     "en": "Bianca"
+    },
+    {
+     "sv": "Caterina",
+     "en": "Caterina"
+    },
+    {
+     "sv": "Isabella",
+     "en": "Isabella"
+    },
+    {
+     "sv": "Lucrezia",
+     "en": "Lucrezia"
+    }
+   ],
+   "houses": [
+    "Sforza",
+    "Medici",
+    "Gonzaga",
+    "Este",
+    "Colonna",
+    "Orsini",
+    "Malatesta",
+    "Fregoso",
+    "Adorno",
+    "Mocenigo",
+    "Loredan",
+    "Barbarigo",
+    "Petrucci",
+    "Guinigi"
+   ]
+  },
+  "papal": {
+   "m": [
+    {
+     "sv": "Nicolaus",
+     "en": "Nicholas"
+    },
+    {
+     "sv": "Pius",
+     "en": "Pius"
+    },
+    {
+     "sv": "Paulus",
+     "en": "Paul"
+    },
+    {
+     "sv": "Sixtus",
+     "en": "Sixtus"
+    },
+    {
+     "sv": "Innocentius",
+     "en": "Innocent"
+    },
+    {
+     "sv": "Alexander",
+     "en": "Alexander"
+    },
+    {
+     "sv": "Julius",
+     "en": "Julius"
+    },
+    {
+     "sv": "Leo",
+     "en": "Leo"
+    },
+    {
+     "sv": "Hadrianus",
+     "en": "Adrian"
+    },
+    {
+     "sv": "Clemens",
+     "en": "Clement"
+    },
+    {
+     "sv": "Gregorius",
+     "en": "Gregory"
+    },
+    {
+     "sv": "Urbanus",
+     "en": "Urban"
+    },
+    {
+     "sv": "Martinus",
+     "en": "Martin"
+    }
+   ],
+   "f": [],
+   "houses": [
+    "Parentucelli",
+    "Piccolomini",
+    "Barbo",
+    "della Rovere",
+    "Cibo",
+    "Borgia",
+    "Colonna"
+   ]
+  },
+  "polish": {
+   "m": [
+    {
+     "sv": "Kasimir",
+     "en": "Casimir"
+    },
+    {
+     "sv": "Vladislav",
+     "en": "Władysław"
+    },
+    {
+     "sv": "Johan",
+     "en": "John"
+    },
+    {
+     "sv": "Aleksander",
+     "en": "Alexander"
+    },
+    {
+     "sv": "Sigismund",
+     "en": "Sigismund"
+    },
+    {
+     "sv": "Konrad",
+     "en": "Konrad"
+    },
+    {
+     "sv": "Janusz",
+     "en": "Janusz"
+    },
+    {
+     "sv": "Stefan",
+     "en": "Stephen"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Hedvig",
+     "en": "Jadwiga"
+    },
+    {
+     "sv": "Anna",
+     "en": "Anna"
+    },
+    {
+     "sv": "Zofia",
+     "en": "Sophia"
+    }
+   ],
+   "houses": [
+    "Jagello",
+    "Piast",
+    "Tęczyński",
+    "Oleśnicki",
+    "Ostrogski",
+    "Leszczyński"
+   ]
+  },
+  "czech": {
+   "m": [
+    {
+     "sv": "Jiří",
+     "en": "George"
+    },
+    {
+     "sv": "Vladislav",
+     "en": "Vladislav"
+    },
+    {
+     "sv": "Ludvig",
+     "en": "Louis"
+    },
+    {
+     "sv": "Matyáš",
+     "en": "Matthias"
+    },
+    {
+     "sv": "Václav",
+     "en": "Wenceslaus"
+    },
+    {
+     "sv": "Jan",
+     "en": "John"
+    },
+    {
+     "sv": "Zdeněk",
+     "en": "Zdeněk"
+    },
+    {
+     "sv": "Oldřich",
+     "en": "Oldřich"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Anna",
+     "en": "Anna"
+    },
+    {
+     "sv": "Kateřina",
+     "en": "Catherine"
+    }
+   ],
+   "houses": [
+    "Poděbrady",
+    "Rožmberk",
+    "Šternberk",
+    "Jagello",
+    "Pernštejn"
+   ]
+  },
+  "hungarian": {
+   "m": [
+    {
+     "sv": "Mattias",
+     "en": "Matthias"
+    },
+    {
+     "sv": "Ladislaus",
+     "en": "Ladislaus"
+    },
+    {
+     "sv": "Ludvig",
+     "en": "Louis"
+    },
+    {
+     "sv": "Johan",
+     "en": "John"
+    },
+    {
+     "sv": "Stefan",
+     "en": "Stephen"
+    },
+    {
+     "sv": "Sigismund",
+     "en": "Sigismund"
+    },
+    {
+     "sv": "Andreas",
+     "en": "Andrew"
+    },
+    {
+     "sv": "Béla",
+     "en": "Béla"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Maria",
+     "en": "Mary"
+    },
+    {
+     "sv": "Beatrix",
+     "en": "Beatrice"
+    }
+   ],
+   "houses": [
+    "Hunyadi",
+    "Zápolya",
+    "Garai",
+    "Újlaki",
+    "Báthory",
+    "Jagello"
+   ]
+  },
+  "lithuanian": {
+   "m": [
+    {
+     "sv": "Kasimir",
+     "en": "Casimir"
+    },
+    {
+     "sv": "Aleksander",
+     "en": "Alexander"
+    },
+    {
+     "sv": "Sigismund",
+     "en": "Sigismund"
+    },
+    {
+     "sv": "Vytautas",
+     "en": "Vytautas"
+    },
+    {
+     "sv": "Švitrigaila",
+     "en": "Švitrigaila"
+    },
+    {
+     "sv": "Mykolas",
+     "en": "Michael"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Aldona",
+     "en": "Aldona"
+    },
+    {
+     "sv": "Sofia",
+     "en": "Sophia"
+    }
+   ],
+   "houses": [
+    "Jagello",
+    "Radvila",
+    "Goštautas",
+    "Kęsgaila",
+    "Olelkovitj"
+   ]
+  },
+  "russian": {
+   "m": [
+    {
+     "sv": "Ivan",
+     "en": "Ivan"
+    },
+    {
+     "sv": "Vasilij",
+     "en": "Vasily"
+    },
+    {
+     "sv": "Dmitrij",
+     "en": "Dmitry"
+    },
+    {
+     "sv": "Jurij",
+     "en": "Yury"
+    },
+    {
+     "sv": "Andrej",
+     "en": "Andrei"
+    },
+    {
+     "sv": "Michail",
+     "en": "Mikhail"
+    },
+    {
+     "sv": "Semjon",
+     "en": "Simeon"
+    },
+    {
+     "sv": "Boris",
+     "en": "Boris"
+    },
+    {
+     "sv": "Fjodor",
+     "en": "Fyodor"
+    },
+    {
+     "sv": "Aleksandr",
+     "en": "Alexander"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Sofia",
+     "en": "Sophia"
+    },
+    {
+     "sv": "Marija",
+     "en": "Maria"
+    },
+    {
+     "sv": "Jelena",
+     "en": "Elena"
+    }
+   ],
+   "houses": [
+    "Rjurik",
+    "Sjujskij",
+    "Belskij",
+    "Voronov",
+    "Boretskij",
+    "Morozov"
+   ]
+  },
+  "romanian": {
+   "m": [
+    {
+     "sv": "Vlad",
+     "en": "Vlad"
+    },
+    {
+     "sv": "Mircea",
+     "en": "Mircea"
+    },
+    {
+     "sv": "Radu",
+     "en": "Radu"
+    },
+    {
+     "sv": "Dan",
+     "en": "Dan"
+    },
+    {
+     "sv": "Stefan",
+     "en": "Stephen"
+    },
+    {
+     "sv": "Petru",
+     "en": "Peter"
+    },
+    {
+     "sv": "Bogdan",
+     "en": "Bogdan"
+    },
+    {
+     "sv": "Alexandru",
+     "en": "Alexander"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Maria",
+     "en": "Maria"
+    },
+    {
+     "sv": "Elena",
+     "en": "Elena"
+    }
+   ],
+   "houses": [
+    "Drăculești",
+    "Dănești",
+    "Mușat",
+    "Craiovești"
+   ]
+  },
+  "slavic": {
+   "m": [
+    {
+     "sv": "Stefan",
+     "en": "Stephen"
+    },
+    {
+     "sv": "Đurađ",
+     "en": "George"
+    },
+    {
+     "sv": "Lazar",
+     "en": "Lazar"
+    },
+    {
+     "sv": "Vuk",
+     "en": "Vuk"
+    },
+    {
+     "sv": "Tvrtko",
+     "en": "Tvrtko"
+    },
+    {
+     "sv": "Radoslav",
+     "en": "Radoslav"
+    },
+    {
+     "sv": "Vladislav",
+     "en": "Vladislav"
+    },
+    {
+     "sv": "Marin",
+     "en": "Marin"
+    },
+    {
+     "sv": "Nikola",
+     "en": "Nikola"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Mara",
+     "en": "Mara"
+    },
+    {
+     "sv": "Katarina",
+     "en": "Catherine"
+    }
+   ],
+   "houses": [
+    "Branković",
+    "Crnojević",
+    "Kosača",
+    "Kotromanić",
+    "Gundulić",
+    "Sorkočević",
+    "Pavlović"
+   ]
+  },
+  "albanian": {
+   "m": [
+    {
+     "sv": "Gjergj",
+     "en": "George"
+    },
+    {
+     "sv": "Gjon",
+     "en": "John"
+    },
+    {
+     "sv": "Pal",
+     "en": "Pal"
+    },
+    {
+     "sv": "Lekë",
+     "en": "Lekë"
+    },
+    {
+     "sv": "Andrea",
+     "en": "Andrea"
+    },
+    {
+     "sv": "Stefan",
+     "en": "Stefan"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Mamica",
+     "en": "Mamica"
+    },
+    {
+     "sv": "Donika",
+     "en": "Donika"
+    }
+   ],
+   "houses": [
+    "Kastrioti",
+    "Dukagjini",
+    "Arianiti",
+    "Thopia",
+    "Muzaka"
+   ]
+  },
+  "greek": {
+   "m": [
+    {
+     "sv": "Konstantin",
+     "en": "Constantine"
+    },
+    {
+     "sv": "Johannes",
+     "en": "John"
+    },
+    {
+     "sv": "Manuel",
+     "en": "Manuel"
+    },
+    {
+     "sv": "Andronikos",
+     "en": "Andronikos"
+    },
+    {
+     "sv": "Demetrios",
+     "en": "Demetrios"
+    },
+    {
+     "sv": "Tomas",
+     "en": "Thomas"
+    },
+    {
+     "sv": "Alexios",
+     "en": "Alexios"
+    },
+    {
+     "sv": "Michael",
+     "en": "Michael"
+    },
+    {
+     "sv": "Theodoros",
+     "en": "Theodore"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Helena",
+     "en": "Helen"
+    },
+    {
+     "sv": "Anna",
+     "en": "Anna"
+    },
+    {
+     "sv": "Zoe",
+     "en": "Zoe"
+    }
+   ],
+   "houses": [
+    "Palaiologos",
+    "Komnenos",
+    "Kantakouzenos",
+    "Laskaris",
+    "Notaras",
+    "Gabras"
+   ]
+  },
+  "georgian": {
+   "m": [
+    {
+     "sv": "Georg",
+     "en": "George"
+    },
+    {
+     "sv": "Konstantin",
+     "en": "Constantine"
+    },
+    {
+     "sv": "Alexander",
+     "en": "Alexander"
+    },
+    {
+     "sv": "Vakhtang",
+     "en": "Vakhtang"
+    },
+    {
+     "sv": "David",
+     "en": "David"
+    },
+    {
+     "sv": "Bagrat",
+     "en": "Bagrat"
+    },
+    {
+     "sv": "Luarsab",
+     "en": "Luarsab"
+    },
+    {
+     "sv": "Simon",
+     "en": "Simon"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Tamar",
+     "en": "Tamar"
+    },
+    {
+     "sv": "Rusudan",
+     "en": "Rusudan"
+    }
+   ],
+   "houses": [
+    "Bagrationi",
+    "Dadiani",
+    "Jaqeli",
+    "Orbeliani"
+   ]
+  },
+  "circassian": {
+   "m": [
+    {
+     "sv": "Inal",
+     "en": "Inal"
+    },
+    {
+     "sv": "Tabula",
+     "en": "Tabula"
+    },
+    {
+     "sv": "Kaitouko",
+     "en": "Kaitouko"
+    },
+    {
+     "sv": "Beslan",
+     "en": "Beslan"
+    },
+    {
+     "sv": "Temryuk",
+     "en": "Temryuk"
+    },
+    {
+     "sv": "Kanoqo",
+     "en": "Kanoqo"
+    },
+    {
+     "sv": "Idar",
+     "en": "Idar"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Goshenei",
+     "en": "Goshenei"
+    },
+    {
+     "sv": "Satanay",
+     "en": "Satanay"
+    }
+   ],
+   "houses": [
+    "Inal",
+    "Idar",
+    "Beslan"
+   ]
+  },
+  "turkic": {
+   "m": [
+    {
+     "sv": "Mehmed",
+     "en": "Mehmed"
+    },
+    {
+     "sv": "Bayezid",
+     "en": "Bayezid"
+    },
+    {
+     "sv": "Selim",
+     "en": "Selim"
+    },
+    {
+     "sv": "Süleyman",
+     "en": "Süleyman"
+    },
+    {
+     "sv": "Ibrahim",
+     "en": "Ibrahim"
+    },
+    {
+     "sv": "Uzun Hasan",
+     "en": "Uzun Hasan"
+    },
+    {
+     "sv": "Yakub",
+     "en": "Yakub"
+    },
+    {
+     "sv": "Ahmed",
+     "en": "Ahmed"
+    },
+    {
+     "sv": "Mustafa",
+     "en": "Mustafa"
+    },
+    {
+     "sv": "Osman",
+     "en": "Osman"
+    },
+    {
+     "sv": "Halil",
+     "en": "Halil"
+    },
+    {
+     "sv": "Pir Ahmed",
+     "en": "Pir Ahmed"
+    },
+    {
+     "sv": "Kasım",
+     "en": "Kasım"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Hatice",
+     "en": "Hatice"
+    },
+    {
+     "sv": "Ayşe",
+     "en": "Ayşe"
+    }
+   ],
+   "houses": [
+    "Osman",
+    "Karaman",
+    "Bayandur",
+    "Candar",
+    "Ramazan",
+    "Dulkadir"
+   ]
+  },
+  "tatar": {
+   "m": [
+    {
+     "sv": "Mahmud",
+     "en": "Mahmud"
+    },
+    {
+     "sv": "Ahmed",
+     "en": "Ahmed"
+    },
+    {
+     "sv": "Ibrahim",
+     "en": "Ibrahim"
+    },
+    {
+     "sv": "Mengli",
+     "en": "Mengli"
+    },
+    {
+     "sv": "Devlet",
+     "en": "Devlet"
+    },
+    {
+     "sv": "Islam",
+     "en": "Islam"
+    },
+    {
+     "sv": "Sahib",
+     "en": "Sahib"
+    },
+    {
+     "sv": "Yusuf",
+     "en": "Yusuf"
+    },
+    {
+     "sv": "Temir",
+     "en": "Temir"
+    },
+    {
+     "sv": "Khalil",
+     "en": "Khalil"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Nur Sultan",
+     "en": "Nur Sultan"
+    },
+    {
+     "sv": "Söyembikä",
+     "en": "Söyembikä"
+    }
+   ],
+   "houses": [
+    "Djingis",
+    "Giray",
+    "Mangit"
+   ]
+  },
+  "persian": {
+   "m": [
+    {
+     "sv": "Husayn",
+     "en": "Husayn"
+    },
+    {
+     "sv": "Ulugh",
+     "en": "Ulugh"
+    },
+    {
+     "sv": "Abu Sa‘id",
+     "en": "Abu Sa‘id"
+    },
+    {
+     "sv": "Babur",
+     "en": "Babur"
+    },
+    {
+     "sv": "Ismail",
+     "en": "Ismail"
+    },
+    {
+     "sv": "Tahmasp",
+     "en": "Tahmasp"
+    },
+    {
+     "sv": "Rustam",
+     "en": "Rustam"
+    },
+    {
+     "sv": "Sultan Ali",
+     "en": "Sultan Ali"
+    },
+    {
+     "sv": "Salghur",
+     "en": "Salghur"
+    },
+    {
+     "sv": "Farrukh",
+     "en": "Farrukh"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Gawhar",
+     "en": "Gawhar"
+    },
+    {
+     "sv": "Khadija",
+     "en": "Khadija"
+    }
+   ],
+   "houses": [
+    "Timur",
+    "Safavi",
+    "Mar’ashi",
+    "Karkiya",
+    "Shirvanshah"
+   ]
+  },
+  "arabic": {
+   "m": [
+    {
+     "sv": "Muhammad",
+     "en": "Muhammad"
+    },
+    {
+     "sv": "Ali",
+     "en": "Ali"
+    },
+    {
+     "sv": "Uthman",
+     "en": "Uthman"
+    },
+    {
+     "sv": "Yusuf",
+     "en": "Yusuf"
+    },
+    {
+     "sv": "Ahmad",
+     "en": "Ahmad"
+    },
+    {
+     "sv": "Hasan",
+     "en": "Hasan"
+    },
+    {
+     "sv": "Barakat",
+     "en": "Barakat"
+    },
+    {
+     "sv": "Yahya",
+     "en": "Yahya"
+    },
+    {
+     "sv": "Abu Bakr",
+     "en": "Abu Bakr"
+    },
+    {
+     "sv": "Khalil",
+     "en": "Khalil"
+    },
+    {
+     "sv": "Ibrahim",
+     "en": "Ibrahim"
+    },
+    {
+     "sv": "Umar",
+     "en": "Umar"
+    },
+    {
+     "sv": "Sa‘d",
+     "en": "Sa‘d"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Aisha",
+     "en": "Aisha"
+    },
+    {
+     "sv": "Fatima",
+     "en": "Fatima"
+    }
+   ],
+   "houses": [
+    "Hafsid",
+    "Marinid",
+    "Zayyanid",
+    "Nasrid",
+    "Wattasid",
+    "Hashim",
+    "Jabrid",
+    "Kathiri",
+    "Ayyubid"
+   ]
+  },
+  "guanche": {
+   "m": [
+    {
+     "sv": "Bencomo",
+     "en": "Bencomo"
+    },
+    {
+     "sv": "Tenesor",
+     "en": "Tenesor"
+    },
+    {
+     "sv": "Doramas",
+     "en": "Doramas"
+    },
+    {
+     "sv": "Tinguaro",
+     "en": "Tinguaro"
+    },
+    {
+     "sv": "Beneharo",
+     "en": "Beneharo"
+    },
+    {
+     "sv": "Acaimo",
+     "en": "Acaimo"
+    },
+    {
+     "sv": "Pelinor",
+     "en": "Pelinor"
+    },
+    {
+     "sv": "Adjona",
+     "en": "Adjona"
+    }
+   ],
+   "f": [
+    {
+     "sv": "Dácil",
+     "en": "Dácil"
+    },
+    {
+     "sv": "Guayarmina",
+     "en": "Guayarmina"
+    }
+   ],
+   "houses": [
+    "Tinerfe",
+    "Semidán"
+   ]
+  }
+ },
+ "numerals": {
+  "sweden": {
+   "Karl": 8,
+   "Erik": 14,
+   "Johan": 3,
+   "Gustav": 1,
+   "Kristian": 1,
+   "Magnus": 5,
+   "Sten": 1,
+   "Fredrik": 1,
+   "Valdemar": 2,
+   "Håkan": 3,
+   "Hans": 1,
+   "Birger": 2,
+   "Knut": 3,
+   "Filip": 2,
+   "Kristina": 1,
+   "Margareta": 2
+  },
+  "denmark": {
+   "Karl": 1,
+   "Erik": 8,
+   "Johan": 1,
+   "Kristian": 1,
+   "Magnus": 2,
+   "Fredrik": 1,
+   "Valdemar": 5,
+   "Hans": 1,
+   "Knut": 7,
+   "Margareta": 2
+  },
+  "norway": {
+   "Karl": 1,
+   "Erik": 4,
+   "Kristian": 1,
+   "Magnus": 8,
+   "Håkan": 7,
+   "Hans": 1,
+   "Knut": 3,
+   "Filip": 2,
+   "Margareta": 2
+  },
+  "england": {
+   "Henrik": 7,
+   "Edvard": 4,
+   "Rikard": 3,
+   "Vilhelm": 3,
+   "Johan": 2
+  },
+  "france": {
+   "Karl": 8,
+   "Ludvig": 12,
+   "Filip": 7,
+   "Johan": 3,
+   "Henrik": 2,
+   "Frans": 1
+  },
+  "castile": {
+   "Alfons": 12,
+   "Ferdinand": 5,
+   "Henrik": 5,
+   "Johan": 3,
+   "Peter": 2,
+   "Sancho": 5
+  },
+  "aragon": {
+   "Alfons": 6,
+   "Ferdinand": 2,
+   "Johan": 3,
+   "Peter": 5
+  },
+  "navarre": {
+   "Karl": 4,
+   "Johan": 3,
+   "Filip": 4,
+   "Sancho": 8
+  },
+  "portugal": {
+   "Afonso": 6,
+   "João": 2,
+   "Pedro": 2,
+   "Fernando": 2,
+   "Duarte": 2
+  },
+  "scotland": {
+   "Jakob": 3,
+   "Robert": 4,
+   "Alexander": 4,
+   "David": 3,
+   "Johan": 2
+  },
+  "poland": {
+   "Kasimir": 5,
+   "Vladislav": 4
+  },
+  "hungary": {
+   "Ladislaus": 6,
+   "Ludvig": 2,
+   "Stefan": 6,
+   "Andreas": 4,
+   "Béla": 5,
+   "Sigismund": 2,
+   "Maria": 2
+  },
+  "bohemia": {
+   "Vladislav": 2,
+   "Václav": 5,
+   "Jan": 2
+  },
+  "papal-states": {
+   "Nicolaus": 5,
+   "Pius": 2,
+   "Paulus": 2,
+   "Sixtus": 4,
+   "Innocentius": 8,
+   "Alexander": 6,
+   "Julius": 2,
+   "Leo": 10,
+   "Hadrianus": 6,
+   "Clemens": 7,
+   "Gregorius": 13,
+   "Urbanus": 7,
+   "Martinus": 6
+  },
+  "muscovy": {
+   "Ivan": 4,
+   "Vasilij": 3,
+   "Dmitrij": 2,
+   "Semjon": 2
+  },
+  "ottomans": {
+   "Mehmed": 3,
+   "Bayezid": 2
+  },
+  "byzantium": {
+   "Konstantin": 12,
+   "Johannes": 9,
+   "Manuel": 3,
+   "Andronikos": 5,
+   "Alexios": 6,
+   "Michael": 10,
+   "Theodoros": 3
+  },
+  "trebizond": {
+   "Alexios": 5,
+   "Johannes": 5,
+   "Manuel": 4
+  },
+  "georgia": {
+   "Georg": 9,
+   "Konstantin": 2,
+   "Alexander": 2,
+   "Vakhtang": 5,
+   "David": 10,
+   "Bagrat": 6
+  },
+  "burgundy": {
+   "Filip": 4,
+   "Johan": 2,
+   "Karl": 2
+  },
+  "brittany": {
+   "Frans": 2,
+   "Johan": 7
+  },
+  "milan": {
+   "Francesco": 2,
+   "Galeazzo": 1
+  },
+  "savoy": {
+   "Ludovico": 2
+  },
+  "naples": {
+   "Alfonso": 2,
+   "Carlo": 4,
+   "Ludovico": 3
+  },
+  "wallachia": {
+   "Vlad": 3,
+   "Mircea": 3,
+   "Radu": 3,
+   "Dan": 3
+  },
+  "moldavia": {
+   "Stefan": 3,
+   "Petru": 3,
+   "Bogdan": 2,
+   "Alexandru": 2
+  }
+ },
+ "decrees": [
+  {
+   "id": "land-survey",
+   "track": "administration",
+   "power": 200,
+   "days": 1826,
+   "effects": {
+    "tax": 0.08
+   }
+  },
+  {
+   "id": "royal-justice",
+   "track": "administration",
+   "power": 200,
+   "days": 1826,
+   "effects": {
+    "unrest": 0.05,
+    "administration": 0.06
+   }
+  },
+  {
+   "id": "market-peace",
+   "track": "diplomacy",
+   "power": 200,
+   "days": 1826,
+   "effects": {
+    "trade": 0.1,
+    "production": 0.04
+   }
+  },
+  {
+   "id": "learned-guests",
+   "track": "diplomacy",
+   "power": 200,
+   "days": 1826,
+   "effects": {
+    "research": 0.08
+   }
+  },
+  {
+   "id": "great-muster",
+   "track": "military",
+   "power": 200,
+   "days": 1826,
+   "effects": {
+    "manpower": 0.15
+   }
+  },
+  {
+   "id": "war-drills",
+   "track": "military",
+   "power": 200,
+   "days": 1826,
+   "effects": {
+    "combat": 0.04,
+    "movement": 0.06
+   }
+  }
+ ]
+}
